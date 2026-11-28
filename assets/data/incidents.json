@@ -1,36 +1,219 @@
 [
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-11-27",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-28",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-C7811D1868FA",
+  "id": "INC-0BC3880AF7F2",
   "location": "France métropolitaine",
-  "org": "Groupe Alternance",
+  "org": "Frichti",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Numérique / Technologie",
+  "sector": "Inconnu",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Technologie",
-   "evidence_url": "https://frenchbreaches.com/alertes/infflux-mwz33kx9e08t6py620m",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/frichti.png"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE"
+  ],
+  "summary": "BonjourLaFuite signale une fuite de données concernant Frichti.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-28",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-8C5225B8CB58",
+  "location": "France métropolitaine",
+  "org": "Fritchi",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
   },
   "source_links": [
    {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/infflux-mwz33kx9e08t6py620m"
+    "url": "https://frenchbreaches.com/alertes/fritchi-mx0eboysm3pxw3ypry"
    }
   ],
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Infflux fait l'objet d'une revendication de cyberattaque par le groupe de ransomware The Gentlemen.",
-  "threat": "Ransomware",
+  "summary": "Frichti victime d'un piratage exposant des données personnelles et l'historique des commandes de ses clients.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-28",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-2C2BF58B6107",
+  "location": "France métropolitaine",
+  "org": "Génération Robots",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/g-n-ration-robots-mx0ik4ufn8jww2f3s8p"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-28",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-11BD48F5185F",
+  "location": "Inconnu",
+  "org": "Have I Been Pwned",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/have-i-been-pwned-alerte-ses-clients-sur-un-risque-de-vol-didentifiants/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Have I Been Pwned a informé ses abonnés le 25 novembre 2026 d'une possible compromission de leurs clés API suite à une faille dans Microsoft Azure.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-28",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-B447ABA23653",
+  "location": "France métropolitaine",
+  "org": "lePERMISLIBRE",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/lepermislibre-mx0ef8zi6wdw5br1wmh"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "lePERMISLIBRE, auto-école en ligne, a été victime d'un piratage exposant des données personnelles et des documents d'identité.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-28",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-6EBE8403FC81",
+  "location": "Inconnu",
+  "org": "Telegram",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/telegram-alerte-ses-utilisateurs-face-a-une-vague-de-piratage-massif-des-iphone/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Telegram alerte ses utilisateurs iPhone d'une vague de piratages exploitant des failles d'iOS.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-27",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-7EC77127E174",
+  "location": "France métropolitaine",
+  "org": "CH de Cadillac",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/ch-de-cadillac-mwzhbpgeo1lkqo0x1g"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Le centre hospitalier de Cadillac, spécialisé en psychiatrie, a été victime d’une cyberattaque.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "reported"
   }
  },
  {
@@ -61,7 +244,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Le Groupe de Chelles confirme une fuite de données personnelles de patients via une intrusion chez son fournisseur de logiciels.",
+  "summary": "Une fuite de données touche les patients des centres de radiologie du Groupe de Chelles.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -95,7 +278,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Le Groupe de Saint-Louis confirme une fuite de données personnelles de patients liée à une compromission via son fournisseur de logiciel.",
+  "summary": "Le Groupe d'imagerie médicale de Saint-Louis est concerné par une fuite de données touchant des patients.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -129,17 +312,17 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Le Groupe d'imagerie médicale du bassin lorientais confirme une fuite de données personnelles de patients liée à un incident chez un prestataire informatique.",
+  "summary": "Groupe d’imagerie médicale du bassin lorientais (IMBL via Softway Medical)",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "confirmed"
+   "status": "reported"
   }
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
+  "credentials_or_secrets_exposed": false,
   "date": "2026-11-27",
-  "high_sensitivity_data_exposed": false,
+  "high_sensitivity_data_exposed": true,
   "id": "INC-01E2E391162C",
   "location": "France métropolitaine",
   "org": "Groupe IMRO",
@@ -171,20 +354,23 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
+  "credentials_or_secrets_exposed": true,
   "date": "2026-11-27",
   "high_sensitivity_data_exposed": false,
   "id": "INC-8FC4F9CEBF2A",
-  "location": "Inconnu",
+  "location": "France métropolitaine",
   "org": "Infflux",
   "organisation_links": [],
-  "personal_data_exposed": false,
+  "personal_data_exposed": true,
   "sector": "Transport / Logistique",
   "sector_status": {
    "confidence": 0.8,
+   "discarded_source_labels": [
+    "Numérique / Technologie"
+   ],
    "evidence": "Fondée en 1995 et installée à Vincennes, dans le Val-de-Marne, Infflux est une entreprise française spécialisée dans l’édition et l’intégration de logiciels destinés à la gestion opérationnelle des chaînes logistiques.",
    "evidence_url": "https://www.cyberattaque.org/cyberattaque-infflux-bext-ws-ransomware/",
-   "reason": "SEMANTIC_ACTIVITY_MATCH",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
    "status": "inferred"
   },
   "source_links": [
@@ -192,10 +378,16 @@
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/cyberattaque-infflux-bext-ws-ransomware/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/infflux-mwz33kx9e08t6py620m"
    }
   ],
   "sources": [
-   "CYBERATTAQUE_ORG"
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
   ],
   "summary": "Le groupe de ransomware The Gentlemen revendique une cyberattaque visant Infflux, éditeur français de logiciels de gestion logistique.",
   "threat": "Ransomware",
@@ -231,10 +423,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Le MEETT de Toulouse signale une fuite de mots de passe suite à une cyberattaque ayant touché son prestataire de billetterie.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -262,7 +454,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Une revendication affirme la fuite de données de 413 000 comptes du site Offi.fr, guide culturel L'Officiel des spectacles.",
+  "summary": "Officiel des spectacles (Offi)",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -272,7 +464,7 @@
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-11-27",
-  "high_sensitivity_data_exposed": true,
+  "high_sensitivity_data_exposed": false,
   "id": "INC-0988E6E5E16E",
   "location": "France métropolitaine",
   "org": "ParuVendu",
@@ -305,7 +497,7 @@
   "summary": "ParuVendu confirme une cyberattaque du 24 novembre ayant exposé noms, contacts et historiques d’activité de ses utilisateurs.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "confirmed"
+   "status": "reported"
   }
  },
  {
@@ -336,10 +528,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "pCloud confirme une cyberattaque visant son gestionnaire de mots de passe pCloud Pass et l'exposition d'adresses e-mail d'utilisateurs.",
-  "threat": "Intrusion",
+  "summary": "",
+  "threat": "Fuite de données",
   "threat_status": {
-   "status": "confirmed"
+   "status": "unknown"
   }
  },
  {
@@ -371,6 +563,37 @@
   "threat": "Intrusion",
   "threat_status": {
    "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-27",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-385986477272",
+  "location": "France métropolitaine",
+  "org": "Transports publics genevois",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/transports-publics-genevois-tpg-mwzgkl02ntydadgyx2o"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Les Transports publics genevois ont confirmé une fuite de données personnelles suite à un incident de sécurité informatique.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
   }
  },
  {
@@ -429,7 +652,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "L'Agence France-Presse a confirmé une intrusion informatique ayant entraîné la suspension temporaire de la plateforme AFP Forum.",
+  "summary": "L'Agence France-Presse (AFP) a été victime d'une intrusion informatique dans la nuit du 25 au 26 novembre 2026.",
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
@@ -515,27 +738,31 @@
   "date": "2026-11-26",
   "high_sensitivity_data_exposed": true,
   "id": "INC-1906970E6207",
-  "location": "Inconnu",
+  "location": "France métropolitaine",
   "org": "Interservices",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Numérique / Technologie",
+  "sector": "Inconnu",
   "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Interservices confirme la compromission d’une ancienne application",
-   "evidence_url": "https://www.cyberattaque.org/cyberattaque-chez-interservices-des-milliers-de-personnes-touchees-par-une-fuite-de-donnees/",
-   "reason": "SEMANTIC_ACTIVITY_MATCH",
-   "status": "inferred"
+   "evidence": "Numérique / Technologie | Services aux entreprises",
+   "reason": "SOURCE_SECTOR_CONFLICT",
+   "status": "unknown"
   },
   "source_links": [
    {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/cyberattaque-chez-interservices-des-milliers-de-personnes-touchees-par-une-fuite-de-donnees/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/interservices-mwzgv6ijdu9au08bzil"
    }
   ],
   "sources": [
-   "CYBERATTAQUE_ORG"
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
   ],
   "summary": "Interservices confirme la compromission d'une ancienne application de gestion et une possible fuite de données personnelles et bancaires.",
   "threat": "Fuite de données",
@@ -942,7 +1169,7 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
+  "credentials_or_secrets_exposed": false,
   "date": "2026-11-25",
   "high_sensitivity_data_exposed": false,
   "id": "INC-7075AEEACD03",
@@ -977,7 +1204,7 @@
   "summary": "Un hacker revendique 40 000 comptes de la Ligue nationale de basket et a diffusé une notification push signée depuis l’application.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "confirmed"
+   "status": "reported"
   }
  },
  {
@@ -1633,6 +1860,40 @@
   ],
   "summary": "La Banque Delubac & Cie confirme une cyberattaque détectée le 20 novembre entraînant une fuite de données clients.",
   "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-23",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-674F20657E61",
+  "location": "Guadeloupe",
+  "org": "Centre hospitalier de Cadillac",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Santé",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Centre hospitalier de Cadillac",
+   "evidence_url": "https://www.cyberattaque.org/centre-hospitalier-de-cadillac-letablissement-psychiatrique-frappe-par-une-cyberattaque/",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/centre-hospitalier-de-cadillac-letablissement-psychiatrique-frappe-par-une-cyberattaque/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Le Centre hospitalier de Cadillac a confirmé une cyberattaque survenue dans la nuit du 22 au 23 novembre 2026.",
+  "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
   }

@@ -122,7 +122,7 @@
      ],
      "specifics": [],
      "status": "unknown",
-     "value": "mots de passe"
+     "value": "numéros de sécurité sociale"
     }
    ],
    "vulnerable_people": false
@@ -273,7 +273,7 @@
   "version": 3
  },
  "INC-048AF83CEB71": {
-  "display_summary": "L'Agence France-Presse a confirmé une intrusion informatique ayant entraîné la suspension temporaire de la plateforme AFP Forum.",
+  "display_summary": "L'Agence France-Presse (AFP) a été victime d'une intrusion informatique dans la nuit du 25 au 26 novembre 2026.",
   "sensitive_data": {
    "types": [
     {
@@ -288,8 +288,7 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "L'Agence France-Presse a été victime d'une cyberattaque dans la nuit du mercredi 25 au jeudi 26 novembre 2026.",
-   "La plateforme AFP Forum a été rendue temporairement inaccessible et des investigations ont été engagées."
+   "L'AFP a été victime d'une cyberattaque dans la nuit du 25 au 26 novembre 2026."
   ],
   "version": 3
  },
@@ -346,7 +345,7 @@
   "version": 3
  },
  "INC-0810BF915719": {
-  "display_summary": "Le Groupe de Chelles confirme une fuite de données personnelles de patients via une intrusion chez son fournisseur de logiciels.",
+  "display_summary": "Une fuite de données touche les patients des centres de radiologie du Groupe de Chelles.",
   "sensitive_data": {
    "types": [
     {
@@ -354,15 +353,14 @@
       "FRENCHBREACHES"
      ],
      "specifics": [],
-     "status": "reported",
+     "status": "unknown",
      "value": "mots de passe"
     }
    ],
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Le Groupe de Chelles a été informé d'une cyberattaque par son éditeur de logiciels de gestion des rendez-vous et des dossiers administratifs.",
-   "Le groupe confirme qu'une intrusion chez son fournisseur a permis la consultation non autorisée de données personnelles de patients."
+   "Les patients des centres de radiologie du Groupe de Chelles sont concernés par une fuite de données en Île-de-France."
   ],
   "version": 3
  },
@@ -483,20 +481,12 @@
      "specifics": [],
      "status": "claimed",
      "value": "mots de passe"
-    },
-    {
-     "sources": [
-      "FRENCHBREACHES"
-     ],
-     "specifics": [],
-     "status": "unknown",
-     "value": "données bancaires"
     }
    ],
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "ParuVendu a détecté et bloqué un accès non autorisé le 24 novembre 2026, et a informé ses membres le 27 novembre 2026."
+   "ParuVendu a été victime d'une cyberattaque entraînant un accès non autorisé aux données personnelles de ses utilisateurs."
   ],
   "version": 3
  },
@@ -539,6 +529,14 @@
  "INC-0B4F05468D20": {
   "display_summary": "",
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-0BC3880AF7F2": {
+  "display_summary": "BonjourLaFuite signale une fuite de données concernant Frichti.",
+  "summary_paragraphs": [
+   "BonjourLaFuite signale une fuite de données concernant Frichti.",
+   "Les données indiquées comprennent : Données de compte ; Historique des commandes."
+  ],
   "version": 3
  },
  "INC-0C583422D46E": {
@@ -760,6 +758,14 @@
   "summary_paragraphs": [
    "BLDD confirme que son prestataire Divalto fait l’objet d’une cyberattaque ciblée depuis le dimanche 15 novembre.",
    "Divalto a isolé sa plateforme et suspendu l’accès à certains environnements ERP et CRM par précaution."
+  ],
+  "version": 3
+ },
+ "INC-11BD48F5185F": {
+  "display_summary": "Have I Been Pwned a informé ses abonnés le 25 novembre 2026 d'une possible compromission de leurs clés API suite à une faille dans Microsoft Azure.",
+  "summary_paragraphs": [
+   "Have I Been Pwned a prévenu ses abonnés le 25 novembre qu'une faille Azure pouvait avoir compromis leurs clés API.",
+   "La vulnérabilité affecte Azure API Management et concerne notamment des clés API, des jetons d’authentification et différents secrets."
   ],
   "version": 3
  },
@@ -1036,7 +1042,8 @@
     },
     {
      "sources": [
-      "CYBERATTAQUE_ORG"
+      "CYBERATTAQUE_ORG",
+      "FRENCHBREACHES"
      ],
      "specifics": [],
      "status": "reported",
@@ -1710,6 +1717,11 @@
   ],
   "version": 3
  },
+ "INC-2C2BF58B6107": {
+  "display_summary": "",
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-2CAC467A2EC3": {
   "display_summary": "La FSCF fait l’objet d’une revendication de fuite de données portant sur plus de 30 000 enregistrements, incluant des mineurs.",
   "sensitive_data": {
@@ -2259,6 +2271,13 @@
  "INC-37F3A66690B2": {
   "display_summary": "La mairie de Saint-Pierre-des-Corps confirme une cyberattaque paralysant son réseau téléphonique et perturbant une partie de ses services informatiques.",
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-385986477272": {
+  "display_summary": "Les Transports publics genevois ont confirmé une fuite de données personnelles suite à un incident de sécurité informatique.",
+  "summary_paragraphs": [
+   "Les Transports publics genevois ont confirmé un incident de sécurité informatique provoquant une fuite de données personnelles."
+  ],
   "version": 3
  },
  "INC-390278E15E71": {
@@ -3922,6 +3941,26 @@
   ],
   "version": 3
  },
+ "INC-674F20657E61": {
+  "display_summary": "Le Centre hospitalier de Cadillac a confirmé une cyberattaque survenue dans la nuit du 22 au 23 novembre 2026.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données de santé"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Le Centre hospitalier de Cadillac a été victime d’une cyberattaque dans la nuit du 22 au 23 novembre 2026 et a déclenché une cellule de crise."
+  ],
+  "version": 3
+ },
  "INC-676716BCCE94": {
   "display_summary": "Publication revendiquée d'une base contenant 17 243 fiches clients liées à des professionnels utilisant Planity.",
   "summary_paragraphs": [
@@ -4242,6 +4281,27 @@
   ],
   "version": 3
  },
+ "INC-6EBE8403FC81": {
+  "display_summary": "Telegram alerte ses utilisateurs iPhone d'une vague de piratages exploitant des failles d'iOS.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Pavel Durov affirme que des utilisateurs d’iPhone sont piratés à grande échelle et que la simple ouverture d’un site Internet peut suffire.",
+   "Telegram envoie des messages d’avertissement aux utilisateurs disposant d’une version obsolète d’iOS leur demandant d’installer la dernière mise à jour."
+  ],
+  "version": 3
+ },
  "INC-6F29A97D3DEC": {
   "display_summary": "Pierres et Mer : 45 551 enregistrements internes diffusés publiquement après une fuite de données revendiquée.",
   "sensitive_data": {
@@ -4455,19 +4515,6 @@
  },
  "INC-7075AEEACD03": {
   "display_summary": "Un hacker revendique 40 000 comptes de la Ligue nationale de basket et a diffusé une notification push signée depuis l’application.",
-  "sensitive_data": {
-   "types": [
-    {
-     "sources": [
-      "FRENCHBREACHES"
-     ],
-     "specifics": [],
-     "status": "unknown",
-     "value": "mots de passe"
-    }
-   ],
-   "vulnerable_people": false
-  },
   "summary_paragraphs": [
    "Un hacker affirme détenir les données personnelles d’environ 40 000 utilisateurs de la Ligue nationale de basket.",
    "Une capture montre une notification push affichée sous le nom de la LNB, signée « By Alduin <3 » et transmise via l’application."
@@ -4482,7 +4529,7 @@
   "version": 3
  },
  "INC-719608A809F1": {
-  "display_summary": "Le Groupe de Saint-Louis confirme une fuite de données personnelles de patients liée à une compromission via son fournisseur de logiciel.",
+  "display_summary": "Le Groupe d'imagerie médicale de Saint-Louis est concerné par une fuite de données touchant des patients.",
   "sensitive_data": {
    "types": [
     {
@@ -4497,8 +4544,7 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Le Groupe de Saint-Louis a été informé d'une intrusion par l'entreprise fournissant son logiciel de gestion des rendez-vous et des dossiers administratifs.",
-   "La compromission pourrait être liée à la cyberattaque ayant frappé l'éditeur Softway Medical et sa solution One Manager, selon FrenchBreaches."
+   "Fuite de données touchant des patients des centres de radiologie du Groupe d'imagerie médicale de Saint-Louis."
   ],
   "version": 3
  },
@@ -4995,6 +5041,13 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-7EC77127E174": {
+  "display_summary": "Le centre hospitalier de Cadillac, spécialisé en psychiatrie, a été victime d’une cyberattaque.",
+  "summary_paragraphs": [
+   "Le centre hospitalier de Cadillac, spécialisé en psychiatrie, a été victime d’une cyberattaque entraînant la mise en place d’un dispositif de crise."
+  ],
+  "version": 3
+ },
  "INC-7F028203AC2F": {
   "display_summary": "L'armurerie Douillet-Dreumont fait l'objet d'une revendication de fuite de 7 546 fichiers (4,65 Go) proposés à la vente.",
   "sensitive_data": {
@@ -5352,7 +5405,7 @@
   "version": 3
  },
  "INC-86CBCA54E40B": {
-  "display_summary": "Le Groupe d'imagerie médicale du bassin lorientais confirme une fuite de données personnelles de patients liée à un incident chez un prestataire informatique.",
+  "display_summary": "Groupe d’imagerie médicale du bassin lorientais (IMBL via Softway Medical)",
   "sensitive_data": {
    "types": [
     {
@@ -5369,13 +5422,14 @@
      ],
      "specifics": [],
      "status": "unknown",
-     "value": "données bancaires"
+     "value": "numéros de sécurité sociale"
     }
    ],
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Des données personnelles de patients ont fait l'objet d'un accès non autorisé après un incident de cybersécurité chez un prestataire."
+   "Le Groupe d'imagerie médicale du bassin lorientais (IMBL) confirme avoir été touché par un incident de cybersécurité.",
+   "Des patients de plusieurs centres de radiologie du bassin lorientais sont concernés par une fuite de données."
   ],
   "version": 3
  },
@@ -5586,6 +5640,13 @@
   ],
   "summary_paragraphs": [
    "Incident cyber avéré pour l'enseigne nationale, conservé comme signal territorial plausible en raison de son implantation à La Réunion, sans preuve publique d'un impact local."
+  ],
+  "version": 3
+ },
+ "INC-8C5225B8CB58": {
+  "display_summary": "Frichti victime d'un piratage exposant des données personnelles et l'historique des commandes de ses clients.",
+  "summary_paragraphs": [
+   "Le spécialiste français de la livraison de repas et de courses à domicile Frichti est victime d'un incident de cybersécurité."
   ],
   "version": 3
  },
@@ -5825,6 +5886,19 @@
  },
  "INC-8FC4F9CEBF2A": {
   "display_summary": "Le groupe de ransomware The Gentlemen revendique une cyberattaque visant Infflux, éditeur français de logiciels de gestion logistique.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
   "summary_paragraphs": [
    "The Gentlemen a publié une revendication nommant Infflux et son domaine infflux.com, proposant un bouton « Data » laissant entendre un accès à des données."
   ],
@@ -7267,6 +7341,26 @@
   ],
   "version": 3
  },
+ "INC-B447ABA23653": {
+  "display_summary": "lePERMISLIBRE, auto-école en ligne, a été victime d'un piratage exposant des données personnelles et des documents d'identité.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "pièces d'identité"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "lePERMISLIBRE indique que des noms, prénoms, adresses et numéros de dossier de permis de conduire ont été exposés."
+  ],
+  "version": 3
+ },
  "INC-B4EF3C2804B1": {
   "display_summary": "Septeo IT Solutions a subi une intrusion le 22 novembre 2026 avec extraction de fiches contacts, informations de facturation et détails de tickets d’assistance.",
   "sensitive_data": {
@@ -7769,7 +7863,7 @@
   "version": 3
  },
  "INC-BD276C1370EB": {
-  "display_summary": "pCloud confirme une cyberattaque visant son gestionnaire de mots de passe pCloud Pass et l'exposition d'adresses e-mail d'utilisateurs.",
+  "display_summary": "",
   "sensitive_data": {
    "types": [
     {
@@ -7777,15 +7871,13 @@
       "FRENCHBREACHES"
      ],
      "specifics": [],
-     "status": "confirmed",
+     "status": "unknown",
      "value": "mots de passe"
     }
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [
-   "pCloud confirme l'exposition d'adresses e-mail d'utilisateurs de pCloud Pass et des tentatives de connexion à leurs comptes."
-  ],
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-BD91579D5E5B": {
@@ -8045,7 +8137,7 @@
   "version": 3
  },
  "INC-C589937E0F38": {
-  "display_summary": "",
+  "display_summary": "Le MEETT de Toulouse signale une fuite de mots de passe suite à une cyberattaque ayant touché son prestataire de billetterie.",
   "sensitive_data": {
    "types": [
     {
@@ -8053,13 +8145,15 @@
       "FRENCHBREACHES"
      ],
      "specifics": [],
-     "status": "confirmed",
+     "status": "unknown",
      "value": "mots de passe"
     }
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Le MEETT informe ses clients d'une fuite de données personnelles après une cyberattaque ayant touché un prestataire de billetterie."
+  ],
   "version": 3
  },
  "INC-C5B5AF9DF4E2": {
@@ -8128,24 +8222,6 @@
  },
  "INC-C76D252079F0": {
   "display_summary": "",
-  "summary_paragraphs": [],
-  "version": 3
- },
- "INC-C7811D1868FA": {
-  "display_summary": "Infflux fait l'objet d'une revendication de cyberattaque par le groupe de ransomware The Gentlemen.",
-  "sensitive_data": {
-   "types": [
-    {
-     "sources": [
-      "FRENCHBREACHES"
-     ],
-     "specifics": [],
-     "status": "unknown",
-     "value": "mots de passe"
-    }
-   ],
-   "vulnerable_people": false
-  },
   "summary_paragraphs": [],
   "version": 3
  },
@@ -8819,7 +8895,7 @@
   "version": 3
  },
  "INC-D9776A6C8C65": {
-  "display_summary": "Une revendication affirme la fuite de données de 413 000 comptes du site Offi.fr, guide culturel L'Officiel des spectacles.",
+  "display_summary": "Officiel des spectacles (Offi)",
   "sensitive_data": {
    "types": [
     {
@@ -8834,8 +8910,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Un pirate affirme détenir la base de données du site Offi.fr contenant les informations de quelque 413 000 comptes utilisateurs.",
-   "L'échantillon consulté par FrenchBreaches contient 999 adresses e-mail et des mots de passe sous forme de hash."
+   "L'Officiel des spectacles est visé par une revendication de fuite de données.",
+   "Le pirate affirme que 413 000 comptes sont potentiellement compromis."
   ],
   "version": 3
  },
