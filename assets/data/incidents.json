@@ -1,6 +1,142 @@
 [
  {
   "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-29",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-AB9A40C143AB",
+  "location": "France métropolitaine",
+  "org": "Staycation",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Hébergement / Tourisme / Restauration",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Staycation, plateforme spécialisée dans la réservation de séjours et d'expériences au sein d'établissements hôteliers, est victime d'un incident de sécurité ayant entraîné l'exposition de données personnelles de ses utilisateurs. [étiquette source écartée : Commerce]",
+   "evidence_url": "https://frenchbreaches.com/alertes/staycation-mx1sglr8gy38ispo645",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/staycation-mx1sglr8gy38ispo645"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Staycation confirme une fuite de données via un accès partenaire, exposant des informations personnelles et des détails de réservation.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-29",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-EF9D00DAD055",
+  "location": "France métropolitaine",
+  "org": "Voyages Rive Gauche",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/voyages-rive-gauche-mwpcyv1jsg0bwjw7m3o",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/voyages-rive-gauche-mwpcyv1jsg0bwjw7m3o"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-28",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-2B4855188262",
+  "location": "France métropolitaine",
+  "org": "Bébé 9",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/b-b-9-mx0wximnp2rfv3uf4l",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/b-b-9-mx0wximnp2rfv3uf4l"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Bébé 9 serait victime d'une fuite de données de près de 4,9 millions d'enregistrements mis en vente sur un forum cybercriminel.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-28",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-11BC5246CF20",
+  "location": "France métropolitaine",
+  "org": "CominGaïa",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/cominga-a-mx0xpanhnbyuv3qc5c",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/cominga-a-mx0xpanhnbyuv3qc5c"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-11-28",
   "high_sensitivity_data_exposed": false,
@@ -32,18 +168,21 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
+  "credentials_or_secrets_exposed": true,
   "date": "2026-11-28",
   "high_sensitivity_data_exposed": false,
   "id": "INC-8C5225B8CB58",
   "location": "France métropolitaine",
   "org": "Fritchi",
   "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/fritchi-mx0eboysm3pxw3ypry",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
@@ -55,26 +194,29 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Frichti victime d'un piratage exposant des données personnelles et l'historique des commandes de ses clients.",
+  "summary": "Frichti confirme un accès non autorisé à des données personnelles et à l'historique des commandes de ses clients.",
   "threat": "Intrusion",
   "threat_status": {
-   "status": "reported"
+   "status": "confirmed"
   }
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
+  "credentials_or_secrets_exposed": true,
   "date": "2026-11-28",
   "high_sensitivity_data_exposed": false,
   "id": "INC-2C2BF58B6107",
   "location": "France métropolitaine",
   "org": "Génération Robots",
   "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/g-n-ration-robots-mx0ik4ufn8jww2f3s8p",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
@@ -86,7 +228,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Un pirate revendique la possession d'une base de 100 000 enregistrements clients liée au site robotis.fr de Génération Robots.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -125,7 +267,7 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
+  "credentials_or_secrets_exposed": true,
   "date": "2026-11-28",
   "high_sensitivity_data_exposed": true,
   "id": "INC-B447ABA23653",
@@ -133,10 +275,13 @@
   "org": "lePERMISLIBRE",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/lepermislibre-mx0ef8zi6wdw5br1wmh",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
@@ -148,10 +293,41 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "lePERMISLIBRE, auto-école en ligne, a été victime d'un piratage exposant des données personnelles et des documents d'identité.",
-  "threat": "Intrusion",
+  "summary": "lePERMISLIBRE signale une fuite de données personnelles et de documents d'identité après un piratage d'un serveur détecté le 24 novembre 2026.",
+  "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-28",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-084515427DD5",
+  "location": "France métropolitaine",
+  "org": "Pourquoi Docteur",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/pourquoi-docteur-mx0tr4df2vdxaxymdru"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Le média Pourquoi Docteur est visé par une cyberattaque revendiquée, 270 000 personnes seraient potentiellement concernées.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
   }
  },
  {
@@ -1169,7 +1345,7 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
+  "credentials_or_secrets_exposed": true,
   "date": "2026-11-25",
   "high_sensitivity_data_exposed": false,
   "id": "INC-7075AEEACD03",
@@ -3013,40 +3189,6 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-11-20",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-EF9D00DAD055",
-  "location": "France métropolitaine",
-  "org": "Voyages Rive Gauche",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/voyages-rive-gauche-mwpcyv1jsg0bwjw7m3o",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/voyages-rive-gauche-mwpcyv1jsg0bwjw7m3o"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Voyages Rive Gauche fait l'objet d'une revendication crédible de fuite de données portant sur plusieurs fichiers totalisant plus de 5,3 millions de lignes.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
   }
  },
  {
@@ -13555,9 +13697,9 @@
    "FRENCHBREACHES"
   ],
   "summary": "Be-in-Home : une base SQL de 30 000 utilisateurs refait surface",
-  "threat": "Inconnu",
+  "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "reported"
   }
  },
  {

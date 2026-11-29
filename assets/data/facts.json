@@ -364,6 +364,13 @@
   ],
   "version": 3
  },
+ "INC-084515427DD5": {
+  "display_summary": "Le média Pourquoi Docteur est visé par une cyberattaque revendiquée, 270 000 personnes seraient potentiellement concernées.",
+  "summary_paragraphs": [
+   "Selon FrenchBreaches, un pirate revendique la possession d'informations concernant 270 000 personnes et 29 Go de contenus numériques."
+  ],
+  "version": 3
+ },
  "INC-086C12B8F086": {
   "display_summary": "Illicado a confirmé une cyberattaque le 1er novembre 2026 permettant de récupérer frauduleusement des copies de cartes-cadeaux numériques.",
   "summary_paragraphs": [
@@ -758,6 +765,43 @@
   "summary_paragraphs": [
    "BLDD confirme que son prestataire Divalto fait l’objet d’une cyberattaque ciblée depuis le dimanche 15 novembre.",
    "Divalto a isolé sa plateforme et suspendu l’accès à certains environnements ERP et CRM par précaution."
+  ],
+  "version": 3
+ },
+ "INC-11BC5246CF20": {
+  "display_summary": "",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "reported",
+     "value": "données bancaires"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "reported",
+     "value": "pièces d'identité"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Selon FrenchBreaches, 2 117 fichiers KYC auraient été potentiellement dérobés contenant pièces d'identité, extraits Kbis et coordonnées bancaires.",
+   "La même source indique la récupération de 35 737 factures et des données de facturation Stripe, sans numéros de carte identifiés."
   ],
   "version": 3
  },
@@ -1684,6 +1728,26 @@
   ],
   "version": 3
  },
+ "INC-2B4855188262": {
+  "display_summary": "Bébé 9 serait victime d'une fuite de données de près de 4,9 millions d'enregistrements mis en vente sur un forum cybercriminel.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Un pirate met en vente dix fichiers présentés comme provenant des systèmes de Bébé 9, représentant près de 4,9 millions d'enregistrements."
+  ],
+  "version": 3
+ },
  "INC-2B7599B47966": {
   "display_summary": "Un utilisateur a publié le 4 octobre 2026 une revendication et un échantillon prétendant être une copie de la base clients de Predige contenant 21 393 comptes.",
   "summary_paragraphs": [
@@ -1718,8 +1782,24 @@
   "version": 3
  },
  "INC-2C2BF58B6107": {
-  "display_summary": "",
-  "summary_paragraphs": [],
+  "display_summary": "Un pirate revendique la possession d'une base de 100 000 enregistrements clients liée au site robotis.fr de Génération Robots.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Le pirate « Madison » revendique détenir une base de 100 000 lignes d'enregistrements associées au site robotis.fr, lié à Génération Robots.",
+   "FrenchBreaches précise que la revendication est crédible mais non confirmée et que l'authenticité et l'étendue restent à établir."
+  ],
   "version": 3
  },
  "INC-2CAC467A2EC3": {
@@ -4515,6 +4595,19 @@
  },
  "INC-7075AEEACD03": {
   "display_summary": "Un hacker revendique 40 000 comptes de la Ligue nationale de basket et a diffusé une notification push signée depuis l’application.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
   "summary_paragraphs": [
    "Un hacker affirme détenir les données personnelles d’environ 40 000 utilisateurs de la Ligue nationale de basket.",
    "Une capture montre une notification push affichée sous le nom de la LNB, signée « By Alduin <3 » et transmise via l’application."
@@ -5644,9 +5737,23 @@
   "version": 3
  },
  "INC-8C5225B8CB58": {
-  "display_summary": "Frichti victime d'un piratage exposant des données personnelles et l'historique des commandes de ses clients.",
+  "display_summary": "Frichti confirme un accès non autorisé à des données personnelles et à l'historique des commandes de ses clients.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
   "summary_paragraphs": [
-   "Le spécialiste français de la livraison de repas et de courses à domicile Frichti est victime d'un incident de cybersécurité."
+   "Frichti indique qu'un individu non autorisé a accédé au compte d'un collaborateur permettant de consulter des informations clients et l'historique de commandes.",
+   "Frichti précise que les coordonnées bancaires et les mots de passe ne sont pas concernés et que la CNIL et les forces de l'ordre ont été informées."
   ],
   "version": 3
  },
@@ -6426,7 +6533,10 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Un accès non autorisé est suspecté le 14 octobre 2026 sur l'infrastructure hébergeant la plateforme Waza d'Eurofiber France.",
+   "Les données potentiellement concernées comprennent noms, adresses e-mail professionnelles et, dans certains cas, des coordonnées bancaires (IBAN)."
+  ],
   "version": 3
  },
  "INC-9F1F812BA43A": {
@@ -6907,6 +7017,26 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-AB9A40C143AB": {
+  "display_summary": "Staycation confirme une fuite de données via un accès partenaire, exposant des informations personnelles et des détails de réservation.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Un individu non autorisé a utilisé un accès réservé aux établissements hôteliers partenaires pour consulter des informations de réservation."
+  ],
+  "version": 3
+ },
  "INC-AC0AE089503F": {
   "display_summary": "Frontières : les données personnelles de ses utilisateurs se retrouvent exposées",
   "summary_paragraphs": [],
@@ -7342,7 +7472,7 @@
   "version": 3
  },
  "INC-B447ABA23653": {
-  "display_summary": "lePERMISLIBRE, auto-école en ligne, a été victime d'un piratage exposant des données personnelles et des documents d'identité.",
+  "display_summary": "lePERMISLIBRE signale une fuite de données personnelles et de documents d'identité après un piratage d'un serveur détecté le 24 novembre 2026.",
   "sensitive_data": {
    "types": [
     {
@@ -7352,12 +7482,29 @@
      "specifics": [],
      "status": "unknown",
      "value": "pièces d'identité"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
     }
    ],
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "lePERMISLIBRE indique que des noms, prénoms, adresses et numéros de dossier de permis de conduire ont été exposés."
+   "lePERMISLIBRE indique avoir détecté, le 24 novembre 2026, un incident de sécurité concernant un serveur hébergeant plusieurs de ses outils internes.",
+   "Des noms, prénoms, adresses, numéros NEPH, pièces d'identité et relevés d'identité bancaire figurent parmi les données potentiellement exposées."
   ],
   "version": 3
  },
@@ -8133,7 +8280,9 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Une base de 349 Mo présentée comme provenant de be-in-home.fr a été publiée sur un forum cybercriminel, revendiquée par l'utilisateur \"Tanaka\"."
+  ],
   "version": 3
  },
  "INC-C589937E0F38": {
@@ -9898,7 +10047,7 @@
   "version": 3
  },
  "INC-EF9D00DAD055": {
-  "display_summary": "Voyages Rive Gauche fait l'objet d'une revendication crédible de fuite de données portant sur plusieurs fichiers totalisant plus de 5,3 millions de lignes.",
+  "display_summary": "",
   "sensitive_data": {
    "types": [
     {
@@ -9912,7 +10061,9 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Un utilisateur affirme détenir cinq fichiers totalisant 5 327 309 lignes contenant des données clients attribuées à Voyages Rive Gauche."
+  ],
   "version": 3
  },
  "INC-EFC568CADE17": {
