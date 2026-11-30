@@ -2,6 +2,409 @@
  {
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-B9369ADD16EB",
+  "location": "France métropolitaine",
+  "org": "Arobases",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Technologie",
+   "evidence_url": "https://frenchbreaches.com/alertes/arobases-colab-mx2h3aiccbhu89yml8g",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/arobases-colab-mx2h3aiccbhu89yml8g"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Arobases (Colab)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-7CA61BE0CA9A",
+  "location": "France métropolitaine",
+  "org": "Bouygues Immobilier",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/bouygues-immobilier-via-maileva-mx387jml33bjsbksk2m",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/bouygues-immobilier-des-courriers-de-clients-exposes-apres-la-cyberattaque-de-maileva/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/bouygues-immobilier-via-maileva-mx387jml33bjsbksk2m"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Bouygues Immobilier confirme l'exposition de données personnelles et d'informations contenues dans certains courriers après la cyberattaque de Maileva.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-098E5ED71812",
+  "location": "France métropolitaine",
+  "org": "CHU de Bordeaux",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Santé",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "CHU de Bordeaux",
+   "evidence_url": "https://bonjourlafuite.eu.org/img/chu-bordeaux.png",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/chu-bordeaux.png"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/chu-de-bordeaux-rw_WTJoMUxXSnZjbVJsWVhWNExtWnlRRk5qWVhKc1pYUjBaM0p2ZFhB"
+   },
+   {
+    "label": "next.ink",
+    "source": "BONJOURLAFUITE",
+    "url": "https://next.ink/brief-article/fuites-de-donnees-au-tour-du-chu-de-bordeaux/"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-1E4F3103BC08",
+  "location": "France métropolitaine",
+  "org": "Comité Champagne",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Industrie / Manufacture",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Industrie",
+   "evidence_url": "https://frenchbreaches.com/alertes/comit-champagne-mx2jg9pfigc1dp5wlgn",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/comite-champagne-un-hacker-diffuse-les-donnees-de-milliers-de-vignerons-et-prestataires/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/comit-champagne-mx2jg9pfigc1dp5wlgn"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Le hacker Chimera revendique la diffusion de 4 340 enregistrements et 3 772 adresses email attribués au Comité Champagne.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-90352493CEF9",
+  "location": "Inconnu",
+  "org": "Courir, Adidas, H&M, Primark, Aldi",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/courir-adidas-hm-primark-aldi-les-cartes-cadeaux-perturbees-en-pleine-vague-de-cyberattaques/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Des perturbations des cartes cadeaux affectent Courir, Adidas, H&M, Primark et Aldi suite à des suspensions chez des prestataires le 29-30 novembre 2026.",
+  "threat": "Phishing / fraude",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-D43381176D9D",
+  "location": "France métropolitaine",
+  "org": "Entoria",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Finance / Assurance",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Entoria est un acteur français majeur du courtage grossiste en assurances, spécialisé notamment dans la santé, la prévoyance et l’assurance des professionnels.",
+   "evidence_url": "https://www.cyberattaque.org/entoria-les-dossiers-dinvalidite-et-pres-de-10-000-numeros-de-securite-sociale-en-fuite/",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/entoria.png"
+   },
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/entoria-les-dossiers-dinvalidite-et-pres-de-10-000-numeros-de-securite-sociale-en-fuite/"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Entoria fait l'objet d'une revendication de fuite de 56 472 enregistrements incluant 9 677 numéros de Sécurité sociale et des documents d'invalidité.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-5039E4174940",
+  "location": "Inconnu",
+  "org": "Eurexpo Lyon",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/eurexpo-lyon-une-cyberattaque-expose-des-mots-de-passe-et-des-plaques-dimmatriculation/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Eurexpo Lyon signale une cyberattaque ayant entraîné le vol de données personnelles, dont des mots de passe en clair et des plaques d’immatriculation.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-457E44B6C287",
+  "location": "France métropolitaine",
+  "org": "Kubii",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Kubii, spécialiste français de la vente de Raspberry Pi et de matériel électronique, confirme avoir été victime d’une cyberattaque.",
+   "evidence_url": "https://www.cyberattaque.org/kubii-un-pirate-accede-aux-donnees-clients-du-specialiste-francais-du-raspberry-pi/",
+   "reason": "SEMANTIC_ACTIVITY_MATCH",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/kubii.png"
+   },
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/kubii-un-pirate-accede-aux-donnees-clients-du-specialiste-francais-du-raspberry-pi/"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Kubii : un pirate accède aux données clients du spécialiste français du Raspberry Pi",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-C9555CC45431",
+  "location": "France métropolitaine",
+  "org": "MonSiteAssuré",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Santé",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "MonSiteAssuré est présentée comme une plateforme d'assurance en ligne gérée par Entoria, permettant aux assurés d'accéder à des services liés à leurs garanties de santé et de prévoyance. [étiquette source écartée : Finance]",
+   "evidence_url": "https://frenchbreaches.com/alertes/monsiteassur-entoria-mx2jcr5p46n2djyvzks",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/monsiteassur-entoria-mx2jcr5p46n2djyvzks"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "MonSiteAssuré (Entoria)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-29",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-3C57FBFF266A",
+  "location": "France métropolitaine",
+  "org": "ADMR",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Association / Syndicat",
+  "sector_status": {
+   "confidence": 0.9,
+   "evidence": "L’ADMR est un réseau français de services à la personne et d’aide à domicile dont l’organisation repose sur de nombreuses associations et fédérations départementales.",
+   "evidence_url": "https://www.cyberattaque.org/cyberattaque-admr-pres-de-10-000-comptes-internes-exposes-dans-une-nouvelle-fuite/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/admr-mvlsq0w75bxir1rjo56"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Un pirate revendique la fuite de 4,5 millions d'enregistrements attribués à l'ADMR, incluant des données personnelles et médicales.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-29",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-A8FA46299B64",
+  "location": "France métropolitaine",
+  "org": "Greta CFA HRA",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Éducation / Formation",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Éducation",
+   "evidence_url": "https://frenchbreaches.com/alertes/greta-cfa-hra-mx2ege05hw8riif746",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/greta-cfa-hra-mx2ege05hw8riif746"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
   "date": "2026-11-29",
   "high_sensitivity_data_exposed": false,
   "id": "INC-AB9A40C143AB",
@@ -61,10 +464,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Voyages Rive Gauche fait l'objet d'une revendication de fuite de données couvrant plusieurs millions de lignes, dont 4,2 millions d'adresses e-mail.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -854,6 +1257,11 @@
   },
   "source_links": [
    {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/buffalo-grill.png"
+   },
+   {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/buffalo-grill-la-cyberattaque-chez-brevo-pousse-lenseigne-a-alerter-tous-ses-clients/"
@@ -865,6 +1273,7 @@
    }
   ],
   "sources": [
+   "BONJOURLAFUITE",
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
@@ -2334,7 +2743,7 @@
   "high_sensitivity_data_exposed": false,
   "id": "INC-EED2BA514236",
   "location": "France métropolitaine",
-  "org": "L'Institut national du cancer",
+  "org": "Institut National du Cancer",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Administration / Collectivité",
@@ -2347,6 +2756,11 @@
   },
   "source_links": [
    {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/inca.png"
+   },
+   {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/linstitut-national-du-cancer-victime-dune-cyberattaque-avec-fuite-de-donnees/"
@@ -2358,13 +2772,14 @@
    }
   ],
   "sources": [
+   "BONJOURLAFUITE",
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
   "summary": "L’Institut national du cancer confirme une cyberattaque ayant entraîné une violation de données et l’indisponibilité de plusieurs services en ligne.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "confirmed"
   }
  },
  {
@@ -11585,7 +12000,7 @@
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-10-24",
-  "high_sensitivity_data_exposed": true,
+  "high_sensitivity_data_exposed": false,
   "id": "INC-0196C8D14808",
   "location": "France métropolitaine",
   "org": "ADMR",
@@ -11604,16 +12019,10 @@
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/cyberattaque-admr-45-millions-de-lignes-revendiquees-avec-des-dossiers-daide-a-domicile-tres-sensibles/"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/admr-mvlsq0w75bxir1rjo56"
    }
   ],
   "sources": [
-   "CYBERATTAQUE_ORG",
-   "FRENCHBREACHES"
+   "CYBERATTAQUE_ORG"
   ],
   "summary": "ADMR : 4,5 millions de lignes revendiquées avec des dossiers d’aide à domicile très sensibles",
   "threat": "Fuite de données",
@@ -14473,10 +14882,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Zabun : une fuite de données revendiquée expose près de 892 288 personnes, avec 1,5M d'enregistrements et 3,8 Go annoncés.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "claimed"
   }
  },
  {

@@ -96,19 +96,6 @@
  },
  "INC-0196C8D14808": {
   "display_summary": "ADMR : 4,5 millions de lignes revendiquées avec des dossiers d’aide à domicile très sensibles",
-  "sensitive_data": {
-   "types": [
-    {
-     "sources": [
-      "FRENCHBREACHES"
-     ],
-     "specifics": [],
-     "status": "unknown",
-     "value": "données de santé"
-    }
-   ],
-   "vulnerable_people": false
-  },
   "summary_paragraphs": [],
   "version": 3
  },
@@ -497,6 +484,40 @@
   ],
   "version": 3
  },
+ "INC-098E5ED71812": {
+  "display_summary": "",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "claimed",
+     "value": "données de santé"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    },
+    {
+     "sources": [
+      "BONJOURLAFUITE"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "Dossiers patients informatisés"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-0A7579664EAF": {
   "display_summary": "",
   "summary_paragraphs": [
@@ -534,8 +555,10 @@
   "version": 3
  },
  "INC-0B4F05468D20": {
-  "display_summary": "",
-  "summary_paragraphs": [],
+  "display_summary": "Zabun : une fuite de données revendiquée expose près de 892 288 personnes, avec 1,5M d'enregistrements et 3,8 Go annoncés.",
+  "summary_paragraphs": [
+   "Le pirate ChimeraZ revendique la mise en vente d'une base de données provenant de Zabun, contenant selon lui 892 288 personnes et 1 571 596 lignes pour 3,8 Go."
+  ],
   "version": 3
  },
  "INC-0BC3880AF7F2": {
@@ -1404,6 +1427,27 @@
  "INC-1E4AB4109456": {
   "display_summary": "",
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-1E4F3103BC08": {
+  "display_summary": "Le hacker Chimera revendique la diffusion de 4 340 enregistrements et 3 772 adresses email attribués au Comité Champagne.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Chimera revendique la diffusion d'une archive d'environ 6 Mo au format JSONL contenant des fichiers adherents.jsonl et prestataires.jsonl.",
+   "Les extraits publiés montrent noms, coordonnées, codes d’exploitation et zones d’intervention d’exploitants viticoles et prestataires."
+  ],
   "version": 3
  },
  "INC-1F5B15404E86": {
@@ -2497,6 +2541,32 @@
   ],
   "version": 3
  },
+ "INC-3C57FBFF266A": {
+  "display_summary": "Un pirate revendique la fuite de 4,5 millions d'enregistrements attribués à l'ADMR, incluant des données personnelles et médicales.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données de santé"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-3C9CC8162AB9": {
   "display_summary": "Des fichiers internes attribués à Mammut, dont des mots de passe et paramètres, ont été publiés sur un forum de pirates le 9 octobre 2026.",
   "sensitive_data": {
@@ -2814,6 +2884,46 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-457E44B6C287": {
+  "display_summary": "Kubii : un pirate accède aux données clients du spécialiste français du Raspberry Pi",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG",
+      "BONJOURLAFUITE"
+     ],
+     "specifics": [
+      "Mots de passe chiffrés (🤷)"
+     ],
+     "status": "unknown",
+     "value": "mots de passe"
+    },
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    },
+    {
+     "sources": [
+      "BONJOURLAFUITE"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "Type de moyen de paiement utilisé et date de règlement"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Dans un email, l’entreprise reconnaît un accès non autorisé à ses systèmes et une exposition potentielle des données de ses clients.",
+   "Parmi les informations concernées figurent noms, adresses, dates de naissance, historiques de commandes, factures et mots de passe chiffrés."
+  ],
+  "version": 3
+ },
  "INC-45A1B4470EF6": {
   "display_summary": "ASOS signale la compromission d'un compte employé et l'accès non autorisé à certaines données personnelles de clients",
   "summary_paragraphs": [
@@ -3084,6 +3194,24 @@
  },
  "INC-5015A1A62B1F": {
   "display_summary": "Région Sud : 89 083 dossiers d’usagers de ZOU! mis en vente sur le darkweb",
+  "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-5039E4174940": {
+  "display_summary": "Eurexpo Lyon signale une cyberattaque ayant entraîné le vol de données personnelles, dont des mots de passe en clair et des plaques d’immatriculation.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "confirmed",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
   "summary_paragraphs": [],
   "version": 3
  },
@@ -4296,7 +4424,10 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Un pirate nommé ChimeraZ revendique avoir divulgué 16 556 enregistrements liés au domaine malakoffhumanis.com, soit environ 40 Mo de données.",
+   "Les extraits transmis contiennent des données sensibles, notamment noms, dates de naissance, documents de prise en charge médicale et détails de remboursements."
+  ],
   "version": 3
  },
  "INC-6D16BC6BDCE1": {
@@ -5092,6 +5223,34 @@
   "summary_paragraphs": [
    "BonjourLaFuite signale une fuite de données concernant Pass Pass.",
    "Les données indiquées comprennent : Nom, prénom ; Adresse postale ; Date de naissance ; Achats des titres."
+  ],
+  "version": 3
+ },
+ "INC-7CA61BE0CA9A": {
+  "display_summary": "Bouygues Immobilier confirme l'exposition de données personnelles et d'informations contenues dans certains courriers après la cyberattaque de Maileva.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Bouygues Immobilier reconnaît que des données personnelles liées à certains courriers adressés à ses clients ont été exposées."
   ],
   "version": 3
  },
@@ -6045,6 +6204,14 @@
   ],
   "version": 3
  },
+ "INC-90352493CEF9": {
+  "display_summary": "Des perturbations des cartes cadeaux affectent Courir, Adidas, H&M, Primark et Aldi suite à des suspensions chez des prestataires le 29-30 novembre 2026.",
+  "summary_paragraphs": [
+   "Les cartes cadeaux dématérialisées de Courir sont devenues inutilisables sur son site marchand; le service client a évoqué une attaque.",
+   "Les transactions pour Adidas, H&M, Primark et Aldi ont été suspendues via les prestataires Stored Value Solutions et Tillo pendant le week-end."
+  ],
+  "version": 3
+ },
  "INC-905219E08A66": {
   "display_summary": "",
   "sensitive_data": {
@@ -6533,10 +6700,7 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [
-   "Un accès non autorisé est suspecté le 14 octobre 2026 sur l'infrastructure hébergeant la plateforme Waza d'Eurofiber France.",
-   "Les données potentiellement concernées comprennent noms, adresses e-mail professionnelles et, dans certains cas, des coordonnées bancaires (IBAN)."
-  ],
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-9F1F812BA43A": {
@@ -6891,6 +7055,74 @@
   "summary_paragraphs": [
    "Une revendication crédible, non confirmée, affirme une fuite présumée de données liée à Impaakt et à l'application IRIS2.",
    "Les fichiers revendiqués comprendraient noms, numéros de Sécurité sociale, salaires, données bancaires et renseignements médicaux."
+  ],
+  "version": 3
+ },
+ "INC-A8FA46299B64": {
+  "display_summary": "",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "reported",
+     "value": "adresses e-mail"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "numéros de téléphone"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "adresses postales"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "noms et prénoms"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "identifiants"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "dates de naissance"
+    }
+   ],
+   "vulnerable_people": true
+  },
+  "summary_paragraphs": [
+   "Un individu a revendiqué l'extraction d'une base de données de candidats au GRETA CFA HRA, contenant 4 984 enregistrements et 2 262 adresses e-mail."
   ],
   "version": 3
  },
@@ -7729,6 +7961,26 @@
   ],
   "version": 3
  },
+ "INC-B9369ADD16EB": {
+  "display_summary": "Arobases (Colab)",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Le cybercriminel Chimera a annoncé la diffusion d'une base de données attribuée à colab.arobases.fr, liée à l'agence web Arobases."
+  ],
+  "version": 3
+ },
  "INC-B943880DB808": {
   "display_summary": "Un pirate revendique la mise en vente de factures attribuées à JASP-K9, jusqu'à plus de 2 000 documents revendiqués.",
   "sensitive_data": {
@@ -8445,6 +8697,32 @@
   ],
   "version": 3
  },
+ "INC-C9555CC45431": {
+  "display_summary": "MonSiteAssuré (Entoria)",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "reported",
+     "value": "données bancaires"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-C96DDD8108CC": {
   "display_summary": "Eurovanille visé par une revendication de fuite de données exposant des informations clients et de paiement.",
   "sensitive_data": {
@@ -8831,6 +9109,46 @@
   "summary_paragraphs": [
    "Intrusion détectée le 20 novembre avec tentative de fraude; la banque dit qu'aucun mouvement de fonds frauduleux n'a abouti.",
    "La banque reconnaît une fuite de données concernant une partie de sa clientèle mais la nature et l'étendue restent inconnues."
+  ],
+  "version": 3
+ },
+ "INC-D43381176D9D": {
+  "display_summary": "Entoria fait l'objet d'une revendication de fuite de 56 472 enregistrements incluant 9 677 numéros de Sécurité sociale et des documents d'invalidité.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG",
+      "BONJOURLAFUITE"
+     ],
+     "specifics": [
+      "RIB"
+     ],
+     "status": "claimed",
+     "value": "données bancaires"
+    },
+    {
+     "sources": [
+      "BONJOURLAFUITE"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "Numéro de sécurité sociale"
+    },
+    {
+     "sources": [
+      "BONJOURLAFUITE"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données de santé"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Chimera revendique la diffusion de 56 472 enregistrements dont 9 677 numéros de Sécurité sociale et des documents relatifs à des pensions d'invalidité.",
+   "Entoria n'a pas confirmé l'origine de la fuite à la date de publication."
   ],
   "version": 3
  },
@@ -10047,7 +10365,7 @@
   "version": 3
  },
  "INC-EF9D00DAD055": {
-  "display_summary": "",
+  "display_summary": "Voyages Rive Gauche fait l'objet d'une revendication de fuite de données couvrant plusieurs millions de lignes, dont 4,2 millions d'adresses e-mail.",
   "sensitive_data": {
    "types": [
     {

@@ -1,6 +1,341 @@
 [
  {
   "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-D43381176D9D",
+  "location": "France métropolitaine",
+  "org": "Entoria",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Finance / Assurance",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Entoria est un acteur français majeur du courtage grossiste en assurances, spécialisé notamment dans la santé, la prévoyance et l’assurance des professionnels.",
+   "evidence_url": "https://www.cyberattaque.org/entoria-les-dossiers-dinvalidite-et-pres-de-10-000-numeros-de-securite-sociale-en-fuite/",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/entoria.png"
+   },
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/entoria-les-dossiers-dinvalidite-et-pres-de-10-000-numeros-de-securite-sociale-en-fuite/"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Entoria fait l'objet d'une revendication de fuite de 56 472 enregistrements incluant 9 677 numéros de Sécurité sociale et des documents d'invalidité.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-C9555CC45431",
+  "location": "France métropolitaine",
+  "org": "MonSiteAssuré",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Santé",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "MonSiteAssuré est présentée comme une plateforme d'assurance en ligne gérée par Entoria, permettant aux assurés d'accéder à des services liés à leurs garanties de santé et de prévoyance. [étiquette source écartée : Finance]",
+   "evidence_url": "https://frenchbreaches.com/alertes/monsiteassur-entoria-mx2jcr5p46n2djyvzks",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/monsiteassur-entoria-mx2jcr5p46n2djyvzks"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "MonSiteAssuré (Entoria)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-B9369ADD16EB",
+  "location": "France métropolitaine",
+  "org": "Arobases",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Technologie",
+   "evidence_url": "https://frenchbreaches.com/alertes/arobases-colab-mx2h3aiccbhu89yml8g",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/arobases-colab-mx2h3aiccbhu89yml8g"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Arobases (Colab)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-90352493CEF9",
+  "location": "Inconnu",
+  "org": "Courir, Adidas, H&M, Primark, Aldi",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/courir-adidas-hm-primark-aldi-les-cartes-cadeaux-perturbees-en-pleine-vague-de-cyberattaques/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Des perturbations des cartes cadeaux affectent Courir, Adidas, H&M, Primark et Aldi suite à des suspensions chez des prestataires le 29-30 novembre 2026.",
+  "threat": "Phishing / fraude",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-7CA61BE0CA9A",
+  "location": "France métropolitaine",
+  "org": "Bouygues Immobilier",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/bouygues-immobilier-via-maileva-mx387jml33bjsbksk2m",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/bouygues-immobilier-des-courriers-de-clients-exposes-apres-la-cyberattaque-de-maileva/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/bouygues-immobilier-via-maileva-mx387jml33bjsbksk2m"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Bouygues Immobilier confirme l'exposition de données personnelles et d'informations contenues dans certains courriers après la cyberattaque de Maileva.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-5039E4174940",
+  "location": "Inconnu",
+  "org": "Eurexpo Lyon",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/eurexpo-lyon-une-cyberattaque-expose-des-mots-de-passe-et-des-plaques-dimmatriculation/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Eurexpo Lyon signale une cyberattaque ayant entraîné le vol de données personnelles, dont des mots de passe en clair et des plaques d’immatriculation.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-457E44B6C287",
+  "location": "France métropolitaine",
+  "org": "Kubii",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Kubii, spécialiste français de la vente de Raspberry Pi et de matériel électronique, confirme avoir été victime d’une cyberattaque.",
+   "evidence_url": "https://www.cyberattaque.org/kubii-un-pirate-accede-aux-donnees-clients-du-specialiste-francais-du-raspberry-pi/",
+   "reason": "SEMANTIC_ACTIVITY_MATCH",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/kubii.png"
+   },
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/kubii-un-pirate-accede-aux-donnees-clients-du-specialiste-francais-du-raspberry-pi/"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Kubii : un pirate accède aux données clients du spécialiste français du Raspberry Pi",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-1E4F3103BC08",
+  "location": "France métropolitaine",
+  "org": "Comité Champagne",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Industrie / Manufacture",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Industrie",
+   "evidence_url": "https://frenchbreaches.com/alertes/comit-champagne-mx2jg9pfigc1dp5wlgn",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/comite-champagne-un-hacker-diffuse-les-donnees-de-milliers-de-vignerons-et-prestataires/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/comit-champagne-mx2jg9pfigc1dp5wlgn"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Le hacker Chimera revendique la diffusion de 4 340 enregistrements et 3 772 adresses email attribués au Comité Champagne.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-098E5ED71812",
+  "location": "France métropolitaine",
+  "org": "CHU de Bordeaux",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Santé",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "CHU de Bordeaux",
+   "evidence_url": "https://bonjourlafuite.eu.org/img/chu-bordeaux.png",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/chu-bordeaux.png"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/chu-de-bordeaux-rw_WTJoMUxXSnZjbVJsWVhWNExtWnlRRk5qWVhKc1pYUjBaM0p2ZFhB"
+   },
+   {
+    "label": "next.ink",
+    "source": "BONJOURLAFUITE",
+    "url": "https://next.ink/brief-article/fuites-de-donnees-au-tour-du-chu-de-bordeaux/"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-11-29",
   "high_sensitivity_data_exposed": false,
@@ -27,10 +362,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Voyages Rive Gauche fait l'objet d'une revendication de fuite de données couvrant plusieurs millions de lignes, dont 4,2 millions d'adresses e-mail.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -62,6 +397,74 @@
    "FRENCHBREACHES"
   ],
   "summary": "Staycation confirme une fuite de données via un accès partenaire, exposant des informations personnelles et des détails de réservation.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-29",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-A8FA46299B64",
+  "location": "France métropolitaine",
+  "org": "Greta CFA HRA",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Éducation / Formation",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Éducation",
+   "evidence_url": "https://frenchbreaches.com/alertes/greta-cfa-hra-mx2ege05hw8riif746",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/greta-cfa-hra-mx2ege05hw8riif746"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-29",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-3C57FBFF266A",
+  "location": "France métropolitaine",
+  "org": "ADMR",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Association / Syndicat",
+  "sector_status": {
+   "confidence": 0.9,
+   "evidence": "L’ADMR est un réseau français de services à la personne et d’aide à domicile dont l’organisation repose sur de nombreuses associations et fédérations départementales.",
+   "evidence_url": "https://www.cyberattaque.org/cyberattaque-admr-pres-de-10-000-comptes-internes-exposes-dans-une-nouvelle-fuite/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/admr-mvlsq0w75bxir1rjo56"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Un pirate revendique la fuite de 4,5 millions d'enregistrements attribués à l'ADMR, incluant des données personnelles et médicales.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -1051,6 +1454,11 @@
   },
   "source_links": [
    {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/buffalo-grill.png"
+   },
+   {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/buffalo-grill-la-cyberattaque-chez-brevo-pousse-lenseigne-a-alerter-tous-ses-clients/"
@@ -1062,6 +1470,7 @@
    }
   ],
   "sources": [
+   "BONJOURLAFUITE",
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
@@ -1985,7 +2394,7 @@
   "high_sensitivity_data_exposed": false,
   "id": "INC-EED2BA514236",
   "location": "France métropolitaine",
-  "org": "L'Institut national du cancer",
+  "org": "Institut National du Cancer",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Administration / Collectivité",
@@ -1998,6 +2407,11 @@
   },
   "source_links": [
    {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/inca.png"
+   },
+   {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/linstitut-national-du-cancer-victime-dune-cyberattaque-avec-fuite-de-donnees/"
@@ -2009,13 +2423,14 @@
    }
   ],
   "sources": [
+   "BONJOURLAFUITE",
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
   "summary": "L’Institut national du cancer confirme une cyberattaque ayant entraîné une violation de données et l’indisponibilité de plusieurs services en ligne.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "confirmed"
   }
  },
  {
@@ -9013,629 +9428,6 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-10-31",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-E1861BA9B0AF",
-  "location": "France métropolitaine",
-  "org": "Fédération nationale des chasseurs",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
-   "evidence_url": "https://frenchbreaches.com/alertes/f-d-ration-nationale-des-chasseurs-fnc-mvwl21bvs2c6njsvea",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/f-d-ration-nationale-des-chasseurs-fnc-mvwl21bvs2c6njsvea"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Un pirate revendique la mise en vente de données de près de 5 000 membres de la Fédération nationale des chasseurs.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-10-31",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-DF0FA4721D56",
-  "location": "France métropolitaine",
-  "org": "Ma Déco de Fête",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/ma-d-co-de-f-te-mvwtz6zebtsf4j2tmhh",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/ma-deco-de-fete-45-000-fiches-en-fuite-jusquaux-codes-dimmeuble-des-clients/"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/ma-d-co-de-f-te-mvwtz6zebtsf4j2tmhh"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG",
-   "FRENCHBREACHES"
-  ],
-  "summary": "Ma Déco de Fête : 45 000 fiches en fuite, jusqu’aux codes d’immeuble des clients",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-10-31",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-DCA4F38842B2",
-  "location": "France métropolitaine",
-  "org": "Assoclub",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Numérique / Technologie",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Assoclub.fr est présenté comme un logiciel en ligne permettant aux associations et aux clubs de centraliser différentes tâches administratives. [étiquette source écartée : public]",
-   "evidence_url": "https://frenchbreaches.com/alertes/assoclub-fr-mvwj75ghbjha57s6wct",
-   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/assoclub-les-donnees-de-milliers-denfants-exposees-apres-une-cyberattaque/"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/assoclub-fr-mvwj75ghbjha57s6wct"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG",
-   "FRENCHBREACHES"
-  ],
-  "summary": "Assoclub : les données de milliers d’enfants exposées après une cyberattaque",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-10-31",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-DC7E4C78A066",
-  "location": "France métropolitaine",
-  "org": "Careco Group",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/careco-group-mvvnj5l8phekqbinmxf",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/careco-group-mvvnj5l8phekqbinmxf"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Des fichiers attribués à Careco Group publiés par un pirate contiennent des données clients, commandes et informations liées aux mots de passe.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-10-31",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-D2679F969C22",
-  "location": "France métropolitaine",
-  "org": "AUTOSUR",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/autosur-secta-mvwpal5glsxnn6t0fz9",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/cyberattaque-contre-autosur-pres-de-800-000-fiches-clients-mises-en-vente/"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/autosur-secta-mvwpal5glsxnn6t0fz9"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG",
-   "FRENCHBREACHES"
-  ],
-  "summary": "Près de 800 000 enregistrements attribués à Autosur sont proposés à la vente, dont des échantillons contenant des fiches clients.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-10-31",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-D145BD543C96",
-  "location": "France métropolitaine",
-  "org": "Groupe AC Environnement",
-  "organisation_links": [
-   "https://ac-environnement.com"
-  ],
-  "personal_data_exposed": false,
-  "sector": "Construction / BTP",
-  "sector_status": {
-   "confidence": 0.8,
-   "discarded_source_labels": [
-    "Énergie / Utilities"
-   ],
-   "evidence": "Le groupe français AC Environnement, spécialisé dans le diagnostic immobilier et les prestations environnementales, apparaît sur le site de revendication du groupe de ransomware The Gentlemen.",
-   "evidence_url": "https://frenchbreaches.com/alertes/groupe-ac-environnement-rw_UjNKdmRYQmxJRUZESUVWdWRtbHliMjV1WlcxbGJuUkFkR2hsWjJWdWRHeGxiV1Z1",
-   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/groupe-ac-environnement-rw_UjNKdmRYQmxJRUZESUVWdWRtbHliMjV1WlcxbGJuUkFkR2hsWjJWdWRHeGxiV1Z1"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES",
-   "RANSOMWARE_LIVE"
-  ],
-  "summary": "Groupe AC Environnement apparaît sur le site de revendication du groupe de ransomware The Gentlemen.",
-  "threat": "Ransomware",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-10-31",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-B6EE75FE8B18",
-  "location": "Inconnu",
-  "org": "Pharmacie de la Cigogne à Strasbourg",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Santé",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Pharmacie de la Cigogne à Strasbourg",
-   "evidence_url": "https://www.cyberattaque.org/pharmacie-de-la-cigogne-a-strasbourg-110-000-patients-exposes-apres-une-cyberattaque/",
-   "reason": "ORGANISATION_NAME_RULE",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/pharmacie-de-la-cigogne-a-strasbourg-110-000-patients-exposes-apres-une-cyberattaque/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Pharmacie de la Cigogne à Strasbourg : 110 000 patients exposés après une cyberattaque",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-10-31",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-B067C7EA5077",
-  "location": "France métropolitaine",
-  "org": "Ebikon, Gersau, Meggen et Wil",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
-   "evidence_url": "https://frenchbreaches.com/alertes/ebikon-gersau-meggen-et-wil-suisses-mvwolian3fkl2e1adtg",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/ebikon-gersau-meggen-et-wil-suisses-mvwolian3fkl2e1adtg"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Quatre communes suisses (Ebikon, Gersau, Meggen, Wil) visées par une mise en vente de données revendiquée par un pirate.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-10-31",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-AED21AB209B6",
-  "location": "France métropolitaine",
-  "org": "Davos Klosters",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
-   "evidence_url": "https://frenchbreaches.com/alertes/davos-klosters-mvwlopvr2gyaiqpj9xr",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/davos-klosters-mvwlopvr2gyaiqpj9xr"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Un pirate revendique la fuite des données personnelles de près de 20 000 personnes liées à Davos Klosters.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-10-31",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-ACB3324A1F08",
-  "location": "France métropolitaine",
-  "org": "Qare",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Santé",
-  "sector_status": {
-   "confidence": 0.9,
-   "evidence": "Société de téléconsultation médicale agréée",
-   "evidence_url": "https://consultation.qare.fr/rdv-medecin-app/",
-   "reason": "REFERENCE_EXACT",
-   "status": "referenced"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/qare-une-cyberattaque-expose-les-donnees-de-patients-du-geant-francais-de-la-teleconsultation/"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/qare-mwdouz7ym8s0q1o7h4"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG",
-   "FRENCHBREACHES"
-  ],
-  "summary": "Qare confirme une cyberattaque du 31 octobre 2026 ayant permis l'accès non autorisé à certaines données personnelles de patients.",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-10-31",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-A0A76EEC8EAA",
-  "location": "France métropolitaine",
-  "org": "Solnet",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/solnet-mvwjqg7ow72iqngt8te"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Un pirate revendique la fuite de 6 804 enregistrements attribués à Solnet, potentiellement concernés environ 5 000 personnes.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-10-31",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-9A1F0AC130B2",
-  "location": "Inconnu",
-  "org": "Pharmacie des Congrès à Dijon",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Santé",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Pharmacie des Congrès à Dijon",
-   "evidence_url": "https://www.cyberattaque.org/pharmacie-des-congres-a-dijon-23-000-dossiers-de-patients-en-fuite/",
-   "reason": "ORGANISATION_NAME_RULE",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/pharmacie-des-congres-a-dijon-23-000-dossiers-de-patients-en-fuite/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Pharmacie des Congrès à Dijon : 23 000 dossiers de patients en fuite",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-10-31",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-85266063E9B9",
-  "location": "France métropolitaine",
-  "org": "ISAE-Supméca",
-  "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Éducation / Formation",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Éducation",
-   "evidence_url": "https://frenchbreaches.com/alertes/isae-supm-ca-mw4w3zidii5j32t03la",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/isae-supmeca-des-hackers-paralysent-le-systeme-informatique-de-cette-grande-ecole-dingenieurs/"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/isae-supm-ca-mw4w3zidii5j32t03la"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG",
-   "FRENCHBREACHES"
-  ],
-  "summary": "ISAE-Supméca a été victime d'une cyberattaque par rançongiciel le 31 octobre 2026 affectant l'ensemble de son infrastructure informatique.",
-  "threat": "Ransomware",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-10-31",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-695D2129F8DA",
-  "location": "France métropolitaine",
-  "org": "Terre de Son",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/terre-de-son-mvwud3cd5jgpeniqcp8",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/terre-de-son-un-piratage-expose-les-donnees-de-95-000-clients/"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/terre-de-son-mvwud3cd5jgpeniqcp8"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG",
-   "FRENCHBREACHES"
-  ],
-  "summary": "La boutique Terre de Son fait l’objet d’une revendication de fuite de données comprenant 95 228 clients et plus de 100 000 commandes.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-10-31",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-2B1CDBBD2AD7",
-  "location": "France métropolitaine",
-  "org": "Les Écologistes",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
-   "evidence_url": "https://frenchbreaches.com/alertes/les-cologistes-mvwjdoxbwq7dfh3sm5",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/les-ecologistes-un-hacker-annonce-une-fuite-de-donnees/"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/les-cologistes-mvwjdoxbwq7dfh3sm5"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG",
-   "FRENCHBREACHES"
-  ],
-  "summary": "Les Écologistes : le parti visé par une fuite de données",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-10-31",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-224E6558FA08",
-  "location": "France métropolitaine",
-  "org": "Zone de secours Hainaut-Est",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
-   "evidence_url": "https://frenchbreaches.com/alertes/zone-de-secours-hainaut-est-zohe-mvwkwpu250s39frwzvg",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/zone-de-secours-hainaut-est-zohe-mvwkwpu250s39frwzvg"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Un pirate revendique la mise en vente d'une base de données attribuée à la Zone de secours Hainaut-Est contenant des contacts et des références de site.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-10-31",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-1639F36B1DEB",
-  "location": "France métropolitaine",
-  "org": "Pharmarcie des Congrès",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Santé",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Santé",
-   "evidence_url": "https://frenchbreaches.com/alertes/pharmarcie-des-congr-s-mvwewlgg8b68m8lx2ah",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/pharmarcie-des-congr-s-mvwewlgg8b68m8lx2ah"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Un pirate revendique le vol de quatre sauvegardes et d'échantillons de données de la Pharmacie des Congrès de Dijon concernant environ 23 000 personnes.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
   }
  }
 ]
