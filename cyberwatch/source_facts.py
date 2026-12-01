@@ -11,7 +11,7 @@ import json
 import logging
 import re
 
-from . import config, organisation_family, source_facts_ai
+from . import article_body, config, organisation_family, source_facts_ai
 from .headline import is_organisation_name_only, is_publishable_for_organisation, is_publishable_headline, rejection_reason
 from .collectors.base import RawEntry, SourceSpec
 from .model import SOURCE_FACT_COLUMNS, Item
@@ -143,14 +143,17 @@ def _parse_count_phrase(text: str) -> tuple[str, str, str]:
     """Retourne le premier comptage dont l'unité appartient au vocabulaire fermé."""
     if not text:
         return "", "", ""
-    for match in _COUNT_RE.finditer(text):
-        unit_word = strip_accents(match.group("unit") or "").lower().rstrip(".,;:")
-        canonical_unit = _UNIT_MAP.get(unit_word, "")
-        if not canonical_unit:
-            continue
-        number = _to_number(match.group("number"), match.group("scale") or "")
-        if number is not None:
-            return str(number), canonical_unit, match.group(0).strip()
+    for sentence in re.split(r"(?<=[.!?;])\s+|\n+", text):
+        for match in _COUNT_RE.finditer(sentence):
+            if article_body.background_count(sentence, match.start(), match.end()):
+                continue
+            unit_word = strip_accents(match.group("unit") or "").lower().rstrip(".,;:")
+            canonical_unit = _UNIT_MAP.get(unit_word, "")
+            if not canonical_unit:
+                continue
+            number = _to_number(match.group("number"), match.group("scale") or "")
+            if number is not None:
+                return str(number), canonical_unit, match.group(0).strip()
     return "", "", ""
 
 

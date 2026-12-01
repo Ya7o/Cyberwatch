@@ -35,6 +35,7 @@ _TECHNICAL_FRAGMENT_RE = re.compile(
     re.IGNORECASE,
 )
 _FRENCHBREACHES_SUFFIX_MARKERS = (
+    "Vérifiez les données exposées, changez les mots de passe concernés et activez la double authentification.",
     "Alertes liées",
     "Si cet article vous a plu",
     "← Retour aux alertes",

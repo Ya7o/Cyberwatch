@@ -36,6 +36,15 @@ _OBVIOUS_MULTI = (
 # une phrase entière en organisation.
 _NAME = r"(?P<organisation>[A-Za-zÀ-ÖØ-öø-ÿ0-9][A-Za-zÀ-ÖØ-öø-ÿ0-9&.'’/ -]{1,78}?)"
 _START = r"(?:^|[:.!?]\s+)(?:(?:la|le)\s+|l['’]\s*)?"
+# Une marque stylisée peut commencer par une minuscule. Exiger le même
+# sujet dans le chapô et un titre qui lui attribue précisément l’incident.
+_SUBJECT_NAME = r"(?P<name>[\wÀ-ÿ][\wÀ-ÿ .’'-]{0,58}?)"
+_NAMED_TARGET = re.compile(r"^cyberattaque chez " + _SUBJECT_NAME + r"\s*:", re.I)
+_CORROBORATED_SUBJECT = re.compile(
+    r"^(?:la |le )?" + _SUBJECT_NAME
+    + r"(?:\s+confirme une cyberattaque(?=\s*[:.]|\s+contre (?:son|sa|ses)\b)"
+    r"|\s*:\s*un (?:hacker|pirate)\b)", re.I,
+)
 _STRONG_AFTER = tuple(re.compile(pattern, re.I) for pattern in (
     rf"\b(?:cyberattaque|attaque(?:\s+informatique)?)\s+(?:contre|visant|chez)\s+{_NAME}(?=[,.;:!]|$)",
     rf"\b(?:intrusion\s+chez|compromission\s+de|piratage\s+de)\s+{_NAME}(?=[,.;:!]|$)",
@@ -125,7 +134,7 @@ def is_obvious_multi(title: str, summary: str = "", content: str = "") -> bool:
     return bool(re.search(r"\b(?:plusieurs|different(?:es|s))\s+ars\b", blob))
 
 
-def _clean_candidate(value: str) -> str:
+def _clean_candidate(value: str, *, corroborated: bool = False) -> str:
     candidate = clean_organisation(value)
     candidate = re.sub(r"^(?:la|le)\s+(?=(?:mairie|ville|federation)\b)", "", candidate, flags=re.I)
     candidate = re.sub(r"^l[’'](?=(?:mairie|ville|federation)\b)", "", candidate, flags=re.I)
@@ -139,7 +148,7 @@ def _clean_candidate(value: str) -> str:
     # « la plateforme e-campus » ou « son compte BlgCloud » pour une victime.
     # Les formes institutionnelles explicitement admises restent traitées juste
     # après (mairie, ville, fédération).
-    if candidate[:1].islower() and not blob.startswith(("mairie ", "ville ", "federation ")):
+    if not corroborated and candidate[:1].islower() and not blob.startswith(("mairie ", "ville ", "federation ")):
         return ""
     if _PREFIX_EDITORIAL.match(blob) or _PREFIX_COUNT.match(blob):
         return ""
@@ -173,6 +182,37 @@ def _strong_relation(text: str) -> str:
     return ""
 
 
+def _expanded_victim(title: str, summary: str) -> str:
+    """Préfère le nom développé dans le chapô si le sujet du titre porte le même sigle."""
+    lead = re.match(
+        r"^(?:[Ll]['’]|[Ll]a |[Ll]e )?"
+        r"(?P<name>(?:Agence|Direction|Fédération|Institut|Office|Centre|Association)"
+        r" [^(),.!?:;]{2,80})\s*\((?P<acronym>[A-Z]{2,10})\)", summary.strip(),
+    )
+    if not lead:
+        return ""
+    acronym = re.escape(lead["acronym"])
+    subject = re.match(rf"^(?:[Ll]['’]|[Ll]a |[Ll]e )?(?:{acronym}\b|[^:,.!?]{{2,55}}\({acronym}\))"
+                       r"\s*(?:[:,-]|victime|pirat|frapp|touch|subit|confirme (?:avoir|une cyberattaque\s*[:.]|une cyberattaque contre (?:son|sa|ses)\b))", title)
+    return clean_organisation(lead["name"]) if subject else ""
+
+
+def _reports_no_named_victim(title: str, summary: str) -> bool:
+    raw_head = title.split(":", 1)[0]
+    head = searchable(raw_head)
+    lead = searchable(summary)
+    number_as_victim = re.match(
+        r"^\d+ (?:milliards? |millions? |milliers? )?(?:d |de |des )?"
+        r"(?:identifiants|comptes|dossiers|enregistrements|adresses)\b", head,
+    )
+    aggregated = ("," in raw_head and " et " in head and
+                  re.search(r"\bcampagne\b.*\b(?:organisations|entreprises)\b", lead))
+    warns = re.search(r"\balerte (?:ses|les) (?:utilisateurs|abonnes|clients)\b", head)
+    third_party_targets = re.search(r"\b(?:les appareils|les proprietaires|les utilisateurs|des utilisateurs)\b", lead)
+    own_incident = re.search(r"\b(?:victime|ses systemes|ses serveurs|son infrastructure|notre infrastructure)\b", lead)
+    return bool(number_as_victim or aggregated or (warns and third_party_targets and not own_incident))
+
+
 def _safe_prefix(title: str) -> str:
     """Préfixe `Organisation : ...`, après exclusion des accroches narratives."""
     if ":" not in (title or ""):
@@ -204,6 +244,18 @@ def organisation_from_cyberattaque_entry(
         organisation = _clean_candidate(after_colon.group(1))
         if organisation:
             return organisation
+    if (entry.summary or entry.content) and _reports_no_named_victim(entry.title or "", entry.summary or ""):
+        # Un titre agrégé peut néanmoins introduire une victime explicite dans le chapô.
+        return _strong_relation(entry.summary or "")
+    expanded = _expanded_victim(entry.title or "", entry.summary or "")
+    if expanded:
+        return expanded
+    subject = _NAMED_TARGET.match(entry.title or "") or _CORROBORATED_SUBJECT.match(entry.title or "")
+    if subject:
+        name = subject.group("name").strip()
+        intro = searchable(entry.summary)
+        if intro.startswith(searchable(name) + " "):
+            return _clean_candidate(name, corroborated=True)
     head = (entry.title or "").split(":", 1)[0].strip()
     legacy = _LEGACY_EDITORIAL_TAIL.match(head)
     if legacy:

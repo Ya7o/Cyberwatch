@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import re
 
+from ..article_body import background_count
 from ..normalize import DATA_TYPE_CANONICAL_PATTERNS as _DATA_TYPES
 from ..normalize import extract_unique_value_counts, searchable
 from .cyberattaque_org import CyberattaqueOrgCollector
@@ -110,6 +111,8 @@ def _extract_counts(sentences: list[str]) -> list[dict]:
     rows = []
     for sentence in sentences:
         for m in _COUNT_RE.finditer(sentence):
+            if background_count(sentence, m.start(), m.end()):
+                continue
             value = _number(m.group("number"), m.group("scale") or "")
             unit = _UNIT_MAP.get(searchable(m.group("unit")))
             if value is None or not unit: continue

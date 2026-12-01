@@ -101,3 +101,56 @@ def test_soft_time_gap_can_be_reviewed_but_not_merged_without_evidence(make_item
     b = make_item(org='Acme', source='FRENCHBREACHES', published='2026-09-05')
     assert dedup.decide_merge(a, b).action == dedup.KEEP_SEPARATE
     assert len(duplicate_audit.find_daily_llm_candidates([b], [a, b])) == 1
+
+
+def test_stylised_victim_is_corroborated_by_the_lead():
+    from cyberwatch.collectors.cyberattaque_org import organisation_from_cyberattaque_entry
+
+    for title, lead, expected in [
+        ("pService confirme une cyberattaque contre son portail", "pService, éditeur, signale une intrusion.", "pService"),
+        ("bébé9 : un hacker met en vente des fichiers", "bébé9, enseigne, est visée.", "bébé9"),
+        ("Cyberattaque chez leSERVICE : les dossiers des clients exposés", "leSERVICE, éditeur, est touché.", "leSERVICE"),
+        ("La FIFA confirme une cyberattaque : des documents revendiqués", "La Fédération internationale (FIFA) enquête.", "Fédération internationale"),
+        ("Un chercheur confirme une cyberattaque chez un tiers", "Un chercheur rapporte des observations.", ""),
+    ]:
+        assert organisation_from_cyberattaque_entry(RawEntry(title=title, summary=lead), {}) == expected
+
+
+def test_new_articles_distinguish_victims_from_warnings_and_headlines():
+    from cyberwatch.collectors.cyberattaque_org import organisation_from_cyberattaque_entry
+
+    examples = [
+        ("L’ABC frappée par une cyberattaque", "L’Agence des biens culturels (ABC) a subi une intrusion.", "Agence des biens culturels"),
+        ("2 milliards d’identifiants exposés : une enquête", "Une compilation a été découverte.", ""),
+        ("Banques, casinos et paiements : une campagne", "Une campagne vise plusieurs dizaines d’organisations.", ""),
+        ("ServicePlus alerte ses utilisateurs face aux piratages", "ServicePlus avertit les propriétaires de téléphones d’une campagne.", ""),
+        ("ServicePlus alerte ses clients", "ServicePlus a détecté une intrusion sur ses serveurs.", "ServicePlus"),
+    ]
+    for title, summary, expected in examples:
+        assert organisation_from_cyberattaque_entry(RawEntry(title=title, summary=summary), {}) == expected
+
+
+def test_new_editorial_facts_separate_background_and_incident_counts():
+    from cyberwatch.collectors.cyberattaque_rich import _extract_counts, _sentences
+    from cyberwatch.source_facts import _parse_count_phrase
+
+    text = ("15 600 patients pris en charge chaque année. 1 300 agents et 70 médecins. "
+            "L’affaire de la société B, qui a exposé 22 millions de personnes, illustre ces risques. "
+            "Le vol concerne 120 dossiers.")
+    assert _parse_count_phrase(text)[:2] == ("120", "files")
+    assert [row["value"] for row in _extract_counts(_sentences(text))] == [120]
+
+
+def test_editorial_article_does_not_inherit_the_location_of_another_incident():
+    from cyberwatch import runner, sources
+
+    spec = sources.by_id("CYBERATTAQUE_ORG")
+    entry = RawEntry(
+        title="Centre hospitalier des Pins : intrusion confirmée",
+        summary="Le centre hospitalier des Pins a détecté une intrusion.",
+        content="Des investigations sont en cours. Un autre établissement a été attaqué en Guadeloupe.",
+        published="2026-01-20", url="https://example.org/pins",
+    )
+    assert runner.entry_to_item(entry, spec, "2026-01-21", {}, {}).Location == "Inconnu"
+    entry.summary = "Le centre hospitalier des Pins à Mayotte a détecté une intrusion."
+    assert runner.entry_to_item(entry, spec, "2026-01-21", {}, {}).Location == "Mayotte"

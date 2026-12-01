@@ -253,8 +253,11 @@ def entry_to_item(
     if location == config.LOC_INCONNU:
         # Stabilisation Location v0.7.32 : le défaut source reste différé pour
         # laisser un match entreprise exact fournir 974/976 en priorité.
+        # Dans un article long, une localité peut appartenir à un précédent
+        # incident. Le lieu fin étayé reste traité par location_resolution.
+        location_text = f"{entry.title} {entry.summary}" if spec.source_id == "CYBERATTAQUE_ORG" else text
         location = classify_location(
-            text, organisation,
+            location_text, organisation,
             entity=territories.get(searchable(organisation), ""),
         )
 

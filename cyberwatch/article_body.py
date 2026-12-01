@@ -116,6 +116,21 @@ class PreparedContext:
         }
 
 
+def background_count(sentence: str, start: int, end: int) -> bool:
+    """Reconnaît les volumes d’activité et les rappels comparatifs dans la phrase source."""
+    before = sentence[:start].casefold()
+    after = sentence[end:].casefold()
+    if re.match(r"\s*(?:pris en charge |accueillis? )?(?:chaque ann[ée]e|par an|annuellement)\b", after) and not re.search(r"(?:expos|touch|vol|affect|comprom|victim|d[ée]rob)", before):
+        return True
+    if re.search(r"\b(?:emploie|dessert|accueille|prend en charge|compte dans ses rangs)\s*(?:plus de |environ )?$", before):
+        return not re.match(r"\s+(?:touch|affect|concern|expos)", after)
+    if re.match(r"\s+et\s+[\d \u202f]+\s+(?:m[ée]decins?|soignants?|salari[ée]s?)\b", after):
+        return not re.search(r"touch|affect|concern|expos|victim|d[ée]rob|comprom", sentence, re.I)
+    return bool(re.match(r"\s*(?:[Àà] titre de comparaison|[Pp]ar comparaison)\b", sentence)
+                or re.match(r"\s*L['’]affaire\b", sentence, re.I)
+                and re.search(r"\billustre\b", after))
+
+
 def _lines(text: str) -> list[str]:
     return (text or "").split("\n")
 

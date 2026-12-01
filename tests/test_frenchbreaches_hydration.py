@@ -51,3 +51,19 @@ def test_echec_detail_reste_non_bloquant():
     assert len(result.entries) == 1
     assert result.entries[0].content == ""
     assert "details_hydrates=0/1" in result.comment
+
+
+def test_footer_password_advice_is_never_a_reported_exposure():
+    from cyberwatch.collectors.feed import stable_frenchbreaches_detail_text
+    from cyberwatch.collectors.frenchbreaches_rich import extract_frenchbreaches_rich_facts
+
+    advice = "Vérifiez les données exposées, changez les mots de passe concernés et activez la double authentification."
+    for actually_exposed in (False, True):
+        lead = "Les adresses e-mail des clients ont été exposées."
+        if actually_exposed:
+            lead += " Des mots de passe ont été volés."
+        html = f"<article><p>{lead}</p><p>{advice}</p></article>"
+        article = stable_frenchbreaches_detail_text(html)
+        assert article == lead
+        rich = extract_frenchbreaches_rich_facts(article)
+        assert any(row["value"] == "mots de passe" for row in rich["data_types"]) == actually_exposed
