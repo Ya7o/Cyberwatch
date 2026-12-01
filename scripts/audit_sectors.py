@@ -1,10 +1,16 @@
 """Audit reproductible de la résolution sectorielle du snapshot courant."""
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 from collections import Counter
+from datetime import timedelta
 from pathlib import Path
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from cyberwatch.model import Incident
 
 ROOT = Path(__file__).resolve().parents[1]
 BASELINE_PATH = ROOT / "audit" / "sector_baseline_2026-09-01.json"
@@ -41,6 +47,28 @@ def _vocabulary_partition(facts: dict) -> dict:
         "distinct_values": sum(len(rows) for rows in values.values()),
         "counts": {status: len(rows) for status, rows in values.items()},
         "values": values,
+    }
+
+
+def _new_incident_coverage(incidents: list[Incident], as_of: object) -> dict:
+    """Suit le flux des nouvelles fiches, y compris les événements anciens découverts ce mois-ci."""
+    from cyberwatch import config
+    from cyberwatch.sector_resolution import SECTOR_UNKNOWN_TARGET_PCT
+    from cyberwatch.site_window import COVERAGE_WINDOW_DAYS, iso_day, latest_rows
+
+    end = iso_day(as_of)
+    rows = [{"date": row.First_seen, "sector": row.Secteur} for row in incidents]
+    recent = latest_rows(rows, end, window_days=COVERAGE_WINDOW_DAYS) if end else []
+    known = sum(row["sector"] in config.SECTORS and row["sector"] != config.SECTOR_UNKNOWN
+                for row in recent)
+    target = 100 - SECTOR_UNKNOWN_TARGET_PCT
+    return {
+        "from": (end - timedelta(days=COVERAGE_WINDOW_DAYS - 1)).isoformat() if end else None,
+        "through": end.isoformat() if end else None,
+        "incidents": len(recent), "qualified": known,
+        "qualified_pct": _pct(known, len(recent)) if recent else None,
+        "target_pct": target,
+        "target_met": 100 * known >= target * len(recent) if recent else None,
     }
 
 
@@ -103,6 +131,7 @@ def build_audit() -> dict:
                 len(baseline.get("unknown_incidents", [])), int(baseline.get("incidents_total", 0))
             ),
         },
+        "new_incidents_30d": _new_incident_coverage(incidents, store.load_snapshot().get("As_Of")),
         "source_sector_vocabulary": _vocabulary_partition(facts),
         "root_causes": {
             "evidence_gaps_on_initially_unknown_items": dict(sorted(evidence_gaps.items())),
@@ -129,7 +158,20 @@ def build_audit() -> dict:
 
 
 def main() -> int:
-    print(json.dumps(build_audit(), ensure_ascii=False, indent=2, sort_keys=True))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--new-incidents-summary", action="store_true",
+                        help="Résumé de la qualification des nouveaux incidents sur 30 jours.")
+    if parser.parse_args().new_incidents_summary:
+        from cyberwatch import store
+
+        coverage = _new_incident_coverage(store.load_incidents(), store.load_snapshot().get("As_Of"))
+        result = "aucun nouvel incident"
+        if coverage["incidents"]:
+            result = (f"{coverage['qualified']}/{coverage['incidents']} nouveaux incidents qualifiés "
+                      f"({coverage['qualified_pct']:.2f} %, objectif {coverage['target_pct']:.0f} %)")
+        print(f"- Qualification sectorielle sur 30 jours — {result}.")
+    else:
+        print(json.dumps(build_audit(), ensure_ascii=False, indent=2, sort_keys=True))
     return 0
 
 

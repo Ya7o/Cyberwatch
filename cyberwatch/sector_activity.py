@@ -183,6 +183,9 @@ def supported_activity(organisation: str, value: str, evidence: str) -> bool:
 
     if structured_proof(evidence):
         return structured_activity_supports(organisation, value, evidence)
+    from .sector_roles import proven_role
+    if proven_role(organisation, value, evidence):
+        return True
     proof = searchable(evidence)
     segments = re.split(r"(?<=[.!?;])\s+|\n+", evidence)
     if len(segments) > 1:

@@ -11,7 +11,7 @@ from .model import Incident, Item
 from .normalize import organisation_key
 
 SECTOR_UNKNOWN_TARGET_PCT = 10.0  # Alerte, jamais un secteur par défaut.
-POLICY_VERSION = "2026-11-24.sector.8"
+POLICY_VERSION = "2026-12-01.sector.9"
 
 
 @dataclass(frozen=True)
@@ -66,12 +66,14 @@ def _decision_from_facts(item: Item, fact: dict) -> SectorDecision | None:
     # SEMANTIC_ACTIVITY_MATCH, confiance 0.80 et ACTIVITY_SECTOR_CONFLICT.
     if not _valid(matched):
         matched = str(fact.get("Activity_Sector_Semantic") or "").strip()
-    rule = sector_policy.classify_sector_activity(activity)
-    proof_rule = (config.SECTOR_UNKNOWN if structured_proof(proof)
+    from .sector_roles import proven_role
+    role = proven_role(activity_subject(item, fact), activity, proof)
+    rule = role.sector if role else sector_policy.classify_sector_activity(activity)
+    proof_rule = (config.SECTOR_UNKNOWN if role or structured_proof(proof)
                   else sector_policy.classify_sector_activity(proof))
     if _valid(proof_rule) and proof_rule != rule:
         reason, value = "ACTIVITY_EVIDENCE_RULE", proof_rule
-    elif _valid(rule) and _valid(matched) and rule != matched:
+    elif not role and _valid(rule) and _valid(matched) and rule != matched:
         return _unknown("ACTIVITY_SECTOR_CONFLICT", f"{rule} | {matched} : {proof}")
     elif _valid(rule):
         reason, value = "ACTIVITY_RULE", rule

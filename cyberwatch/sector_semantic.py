@@ -91,7 +91,9 @@ def gap(item: Item, fact: dict, reference: dict) -> tuple[str, str] | None:
     except (ValueError, TypeError):
         evidence = {}
     proof = str(evidence.get("Activity_Description") or "") if isinstance(evidence, dict) else ""
-    if not proof or not supported_activity(activity_subject(item, fact), activity, proof):
+    from .sector_roles import proven_role
+    subject = activity_subject(item, fact)
+    if not proof or proven_role(subject, activity, proof) or not supported_activity(subject, activity, proof):
         return None
     if _valid(sector_policy.classify_sector_activity(activity)):
         return None

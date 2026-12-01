@@ -9,6 +9,8 @@ from . import article_body, config, source_facts_ai, threat_reservation
 from .collectors.base import RawEntry, SourceSpec
 from .model import SOURCE_FACT_COLUMNS, Item
 from .normalize import parse_date
+from .sector import classify_sector_activity
+from .sector_roles import article_role
 from .source_facts import (
     _ACTOR_PATTERNS,
     _THIRD_PARTY_PATTERNS,
@@ -99,6 +101,13 @@ def _apply_semantic_details(
     )
     if not llm_activity and literal_activity:
         activity, activity_evidence = literal_activity, literal_proof
+    role = article_role(organisation, entry.summary, main_body)
+    # Une réponse portant sur une autre citation peut décrire une activité
+    # distincte. Ne remplacer que la qualification du même métier ou un vide.
+    if role and (not llm_activity or (
+        role.evidence in activity_evidence and classify_sector_activity(llm_activity) != role.sector
+    )):
+        activity, activity_evidence = role.activity, role.evidence
     if activity:
         fact["Activity_Description"] = activity
         if activity_evidence:

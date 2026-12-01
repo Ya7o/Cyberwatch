@@ -95,6 +95,7 @@ jobs:
             echo "Base vidée : 0 item, 0 incident. Prochaine MAJ : hier et aujourd'hui." >> "$GITHUB_STEP_SUMMARY"
           else
             python -m cyberwatch report >> "$GITHUB_STEP_SUMMARY"
+            python scripts/audit_sectors.py --new-incidents-summary >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Publier les données sur main
         run: |
