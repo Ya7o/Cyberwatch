@@ -799,7 +799,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Le pirate revendique 415 189 lignes de données, 248 320 numéros de téléphone et 227 346 adresses e-mail attribuées à Famille de Dingue."
+   "Le pirate revendique 415 189 lignes de données, dont 248 320 numéros de téléphone et 227 346 adresses e-mail.",
+   "Les fichiers présentés totalisent environ 216 Mo et comprennent comptes utilisateurs, factures et informations de commandes."
   ],
   "version": 3
  },
@@ -819,6 +820,35 @@
  "INC-10CAECE09DE1": {
   "display_summary": "",
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-113A8013C6CE": {
+  "display_summary": "MaCompta.fr, éditeur de logiciels de comptabilité, confirme une cyberattaque détectée le 30 novembre 2026 et une revendication de vol de 25 Go de données.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "claimed",
+     "value": "données bancaires"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "pièces d'identité"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Macompta.fr confirme avoir détecté une cyberattaque le lundi 30 novembre 2026 à 21 heures.",
+   "Un cybercriminel revendique la mise en vente d'une base de données de 25 Go contenant notamment 56 079 IBAN et 1,2 million de factures."
+  ],
   "version": 3
  },
  "INC-1175E5BD9752": {
@@ -891,6 +921,13 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-1224DC50EA41": {
+  "display_summary": "Criteo : un ransomware menace de publier 100 Go de données",
+  "summary_paragraphs": [
+   "Le groupe N0N revendique détenir 100,8 Go de fichiers issus du « cross-device identity graph » de Criteo couvrant du 20 septembre au 13 octobre 2026."
+  ],
   "version": 3
  },
  "INC-1287BAEB9F29": {
@@ -1685,9 +1722,39 @@
   "version": 3
  },
  "INC-25468A7EC0AD": {
-  "display_summary": "Biotyfull Box fait l'objet d'une revendication de divulgation d'une base de données de 543 641 enregistrements par le groupe Chimera.",
+  "display_summary": "",
   "summary_paragraphs": [
-   "Chimera revendique la divulgation de plusieurs fichiers CSV totalisant 67 Mo et 543 641 enregistrements, dont 116 955 adresses e-mail."
+   "Le cybercriminel Chimera revendique la divulgation d'une base de données contenant plus de 543 641 enregistrements et 116 955 adresses e-mail.",
+   "La revendication est considérée crédible mais n'a pas été confirmée par Biotyfull Box."
+  ],
+  "version": 3
+ },
+ "INC-2553649317C1": {
+  "display_summary": "BRED Banque Populaire confirme une fuite de données personnelles et d’IBAN après une cyberattaque affectant moins de 3 % de ses clients.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "confirmed",
+     "value": "données bancaires"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "BRED Banque Populaire signale qu'une cyberattaque du 1er décembre 2026 a entraîné une fuite de données personnelles et bancaires.",
+   "La banque indique que moins de 3 % de ses clients sont concernés et que des IBAN figurent parmi les informations compromises."
   ],
   "version": 3
  },
@@ -1826,6 +1893,27 @@
   "summary_paragraphs": [
    "La paroisse Saint-Urbain–Sainte-Marie indique qu'un incident de sécurité a affecté des données personnelles qu'elle conserve.",
    "La paroisse précise que les informations potentiellement compromises seraient, a priori, limitées aux adresses électroniques des personnes concernées."
+  ],
+  "version": 3
+ },
+ "INC-2AED69FBA117": {
+  "display_summary": "L'Opcommerce confirme un incident de sécurité rendant ses services en ligne indisponibles.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "L'Opcommerce confirme être confronté à un incident de sécurité affectant son système d'information.",
+   "L'organisation indique l'indisponibilité de ses services en ligne et le report de plusieurs échéances administratives."
   ],
   "version": 3
  },
@@ -2801,7 +2889,7 @@
   "version": 3
  },
  "INC-41C93547D81F": {
-  "display_summary": "La Pharmacie Rolland voit des données clients et factures potentiellement divulguées suite au piratage du prestataire Arobases.",
+  "display_summary": "Pharmacie Rolland (via Arobases)",
   "sensitive_data": {
    "types": [
     {
@@ -2816,7 +2904,7 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "La fuite liée au piratage d'Arobases vise une base de la Pharmacie Rolland et Chimera revendique la divulgation de près de 2,7 millions d'enregistrements."
+   "Le cybercriminel Chimera revendique la divulgation de près de 2,7 millions d'enregistrements incluant plus de 16 000 adresses e-mail."
   ],
   "version": 3
  },
@@ -2856,6 +2944,28 @@
   "summary_paragraphs": [
    "Un auteur nommé RedStone revendique la vente d'une base attribuée à ARNtreal contenant 101 015 comptes et ~3,5 Go de données.",
    "Les données revendiquées incluent adresses e-mail, numéros de téléphone et identifiants de réseaux sociaux, revendication non confirmée par ARNtreal."
+  ],
+  "version": 3
+ },
+ "INC-42F5A51E1CAF": {
+  "display_summary": "Constructys : l’OPCO de 244 000 entreprises de la construction victime d’une fuite de données",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG",
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Constructys a subi un incident de cybersécurité entraînant la compromission des adresses email et mots de passe de comptes utilisateurs.",
+   "Les services en ligne de Constructys, dont la plateforme eGestion, restent suspendus et inaccessibles pendant les vérifications."
   ],
   "version": 3
  },
@@ -3181,6 +3291,13 @@
   ],
   "version": 3
  },
+ "INC-4B64892FE81B": {
+  "display_summary": "Baya Solution, spécialiste français de la domiciliation et des espaces de coworking, est visée par une cyberattaque menaçant une fuite de données.",
+  "summary_paragraphs": [
+   "Baya Solution est visée par une cyberattaque menaçant une fuite de données."
+  ],
+  "version": 3
+ },
  "INC-4C0489C32D06": {
   "display_summary": "",
   "summary_paragraphs": [],
@@ -3314,6 +3431,7 @@
     {
      "sources": [
       "CYBERATTAQUE_ORG",
+      "FRENCHBREACHES",
       "BONJOURLAFUITE"
      ],
      "specifics": [
@@ -3325,7 +3443,9 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Eurexpo Lyon indique qu'un prestataire de billetterie a été piraté, entraînant l'extraction d'une base de données contenant des informations personnelles."
+  ],
   "version": 3
  },
  "INC-5047691EB008": {
@@ -3902,6 +4022,14 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-5DE0A3D685FA": {
+  "display_summary": "Fuite de données confirmée chez Espace Produits Bio, exposant des coordonnées personnelles et historiques de commandes clients.",
+  "summary_paragraphs": [
+   "Espace Produits Bio confirme une exfiltration de données personnelles après une intrusion visant son prestataire d'hébergement le 30/11/2026.",
+   "Les données dérobées comprennent noms, prénoms, adresses e-mail, numéros de téléphone, adresses postales et historiques de commandes."
+  ],
+  "version": 3
+ },
  "INC-5E50141726EC": {
   "display_summary": "Snowleader confirme un piratage informatique avec des coordonnées bancaires clients potentiellement consultées ou dérobées.",
   "sensitive_data": {
@@ -4067,6 +4195,24 @@
   "summary_paragraphs": [
    "Des vulnérabilités permettraient de lire des fichiers sur un serveur et d'accéder à une base contenant des comptes utilisateurs."
   ],
+  "version": 3
+ },
+ "INC-6076FF16AAF8": {
+  "display_summary": "La Pharmacie Rolland à Ajaccio victime d’une cyberattaque : 16 000 clients en fuite",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "confirmed",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-60BCEF25FA60": {
@@ -4635,9 +4781,23 @@
   "version": 3
  },
  "INC-6E2E52F23643": {
-  "display_summary": "ClubVET Shop confirme une intrusion ayant permis l'accès aux coordonnées et historiques de commandes de ses clients.",
+  "display_summary": "ClubVET Shop a confirmé le vol de données bancaires et personnelles via un formulaire de paiement frauduleux injecté sur sa boutique en ligne.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "confirmed",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
   "summary_paragraphs": [
-   "L'attaque a eu lieu du 26/11/2026 15h52 au 27/11/2026 11h40 et le site a été temporairement fermé puis rouvert le 27/11 à 20h01."
+   "Des pirates ont remplacé le formulaire de paiement entre le 26 et le 27 novembre pour intercepter des cartes bancaires avant leur transmission à Stripe.",
+   "Les attaquants ont aussi accédé à des données personnelles: identités, dates de naissance, adresses, téléphones et historiques de commandes."
   ],
   "version": 3
  },
@@ -5522,6 +5682,13 @@
  "INC-7F396298E98C": {
   "display_summary": "École 42 : 140 080 profils en fuite après scraping",
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-7F7D2776468C": {
+  "display_summary": "Deichmann confirme une cyberattaque ayant compromis des données clients liées aux achats en ligne.",
+  "summary_paragraphs": [
+   "Des individus non autorisés ont accédé à des données personnelles relatives aux achats effectués sur sa boutique en ligne."
+  ],
   "version": 3
  },
  "INC-804EFB835A4A": {
@@ -6713,26 +6880,6 @@
   "summary_paragraphs": [
    "Le 8 novembre 2026, un pirate a publié des extraits d'une base de données attribuée à InOutlet et revendique l'accès à des comptes clients.",
    "Les extraits présentés contiennent des noms, adresses postales, numéros de téléphone, adresses e-mail et empreintes de mots de passe de clients."
-  ],
-  "version": 3
- },
- "INC-987C46B386E7": {
-  "display_summary": "",
-  "sensitive_data": {
-   "types": [
-    {
-     "sources": [
-      "FRENCHBREACHES"
-     ],
-     "specifics": [],
-     "status": "confirmed",
-     "value": "mots de passe"
-    }
-   ],
-   "vulnerable_people": false
-  },
-  "summary_paragraphs": [
-   "Eurexpo Lyon indique qu'un prestataire de billetterie a été piraté, entraînant l'extraction d'une base de données contenant des informations personnelles."
   ],
   "version": 3
  },
@@ -8538,6 +8685,14 @@
   ],
   "version": 3
  },
+ "INC-C09058209734": {
+  "display_summary": "Easypara signale la compromission de noms, adresses e-mail et numéros de téléphone après une cyberattaque visant son prestataire Shipup.",
+  "summary_paragraphs": [
+   "Easypara signale la compromission de noms, adresses e-mail et numéros de téléphone via une attaque contre son prestataire Shipup.",
+   "Easypara indique que l'accès non autorisé a eu lieu entre le 31 juillet et le 17 août 2026 et que la faille Metabase a été corrigée."
+  ],
+  "version": 3
+ },
  "INC-C1CED4C6534B": {
   "display_summary": "Une base d'environ 12 000 enregistrements attribuée à Renault et publiée sur un forum cybercriminel contient immatriculations, VIN et autres données véhicules.",
   "summary_paragraphs": [
@@ -8773,6 +8928,27 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-C6016C43401F": {
+  "display_summary": "L’Opcommerce confirme un incident de sécurité rendant ses services en ligne indisponibles.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "L’Opcommerce reconnaît être confronté à un incident de sécurité affectant son système d’information.",
+   "L’organisme a annoncé l’indisponibilité de ses services en ligne et le report de plusieurs échéances administratives."
+  ],
+  "version": 3
+ },
  "INC-C63850DBEE3B": {
   "display_summary": "Place des Salariés signale une violation de données le 16 septembre 2026 ayant permis la consultation et la copie de données personnelles.",
   "sensitive_data": {
@@ -8825,7 +9001,7 @@
   "version": 3
  },
  "INC-C7D4465B1A0F": {
-  "display_summary": "Holly Party affectée par la divulgation revendiquée de données clients suite au piratage du prestataire Arobases.",
+  "display_summary": "Holly Party voit potentiellement compromise les données de 33 034 clients après la divulgation revendiquée par le cybercriminel Chimera.",
   "sensitive_data": {
    "types": [
     {
@@ -8840,7 +9016,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Le cybercriminel Chimera revendique la divulgation de près de 4,8 millions d'enregistrements liés à l'activité de l'entreprise."
+   "Chimera revendique la divulgation d'une base liée à hollyparty.com comprenant 33 034 adresses e-mail et 4,75 millions d'enregistrements.",
+   "La fuite proviendrait du piratage du prestataire Arobases et d'un serveur de sauvegarde compromis entre le 29 octobre et le 1er novembre 2026."
   ],
   "version": 3
  },
@@ -9141,6 +9318,14 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-CE8823D918F9": {
+  "display_summary": "Un pirate revendique la divulgation de 183 763 enregistrements d'OpsysWeb, plateforme utilisée par les opticiens pour configurer des verres Essilor.",
+  "summary_paragraphs": [
+   "Sur un forum, l'assaillant 'Chimera' affirme avoir divulgué 183 763 enregistrements et 70 771 adresses e-mail issus du site opsysweb.eu.",
+   "L'échantillon publié contient des e‑mails et identifiants mais, selon l'article, aucun mot de passe, ordonnance, mesure visuelle ni donnée bancaire n'y figure."
+  ],
+  "version": 3
+ },
  "INC-CEAB26927F32": {
   "display_summary": "France Utilitaires : près de 10 000 comptes clients exposés après une cyberattaque",
   "sensitive_data": {
@@ -9290,7 +9475,7 @@
   "version": 3
  },
  "INC-D14334C089C9": {
-  "display_summary": "Naoli Bijoux affectée par la divulgation revendiquée de données clients après le piratage du prestataire Arobases, incluant près de 76 000 adresses e-mail.",
+  "display_summary": "Naoli Bijoux affectée par une divulgation de données liée au piratage du prestataire Arobases, près de 76 000 adresses e-mail revendiquées.",
   "sensitive_data": {
    "types": [
     {
@@ -9305,7 +9490,7 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Chimera revendique la divulgation de 2 027 642 enregistrements provenant du site naoli-bijoux.fr, dont 75 873 adresses e-mail."
+   "Le cybercriminel Chimera revendique la divulgation de plus de deux millions d'enregistrements comprenant près de 76 000 adresses e-mail."
   ],
   "version": 3
  },
@@ -10039,6 +10224,14 @@
   ],
   "version": 3
  },
+ "INC-DF34C2A435DF": {
+  "display_summary": "Sécurité mondiale : la NSA et huit géants de la tech appellent à accélérer le remplacement des systèmes de chiffrement",
+  "summary_paragraphs": [
+   "La NSA a été informée par plusieurs entreprises d'IA de découvertes affectant la sécurité de systèmes cryptographiques.",
+   "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle publient une déclaration commune soutenant cette transition."
+  ],
+  "version": 3
+ },
  "INC-DF4C35B8AD85": {
   "display_summary": "Une base attribuée à DEKRA Industrial contenant 16 171 lignes exposant plus de 15 000 bénéficiaires de contrôles CEE a été diffusée par le hacker Syrv4x.",
   "summary_paragraphs": [],
@@ -10486,7 +10679,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Un pirate affirme avoir volé une base issue du site lec.com-network.fr et revendique près de 228 Mo de données."
+   "Un pirate revendique la mise en vente d'une base de données de COM Network potentiellement contenant 488 000 enregistrements.",
+   "La fuite revendiquée inclurait identités, coordonnées, dates de naissance, établissements, classes et identifiants de connexion."
   ],
   "version": 3
  },
@@ -10777,6 +10971,11 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-F08FD7DE7513": {
+  "display_summary": "EssilorLuxottica : une nouvelle fuite de 183 000 comptes professionnels sur le darkweb",
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-F116E43D6A1B": {
   "display_summary": "Frenchy Sushi : 3 424 clients exposés, avec téléphones et historique de commandes",
   "summary_paragraphs": [],
@@ -10908,7 +11107,7 @@
   "version": 3
  },
  "INC-F3D1D8FD2D92": {
-  "display_summary": "Gold Nord visée par une revendication de piratage prétendant exposer IBAN et historiques de transactions de plusieurs milliers de clients.",
+  "display_summary": "Gold Nord visée par une revendication de piratage prétendant exposer IBAN et historiques de transactions de plus de 40 000 clients.",
   "sensitive_data": {
    "types": [
     {
@@ -10923,13 +11122,24 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Le cybercriminel LunarisSec revendique le piratage de Gold Nord et l'accès à des données clients dont IBAN et historiques de transactions.",
-   "La fuite concernerait plusieurs milliers de clients et inclurait noms, e-mails, téléphones, IBAN, agences et historiques d'achat/vente d'or."
+   "La revendication affirme qu'une fuite toucherait plus de 40 000 clients et inclurait coordonnées bancaires et historiques de transactions.",
+   "La source indique qu'un compte administrateur aurait été compromis, mais l'incident n'est pas confirmé par Gold Nord."
   ],
   "version": 3
  },
  "INC-F3F4BBC3DF3B": {
   "display_summary": "",
+  "regional_watch": [
+   {
+    "acteur": "36dock (revendiqué, non confirmé)",
+    "admission_reason": "SOS Oxygène confirme une cyberattaque contre son extranet Oxyweb Médecin V1. FrenchBreaches recense dans une base attribuée à l’entreprise 8 475 enregistrements associés au libellé « CPAM de La Réunion », mais SOS Oxygène ne confirme pas que cette base provient de l’extranet attaqué et aucune répartition des patients par territoire n’est publiée. Le périmètre réunionnais est documenté et plausible, mais non démontré.",
+    "impact_connu": "La base diffusée contient des identités, adresses postales, dates de naissance, numéros de Sécurité sociale et organismes de rattachement. 8 475 lignes sont associées au libellé « CPAM de La Réunion » ; ce total ne correspond pas nécessairement à des patients distincts et ne démontre pas leur résidence à La Réunion.",
+    "localisation": "La Réunion (périmètre exact non confirmé)",
+    "score": 65,
+    "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
+    "statut": "Cyberattaque confirmée ; fuite attribuée et périmètre réunionnais à confirmer"
+   }
+  ],
   "sensitive_data": {
    "types": [
     {

@@ -1,6 +1,102 @@
 [
  {
   "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-03",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-2553649317C1",
+  "location": "France métropolitaine",
+  "org": "BRED Banque Populaire",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Finance / Assurance",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Finance",
+   "evidence_url": "https://frenchbreaches.com/alertes/bred-banque-populaire-mx66ocvixmi0e4oi71q",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/bred-banque-populaire-mx66ocvixmi0e4oi71q"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "BRED Banque Populaire confirme une fuite de données personnelles et d’IBAN après une cyberattaque affectant moins de 3 % de ses clients.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-03",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-DF34C2A435DF",
+  "location": "Inconnu",
+  "org": "Sécurité mondiale",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/la-nsa-demande-une-transition-immediate-vers-la-cryptographie-post-quantique/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Sécurité mondiale : la NSA et huit géants de la tech appellent à accélérer le remplacement des systèmes de chiffrement",
+  "threat": "Ransomware",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-02",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-4B64892FE81B",
+  "location": "France métropolitaine",
+  "org": "Baya Solution",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/baya-solution-rw_UW1GNVlTQkVZWFJoSUVKeVpXRmphRUJJV1VaTVQwTkw"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Baya Solution, spécialiste français de la domiciliation et des espaces de coworking, est visée par une cyberattaque menaçant une fuite de données.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-02",
   "high_sensitivity_data_exposed": false,
@@ -27,10 +123,267 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Biotyfull Box fait l'objet d'une revendication de divulgation d'une base de données de 543 641 enregistrements par le groupe Chimera.",
+  "summary": "",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-02",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-42F5A51E1CAF",
+  "location": "France métropolitaine",
+  "org": "Constructys",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/constructys-mx675ukfwa21bsq6mw",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/constructys-lopco-de-244-000-entreprises-de-la-construction-victime-dune-fuite-de-donnees/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/constructys-mx675ukfwa21bsq6mw"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Constructys : l’OPCO de 244 000 entreprises de la construction victime d’une fuite de données",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-02",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-1224DC50EA41",
+  "location": "France métropolitaine",
+  "org": "Criteo",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Technologie",
+   "evidence_url": "https://frenchbreaches.com/alertes/criteo-rw_UTNKcGRHVnZRRTR3Ymc",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/criteo-un-ransomware-menace-de-publier-100-go-de-donnees/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/criteo-rw_UTNKcGRHVnZRRTR3Ymc"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES",
+   "RANSOMWARE_LIVE"
+  ],
+  "summary": "Criteo : un ransomware menace de publier 100 Go de données",
+  "threat": "Ransomware",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-02",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-C6016C43401F",
+  "location": "Inconnu",
+  "org": "Cyberattaques contre les OPCO",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/cyberattaques-contre-les-opco-lopcommerce-frappe-a-son-tour/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "L’Opcommerce confirme un incident de sécurité rendant ses services en ligne indisponibles.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-02",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-7F7D2776468C",
+  "location": "France métropolitaine",
+  "org": "Deichmann",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/deichmann-mx65o55c757g35c41wk",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/deichmann-mx65o55c757g35c41wk"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Deichmann confirme une cyberattaque ayant compromis des données clients liées aux achats en ligne.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-02",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-C09058209734",
+  "location": "France métropolitaine",
+  "org": "EasyPara",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.9,
+   "evidence": "Enseigne française de parapharmacie en ligne",
+   "evidence_url": "https://www.easypara.fr/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/easypara.png"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/easypara-via-shipup-mx6jjjtyzlla3zmzys"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Easypara signale la compromission de noms, adresses e-mail et numéros de téléphone après une cyberattaque visant son prestataire Shipup.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-02",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-5DE0A3D685FA",
+  "location": "France métropolitaine",
+  "org": "Espace Produits Bio",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/espace-produits-bio-mx6jgl6u6lj052itxc6",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/espace-produits-bio.png"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/espace-produits-bio-mx6jgl6u6lj052itxc6"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Fuite de données confirmée chez Espace Produits Bio, exposant des coordonnées personnelles et historiques de commandes clients.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-02",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-F08FD7DE7513",
+  "location": "Inconnu",
+  "org": "EssilorLuxottica",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/essilorluxottica-une-nouvelle-fuite-de-183-000-comptes-professionnels-sur-le-darkweb/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "EssilorLuxottica : une nouvelle fuite de 183 000 comptes professionnels sur le darkweb",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
   }
  },
  {
@@ -69,6 +422,40 @@
  },
  {
   "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-02",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-F3D1D8FD2D92",
+  "location": "France métropolitaine",
+  "org": "Gold Nord",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/gold-nord-mudzc7glcyzdf9wvd7v",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/gold-nord-mudzc7glcyzdf9wvd7v"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Gold Nord visée par une revendication de piratage prétendant exposer IBAN et historiques de transactions de plus de 40 000 clients.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-02",
   "high_sensitivity_data_exposed": false,
@@ -95,10 +482,75 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Holly Party affectée par la divulgation revendiquée de données clients suite au piratage du prestataire Arobases.",
+  "summary": "Holly Party voit potentiellement compromise les données de 33 034 clients après la divulgation revendiquée par le cybercriminel Chimera.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-02",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-2AED69FBA117",
+  "location": "France métropolitaine",
+  "org": "L'Opcommerce",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/l-opcommerce-mx6968s2tefgev2uvgl",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/l-opcommerce-mx6968s2tefgev2uvgl"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "L'Opcommerce confirme un incident de sécurité rendant ses services en ligne indisponibles.",
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-02",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-6076FF16AAF8",
+  "location": "Inconnu",
+  "org": "La Pharmacie Rolland à Ajaccio",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/la-pharmacie-rolland-a-ajaccio-victime-dune-cyberattaque-16-000-clients-en-fuite/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "La Pharmacie Rolland à Ajaccio victime d’une cyberattaque : 16 000 clients en fuite",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
   }
  },
  {
@@ -129,10 +581,44 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Naoli Bijoux affectée par la divulgation revendiquée de données clients après le piratage du prestataire Arobases, incluant près de 76 000 adresses e-mail.",
+  "summary": "Naoli Bijoux affectée par une divulgation de données liée au piratage du prestataire Arobases, près de 76 000 adresses e-mail revendiquées.",
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-02",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-CE8823D918F9",
+  "location": "France métropolitaine",
+  "org": "OPSYSWEB",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "OpsysWeb est un outil destiné aux opticiens, leur permettant de configurer les verres correcteurs Essilor selon les besoins visuels de leurs clients. [étiquette source écartée : Santé]",
+   "evidence_url": "https://frenchbreaches.com/alertes/opsysweb-mx652aiuya3vo1i9gz",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/opsysweb-mx652aiuya3vo1i9gz"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Un pirate revendique la divulgation de 183 763 enregistrements d'OpsysWeb, plateforme utilisée par les opticiens pour configurer des verres Essilor.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
   }
  },
  {
@@ -163,10 +649,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "La Pharmacie Rolland voit des données clients et factures potentiellement divulguées suite au piratage du prestataire Arobases.",
-  "threat": "Intrusion",
+  "summary": "Pharmacie Rolland (via Arobases)",
+  "threat": "Fuite de données",
   "threat_status": {
-   "status": "confirmed"
+   "status": "unknown"
   }
  },
  {
@@ -274,7 +760,7 @@
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-01",
-  "high_sensitivity_data_exposed": false,
+  "high_sensitivity_data_exposed": true,
   "id": "INC-6E2E52F23643",
   "location": "France métropolitaine",
   "org": "ClubVET Shop",
@@ -290,16 +776,22 @@
   },
   "source_links": [
    {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/clubvet-shop-une-fausse-page-paiement-permet-a-des-pirates-de-voler-les-donnees-bancaires-des-clients/"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/clubvet-shop-mx59yaw3kenwdu3a9jm"
    }
   ],
   "sources": [
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "ClubVET Shop confirme une intrusion ayant permis l'accès aux coordonnées et historiques de commandes de ses clients.",
-  "threat": "Intrusion",
+  "summary": "ClubVET Shop a confirmé le vol de données bancaires et personnelles via un formulaire de paiement frauduleux injecté sur sa boutique en ligne.",
+  "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
   }
@@ -339,7 +831,7 @@
   "summary": "COM Network : près de 500 000 utilisateurs de tablettes scolaires dans plusieurs régions françaises en fuite",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "confirmed"
   }
  },
  {
@@ -411,74 +903,6 @@
   "threat": "Ransomware",
   "threat_status": {
    "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-12-01",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-987C46B386E7",
-  "location": "France métropolitaine",
-  "org": "EuroExpo Lyon",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/euroexpo-lyon-mx42pyyt0e47bro83v2h",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/euroexpo-lyon-mx42pyyt0e47bro83v2h"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-01",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-F3D1D8FD2D92",
-  "location": "France métropolitaine",
-  "org": "Gold Nord",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/gold-nord-mudzc7glcyzdf9wvd7v",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/gold-nord-mudzc7glcyzdf9wvd7v"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Gold Nord visée par une revendication de piratage prétendant exposer IBAN et historiques de transactions de plusieurs milliers de clients.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
   }
  },
  {
@@ -688,11 +1112,11 @@
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
+   "confidence": 0.8,
+   "evidence": "MaxOutil est un site marchand spécialisé dans la vente d'outillage, de matériel électroportatif, d'équipements de bricolage et d'accessoires destinés aux particuliers comme aux professionnels.",
    "evidence_url": "https://frenchbreaches.com/alertes/maxoutil-mx4o7k0jlq7vtg18nb",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "SEMANTIC_ACTIVITY_MATCH",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -991,23 +1415,33 @@
   "date": "2026-12-01",
   "high_sensitivity_data_exposed": false,
   "id": "INC-F3F4BBC3DF3B",
-  "location": "France métropolitaine",
+  "location": "La Réunion",
   "org": "SOS Oxygène",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Santé",
   "sector_status": {
-   "confidence": 0.8,
-   "evidence": "SOS Oxygène, spécialiste de l'assistance respiratoire et des prestations de santé à domicile, confirme avoir été victime d'une cyberattaque visant sa plateforme informatique destinée aux professionnels de santé.",
-   "evidence_url": "https://frenchbreaches.com/alertes/sos-oxyg-ne-mx52ktq92fis1pparfn",
-   "reason": "ACTIVITY_RULE",
-   "status": "inferred"
+   "confidence": 0.7,
+   "evidence": "Santé",
+   "evidence_url": "https://frenchbreaches.com/alertes/sos-oxygene-piratage-fuite-donnees-710000-patients-mx52ktq92fis1pparfn",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/sos-oxyg-ne-mx52ktq92fis1pparfn"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "VEILLE_LLM",
+    "url": "https://frenchbreaches.com/alertes/sos-oxygene-piratage-fuite-donnees-710000-patients-mx52ktq92fis1pparfn"
+   },
+   {
+    "label": "pasivite.fr",
+    "source": "VEILLE_LLM",
+    "url": "https://pasivite.fr/actualites/alerte-1265-sos-oxygene-confirme-une-cyberattaque-une-base-de-plus-de-713-000-dossiers-est-diffusee"
    }
   ],
   "sources": [
@@ -1016,7 +1450,7 @@
   "summary": "",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "reported"
   }
  },
  {
@@ -1379,10 +1813,13 @@
   "org": "Eurexpo Lyon",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/euroexpo-lyon-mx42pyyt0e47bro83v2h",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
@@ -1394,11 +1831,17 @@
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/eurexpo-lyon-une-cyberattaque-expose-des-mots-de-passe-et-des-plaques-dimmatriculation/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/euroexpo-lyon-mx42pyyt0e47bro83v2h"
    }
   ],
   "sources": [
    "BONJOURLAFUITE",
-   "CYBERATTAQUE_ORG"
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
   ],
   "summary": "Eurexpo Lyon : une cyberattaque expose des mots de passe et des plaques d’immatriculation",
   "threat": "Fuite de données",
@@ -1450,6 +1893,40 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-113A8013C6CE",
+  "location": "France métropolitaine",
+  "org": "MaCompta",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Finance / Assurance",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Finance",
+   "evidence_url": "https://frenchbreaches.com/alertes/macompta-mx6frsu50b15w19fzirw",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/macompta-mx6frsu50b15w19fzirw"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "MaCompta.fr, éditeur de logiciels de comptabilité, confirme une cyberattaque détectée le 30 novembre 2026 et une revendication de vol de 25 Go de données.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
   }
  },
  {
