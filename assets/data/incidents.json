@@ -1,6 +1,359 @@
 [
  {
   "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-04",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-B2FF769BC74A",
+  "location": "France métropolitaine",
+  "org": "APF France handicap",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Santé",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Santé",
+   "evidence_url": "https://frenchbreaches.com/alertes/apf-france-handicap-via-cteurs-mx92f1s1hrjqp7764fe",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/apf-france-handicap-via-cteurs-mx92f1s1hrjqp7764fe"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "APF France handicap (via @cteurs+)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-04",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-0B657833701D",
+  "location": "France métropolitaine",
+  "org": "Coupon Network",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/coupon-network-mx8z9qbx8btb1cxlfxp",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/coupon-network-mx8z9qbx8btb1cxlfxp"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Coupon Network confirme une fuite de données affectant des utilisateurs de Rosedeals, le programme de remboursement de Veepee.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-04",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-63E350E1A725",
+  "location": "France métropolitaine",
+  "org": "FC Nantes",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/fc-nantes-mx8zgt0y4m3wezancdk",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/fc-nantes-une-fuite-de-donnees-menace-les-utilisateurs-de-son-application-officielle/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/fc-nantes-mx8zgt0y4m3wezancdk"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Le FC Nantes signale une potentielle fuite de données liée à une vulnérabilité chez un prestataire technique affectant son application officielle.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-04",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-A928740A5824",
+  "location": "Inconnu",
+  "org": "Gironde",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/gironde-un-pirate-revendique-le-vol-de-17-to-de-donnees-des-documents-administratifs-confidentiels-diffuses/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Un pirate revendique l’exfiltration de 1,7 To de données et diffuse des documents administratifs, judiciaires et financiers en Gironde.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-04",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-69C8DC00248C",
+  "location": "France métropolitaine",
+  "org": "LovSuit",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "ACTIVITY_TAXONOMY_UNRESOLVED | SOURCE_SECTOR_RAW_AMBIGUOUS",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/lovsuit-les-conversations-intimes-de-25-000-utilisateurs-dont-des-mineurs-diffusees-sur-le-darkweb/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/lovsuit-mx882abffdyl1qkkwoa"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Une base attribuée à LovSuit, revendiquant 25 343 profils et des conversations privées, a été remise en circulation sur le darkweb le 3 décembre 2026.",
+  "threat": "Inconnu",
+  "threat_status": {
+   "status": "unknown"
+  },
+  "threat_tentative": "Fuite de données"
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-04",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-4CAA8CF1BA2D",
+  "location": "France métropolitaine",
+  "org": "Néroliane",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/n-roliane-mx8ytkirwqltj0ig1er",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/n-roliane-mx8ytkirwqltj0ig1er"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Néroliane ferait l'objet d'une revendication de divulgation d'une base client contenant environ 101 000 fiches.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-04",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-D6C5810374E1",
+  "location": "France métropolitaine",
+  "org": "Néroliane",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Santé",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Santé",
+   "evidence_url": "https://frenchbreaches.com/alertes/opaline-sant-mx8yx3s19cnf9twtca6",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/opaline-sant-mx8yx3s19cnf9twtca6"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Opaline Santé",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-04",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-C8A392494CEF",
+  "location": "France métropolitaine",
+  "org": "Thule",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/thule-mx8zsanqxwhwykaywd",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/thule-une-cyberattaque-expose-les-commandes-de-ses-clients/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/thule-mx8zsanqxwhwykaywd"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Thule signale une violation de données via un prestataire, exposant des informations de commandes clients entre le 15 et le 22 octobre 2026.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-04",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-D96D762DE940",
+  "location": "France métropolitaine",
+  "org": "Toyota",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/toyota-mx90dajzp5v6323ahmi",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/toyota-mx90dajzp5v6323ahmi"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Un hacker revendique la possession d'une base de données de 15 000 enregistrements liée à Toyota France.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-03",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-CDD7B6CFD9ED",
+  "location": "France métropolitaine",
+  "org": "Atlantique Habitations",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/atlantique-habitations-via-maileva-mx7qe7fvniiq8n2mnm",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/atlantique-habitations-via-maileva-mx7qe7fvniiq8n2mnm"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Atlantique Habitations (via Maileva)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-03",
   "high_sensitivity_data_exposed": true,
@@ -38,6 +391,173 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-03",
   "high_sensitivity_data_exposed": false,
+  "id": "INC-2E668A341E37",
+  "location": "France métropolitaine",
+  "org": "Cormeilles-en-Parisis",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Administration / Collectivité",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "public",
+   "evidence_url": "https://frenchbreaches.com/alertes/cormeilles-en-parisis-mx7rkcipzpzowf6fub",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/cormeilles-en-parisis-mx7rkcipzpzowf6fub"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "La mairie de Cormeilles-en-Parisis signale une cyberattaque majeure accompagnée d'une demande de rançon.",
+  "threat": "Ransomware",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-03",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-AD9D088D7741",
+  "location": "Inconnu",
+  "org": "IONOS",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/ionos-victime-dune-cyberattaque-ses-infrastructures-francaises-perturbees/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "IONOS a détecté un accès non autorisé à son infrastructure Public Cloud entraînant des perturbations, notamment en région cloud parisienne.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-03",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-4D8969D804BE",
+  "location": "France métropolitaine",
+  "org": "Primagaz",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/primagaz-via-maileva-mx7plfcjggi64brzyk",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/primagaz-via-maileva-mx7plfcjggi64brzyk"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Primagaz confirme une violation de données liée à l'accès non autorisé à des courriers de relance via Maileva.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-03",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-89D32A922F66",
+  "location": "France métropolitaine",
+  "org": "Santé au Travail en Cornouaille",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Santé",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Santé au Travail en Cornouaille accompagne les entreprises et leurs salariés dans la prévention des risques professionnels et le suivi de leur état de santé.",
+   "evidence_url": "https://frenchbreaches.com/alertes/sant-au-travail-en-cornouaille-via-maileva-mx7ql6h39mxvhq2kttn",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/sant-au-travail-en-cornouaille-via-maileva-mx7ql6h39mxvhq2kttn"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Santé au Travail en Cornouaille (via Maileva)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-03",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-B9900D0AD17A",
+  "location": "France métropolitaine",
+  "org": "Sia Habitat",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/sia-habitat-via-maileva-mx7qhft4e40gsxm3i1",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/sia-habitat-via-maileva-mx7qhft4e40gsxm3i1"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Sia Habitat confirme la compromission de données personnelles de locataires après la cyberattaque du prestataire Maileva.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-03",
+  "high_sensitivity_data_exposed": false,
   "id": "INC-DF34C2A435DF",
   "location": "Inconnu",
   "org": "Sécurité mondiale",
@@ -62,6 +582,37 @@
   "threat": "Ransomware",
   "threat_status": {
    "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-03",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-16E9D3F5FF38",
+  "location": "France métropolitaine",
+  "org": "Tudigo",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "fr.zero-bullshit.fr",
+    "source": "BONJOURLAFUITE",
+    "url": "https://fr.zero-bullshit.fr/actualites/fuite-chez-tudigo-433-490-contacts-dehors-aucun-signalement-a-la-cnil/"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE"
+  ],
+  "summary": "BonjourLaFuite signale une fuite de données concernant Tudigo.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
   }
  },
  {
@@ -757,6 +1308,56 @@
   }
  },
  {
+  "admission": "CANDIDATE",
+  "admission_reason": "La BRED confirme une cyberattaque et une fuite de données le 1er décembre 2026. La presse locale documente l’indisponibilité des services bancaires en ligne pour des clients réunionnais, mais la banque ne publie aucune ventilation régionale des moins de 3 % de clients dont les données sont concernées. L’impact opérationnel local est établi ; l’exposition de données de clients réunionnais reste non démontrée.",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-01",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-543C15348C6D",
+  "location": "La Réunion",
+  "org": "BRED Banque Populaire / clients à La Réunion",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Finance / Assurance",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Finance / Assurance",
+   "evidence_url": "https://newsroom.bred.fr/actualites/reouverture-des-acces-a-nos-services-bancaires-4c8a8-9c1c2.html",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "newsroom.bred.fr",
+    "source": "VEILLE_LLM",
+    "url": "https://newsroom.bred.fr/actualites/reouverture-des-acces-a-nos-services-bancaires-4c8a8-9c1c2.html"
+   },
+   {
+    "label": "bred.fr",
+    "source": "VEILLE_LLM",
+    "url": "https://www.bred.fr/securite/questions-reponses"
+   },
+   {
+    "label": "Linfo.re",
+    "source": "VEILLE_LLM",
+    "url": "https://www.linfo.re/la-reunion/faits-divers/cyberattaque-la-bred-victime-d-une-fuite-de-donnees"
+   },
+   {
+    "label": "zinfos974.com",
+    "source": "VEILLE_LLM",
+    "url": "https://www.zinfos974.com/cyberattaque-a-la-bred-une-fuite-de-donnees-et-des-services-suspendus/"
+   }
+  ],
+  "sources": [
+   "VEILLE_LLM"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-01",
@@ -1395,15 +1996,27 @@
   },
   "source_links": [
    {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/socram-banque-une-cyberattaque-expose-les-donnees-bancaires-et-financieres-de-ses-clients/"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/socram-banque-mx4oie5tmsqh34jdq5a"
+   },
+   {
+    "label": "fr.lebriefpatrimonial.fr",
+    "source": "BONJOURLAFUITE",
+    "url": "https://fr.lebriefpatrimonial.fr/actualites/socram-banque-la-banque-de-la-macif-piratee/"
    }
   ],
   "sources": [
+   "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Socram Banque confirme une fuite de données clients incluant des informations personnelles, financières et des mandats de prélèvement SEPA.",
+  "summary": "Socram Banque a subi une cyberattaque entraînant l'exfiltration de données personnelles, bancaires et financières de clients.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -4595,6 +5208,40 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-23",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-C8FA359E5D91",
+  "location": "Inconnu",
+  "org": "Lodgify",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Construction / BTP",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Basée à Barcelone, Lodgify développe des solutions permettant aux propriétaires de locations saisonnières, aux conciergeries et aux gestionnaires immobiliers de centraliser leur activité.",
+   "evidence_url": "https://www.cyberattaque.org/lodgify-une-cyberattaque-frappe-un-acteur-majeur-des-logiciels-de-reservation-touristique/",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/lodgify-une-cyberattaque-frappe-un-acteur-majeur-des-logiciels-de-reservation-touristique/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Lodgify confirme une violation de données le 23 novembre 2026 ayant exposé des informations de réservations.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
   }
  },
  {
