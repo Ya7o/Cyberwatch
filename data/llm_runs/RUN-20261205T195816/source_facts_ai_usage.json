@@ -1,0 +1,128 @@
+{
+  "run_id": "RUN-20261205T195816",
+  "enabled": true,
+  "disabled_reason": "",
+  "model": "gpt-5-nano",
+  "requested_model": "gpt-5-nano",
+  "effective_model": "gpt-5-mini",
+  "prompt_version": "2026-09-11.source-facts.20",
+  "schema_version": "11",
+  "cache_format": "source-facts-ai-field-cache-v1",
+  "items_eligible": 24,
+  "items_would_call": 24,
+  "items_skipped_no_missing_fields": 0,
+  "items_fully_cached": 0,
+  "items_partially_cached": 10,
+  "cache_hits": 0,
+  "field_cache_hits": 18,
+  "accepted_field_cache_hits": 18,
+  "abstained_field_cache_hits": 0,
+  "rejected_field_cache_hits": 0,
+  "activity_pairs": {
+    "requested": 6,
+    "rejected_exhausted": {
+      "total": 3,
+      "from_cache": 0,
+      "from_call": 3
+    },
+    "accepted": {
+      "total": 2,
+      "from_cache": 0,
+      "from_call": 2
+    },
+    "rejected": {
+      "total": 1,
+      "from_cache": 0,
+      "from_call": 1
+    }
+  },
+  "legacy_null_migrations": 0,
+  "legacy_null_skips": 0,
+  "semantic_first_misses": 9,
+  "semantic_retries": 18,
+  "semantic_recovered_on_retry": 3,
+  "semantic_new_abstentions": 19,
+  "legacy_field_cache_hits": 0,
+  "fields_invalidated": 0,
+  "calls_attempted": 24,
+  "calls_success": 24,
+  "calls_failed": 0,
+  "calls_budget_blocked": 0,
+  "retries": 0,
+  "timeouts": 0,
+  "http_429": 0,
+  "http_5xx": 0,
+  "total_duration_seconds": 145.29,
+  "average_duration_seconds": 6.054,
+  "p50_duration_seconds": 4.989,
+  "p95_duration_seconds": 13.259,
+  "max_duration_seconds": 13.384,
+  "input_tokens": 65481,
+  "output_tokens": 6595,
+  "estimated_cost_usd": 0.034002,
+  "fields_requested": {
+    "activity_description": 6,
+    "activity_sector_match": 6,
+    "incident_summary": 19,
+    "summary": 18,
+    "threat_candidate": 13
+  },
+  "fields_requested_new": {
+    "activity_description": 6,
+    "activity_sector_match": 6,
+    "incident_summary": 19,
+    "summary": 18,
+    "threat_candidate": 13
+  },
+  "field_outcomes": {
+    "abstained": 11,
+    "accepted": 29,
+    "miss": 15,
+    "rejected": 2,
+    "rejected_exhausted": 5
+  },
+  "field_outcomes_by_name": {
+    "activity_description": {
+      "accepted": 3,
+      "rejected": 1,
+      "rejected_exhausted": 2
+    },
+    "activity_sector_match": {
+      "accepted": 2,
+      "rejected": 1,
+      "rejected_exhausted": 3
+    },
+    "incident_summary": {
+      "abstained": 4,
+      "accepted": 10,
+      "miss": 5
+    },
+    "summary": {
+      "abstained": 2,
+      "accepted": 9,
+      "miss": 7
+    },
+    "threat_candidate": {
+      "abstained": 5,
+      "accepted": 5,
+      "miss": 3
+    }
+  },
+  "repair_eligible": 16,
+  "repair_attempted": 16,
+  "repair_deterministic_success": 2,
+  "repair_llm_calls": 6,
+  "repair_llm_success": 0,
+  "repair_failed": 14,
+  "repair_cost_usd": 0.00444125,
+  "initial_accepted": 27,
+  "final_accepted": 29,
+  "healthy_abstentions": 11,
+  "unsafe_proposals_rejected": 2,
+  "evidence_failures": 15,
+  "initial_acceptance_rate": 0.4355,
+  "final_acceptance_rate": 0.4677,
+  "accepted_field_rate": 0.4677,
+  "cost_per_accepted_field_usd": 0.00117247,
+  "error_reasons": {}
+}
