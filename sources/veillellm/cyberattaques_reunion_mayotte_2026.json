@@ -5,20 +5,20 @@
       "Mayotte"
     ],
     "year": 2026,
-    "generated_at": "2026-12-04T08:56:15+04:00",
+    "generated_at": "2026-12-05T09:38:21+04:00",
     "record_count": 22,
     "accepted_count": 11,
     "candidate_count": 11,
     "schema": "cyberwatch-veille-v2",
     "watch_result": {
-      "new_incidents": 1,
-      "enriched_incidents": 0,
+      "new_incidents": 0,
+      "enriched_incidents": 1,
       "corrected_incidents": 0,
-      "note": "Veille complémentaire menée le 4 décembre 2026 depuis le snapshot courant de main. Un nouveau signal CANDIDATE est ajouté pour la BRED Banque Populaire : la cyberattaque et la fuite nationales sont confirmées et l’indisponibilité des services pour des clients réunionnais est documentée, mais aucune ventilation régionale des données exposées n’est publiée. Les 21 dossiers antérieurs et leurs dates sont conservés, dont l’enrichissement Jean Joly du 29 septembre et le signal SOS Oxygène du 1er décembre."
+      "note": "Veille complémentaire menée le 5 décembre 2026 depuis le snapshot courant de main. Aucun nouvel incident ni correctif métier n’est retenu. Le signal CANDIDATE BRED est enrichi par la confirmation locale du 4 décembre que le portail et l’application bancaires sont de nouveau accessibles, avec un rétablissement progressif des autres services. L’admission reste inchangée faute de ventilation régionale des données exposées. Les 22 dossiers et leurs dates sont conservés, dont Jean Joly du 29 septembre et SOS Oxygène du 1er décembre."
     },
     "coverage": {
-      "method": "Veille cumulative Réunion/Mayotte vérifiée le 4 décembre 2026 depuis le snapshot courant de main. Les nouveaux incidents ou signaux publiés les 3 et 4 décembre ont été recherchés séparément des enrichissements des dossiers existants, en privilégiant autorités, communications des victimes et presse locale, puis les sources cyber. Les sources effectivement consultées comprennent BRED Banque Populaire, LINFO.re, Zinfos974, Imaz Press, L’Info Kwezi, Le Journal de Mayotte, ZAP Réunion, Fildactu, InfoNews Cyber, FrenchBreaches, Pasivite et Fuites Infos. Les recherches d’enrichissement ont porté sur SOS Oxygène, Maileva/Mayotte, Jean Joly, DTPN 974, Transcontinents, Leader Price de Saint-André, L’Île en Glace, Le Tampon/Qilin et CSSM. Un nouveau signal CANDIDATE est retenu pour la BRED ; aucun autre changement métier n’a été établi.",
-      "limitations": "La recherche publique indexée n’est pas exhaustive et certaines pages de presse, publications sociales ou communications de victimes peuvent être inaccessibles aux robots. Pour la BRED, l’impact opérationnel sur des clients réunionnais est documenté, mais la banque ne ventile pas par territoire les moins de 3 % de clients dont les données sont concernées ; l’exposition de données réunionnaises reste donc à confirmer. L’Info Kwezi indique explicitement qu’aucune information ne permet de déterminer si des entreprises mahoraises figurent parmi les victimes de Macompta.fr : ce signal est exclu et la seule utilisation locale du logiciel ne suffit pas. Pour SOS Oxygène, aucune confirmation nouvelle ne relie la base diffusée à l’extranet attaqué ni ne précise la part réunionnaise. Aucune nouvelle notification Maileva n’identifie un organisme client mahorais. Aucun suivi public nouveau n’a été trouvé pour Transcontinents, L’Île en Glace, Le Tampon/Qilin, CSSM, Jean Joly ou DTPN 974. La seconde enseigne réunionnaise touchée par la campagne contre les réfrigérateurs connectés reste non nommée.",
+      "method": "Veille cumulative Réunion/Mayotte vérifiée le 5 décembre 2026 depuis le snapshot courant de main. Les nouveaux incidents ou signaux publiés les 4 et 5 décembre ont été recherchés séparément des enrichissements des dossiers existants, en privilégiant autorités, communications des victimes et presse locale, puis les sources cyber. Les sources effectivement consultées comprennent BRED Banque Populaire, LINFO.re, Zinfos974, Imaz Press, L’Info Kwezi, Le Journal de Mayotte, FrenchBreaches, Pasivite, Fuites Infos, KyNeo et La Poste Groupe. Les recherches d’enrichissement ont porté sur BRED, SOS Oxygène, Maileva/Mayotte, Jean Joly, DTPN 974, Transcontinents, Leader Price de Saint-André, L’Île en Glace, Le Tampon/Qilin et CSSM. Un enrichissement est retenu pour la BRED ; aucun autre changement métier n’a été établi.",
+      "limitations": "La recherche publique indexée n’est pas exhaustive et certaines pages de presse, publications sociales ou communications de victimes peuvent être inaccessibles aux robots. Pour la BRED, le retour des services en ligne est confirmé localement, mais la banque ne ventile toujours pas par territoire les moins de 3 % de clients dont les données sont concernées ; l’exposition de données réunionnaises reste donc à confirmer. L’Info Kwezi indique explicitement qu’aucune information ne permet de déterminer si des entreprises mahoraises figurent parmi les victimes de Macompta.fr : ce signal reste exclu et la seule utilisation locale du logiciel ne suffit pas. Pour SOS Oxygène, aucune confirmation nouvelle ne relie la base diffusée à l’extranet attaqué ni ne précise la part réunionnaise. Aucune nouvelle notification Maileva n’identifie un organisme client mahorais. Aucun suivi public nouveau n’a été trouvé pour Transcontinents, L’Île en Glace, Le Tampon/Qilin, CSSM, Jean Joly ou DTPN 974. La seconde enseigne réunionnaise touchée par la campagne contre les réfrigérateurs connectés reste non nommée.",
       "excluded_candidates": [
         {
           "organisation": "SFR — cyberattaque nationale de juillet 2026",
@@ -517,17 +517,18 @@
       "secteur": "Finance / Assurance",
       "type_menace": "Fuite de données",
       "acteur": "Inconnu",
-      "statut": "Cyberattaque et fuite confirmées au niveau national ; impact opérationnel local documenté, données réunionnaises à confirmer",
+      "statut": "Services bancaires en ligne de nouveau accessibles le 4 décembre ; fuite nationale confirmée, périmètre des données réunionnaises à confirmer",
       "score_cyberattaque": 65,
-      "impact_connu": "Des clients à La Réunion n’ont temporairement pas pu consulter leurs comptes depuis l’application ou le portail en ligne. Certaines opérations ont pu être retardées. La BRED indique que moins de 3 % de sa clientèle est concernée par la fuite et qu’aucun impact financier ni opération frauduleuse liée à l’incident n’a été identifié, sans préciser la part réunionnaise.",
+      "impact_connu": "Des clients à La Réunion n’ont temporairement pas pu consulter leurs comptes depuis l’application ou le portail en ligne. Certaines opérations ont pu être retardées. Imaz Press indique le 4 décembre que le portail et l’application sont de nouveau accessibles, le rétablissement des autres services se poursuivant progressivement. La BRED indique que moins de 3 % de sa clientèle est concernée par la fuite et qu’aucun impact financier ni opération frauduleuse liée à l’incident n’a été identifié, sans préciser la part réunionnaise.",
       "sources": [
         "https://newsroom.bred.fr/actualites/reouverture-des-acces-a-nos-services-bancaires-4c8a8-9c1c2.html",
         "https://www.bred.fr/securite/questions-reponses",
         "https://www.linfo.re/la-reunion/faits-divers/cyberattaque-la-bred-victime-d-une-fuite-de-donnees",
-        "https://www.zinfos974.com/cyberattaque-a-la-bred-une-fuite-de-donnees-et-des-services-suspendus/"
+        "https://www.zinfos974.com/cyberattaque-a-la-bred-une-fuite-de-donnees-et-des-services-suspendus/",
+        "https://imazpress.com/toute-l-actu/cyberattaque-banque-bred-2"
       ],
-      "synthese": "La BRED Banque Populaire a confirmé une cyberattaque le 1er décembre ayant entraîné une fuite de données et la suspension temporaire de services. Des clients réunionnais ont subi l’indisponibilité des accès, mais la banque ne fournit aucun décompte territorial des clients dont les données sont exposées. Le signal est conservé en CANDIDATE jusqu’à preuve d’un périmètre de données réunionnais.",
-      "evolution": "nouveau"
+      "synthese": "La BRED Banque Populaire a confirmé une cyberattaque le 1er décembre ayant entraîné une fuite de données et la suspension temporaire de services. Des clients réunionnais ont subi l’indisponibilité des accès ; le portail et l’application sont annoncés de nouveau disponibles le 4 décembre. La banque ne fournit aucun décompte territorial des clients dont les données sont exposées, ce qui maintient le signal en CANDIDATE.",
+      "evolution": "enrichi"
     }
   ]
 }
