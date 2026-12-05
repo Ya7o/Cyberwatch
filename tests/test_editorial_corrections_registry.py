@@ -1,6 +1,8 @@
 import json
 
-from cyberwatch import config, editorial_corrections
+from cyberwatch import config, editorial_corrections, runner_ingestion
+from cyberwatch.collectors.base import CollectResult, RawEntry
+from cyberwatch.sources import by_id
 
 
 def test_source_fact_correction_retires_un_fait_d_une_autre_victime():
@@ -91,3 +93,27 @@ def test_une_regle_visant_une_colonne_disparue_est_signalee():
 
 def test_le_registre_versionne_ne_contient_aucune_regle_morte():
     assert editorial_corrections.validate() == []
+
+
+def test_article_excluded_by_audit_is_not_ingested(make_item):
+    article = make_item(
+        source="CYBERATTAQUE_ORG", source_item_id="5831", org="Sécurité mondiale",
+    )
+    accepted = make_item(
+        source="CYBERATTAQUE_ORG", source_item_id="other", org="Victime identifiée",
+    )
+    spec = by_id("CYBERATTAQUE_ORG")
+    entries = [
+        RawEntry(title=article.Organisation_Raw, source_item_id=article.Source_Item_ID),
+        RawEntry(title=accepted.Organisation_Raw, source_item_id=accepted.Source_Item_ID),
+    ]
+    incoming = {item.Source_Item_ID: item for item in (article, accepted)}
+    facts = []
+    items, metrics = runner_ingestion.process_entries(
+        CollectResult(entries=entries), spec, "2026-12-05", {}, {}, None, None, facts,
+        convert=lambda entry, *args: incoming[entry.source_item_id],
+        extract_fact=lambda item, *args: {"Item_ID": item.Item_ID},
+    )
+    assert items == [accepted]
+    assert facts == [{"Item_ID": accepted.Item_ID}]
+    assert metrics["cyberattaque_rejected_no_victim"] == 1

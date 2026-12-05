@@ -8,7 +8,7 @@ import os
 from collections import defaultdict
 from dataclasses import dataclass, field
 
-from . import article_body, config, dedup_ai, dedup_review, enrichment, identity, incident_dedup, incident_identity, llm_runtime, org_identity, production, runner_dedup, runner_ingestion, runner_source_facts, sector as sector_policy, sector_resolution, sector_semantic, source_facts, source_facts_ai, source_facts_retry, sources, status, store, watchlists
+from . import article_body, config, dedup_ai, dedup_review, editorial_corrections, enrichment, identity, incident_dedup, incident_identity, llm_runtime, org_identity, production, runner_dedup, runner_ingestion, runner_source_facts, sector as sector_policy, sector_resolution, sector_semantic, source_facts, source_facts_ai, source_facts_retry, sources, status, store, watchlists
 from .runner_support import (
     code_commit,
     repair_item_integrity,
@@ -823,7 +823,8 @@ def execute(
     previous_incidents = store.load_incidents()
     previous_ids = {i.Incident_ID for i in previous_incidents}
 
-    snapshot_items = store.load_items()
+    excluded_ids = editorial_corrections.excluded_item_ids()
+    snapshot_items = [item for item in store.load_items() if item.Item_ID not in excluded_ids]
     snapshot_items, _ = repair_existing_identities(snapshot_items, editorial_tails_only=True)
     repair_frenchbreaches_identities(snapshot_items)
     existing_items = snapshot_items
@@ -838,6 +839,9 @@ def execute(
         collected, watch_rows = _collect_for_run(
             report, context, existing_items, existing_item_ids
         )
+    report.source_facts = [
+        row for row in report.source_facts if row.get("Item_ID") not in excluded_ids
+    ]
     # Upgrade historical rows too: the daily collection only refreshes its
     # publication window, while export checks cover the entire snapshot.
     report.source_facts, _ = source_facts.materialize_cached_llm_fields(

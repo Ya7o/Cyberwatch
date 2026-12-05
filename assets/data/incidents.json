@@ -9,13 +9,13 @@
   "org": "APF France handicap",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Santé",
+  "sector": "Association / Syndicat",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Santé",
-   "evidence_url": "https://frenchbreaches.com/alertes/apf-france-handicap-via-cteurs-mx92f1s1hrjqp7764fe",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Association de défense des droits des personnes en situation de handicap",
+   "evidence_url": "https://www.apf-francehandicap.org/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -77,13 +77,13 @@
   "org": "FC Nantes",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Sport",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/fc-nantes-mx8zgt0y4m3wezancdk",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Club professionnel de football",
+   "evidence_url": "https://www.fcnantes.com/articles/article2809.php?num=11406",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -104,7 +104,7 @@
   "summary": "Le FC Nantes signale une potentielle fuite de données liée à une vulnérabilité chez un prestataire technique affectant son application officielle.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "confirmed"
+   "status": "unconfirmed"
   }
  },
  {
@@ -113,14 +113,17 @@
   "date": "2026-12-04",
   "high_sensitivity_data_exposed": true,
   "id": "INC-A928740A5824",
-  "location": "Inconnu",
-  "org": "Gironde",
+  "location": "France métropolitaine",
+  "org": "Gironde Numérique",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Administration / Collectivité",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Syndicat mixte mutualisant les services numériques des collectivités girondines",
+   "evidence_url": "https://www.cyberattaque.org/gironde-un-pirate-revendique-le-vol-de-17-to-de-donnees-des-documents-administratifs-confidentiels-diffuses/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -132,10 +135,10 @@
   "sources": [
    "CYBERATTAQUE_ORG"
   ],
-  "summary": "Un pirate revendique l’exfiltration de 1,7 To de données et diffuse des documents administratifs, judiciaires et financiers en Gironde.",
+  "summary": "",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "claimed"
   }
  },
  {
@@ -217,7 +220,7 @@
   "high_sensitivity_data_exposed": false,
   "id": "INC-D6C5810374E1",
   "location": "France métropolitaine",
-  "org": "Néroliane",
+  "org": "Opaline Santé",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Santé",
@@ -238,10 +241,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Opaline Santé",
+  "summary": "Une revendication attribuée à Chimera vise les données professionnelles de plus de 203 000 personnes liées à Opaline Santé.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "claimed"
   }
  },
  {
@@ -430,10 +433,13 @@
   "org": "IONOS",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Hébergeur et fournisseur de services cloud",
+   "evidence_url": "https://www.cyberattaque.org/ionos-victime-dune-cyberattaque-ses-infrastructures-francaises-perturbees/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -558,46 +564,18 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-03",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-DF34C2A435DF",
-  "location": "Inconnu",
-  "org": "Sécurité mondiale",
-  "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/la-nsa-demande-une-transition-immediate-vers-la-cryptographie-post-quantique/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Sécurité mondiale : la NSA et huit géants de la tech appellent à accélérer le remplacement des systèmes de chiffrement",
-  "threat": "Ransomware",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-03",
-  "high_sensitivity_data_exposed": false,
   "id": "INC-16E9D3F5FF38",
   "location": "France métropolitaine",
   "org": "Tudigo",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Finance / Assurance",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Prestataire de services de financement participatif",
+   "evidence_url": "https://protectepargne.amf-france.org/acteurs-listes-blanches/psfp/tudigo",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -690,13 +668,13 @@
   "org": "Constructys",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Éducation / Formation",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/constructys-mx675ukfwa21bsq6mw",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Opérateur de compétences qui accompagne et finance la formation professionnelle",
+   "evidence_url": "https://www.constructys.fr/nous-connaitre/constructys/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -757,37 +735,6 @@
   ],
   "summary": "Criteo : un ransomware menace de publier 100 Go de données",
   "threat": "Ransomware",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-12-02",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-C6016C43401F",
-  "location": "Inconnu",
-  "org": "Cyberattaques contre les OPCO",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/cyberattaques-contre-les-opco-lopcommerce-frappe-a-son-tour/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "L’Opcommerce confirme un incident de sécurité rendant ses services en ligne indisponibles.",
-  "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
   }
@@ -1041,23 +988,28 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
+  "credentials_or_secrets_exposed": false,
   "date": "2026-12-02",
   "high_sensitivity_data_exposed": false,
   "id": "INC-2AED69FBA117",
   "location": "France métropolitaine",
   "org": "L'Opcommerce",
   "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "personal_data_exposed": false,
+  "sector": "Éducation / Formation",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/l-opcommerce-mx6968s2tefgev2uvgl",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Opérateur de compétences chargé du financement de la formation professionnelle",
+   "evidence_url": "https://travail-emploi.gouv.fr/les-operateurs-de-competences-opco",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/cyberattaques-contre-les-opco-lopcommerce-frappe-a-son-tour/"
+   },
    {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
@@ -1065,43 +1017,13 @@
    }
   ],
   "sources": [
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "L'Opcommerce confirme un incident de sécurité rendant ses services en ligne indisponibles.",
-  "threat": "Intrusion",
+  "summary": "L’Opcommerce confirme un incident de sécurité rendant ses services en ligne indisponibles.",
+  "threat": "Autre cyber",
   "threat_status": {
    "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-12-02",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-6076FF16AAF8",
-  "location": "Inconnu",
-  "org": "La Pharmacie Rolland à Ajaccio",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/la-pharmacie-rolland-a-ajaccio-victime-dune-cyberattaque-16-000-clients-en-fuite/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "La Pharmacie Rolland à Ajaccio victime d’une cyberattaque : 16 000 clients en fuite",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
   }
  },
  {
@@ -1182,15 +1104,20 @@
   "org": "Pharmacie Rolland",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Santé",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/pharmacie-rolland-via-arobases-mx5cajpyb60zyv96jss",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Officine de pharmacie située à Ajaccio",
+   "evidence_url": "https://www.cyberattaque.org/la-pharmacie-rolland-a-ajaccio-victime-dune-cyberattaque-16-000-clients-en-fuite/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/la-pharmacie-rolland-a-ajaccio-victime-dune-cyberattaque-16-000-clients-en-fuite/"
+   },
    {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
@@ -1198,12 +1125,13 @@
    }
   ],
   "sources": [
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Pharmacie Rolland (via Arobases)",
+  "summary": "La Pharmacie Rolland à Ajaccio victime d’une cyberattaque : 16 000 clients en fuite",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "reported"
   }
  },
  {
@@ -5220,13 +5148,13 @@
   "org": "Lodgify",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Construction / BTP",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Basée à Barcelone, Lodgify développe des solutions permettant aux propriétaires de locations saisonnières, aux conciergeries et aux gestionnaires immobiliers de centraliser leur activité.",
-   "evidence_url": "https://www.cyberattaque.org/lodgify-une-cyberattaque-frappe-un-acteur-majeur-des-logiciels-de-reservation-touristique/",
-   "reason": "ACTIVITY_RULE",
-   "status": "inferred"
+   "confidence": 0.9,
+   "evidence": "Éditeur d’un logiciel de gestion de locations de courte durée",
+   "evidence_url": "https://www.lodgify.com/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {

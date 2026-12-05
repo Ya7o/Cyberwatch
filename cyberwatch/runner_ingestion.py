@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from collections.abc import Callable
 
-from . import config, location_resolution
+from . import config, editorial_corrections, location_resolution
 from .collectors.base import CollectResult, RawEntry, SourceSpec
 from .collectors.cyberattaque_org import is_negated_incident, is_obvious_multi
 from .model import Item
@@ -26,6 +26,7 @@ def process_entries(
 ) -> tuple[list[Item], dict[str, int]]:
     """Convertit les entrées et renvoie les compteurs de rejet éditoriaux."""
     items: list[Item] = []
+    excluded_ids = editorial_corrections.excluded_item_ids()
     requires_victim = bool(spec.params.get("require_victim"))
     metrics = {
         "articles_cyber": 0,
@@ -50,7 +51,7 @@ def process_entries(
         item = convert(
             entry, spec, as_of, known_orgs, entity_index, territories, reference
         )
-        if item is None:
+        if item is None or item.Item_ID in excluded_ids:
             key = (
                 "articles_rejected_no_victim"
                 if requires_victim

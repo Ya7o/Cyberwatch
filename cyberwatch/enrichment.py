@@ -295,6 +295,8 @@ def finalize_snapshot(
     previous_sector_rows: list[dict] | None = None,
 ) -> EnrichmentReport:
     """Enrichit puis déduplique un snapshot sans appel externe."""
+    from . import editorial_corrections
+    editorial_corrections.apply_items(items, fields={"Organisation_Raw", "Organisation_Key"})
     ordered = sort_items(items)
     reference = load_reference()
     decisions = sector_resolution.resolve_items(
@@ -311,7 +313,6 @@ def finalize_snapshot(
     stabilize_threats(ordered, reservations)
     # Les décisions d'audit explicites s'appliquent en dernier : elles sont
     # sourcées, versionnées et ne doivent pas être réécrasées par un fallback.
-    from . import editorial_corrections
     editorial_corrections.apply_items(ordered)
     incidents, registry = build_incidents_with_registry(
         ordered,

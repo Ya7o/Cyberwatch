@@ -82,7 +82,17 @@ def validate(corrections: dict | None = None) -> list[str]:
     return problems
 
 
-def apply_items(items: list, corrections: dict | None = None) -> list[str]:
+def excluded_item_ids() -> set[str]:
+    """Identifiants des articles écartés après vérification éditoriale."""
+    return {
+        item_id for item_id, rule in load().get("items", {}).items()
+        if isinstance(rule, dict) and rule.get("exclude") is True
+    }
+
+
+def apply_items(
+    items: list, corrections: dict | None = None, *, fields: set[str] | None = None,
+) -> list[str]:
     rules = (corrections or load()).get("items", {})
     changed: list[str] = []
     for item in items:
@@ -91,6 +101,8 @@ def apply_items(items: list, corrections: dict | None = None) -> list[str]:
             continue
         touched = False
         for field, value in rule.get("set", {}).items():
+            if fields is not None and field not in fields:
+                continue
             if hasattr(item, field) and getattr(item, field) != value:
                 setattr(item, field, value)
                 touched = True
