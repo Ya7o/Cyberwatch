@@ -6707,1276 +6707,7 @@
    "reason": "SEMANTIC_REJECTED"
   },
   {
-   "attempts": 4,
-   "entry": {
-    "content": "SL\nPar Seblatombe, rédacteur FrenchBreaches\nPublié le 17/10/2026\n— Secteur Commerce\nArmurerie Gilles : les données de plus de 35 000 clients mises en vente par un pirate\nUne nouvelle enseigne française spécialisée dans la chasse et le tir sportif est visée par une fuite de données revendiquée. Ce samedi 17 octobre 2026, un cybercriminel affirme avoir mis en vente une base de données provenant du site Armurerie Gilles, une entreprise française spécialisée dans la vente d'armes, de munitions et d'équipements de tir.\nSelon l'annonce publiée sur un forum cybercriminel, 35 303 personnes seraient concernées, principalement en France, mais également en Belgique et en Suisse. Les extraits diffusés contiennent notamment des noms, adresses postales, numéros de téléphone, adresses e-mail et références de cartes bancaires partiellement masquées.\nPlus de 35 000 personnes concernées par la fuite revendiquée\nLe pirate, utilisant le pseudonyme ChimeraZ, affirme détenir une base de données de 22 Mo, disponible aux formats CSV et JSONL.\nSon annonce mentionne :\n35 303 personnes potentiellement concernées.\n59 059 lignes de données.\n30 582 adresses recensées.\n29 289 personnes en France, 720 en Belgique et 126 en Suisse, selon le vendeur.\n250 extraits proposés pour illustrer le contenu de la base.\nCes chiffres proviennent exclusivement des déclarations du pirate et n'ont pas été vérifiés de manière indépendante.\nNoms, coordonnées et informations bancaires dans les échantillons\nLes extraits communiqués présentent plusieurs fiches correspondant à des comptes clients, avec des informations personnelles détaillées.\nParmi les données visibles figurent :\nNoms et prénoms des clients ou utilisateurs.\nAdresses e-mail et numéros de téléphone.\nAdresses postales, codes postaux et villes.\nIdentifiants internes et dates de création de comptes.\nTypes de cartes bancaires, notamment Visa et Mastercard.\nNuméros de cartes partiellement masqués, ne laissant apparaître que certains chiffres.\nLes échantillons contiennent des dates allant de 2016 à septembre 2026, ce qui laisse supposer que la base revendiquée pourrait réunir plusieurs années de données.\nConcernant les informations bancaires, aucun numéro de carte complet ni cryptogramme visuel n'apparaît dans les extraits transmis. Il n'est donc pas possible d'affirmer que des cartes bancaires directement utilisables ont été compromises.\nUne fuite sensible pour les clients d'une armurerie\nLa nature de l'activité de l'entreprise rend cette revendication particulièrement préoccupante.\nL'association de noms, de coordonnées et d'une inscription sur le site d'une armurerie pourrait notamment favoriser des campagnes de phishing ciblées, des tentatives d'escroquerie ou des atteintes à la vie privée.\nToutefois, la présence d'une personne dans cette base ne prouve pas qu'elle a acheté ou possède une arme à feu. Les extraits examinés ne permettent pas d'établir un historique d'acquisition d'armes.\nÀ ce stade, l'authenticité de l'ensemble de la base, le nombre réel de personnes touchées et les circonstances de son obtention restent à confirmer.\nCette annonce intervient alors qu'une autre armurerie française, Armurerie Laudier, a également fait l'objet d'une revendication de fuite de données ce 17 octobre, par le même pseudonyme.\nFrenchBreaches suit l'évolution de cette affaire.",
-    "entity": "",
-    "event_date": "",
-    "location": "",
-    "organisation": "",
-    "published": "2026-10-17",
-    "sector": "",
-    "source_item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-    "source_metadata": {
-     "detail_hydration": {
-      "chars": 3334,
-      "extractor_version": "editorial-html-2026-09-06.1",
-      "fallback": "",
-      "status": "HYDRATED",
-      "truncated": false
-     },
-     "rich_facts": {
-      "affected_counts": [
-       {
-        "date": "",
-        "evidence": "29 289 personnes en France, 720 en Belgique et 126 en Suisse, selon le vendeur.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "raw": "29 289 personnes",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "reported",
-        "unit": "people",
-        "value": 29289
-       },
-       {
-        "date": "",
-        "evidence": "Armurerie Gilles : les données de plus de 35 000 clients mises en vente par un pirate Une nouvelle enseigne française spécialisée dans la chasse et le tir sportif est visée par une fuite de données revendiquée.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "raw": "35 000 clients",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "unit": "clients",
-        "value": 35000
-       },
-       {
-        "date": "",
-        "evidence": "Plus de 35 000 personnes concernées par la fuite revendiquée",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "raw": "35 000 personnes",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "unit": "people",
-        "value": 35000
-       },
-       {
-        "date": "",
-        "evidence": "Selon l'annonce publiée sur un forum cybercriminel, 35 303 personnes seraient concernées, principalement en France, mais également en Belgique et en Suisse.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "raw": "35 303 personnes",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "unit": "people",
-        "value": 35303
-       },
-       {
-        "date": "",
-        "evidence": "59 059 lignes de données.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "raw": "59 059 lignes",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "unit": "records",
-        "value": 59059
-       },
-       {
-        "date": "",
-        "evidence": "Armurerie Gilles : les données de plus de 35 000 clients mises en vente par un pirate",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "raw": "35 000 clients",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "unit": "clients",
-        "value": 35000
-       }
-      ],
-      "affected_datasets": [],
-      "affected_systems": [],
-      "claims": [
-       {
-        "date": "",
-        "evidence": "29 289 personnes en France, 720 en Belgique et 126 en Suisse, selon le vendeur.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "reported",
-        "type": "affected_count",
-        "unit": "people",
-        "value": 29289
-       },
-       {
-        "date": "",
-        "evidence": "Armurerie Gilles : les données de plus de 35 000 clients mises en vente par un pirate Une nouvelle enseigne française spécialisée dans la chasse et le tir sportif est visée par une fuite de données revendiquée.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "type": "affected_count",
-        "unit": "clients",
-        "value": 35000
-       },
-       {
-        "date": "",
-        "evidence": "Plus de 35 000 personnes concernées par la fuite revendiquée",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "type": "affected_count",
-        "unit": "people",
-        "value": 35000
-       },
-       {
-        "date": "",
-        "evidence": "Selon l'annonce publiée sur un forum cybercriminel, 35 303 personnes seraient concernées, principalement en France, mais également en Belgique et en Suisse.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "type": "affected_count",
-        "unit": "people",
-        "value": 35303
-       },
-       {
-        "date": "",
-        "evidence": "59 059 lignes de données.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "affected_count",
-        "unit": "records",
-        "value": 59059
-       },
-       {
-        "date": "",
-        "evidence": "Armurerie Gilles : les données de plus de 35 000 clients mises en vente par un pirate",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "affected_count",
-        "unit": "clients",
-        "value": 35000
-       },
-       {
-        "date": "",
-        "evidence": "Le pirate, utilisant le pseudonyme ChimeraZ, affirme détenir une base de données de 22 Mo, disponible aux formats CSV et JSONL.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "type": "data_volume",
-        "unit": "MO",
-        "value": 22.0
-       },
-       {
-        "date": "",
-        "evidence": "Les extraits diffusés contiennent notamment des noms, adresses postales, numéros de téléphone, adresses e-mail et références de cartes bancaires partiellement masquées.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "type": "data_type",
-        "value": "adresses e-mail"
-       },
-       {
-        "date": "",
-        "evidence": "Les extraits diffusés contiennent notamment des noms, adresses postales, numéros de téléphone, adresses e-mail et références de cartes bancaires partiellement masquées.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "type": "data_type",
-        "value": "numéros de téléphone"
-       },
-       {
-        "date": "",
-        "evidence": "Les extraits diffusés contiennent notamment des noms, adresses postales, numéros de téléphone, adresses e-mail et références de cartes bancaires partiellement masquées.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "type": "data_type",
-        "value": "adresses postales"
-       },
-       {
-        "date": "",
-        "evidence": "Noms et prénoms des clients ou utilisateurs.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "data_type",
-        "value": "noms et prénoms"
-       },
-       {
-        "date": "",
-        "evidence": "Adresses e-mail et numéros de téléphone.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "data_type",
-        "value": "adresses e-mail"
-       },
-       {
-        "date": "",
-        "evidence": "Adresses e-mail et numéros de téléphone.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "data_type",
-        "value": "numéros de téléphone"
-       },
-       {
-        "date": "",
-        "evidence": "Adresses postales, codes postaux et villes.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "data_type",
-        "value": "adresses postales"
-       },
-       {
-        "date": "",
-        "evidence": "Identifiants internes et dates de création de comptes.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "data_type",
-        "value": "identifiants techniques"
-       },
-       {
-        "date": "",
-        "evidence": "Identifiants internes et dates de création de comptes.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "data_type",
-        "value": "identifiants"
-       }
-      ],
-      "data_types": [
-       {
-        "date": "",
-        "evidence": "Les extraits diffusés contiennent notamment des noms, adresses postales, numéros de téléphone, adresses e-mail et références de cartes bancaires partiellement masquées.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "value": "adresses e-mail"
-       },
-       {
-        "date": "",
-        "evidence": "Les extraits diffusés contiennent notamment des noms, adresses postales, numéros de téléphone, adresses e-mail et références de cartes bancaires partiellement masquées.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "value": "numéros de téléphone"
-       },
-       {
-        "date": "",
-        "evidence": "Les extraits diffusés contiennent notamment des noms, adresses postales, numéros de téléphone, adresses e-mail et références de cartes bancaires partiellement masquées.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "value": "adresses postales"
-       },
-       {
-        "date": "",
-        "evidence": "Noms et prénoms des clients ou utilisateurs.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "value": "noms et prénoms"
-       },
-       {
-        "date": "",
-        "evidence": "Adresses e-mail et numéros de téléphone.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "value": "adresses e-mail"
-       },
-       {
-        "date": "",
-        "evidence": "Adresses e-mail et numéros de téléphone.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "value": "numéros de téléphone"
-       },
-       {
-        "date": "",
-        "evidence": "Adresses postales, codes postaux et villes.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "value": "adresses postales"
-       },
-       {
-        "date": "",
-        "evidence": "Identifiants internes et dates de création de comptes.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "value": "identifiants techniques"
-       },
-       {
-        "date": "",
-        "evidence": "Identifiants internes et dates de création de comptes.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "value": "identifiants"
-       }
-      ],
-      "data_volumes": [
-       {
-        "date": "",
-        "evidence": "Le pirate, utilisant le pseudonyme ChimeraZ, affirme détenir une base de données de 22 Mo, disponible aux formats CSV et JSONL.",
-        "item_id": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "unit": "MO",
-        "value": 22.0
-       }
-      ],
-      "engine": "generic-rich-facts",
-      "profile": {
-       "chars": 3633,
-       "claims": 16,
-       "hypotheses": 4,
-       "semantic_candidate": true,
-       "sentences": 41
-      },
-      "relations": [],
-      "semantic": {
-       "candidate": true,
-       "used": false
-      },
-      "source_adapter": "frenchbreaches",
-      "timeline": [],
-      "version": "2",
-      "vulnerabilities": []
-     }
-    },
-    "summary": "Armurerie Gilles : les données de plus de 35 000 clients mises en vente par un pirate Une nouvelle enseigne française spécialisée dans la chasse et le tir sportif est visée par une fuite de données revendiquée. Ce samedi 17 octobre 2026, un cybercriminel affirme avoir mis en vent…",
-    "threat": "Fuite de données",
-    "title": "Armurerie-Gilles",
-    "url": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5"
-   },
-   "exhausted_fields": {},
-   "field_reasons": {
-    "incident_summary": "CONFIDENCE_REJECTED",
-    "summary": "CONFIDENCE_REJECTED"
-   },
-   "first_queued_at": "2026-10-18T11:49:31.719630+00:00",
-   "item": {
-    "Collected_As_Of": "2026-10-18T15:49:09.262003+04:00",
-    "Event_Date": "",
-    "Item_ID": "ITM-c8d3426ef621c127",
-    "Location": "France métropolitaine",
-    "Organisation_Key": "armurerie gilles",
-    "Organisation_Raw": "Armurerie-Gilles",
-    "Published_Date": "2026-10-17",
-    "Sector": "Inconnu",
-    "Source_ID": "FRENCHBREACHES",
-    "Source_Item_ID": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5",
-    "Threat": "Fuite de données",
-    "Threat_Raw": "Fuite de données",
-    "Title": "Armurerie-Gilles",
-    "URL": "https://frenchbreaches.com/alertes/armurerie-gilles-mvcrsfogau96hs5ci5"
-   },
-   "key": "ITM-c8d3426ef621c127:b0d46104dc19a966062a5a781c64635925cfa50e6fb55f98bdf6406a3f186049",
-   "last_queued_at": "2026-12-05T16:01:10.009309+00:00",
-   "pending_fields": [
-    "incident_summary",
-    "summary"
-   ],
-   "reason": "SEMANTIC_MISS"
-  },
-  {
-   "attempts": 4,
-   "entry": {
-    "content": "SL\nPar Seblatombe, rédacteur FrenchBreaches\nPublié le 17/10/2026\n— Secteur Commerce\nFuite de données chez Alain Afflelou : près de 50 000 enregistrements de facturation divulgués par un pirate\nLe réseau français d'optique Alain Afflelou est concerné par une nouvelle revendication de fuite de données. Un pirate informatique connu sous le pseudonyme Syrv4x affirme avoir publié gratuitement 49 761 enregistrements provenant d'un portail de commandes et de facturation utilisé par des magasins et des franchisés de l'enseigne.\nLes informations présentées comprennent notamment des factures, des adresses de magasins, des noms de sociétés, des références de commandes et des montants facturés.\nAlain Afflelou, un réseau français de magasins d'optique\nAlain Afflelou est une enseigne française spécialisée dans la vente de lunettes, de lentilles de contact et de produits d'optique. Le réseau comprend de nombreux magasins exploités notamment par des franchisés.\nLes boutiques ont recours à différents prestataires et services pour leurs activités quotidiennes, notamment pour commander des supports imprimés, des cartes de visite, des documents commerciaux et d'autres fournitures.\nLe domaine concerné par cette revendication, afflelou.apprographic.com, est présenté par le pirate comme un portail de commandes d'impression et de papeterie destiné aux magasins et aux collaborateurs du réseau Alain Afflelou.\nSyrv4x revendique la publication de 49 761 enregistrements\nLe pirate Syrv4x affirme avoir récupéré une base de données associée à ce portail professionnel.\nContrairement à une annonce de vente, il indique avoir mis gratuitement les informations à disposition.\nLa publication mentionne :\n49 761 enregistrements.\n28 Mo de données.\nUne diffusion le 17 octobre 2026.\nDes factures et informations de commandes associées à des magasins du réseau Alain Afflelou.\nLes échantillons présentent des enregistrements structurés au format JSON, contenant des informations commerciales et comptables.\nLes 49 761 lignes ne correspondent pas nécessairement à autant de magasins ou de factures distinctes. Il s'agit du nombre d'enregistrements revendiqué par le pirate.\nQuelles données seraient exposées ?\nLes exemples publiés montrent principalement des informations de facturation et de commandes professionnelles.\nParmi les données potentiellement concernées figurent :\nLes noms de sociétés et de franchisés associés aux magasins.\nLes adresses postales des établissements et des destinataires.\nLes numéros de facture et les identifiants de facturation.\nLes codes clients utilisés dans le système.\nLes dates de facturation.\nLes références et descriptions des commandes.\nLes quantités de produits commandés.\nLes prix hors taxes, montants de TVA et sommes à payer.\nLes informations légales de l'entreprise émettrice des factures.\nLes liens techniques vers des pages de facturation.\nLes extraits font référence à plusieurs magasins situés notamment à Saint-Lô, Le Chesnay, Cergy-Pontoise, Antibes, Saint-Nazaire, Cholet, Pau et Chambéry.\nEn revanche, les échantillons ne montrent pas de mots de passe, de coordonnées bancaires ou de dossiers médicaux de clients.\nIl serait donc inexact de présenter cette publication comme une fuite de données concernant directement des dizaines de milliers de consommateurs.\nDes factures et commandes internes de magasins exposées\nLes enregistrements examinés comportent des factures relatives à différents produits utilisés par les boutiques Alain Afflelou.\nOn y retrouve notamment des commandes de :\nCartes de visite aux couleurs de l'enseigne.\nPorte-ordonnances destinés aux magasins.\nFacturiers et reçus clients.\nCartes et supports commerciaux personnalisés.\nChaque fiche peut comporter le nom de l'établissement destinataire, son adresse, les références des produits commandés, les quantités ainsi que les montants facturés.\nLes exemples fournis sont datés de mars 2015. Ils montrent donc que certaines informations pourraient être anciennes.\nLa période couverte par l'intégralité des 49 761 enregistrements n'est toutefois pas établie.\nQui est concerné par cette fuite de données ?\nD'après les échantillons, cette divulgation concerne principalement des magasins Alain Afflelou, des sociétés franchisées et des structures professionnelles liées au réseau.\nLes données pourraient également concerner certains collaborateurs lorsque leur nom apparaît dans une référence de commande ou sur un support professionnel personnalisé.\nLes informations présentées relèvent essentiellement de la gestion commerciale, des commandes et de la facturation.\nÀ ce stade, aucun élément fourni ne permet d'affirmer que les dossiers de patients, les ordonnances médicales ou les données de santé des clients des opticiens ont été compromis.\nQuels risques pour les magasins et franchisés Alain Afflelou ?\nLa divulgation d'informations commerciales et de facturation peut présenter plusieurs risques pour les établissements concernés.\nCes données pourraient notamment faciliter :\nDes tentatives de fraude à la facture, utilisant de véritables références de commandes.\nDes campagnes de phishing ciblées contre les responsables de magasins.\nDes usurpations d'identité de fournisseurs, en reprenant des informations commerciales authentiques.\nDes escroqueries au changement de coordonnées bancaires, visant à détourner des paiements.\nLa divulgation d'informations internes, notamment sur les commandes, les fournisseurs et les dépenses de certains établissements.\nUn fraudeur pourrait, par exemple, reprendre un numéro de facture et le nom d'un magasin pour rendre une demande de paiement frauduleuse plus crédible.\nAlain Afflelou a-t-il réellement été piraté ?\nLa publication de données associées au domaine afflelou.apprographic.com ne suffit pas à démontrer une intrusion directe dans les systèmes informatiques du groupe Alain Afflelou.\nLe domaine semble correspondre à un service de commande et de facturation spécialisé, distinct des systèmes utilisés pour les dossiers des clients des magasins.\nPlusieurs hypothèses restent possibles : compromission du portail, accès non autorisé à une base de facturation, exposition de données anciennes ou extraction depuis un environnement géré par un prestataire.\nÀ ce stade, la méthode d'obtention des informations, leur provenance exacte et l'authenticité de l'ensemble des 49 761 enregistrements n'ont pas été confirmées indépendamment.\nCe qu'il faut retenir\nLe pirate Syrv4x revendique la publication gratuite de 49 761 enregistrements, représentant 28 Mo de données, attribués à un portail de commandes utilisé par le réseau Alain Afflelou.\nLes échantillons montrent principalement des factures, des adresses de magasins, des noms de sociétés franchisées, des références de commandes et des montants facturés.\nCette affaire concerne donc avant tout les données commerciales et administratives de magasins et de franchisés, et non une fuite confirmée des données médicales ou personnelles des clients des opticiens.\nFrenchBreaches continuera de suivre cette divulgation et les éventuelles communications officielles permettant d'en confirmer l'origine et l'ampleur.",
-    "entity": "",
-    "event_date": "",
-    "location": "",
-    "organisation": "",
-    "published": "2026-10-17",
-    "sector": "",
-    "source_item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-    "source_metadata": {
-     "detail_hydration": {
-      "chars": 7119,
-      "extractor_version": "editorial-html-2026-09-06.1",
-      "fallback": "",
-      "status": "HYDRATED",
-      "truncated": false
-     },
-     "rich_facts": {
-      "affected_counts": [
-       {
-        "date": "",
-        "evidence": "Un pirate informatique connu sous le pseudonyme Syrv4x affirme avoir publié gratuitement 49 761 enregistrements provenant d'un portail de commandes et de facturation utilisé par des magasins et des franchisés de l'enseigne.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "raw": "49 761 enregistrements",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "unit": "records",
-        "value": 49761
-       },
-       {
-        "date": "",
-        "evidence": "Les 49 761 lignes ne correspondent pas nécessairement à autant de magasins ou de factures distinctes.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "raw": "49 761 lignes",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "negated",
-        "unit": "records",
-        "value": 49761
-       },
-       {
-        "date": "",
-        "evidence": "Fuite de données chez Alain Afflelou : près de 50 000 enregistrements de facturation divulgués par un pirate Le réseau français d'optique Alain Afflelou est concerné par une nouvelle revendication de fuite de données.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "raw": "50 000 enregistrements",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "unit": "records",
-        "value": 50000
-       },
-       {
-        "date": "",
-        "evidence": "49 761 enregistrements.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "raw": "49 761 enregistrements",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "unit": "records",
-        "value": 49761
-       }
-      ],
-      "affected_datasets": [],
-      "affected_systems": [],
-      "claims": [
-       {
-        "date": "",
-        "evidence": "Un pirate informatique connu sous le pseudonyme Syrv4x affirme avoir publié gratuitement 49 761 enregistrements provenant d'un portail de commandes et de facturation utilisé par des magasins et des franchisés de l'enseigne.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "type": "affected_count",
-        "unit": "records",
-        "value": 49761
-       },
-       {
-        "date": "",
-        "evidence": "Les 49 761 lignes ne correspondent pas nécessairement à autant de magasins ou de factures distinctes.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "negated",
-        "type": "affected_count",
-        "unit": "records",
-        "value": 49761
-       },
-       {
-        "date": "",
-        "evidence": "Fuite de données chez Alain Afflelou : près de 50 000 enregistrements de facturation divulgués par un pirate Le réseau français d'optique Alain Afflelou est concerné par une nouvelle revendication de fuite de données.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "affected_count",
-        "unit": "records",
-        "value": 50000
-       },
-       {
-        "date": "",
-        "evidence": "49 761 enregistrements.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "affected_count",
-        "unit": "records",
-        "value": 49761
-       },
-       {
-        "date": "",
-        "evidence": "28 Mo de données.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "data_volume",
-        "unit": "MO",
-        "value": 28.0
-       },
-       {
-        "date": "",
-        "evidence": "Le pirate Syrv4x revendique la publication gratuite de 49 761 enregistrements, représentant 28 Mo de données, attribués à un portail de commandes utilisé par le réseau Alain Afflelou.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "type": "data_volume",
-        "unit": "MO",
-        "value": 28.0
-       },
-       {
-        "date": "",
-        "evidence": "Fuite de données chez Alain Afflelou : près de 50 000 enregistrements de facturation divulgués par un pirate Le réseau français d'optique Alain Afflelou est concerné par une nouvelle revendication de fuite de données.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "data_type",
-        "value": "facturation"
-       },
-       {
-        "date": "",
-        "evidence": "Un pirate informatique connu sous le pseudonyme Syrv4x affirme avoir publié gratuitement 49 761 enregistrements provenant d'un portail de commandes et de facturation utilisé par des magasins et des franchisés de l'enseigne.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "type": "data_type",
-        "value": "informations de commandes"
-       },
-       {
-        "date": "",
-        "evidence": "Un pirate informatique connu sous le pseudonyme Syrv4x affirme avoir publié gratuitement 49 761 enregistrements provenant d'un portail de commandes et de facturation utilisé par des magasins et des franchisés de l'enseigne.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "type": "data_type",
-        "value": "facturation"
-       },
-       {
-        "date": "",
-        "evidence": "Les informations présentées comprennent notamment des factures, des adresses de magasins, des noms de sociétés, des références de commandes et des montants facturés.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "type": "data_type",
-        "value": "références de commande"
-       },
-       {
-        "date": "",
-        "evidence": "Les informations présentées comprennent notamment des factures, des adresses de magasins, des noms de sociétés, des références de commandes et des montants facturés.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "type": "data_type",
-        "value": "montants"
-       },
-       {
-        "date": "",
-        "evidence": "Les informations présentées comprennent notamment des factures, des adresses de magasins, des noms de sociétés, des références de commandes et des montants facturés.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "type": "data_type",
-        "value": "factures"
-       },
-       {
-        "date": "",
-        "evidence": "Le domaine concerné par cette revendication, afflelou.apprographic.com, est présenté par le pirate comme un portail de commandes d'impression et de papeterie destiné aux magasins et aux collaborateurs du réseau Alain Afflelou.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "data_type",
-        "value": "informations de commandes"
-       },
-       {
-        "date": "",
-        "evidence": "Des factures et informations de commandes associées à des magasins du réseau Alain Afflelou.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "data_type",
-        "value": "factures"
-       },
-       {
-        "date": "",
-        "evidence": "Les adresses postales des établissements et des destinataires.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "type": "data_type",
-        "value": "adresses postales"
-       },
-       {
-        "date": "",
-        "evidence": "Les numéros de facture et les identifiants de facturation.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "type": "data_type",
-        "value": "identifiants"
-       },
-       {
-        "date": "",
-        "evidence": "Les numéros de facture et les identifiants de facturation.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "type": "data_type",
-        "value": "facturation"
-       },
-       {
-        "date": "",
-        "evidence": "Les numéros de facture et les identifiants de facturation.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "type": "data_type",
-        "value": "factures"
-       },
-       {
-        "date": "",
-        "evidence": "Les références et descriptions des commandes.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "type": "data_type",
-        "value": "informations de commandes"
-       },
-       {
-        "date": "",
-        "evidence": "Les prix hors taxes, montants de TVA et sommes à payer.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "type": "data_type",
-        "value": "montants"
-       },
-       {
-        "date": "",
-        "evidence": "Les données pourraient également concerner certains collaborateurs lorsque leur nom apparaît dans une référence de commande ou sur un support professionnel personnalisé.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "type": "data_type",
-        "value": "références de commande"
-       },
-       {
-        "date": "",
-        "evidence": "Des escroqueries au changement de coordonnées bancaires, visant à détourner des paiements.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "type": "data_type",
-        "value": "données bancaires"
-       },
-       {
-        "date": "",
-        "evidence": "Cette affaire concerne donc avant tout les données commerciales et administratives de magasins et de franchisés, et non une fuite confirmée des données médicales ou personnelles des clients des opticiens.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "confirmed",
-        "type": "data_type",
-        "value": "données de santé"
-       }
-      ],
-      "data_types": [
-       {
-        "date": "",
-        "evidence": "Fuite de données chez Alain Afflelou : près de 50 000 enregistrements de facturation divulgués par un pirate Le réseau français d'optique Alain Afflelou est concerné par une nouvelle revendication de fuite de données.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "value": "facturation"
-       },
-       {
-        "date": "",
-        "evidence": "Un pirate informatique connu sous le pseudonyme Syrv4x affirme avoir publié gratuitement 49 761 enregistrements provenant d'un portail de commandes et de facturation utilisé par des magasins et des franchisés de l'enseigne.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "value": "informations de commandes"
-       },
-       {
-        "date": "",
-        "evidence": "Un pirate informatique connu sous le pseudonyme Syrv4x affirme avoir publié gratuitement 49 761 enregistrements provenant d'un portail de commandes et de facturation utilisé par des magasins et des franchisés de l'enseigne.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "value": "facturation"
-       },
-       {
-        "date": "",
-        "evidence": "Les informations présentées comprennent notamment des factures, des adresses de magasins, des noms de sociétés, des références de commandes et des montants facturés.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "value": "références de commande"
-       },
-       {
-        "date": "",
-        "evidence": "Les informations présentées comprennent notamment des factures, des adresses de magasins, des noms de sociétés, des références de commandes et des montants facturés.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "value": "montants"
-       },
-       {
-        "date": "",
-        "evidence": "Les informations présentées comprennent notamment des factures, des adresses de magasins, des noms de sociétés, des références de commandes et des montants facturés.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "value": "factures"
-       },
-       {
-        "date": "",
-        "evidence": "Le domaine concerné par cette revendication, afflelou.apprographic.com, est présenté par le pirate comme un portail de commandes d'impression et de papeterie destiné aux magasins et aux collaborateurs du réseau Alain Afflelou.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "value": "informations de commandes"
-       },
-       {
-        "date": "",
-        "evidence": "Des factures et informations de commandes associées à des magasins du réseau Alain Afflelou.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "value": "factures"
-       },
-       {
-        "date": "",
-        "evidence": "Les adresses postales des établissements et des destinataires.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "value": "adresses postales"
-       },
-       {
-        "date": "",
-        "evidence": "Les numéros de facture et les identifiants de facturation.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "value": "identifiants"
-       },
-       {
-        "date": "",
-        "evidence": "Les numéros de facture et les identifiants de facturation.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "value": "facturation"
-       },
-       {
-        "date": "",
-        "evidence": "Les numéros de facture et les identifiants de facturation.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "value": "factures"
-       },
-       {
-        "date": "",
-        "evidence": "Les références et descriptions des commandes.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "value": "informations de commandes"
-       },
-       {
-        "date": "",
-        "evidence": "Les prix hors taxes, montants de TVA et sommes à payer.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "value": "montants"
-       },
-       {
-        "date": "",
-        "evidence": "Les données pourraient également concerner certains collaborateurs lorsque leur nom apparaît dans une référence de commande ou sur un support professionnel personnalisé.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "value": "références de commande"
-       },
-       {
-        "date": "",
-        "evidence": "Des escroqueries au changement de coordonnées bancaires, visant à détourner des paiements.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "value": "données bancaires"
-       },
-       {
-        "date": "",
-        "evidence": "Cette affaire concerne donc avant tout les données commerciales et administratives de magasins et de franchisés, et non une fuite confirmée des données médicales ou personnelles des clients des opticiens.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "source_id": "FRENCHBREACHES",
-        "status": "confirmed",
-        "value": "données de santé"
-       }
-      ],
-      "data_volumes": [
-       {
-        "date": "",
-        "evidence": "28 Mo de données.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "unit": "MO",
-        "value": 28.0
-       },
-       {
-        "date": "",
-        "evidence": "Le pirate Syrv4x revendique la publication gratuite de 49 761 enregistrements, représentant 28 Mo de données, attribués à un portail de commandes utilisé par le réseau Alain Afflelou.",
-        "item_id": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "unit": "MO",
-        "value": 28.0
-       }
-      ],
-      "engine": "generic-rich-facts",
-      "profile": {
-       "chars": 7416,
-       "claims": 23,
-       "hypotheses": 8,
-       "semantic_candidate": true,
-       "sentences": 78
-      },
-      "relations": [],
-      "semantic": {
-       "candidate": true,
-       "used": false
-      },
-      "source_adapter": "frenchbreaches",
-      "timeline": [],
-      "version": "2",
-      "vulnerabilities": []
-     }
-    },
-    "summary": "Fuite de données chez Alain Afflelou : près de 50 000 enregistrements de facturation divulgués par un pirate Le réseau français d'optique Alain Afflelou est concerné par une nouvelle revendication de fuite de données. Un pirate informatique connu sous le pseudonyme Syrv4x affirme…",
-    "threat": "Fuite de données",
-    "title": "Alain Afflelou",
-    "url": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9"
-   },
-   "exhausted_fields": {},
-   "field_reasons": {
-    "incident_summary": "CONFIDENCE_REJECTED",
-    "summary": "CONFIDENCE_REJECTED"
-   },
-   "first_queued_at": "2026-10-18T11:49:32.017853+00:00",
-   "item": {
-    "Collected_As_Of": "2026-10-18T15:49:09.262003+04:00",
-    "Event_Date": "",
-    "Item_ID": "ITM-98b54357cc61ad27",
-    "Location": "France métropolitaine",
-    "Organisation_Key": "alain afflelou",
-    "Organisation_Raw": "Alain Afflelou",
-    "Published_Date": "2026-10-17",
-    "Sector": "Inconnu",
-    "Source_ID": "FRENCHBREACHES",
-    "Source_Item_ID": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9",
-    "Threat": "Fuite de données",
-    "Threat_Raw": "Fuite de données",
-    "Title": "Alain Afflelou",
-    "URL": "https://frenchbreaches.com/alertes/alain-afflelou-mvcha29ft5obzvo7uw9"
-   },
-   "key": "ITM-98b54357cc61ad27:c1b4db7298efc80231510b36a852884bab6530595cb15c2ad54ba57ab6799903",
-   "last_queued_at": "2026-12-05T16:01:22.634608+00:00",
-   "pending_fields": [
-    "incident_summary",
-    "summary"
-   ],
-   "reason": "SEMANTIC_MISS"
-  },
-  {
-   "attempts": 4,
-   "entry": {
-    "content": "SL\nPar Seblatombe, rédacteur FrenchBreaches\nPublié le 17/10/2026\n— Secteur Commerce\nFuite de données chez Adetel Group : plus de 11 000 enregistrements publiés gratuitement par un pirate\nLe groupe français Adetel Group, spécialisé dans la conception et la fabrication de systèmes électroniques embarqués, est visé par une revendication de fuite de données. Un pirate informatique connu sous le pseudonyme Syrv4x affirme avoir publié gratuitement une base contenant 11 356 enregistrements, comprenant notamment des informations sur des collaborateurs, des véhicules et des projets internes.\nAdetel Group, une entreprise française spécialisée dans l'électronique\nAdetel Group est un groupe français historiquement spécialisé dans l'ingénierie électronique, les systèmes embarqués et le développement de solutions technologiques pour différents secteurs industriels.\nL'entreprise a notamment rejoint le groupe indien Centum Electronics, à la suite d'une prise de participation majoritaire.\nLes informations présentées dans la publication du pirate font référence à plusieurs entités et services internes, notamment AURA Electronic Solutions, ainsi qu'à des activités liées à l'électronique et au développement logiciel.\nSyrv4x revendique la publication de 11 356 enregistrements\nLe pirate Syrv4x affirme avoir mis à disposition une base de données provenant d'Adetel Group.\nContrairement à d'autres revendications de piratage reposant sur une vente, l'auteur indique avoir diffusé gratuitement les informations.\nSon annonce précise les caractéristiques suivantes :\n11 356 enregistrements annoncés.\n44 Mo de données.\nUne publication datée du 17 octobre 2026.\nDes informations attribuées à plusieurs outils internes de l'entreprise.\nLes extraits présentés mélangent différents types d'enregistrements. Les 11 356 lignes ne correspondent donc pas nécessairement à autant de salariés ou de personnes distinctes.\nQuelles données personnelles seraient exposées ?\nLes échantillons accompagnant la publication présentent plusieurs catégories d'informations personnelles et professionnelles.\nParmi les données potentiellement concernées figurent :\nLes noms et prénoms de collaborateurs.\nLes numéros de téléphone personnels ou professionnels.\nLes sociétés, agences et départements auxquels les personnes sont rattachées.\nLes identifiants internes utilisés dans certains outils de gestion.\nLes références à des photographies issues d'un trombinoscope.\nLes informations sur des véhicules, notamment les marques, modèles, couleurs et plaques d'immatriculation.\nLes données de projets internes, comprenant des références, intitulés, responsables et informations administratives.\nLes exemples fournis mentionnent notamment une agence située à Écully, dans la métropole de Lyon, ainsi que des collaborateurs rattachés à des services d'électronique et de logiciel.\nEn revanche, les extraits examinés ne permettent pas d'affirmer que des mots de passe, des coordonnées bancaires ou des documents d'identité figurent dans la base.\nDes informations issues de plusieurs outils internes\nL'une des particularités de cette fuite revendiquée réside dans la diversité des sources mentionnées dans les enregistrements.\nLes échantillons contiennent notamment des références à plusieurs modules :\ntrombi : informations issues d'un trombinoscope de collaborateurs.\nannuaire : coordonnées et informations professionnelles.\nplanetrh_referentiel : identifiants et données provenant d'un référentiel de ressources humaines.\nvoitures_recherche_couleur : informations associant des véhicules à des collaborateurs.\ngestion_projet_infos_generales : références de projets, services concernés et données de gestion interne.\nCertains enregistrements comportent de nombreux champs techniques, notamment des identifiants de départements, des références de projets et des informations relatives à leur suivi.\nCette diversité suggère que les données pourraient provenir de plusieurs fonctionnalités d'un même environnement informatique, sans permettre de déterminer précisément comment elles ont été obtenues.\nQuels risques pour les collaborateurs d'Adetel Group ?\nLa divulgation de coordonnées professionnelles associées à des informations internes peut présenter plusieurs risques pour les personnes concernées et pour l'entreprise.\nLes données pourraient notamment faciliter :\nDes tentatives de phishing ciblées, utilisant les noms et fonctions de collaborateurs.\nDes usurpations d'identité professionnelle, notamment par téléphone ou par e-mail.\nDes fraudes au président ou aux fournisseurs, en exploitant des informations sur l'organisation interne.\nDes atteintes à la vie privée, lorsque des numéros personnels ou des immatriculations sont associés à des personnes identifiables.\nDes tentatives d'ingénierie sociale, utilisant des références de projets ou de services pour rendre des messages frauduleux plus crédibles.\nLa présence de données de gestion de projets pourrait également exposer certaines informations relatives au fonctionnement interne de l'entreprise.\nAdetel Group a-t-il réellement été piraté ?\nLa publication d'une base attribuée à Adetel Group ne permet pas, à elle seule, de confirmer une intrusion récente dans ses systèmes informatiques.\nPlusieurs scénarios restent possibles : accès non autorisé à une application interne, extraction depuis une base de données, compromission d'un prestataire ou réutilisation d'informations obtenues antérieurement.\nÀ ce stade, la méthode d'obtention des données, leur ancienneté et l'authenticité de l'intégralité des 11 356 enregistrements restent à établir.\nLes échantillons présentent néanmoins des structures cohérentes avec des données issues d'outils d'annuaire, de ressources humaines et de gestion de projets.\nCe qu'il faut retenir\nLe pirate Syrv4x revendique la divulgation gratuite de 11 356 enregistrements attribués à Adetel Group, représentant un fichier annoncé de 44 Mo.\nLes données présentées comprennent notamment des noms de collaborateurs, des numéros de téléphone, des informations professionnelles, des plaques d'immatriculation et des références de projets internes.\nSi leur authenticité est confirmée, cette divulgation pourrait exposer des informations personnelles et administratives concernant des collaborateurs et certaines activités de l'entreprise.\nFrenchBreaches continuera de suivre cette affaire et les éventuelles communications officielles permettant de préciser l'origine et l'ampleur de cette fuite de données.",
-    "entity": "",
-    "event_date": "",
-    "location": "",
-    "organisation": "",
-    "published": "2026-10-17",
-    "sector": "",
-    "source_item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-    "source_metadata": {
-     "detail_hydration": {
-      "chars": 6463,
-      "extractor_version": "editorial-html-2026-09-06.1",
-      "fallback": "",
-      "status": "HYDRATED",
-      "truncated": false
-     },
-     "rich_facts": {
-      "affected_counts": [
-       {
-        "date": "",
-        "evidence": "Un pirate informatique connu sous le pseudonyme Syrv4x affirme avoir publié gratuitement une base contenant 11 356 enregistrements, comprenant notamment des informations sur des collaborateurs, des véhicules et des projets internes.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "raw": "11 356 enregistrements",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "unit": "records",
-        "value": 11356
-       },
-       {
-        "date": "",
-        "evidence": "Les 11 356 lignes ne correspondent donc pas nécessairement à autant de salariés ou de personnes distinctes.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "raw": "11 356 lignes",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "negated",
-        "unit": "records",
-        "value": 11356
-       },
-       {
-        "date": "",
-        "evidence": "11 356 enregistrements annoncés.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "raw": "11 356 enregistrements",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "unit": "records",
-        "value": 11356
-       },
-       {
-        "date": "",
-        "evidence": "Fuite de données chez Adetel Group : plus de 11 000 enregistrements publiés gratuitement par un pirate Le groupe français Adetel Group, spécialisé dans la conception et la fabrication de systèmes électroniques embarqués, est visé par une revendication de fuite de données.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "raw": "11 000 enregistrements",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "unit": "records",
-        "value": 11000
-       }
-      ],
-      "affected_datasets": [],
-      "affected_systems": [],
-      "claims": [
-       {
-        "date": "",
-        "evidence": "Un pirate informatique connu sous le pseudonyme Syrv4x affirme avoir publié gratuitement une base contenant 11 356 enregistrements, comprenant notamment des informations sur des collaborateurs, des véhicules et des projets internes.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "type": "affected_count",
-        "unit": "records",
-        "value": 11356
-       },
-       {
-        "date": "",
-        "evidence": "Les 11 356 lignes ne correspondent donc pas nécessairement à autant de salariés ou de personnes distinctes.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "negated",
-        "type": "affected_count",
-        "unit": "records",
-        "value": 11356
-       },
-       {
-        "date": "",
-        "evidence": "11 356 enregistrements annoncés.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "affected_count",
-        "unit": "records",
-        "value": 11356
-       },
-       {
-        "date": "",
-        "evidence": "Fuite de données chez Adetel Group : plus de 11 000 enregistrements publiés gratuitement par un pirate Le groupe français Adetel Group, spécialisé dans la conception et la fabrication de systèmes électroniques embarqués, est visé par une revendication de fuite de données.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "affected_count",
-        "unit": "records",
-        "value": 11000
-       },
-       {
-        "date": "",
-        "evidence": "44 Mo de données.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "data_volume",
-        "unit": "MO",
-        "value": 44.0
-       },
-       {
-        "date": "",
-        "evidence": "Le pirate Syrv4x revendique la divulgation gratuite de 11 356 enregistrements attribués à Adetel Group, représentant un fichier annoncé de 44 Mo.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "type": "data_volume",
-        "unit": "MO",
-        "value": 44.0
-       },
-       {
-        "date": "",
-        "evidence": "Les noms et prénoms de collaborateurs.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "type": "data_type",
-        "value": "noms et prénoms"
-       },
-       {
-        "date": "",
-        "evidence": "Les numéros de téléphone personnels ou professionnels.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "type": "data_type",
-        "value": "numéros de téléphone"
-       },
-       {
-        "date": "",
-        "evidence": "Les identifiants internes utilisés dans certains outils de gestion.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "type": "data_type",
-        "value": "identifiants techniques"
-       },
-       {
-        "date": "",
-        "evidence": "Les identifiants internes utilisés dans certains outils de gestion.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "type": "data_type",
-        "value": "identifiants"
-       },
-       {
-        "date": "",
-        "evidence": "Les références à des photographies issues d'un trombinoscope.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "type": "data_type",
-        "value": "photographies"
-       },
-       {
-        "date": "",
-        "evidence": "Les données de projets internes, comprenant des références, intitulés, responsables et informations administratives.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "data_type",
-        "value": "informations administratives"
-       },
-       {
-        "date": "",
-        "evidence": "planetrh_referentiel : identifiants et données provenant d'un référentiel de ressources humaines.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "data_type",
-        "value": "identifiants"
-       },
-       {
-        "date": "",
-        "evidence": "Des usurpations d'identité professionnelle, notamment par téléphone ou par e-mail.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "type": "data_type",
-        "value": "adresses e-mail"
-       },
-       {
-        "date": "",
-        "evidence": "Les données présentées comprennent notamment des noms de collaborateurs, des numéros de téléphone, des informations professionnelles, des plaques d'immatriculation et des références de projets internes.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "type": "data_type",
-        "value": "numéros de téléphone"
-       }
-      ],
-      "data_types": [
-       {
-        "date": "",
-        "evidence": "Les noms et prénoms de collaborateurs.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "value": "noms et prénoms"
-       },
-       {
-        "date": "",
-        "evidence": "Les numéros de téléphone personnels ou professionnels.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "value": "numéros de téléphone"
-       },
-       {
-        "date": "",
-        "evidence": "Les identifiants internes utilisés dans certains outils de gestion.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "value": "identifiants techniques"
-       },
-       {
-        "date": "",
-        "evidence": "Les identifiants internes utilisés dans certains outils de gestion.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "value": "identifiants"
-       },
-       {
-        "date": "",
-        "evidence": "Les références à des photographies issues d'un trombinoscope.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "value": "photographies"
-       },
-       {
-        "date": "",
-        "evidence": "Les données de projets internes, comprenant des références, intitulés, responsables et informations administratives.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "value": "informations administratives"
-       },
-       {
-        "date": "",
-        "evidence": "planetrh_referentiel : identifiants et données provenant d'un référentiel de ressources humaines.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "value": "identifiants"
-       },
-       {
-        "date": "",
-        "evidence": "Des usurpations d'identité professionnelle, notamment par téléphone ou par e-mail.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "source_id": "FRENCHBREACHES",
-        "status": "hypothesis",
-        "value": "adresses e-mail"
-       },
-       {
-        "date": "",
-        "evidence": "Les données présentées comprennent notamment des noms de collaborateurs, des numéros de téléphone, des informations professionnelles, des plaques d'immatriculation et des références de projets internes.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "value": "numéros de téléphone"
-       }
-      ],
-      "data_volumes": [
-       {
-        "date": "",
-        "evidence": "44 Mo de données.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown",
-        "unit": "MO",
-        "value": 44.0
-       },
-       {
-        "date": "",
-        "evidence": "Le pirate Syrv4x revendique la divulgation gratuite de 11 356 enregistrements attribués à Adetel Group, représentant un fichier annoncé de 44 Mo.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "scope": "",
-        "source_id": "FRENCHBREACHES",
-        "status": "claimed",
-        "unit": "MO",
-        "value": 44.0
-       }
-      ],
-      "engine": "generic-rich-facts",
-      "profile": {
-       "chars": 6758,
-       "claims": 15,
-       "hypotheses": 6,
-       "semantic_candidate": true,
-       "sentences": 65
-      },
-      "relations": [],
-      "semantic": {
-       "candidate": true,
-       "used": false
-      },
-      "source_adapter": "frenchbreaches",
-      "timeline": [
-       {
-        "date": "2026-10-17",
-        "event": "Une publication datée du 17 octobre 2026.",
-        "evidence": "Une publication datée du 17 octobre 2026.",
-        "item_id": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-        "source_id": "FRENCHBREACHES",
-        "status": "unknown"
-       }
-      ],
-      "version": "2",
-      "vulnerabilities": []
-     }
-    },
-    "summary": "Fuite de données chez Adetel Group : plus de 11 000 enregistrements publiés gratuitement par un pirate Le groupe français Adetel Group, spécialisé dans la conception et la fabrication de systèmes électroniques embarqués, est visé par une revendication de fuite de données. Un pira…",
-    "threat": "Fuite de données",
-    "title": "Edetel Group",
-    "url": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i"
-   },
-   "exhausted_fields": {},
-   "field_reasons": {
-    "incident_summary": "CONFIDENCE_REJECTED",
-    "summary": "CONFIDENCE_REJECTED"
-   },
-   "first_queued_at": "2026-10-18T11:49:32.182792+00:00",
-   "item": {
-    "Collected_As_Of": "2026-10-18T15:49:09.262003+04:00",
-    "Event_Date": "",
-    "Item_ID": "ITM-581e0f2a74a0a69a",
-    "Location": "France métropolitaine",
-    "Organisation_Key": "edetel group",
-    "Organisation_Raw": "Edetel Group",
-    "Published_Date": "2026-10-17",
-    "Sector": "Inconnu",
-    "Source_ID": "FRENCHBREACHES",
-    "Source_Item_ID": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i",
-    "Threat": "Fuite de données",
-    "Threat_Raw": "Fuite de données",
-    "Title": "Edetel Group",
-    "URL": "https://frenchbreaches.com/alertes/edetel-group-mvcgq0u2xw7tx03p71i"
-   },
-   "key": "ITM-581e0f2a74a0a69a:08ebdd796b45ac08474fad5f9a7e61a21840624c9c5b95d49c188f7f7576316c",
-   "last_queued_at": "2026-12-05T16:01:26.360364+00:00",
-   "pending_fields": [
-    "incident_summary",
-    "summary"
-   ],
-   "reason": "SEMANTIC_MISS"
-  },
-  {
-   "attempts": 0,
+   "attempts": 1,
    "entry": {
     "content": "OpenCode  confirme avoir subi une violation de sécurité dans la nuit du  16 au 17 octobre 2026 . L’incident touche  1,4 % des utilisateurs d’OpenCode Console  et concerne exclusivement, selon l’entreprise, un sous-ensemble d’utilisateurs ayant connecté des fournisseurs d’intelligence artificielle externes. \n\n\n\n Dans les notifications adressées aux personnes concernées, OpenCode indique qu’un  accès non autorisé à un ancien système en cours de démantèlement  pourrait avoir exposé les clés de fournisseurs tiers enregistrées dans leurs espaces de travail, notamment des clés permettant d’utiliser les API d’ OpenAI, Anthropic ou Google . \n\n\n\n   \n\n\n\n OpenCode avait les clés permettant d’utiliser les modèles au nom de ses clients \n\n\n\n OpenCode est un agent de développement open source permettant d’utiliser de nombreux modèles d’intelligence artificielle. Son service  OpenCode Console  permet notamment aux entreprises et développeurs de connecter leurs propres comptes chez des fournisseurs comme OpenAI, Anthropic ou Google. \n\n\n\n La documentation d’OpenCode précise que, dans cette configuration,  Console conserve l’identifiant du fournisseur dans le workspace  et l’ajoute automatiquement aux requêtes envoyées vers son API. Les utilisateurs d’une équipe peuvent ainsi exploiter les modèles sans connaître directement la clé enregistrée. \n\n\n\n C’est précisément cette fonctionnalité qui est concernée par l’incident. Les clés enregistrées uniquement en local dans le client OpenCode ne sont pas mentionnées dans l’alerte actuelle. \n\n\n\n Un ancien système aurait permis d’atteindre les clés API \n\n\n\n Les premiers éléments disponibles permettent également de mieux comprendre la formulation utilisée par OpenCode. L’entreprise parle publiquement d’une  « attaque de distillation à grande échelle » , mais la distillation ne semble pas constituer en elle-même le moyen utilisé pour pénétrer dans son infrastructure. \n\n\n\n La notification envoyée aux utilisateurs concernés évoque d’abord un  accès non autorisé à un système legacy  qu’OpenCode était en train de retirer. Des clés de fournisseurs enregistrées dans les workspaces auraient ensuite pu être exposées. \n\n\n\n Ces clés pourraient alors avoir été utilisées pour générer massivement des requêtes vers différents modèles. C’est cette deuxième étape qu’OpenCode associe à une opération de distillation. \n\n\n\n Pourquoi quelqu’un lancerait des millions de requêtes vers GPT, Claude ou Gemini ? \n\n\n\n Dans le domaine de l’intelligence artificielle, la  distillation  consiste à utiliser les réponses d’un modèle puissant pour entraîner ou améliorer un autre modèle. La technique est parfaitement légitime lorsqu’elle est réalisée avec autorisation, mais peut devenir une attaque lorsqu’un acteur cherche à aspirer industriellement les capacités d’un modèle concurrent. \n\n\n\n Anthropic et OpenAI ont justement documenté en 2026 plusieurs campagnes de  distillation adversariale utilisant des centaines de milliers, voire des millions de requêtes  afin de collecter les réponses ou le raisonnement de modèles avancés. \n\n\n\n Dans le cas d’OpenCode, des clés API compromises offriraient un moyen particulièrement intéressant pour un attaquant : les requêtes seraient effectuées  avec les comptes et les quotas des véritables propriétaires des clés , compliquant la détection tout en faisant supporter la consommation à ces derniers. \n\n\n\n Des factures peuvent grimper très rapidement \n\n\n\n Le risque immédiat pour les personnes concernées est donc principalement financier. Une clé API permet d’envoyer des requêtes qui sont ensuite  facturées directement par le fournisseur . La documentation d’OpenCode confirme d’ailleurs que, pour les fournisseurs externes connectés à Console, ce sont bien ces derniers qui facturent les tokens consommés. \n\n\n\n Plusieurs utilisateurs ont déjà signalé en ligne des consommations inhabituelles sur leurs comptes Anthropic ou Google. Ces témoignages restent individuels et  OpenCode n’a pas communiqué de montant global lié à l’incident . \n\n\n\n 1,4 % des utilisateurs de Console, pas 1,4 % de tous les utilisateurs d’OpenCode \n\n\n\n Le chiffre annoncé doit également être correctement interprété. OpenCode ne dit pas que 1,4 % de l’ensemble des utilisateurs de son logiciel open source sont touchés, mais  1,4 % des utilisateurs de son service OpenCode Console . \n\n\n\n L’entreprise n’a pas communiqué le nombre absolu de comptes concernés ni la proportion exacte des utilisateurs de Console qui avaient enregistré un fournisseur externe. Impossible donc, pour le moment, de traduire ce pourcentage en nombre de victimes. \n\n\n\n Les personnes concernées ont reçu un email \n\n\n\n OpenCode affirme avoir identifié les comptes concernés et les avoir  tous prévenus par email dans la matinée du 17 octobre . L’entreprise précise explicitement que les utilisateurs n’ayant reçu aucune notification ne sont pas concernés par l’incident actuellement identifié. \n\n\n\n Les utilisateurs avertis doivent notamment  révoquer et remplacer les clés de fournisseurs enregistrées dans leur workspace  et contrôler leurs historiques d’utilisation chez OpenAI, Anthropic, Google ou tout autre service connecté afin de détecter d’éventuelles requêtes qu’ils n’auraient pas générées. \n\n\n\n L’incident est toujours en cours \n\n\n\n OpenCode indique travailler directement avec  Anthropic, OpenAI et Google  pour contenir l’opération. Au moment de la publication de cette alerte, l’entreprise considère toujours l’incident comme en cours et refuse donc de détailler davantage la méthode employée par l’attaquant. \n\n\n\n Aucune indication ne permet pour l’instant d’affirmer que des mots de passe, conversations, dépôts de code ou données bancaires d’utilisateurs ont été récupérés.  Le périmètre confirmé concerne pour le moment les clés de fournisseurs externes potentiellement exposées dans certains workspaces Console . Un retour technique complet sera nécessaire pour comprendre comment un système en cours de démantèlement permettait encore d’atteindre des secrets capables de générer des dépenses chez plusieurs géants de l’IA.",
     "entity": "",
@@ -8086,7 +6817,9 @@
     "url": "https://www.cyberattaque.org/cyberattaque-opencode-pirate-les-cles-api-openai-anthropic-et-google-exposees/"
    },
    "exhausted_fields": {},
-   "field_reasons": {},
+   "field_reasons": {
+    "threat_candidate": "CONFIDENCE_REJECTED"
+   },
    "first_queued_at": "2026-10-18T11:49:41.067919+00:00",
    "item": {
     "Collected_As_Of": "2026-10-18T15:49:09.262003+04:00",
@@ -8105,14 +6838,14 @@
     "URL": "https://www.cyberattaque.org/cyberattaque-opencode-pirate-les-cles-api-openai-anthropic-et-google-exposees/"
    },
    "key": "ITM-08a82a92c382def3:45ae7cfdf27dfe3bc6884def5491893e2162fe955ad889a3dd5009824e6a3af1",
-   "last_queued_at": "2026-10-18T11:49:41.067919+00:00",
+   "last_queued_at": "2026-12-06T16:03:25.776479+00:00",
    "pending_fields": [
     "threat_candidate"
    ],
-   "reason": "TECHNICAL_FAILURE"
+   "reason": "SEMANTIC_MISS"
   },
   {
-   "attempts": 0,
+   "attempts": 1,
    "entry": {
     "content": "Des  passeports, cartes d’identité, RIB, documents de Sécurité sociale et certificats médicaux  figurent dans une nouvelle fuite revendiquée par le hacker  ChimeraZ . La cible :  Vackelys , une plateforme française utilisée pour gérer les inscriptions à des colonies de vacances, stages sportifs, séjours linguistiques et classes de découverte. \n\n\n\n Le pirate affirme avoir récupéré  17 348 lignes concernant 3 553 personnes , accompagnées de  2 070 fichiers pour un volume total de 5,75 Go . L’ensemble est proposé à la vente depuis le 17 octobre 2026. \n\n\n\n   \n\n\n\n Vackelys centralise précisément les documents nécessaires aux séjours \n\n\n\n Développé par  CUBIQ , une société du groupe AXALTIS, Vackelys est un logiciel web destiné notamment aux organisateurs de séjours pour enfants. La plateforme gère les réservations, les participants, leurs représentants légaux, les paiements et les documents administratifs nécessaires avant un départ. \n\n\n\n La documentation officielle de Vackelys indique elle-même que son « dossier de voyage » peut centraliser  fiches sanitaires, attestations d’assurance maladie, cartes européennes d’assurance maladie, cartes d’identité, passeports, autorisations de sortie du territoire et certificats médicaux . Les familles peuvent directement envoyer ces pièces depuis leur espace personnel. \n\n\n\n L’échantillon contient réellement des centaines de références à ces documents \n\n\n\n  Cyberattaque.org s’est procuré les échantillons diffusés par ChimeraZ.  Nous avons notamment analysé 950 dossiers de participants. Ils correspondent à 779 identifiants de participants différents, confirmant qu’une même personne peut apparaître dans plusieurs lignes. \n\n\n\n Dans ce seul échantillon, les fichiers effectivement référencés comprennent notamment  54 cartes d’identité, 48 passeports, 30 documents liés à la vaccination, 22 autorisations parentales de sortie du territoire, 21 attestations de droits à l’Assurance maladie, 20 cartes européennes d’assurance maladie et 12 certificats médicaux . \n\n\n   \n\n\n La présence d’un document dans les formalités d’un dossier ne signifie pas systématiquement qu’il a été transmis. Mais de nombreux enregistrements contiennent bien un chemin vers un fichier PDF ou une image réellement téléversée sur la plateforme. \n\n\n\n Des mineurs avec leurs données de santé et celles de leurs parents \n\n\n\n La nature des documents rend cette fuite particulièrement préoccupante. Cyberattaque.org a pu consulter des exemples d’ autorisations de sortie du territoire concernant des mineurs . Ces formulaires contiennent notamment identité, date et lieu de naissance de l’enfant, identité du parent, adresse familiale, téléphone, email et signature. \n\n\n\n D’autres pièces sont encore plus sensibles. Un dossier d’inscription à un séjour comporte une véritable  fiche sanitaire  avec allergies, antécédents, hospitalisations, traitements, vaccinations et informations sur l’état de santé de l’enfant. \n\n\n\n Des certificats médicaux concernant des enfants apparaissent également, ainsi que des attestations de droits à l’Assurance maladie comportant des  numéros de Sécurité sociale . \n\n\n   \n\n\n Des RIB associés aux cautions de 500 euros \n\n\n\n Les données financières sont elles aussi concernées. Une formalité baptisée  « Caution (500€) »  apparaît dans la quasi-totalité des 950 lignes étudiées. Plusieurs des documents correspondants analysés par Cyberattaque.org sont directement des  relevés d’identité bancaire contenant titulaire, adresse, IBAN et BIC . \n\n\n   \n\n\n La combinaison est particulièrement dangereuse : une même infrastructure peut donc associer l’identité d’un participant ou de ses parents avec des documents d’identité, informations médicales et coordonnées bancaires. \n\n\n\n Les fichiers étaient encore alimentés en septembre 2026 \n\n\n\n Il ne s’agit pas uniquement d’anciens dossiers archivés. Dans l’échantillon analysé, les horodatages associés aux pièces envoyées s’étendent de  mars à septembre 2026 . Le fichier le plus récent observé est daté du  21 septembre 2026 , moins d’un mois avant la revendication. \n\n\n\n Plusieurs documents concernent directement des séjours organisés pendant l’été 2026. Certains formulaires et autorisations restent même valables jusqu’en 2027. \n\n\n\n Les Compagnons des Jours Heureux apparaissent dans plusieurs dossiers \n\n\n\n Les fichiers montrent également que les personnes concernées ne sont pas nécessairement des clients directs de Vackelys. Plusieurs documents proviennent par exemple des  Compagnons des Jours Heureux (CJH) , une association organisant depuis plusieurs décennies des séjours de vacances pour des jeunes. \n\n\n\n C’est cohérent avec le fonctionnement de Vackelys : le logiciel est utilisé par des organisateurs de séjours qui y centralisent ensuite les données et documents de leurs propres participants. Le périmètre pourrait donc concerner plusieurs structures clientes de la plateforme, même si l’échantillon disponible ne permet pas encore d’en dresser une liste exhaustive. \n\n\n\n Des chemins internes du serveur apparaissent directement dans les données \n\n\n\n La structure technique des enregistrements est également intéressante. Plusieurs lignes contiennent non seulement le nom du fichier, mais également son  chemin absolu sur le serveur , sous une forme de type  /var/www/html/public/assets/pdf/formaliterempir/... , ainsi qu’un horodatage. \n\n\n\n Cela évoque davantage une extraction depuis l’application, sa base de données ou une API interne qu’un simple scraping du site public. Le fait que le chemin comporte le répertoire « public » ne permet toutefois pas d’affirmer que ces documents étaient directement accessibles sur Internet sans authentification. \n\n\n\n Une faille de contrôle d’accès, un compte compromis, une API insuffisamment protégée ou un accès direct au stockage documentaire pourraient expliquer l’extraction.  ChimeraZ ne fournit cependant aucun élément technique permettant de déterminer le point d’entrée utilisé.  \n\n\n\n Pour des mineurs, certains documents resteront sensibles pendant des années \n\n\n\n Contrairement à un mot de passe, une copie de passeport, une ancienne signature, une date de naissance ou un numéro de Sécurité sociale ne peuvent pas simplement être remplacés après une fuite. \n\n\n\n Ces informations peuvent faciliter des  usurpations d’identité, fraudes bancaires, faux messages adressés aux parents ou tentatives de phishing  en se faisant passer pour l’organisateur d’un séjour. Dans le cas des mineurs, les autorisations parentales et fiches sanitaires exposent en plus des informations sur toute la cellule familiale. \n\n\n\n À ce stade,  Cyberattaque.org n’a identifié aucune confirmation publique de Vackelys ou de CUBIQ . Les 3 553 personnes et les 2 070 fichiers restent donc des volumes revendiqués par ChimeraZ. Mais les échantillons suffisent déjà à montrer que la fuite porte sur des documents administratifs bien réels et, pour certains, extrêmement sensibles.",
     "entity": "",
@@ -8479,7 +7212,7 @@
     "URL": "https://www.cyberattaque.org/cyberattaque-contre-vackelys-passeports-rib-et-donnees-medicales-de-mineurs-en-fuite/"
    },
    "key": "ITM-845c80dd90d3096b:fc41a9f229fb17bba341303002e2720c2c4279e5e4de2560e75374ca663ad986",
-   "last_queued_at": "2026-10-18T11:49:41.433352+00:00",
+   "last_queued_at": "2026-12-06T16:03:26.057091+00:00",
    "pending_fields": [
     "activity_description",
     "activity_sector_match"
@@ -53430,6 +52163,927 @@
    },
    "key": "ITM-a37a1fe501f90d53:3035399da5d2f35daa10b06a97dc6a22ca6df662b59155238a6fd742a391478f",
    "last_queued_at": "2026-12-05T16:00:09.927439+00:00",
+   "pending_fields": [
+    "activity_description",
+    "activity_sector_match"
+   ],
+   "reason": "SEMANTIC_REJECTED"
+  },
+  {
+   "attempts": 0,
+   "entry": {
+    "content": "SL\nPublié le 06/12/2026 à 13:14\nPar Seblatombe\nMis à jour le 06/12/2026 à 13:21\nSecteur : Technologie\nL’essentiel\nOrganisation\nWeHunt\nPersonnes concernées\n71,4 K personnes\nDonnées exposées\nnoms, prénoms, coordonnées personnelles, numéros d'identification personnels, permis de chasser, autorisations de détention d'armes, photographies de profil, documents partagés entre chasseurs, nformations cartographiques\nDate de l’incident\n06/12/2026\nStatut\nFuite confirmée par l’organisation\nSecteur\nTechnologie\nPermis de chasse et données personnelles exposés après un incident de sécurité chez WeHunt\nWeHunt, une application mobile de chasse et de cartographie GPS disponible en France, confirme avoir été victime d'une violation de données. Selon un premier bilan communiqué le 27 novembre 2026, près de 71 400 utilisateurs pourraient être concernés, tandis que des permis de chasser et des autorisations de détention d'armes figurent parmi les documents potentiellement exposés.\nDéveloppée par l'entreprise suédoise Natlink, l'application WeHunt permet aux chasseurs d'organiser leurs sorties, de communiquer avec les membres de leur équipe, de consulter des cartes et de partager différents documents.\nLe 23 novembre 2026, l'entreprise a été alertée d'une vulnérabilité permettant à des utilisateurs d'accéder sans autorisation aux informations appartenant à d'autres équipes de chasse.\nSi cette faille a été corrigée le jour même, les investigations ont révélé des traces de téléchargements automatisés non autorisés remontant potentiellement au 4 novembre.\nQuelles données personnelles sont compromises ?\nLes informations potentiellement exposées comprennent notamment :\nLes noms et prénoms ;\nLes coordonnées personnelles ;\nLes numéros d'identification personnels ;\nLes permis de chasser ;\nLes autorisations de détention d'armes ;\nLes photographies de profil ;\nLes documents partagés entre chasseurs ;\nDes informations cartographiques ;\nCertaines données relatives aux sorties de chasse ;\nDes sauvegardes liées à la migration de comptes.\nÀ ce stade, l'entreprise n'a identifié aucun identifiant de connexion, message privé ou renseignement bancaire parmi les données concernées.\nDes autorisations de détention d'armes potentiellement exposées\nLa présence de documents particulièrement sensibles suscite des inquiétudes quant aux conséquences de cette fuite de données.\nWeHunt indique avoir identifié 271 utilisateurs susceptibles d'avoir partagé des documents contenant des autorisations de détention d'armes.\nCertains de ces documents comporteraient des informations permettant d'identifier leurs détenteurs.\nL'entreprise précise toutefois qu'elle n'a pas encore déterminé si ces documents ont effectivement été téléchargés par des personnes non autorisées.\nDes utilisateurs français potentiellement concernés\nSi la majorité des utilisateurs potentiellement touchés se trouvent en Suède, WeHunt est également disponible dans plusieurs pays européens, dont la France.\nL'entreprise n'a communiqué aucune répartition détaillée des victimes par pays, ne permettant pas de déterminer à ce stade le nombre de chasseurs français éventuellement concernés.\nNatlink a signalé l'incident aux forces de l'ordre et poursuit ses investigations avec des spécialistes indépendants en cybersécurité afin d'établir l'étendue exacte de la compromission.\nComment savoir si vos données sont concernées ?\nWeHunt a mis en place un dispositif permettant à ses utilisateurs de vérifier si des documents associés à leur équipe de chasse ont potentiellement été exposés.\nLes utilisateurs sont invités à se connecter à leur compte sur le site officiel wehuntapp.com. Une notification apparaît dans leur espace personnel lorsque des documents potentiellement concernés ont été identifiés.\nL'entreprise recommande également de mettre à jour l'application et de rester vigilant face aux tentatives d'hameçonnage.\nÀ ce jour, le nombre exact de personnes dont les données ont effectivement été dérobées reste inconnu.\nCe que vous devez faire",
+    "entity": "",
+    "event_date": "",
+    "location": "",
+    "organisation": "",
+    "published": "2026-12-06",
+    "sector": "",
+    "source_item_id": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp",
+    "source_metadata": {
+     "detail_hydration": {
+      "chars": 4007,
+      "extractor_version": "editorial-html-2026-09-06.1",
+      "fallback": "",
+      "status": "HYDRATED",
+      "truncated": false
+     },
+     "rich_facts": {
+      "affected_counts": [
+       {
+        "date": "",
+        "evidence": "WeHunt indique avoir identifié 271 utilisateurs susceptibles d'avoir partagé des documents contenant des autorisations de détention d'armes.",
+        "item_id": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp",
+        "raw": "271 utilisateurs",
+        "scope": "",
+        "source_id": "FRENCHBREACHES",
+        "status": "reported",
+        "unit": "users",
+        "value": 271
+       },
+       {
+        "date": "2026-11-27",
+        "evidence": "Selon un premier bilan communiqué le 27 novembre 2026, près de 71 400 utilisateurs pourraient être concernés, tandis que des permis de chasser et des autorisations de détention d'armes figurent parmi les documents potentiellement exposés.",
+        "item_id": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp",
+        "raw": "71 400 utilisateurs",
+        "scope": "",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "unit": "users",
+        "value": 71400
+       }
+      ],
+      "affected_datasets": [],
+      "affected_systems": [],
+      "claims": [
+       {
+        "date": "",
+        "evidence": "WeHunt indique avoir identifié 271 utilisateurs susceptibles d'avoir partagé des documents contenant des autorisations de détention d'armes.",
+        "item_id": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp",
+        "scope": "",
+        "source_id": "FRENCHBREACHES",
+        "status": "reported",
+        "type": "affected_count",
+        "unit": "users",
+        "value": 271
+       },
+       {
+        "date": "2026-11-27",
+        "evidence": "Selon un premier bilan communiqué le 27 novembre 2026, près de 71 400 utilisateurs pourraient être concernés, tandis que des permis de chasser et des autorisations de détention d'armes figurent parmi les documents potentiellement exposés.",
+        "item_id": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp",
+        "scope": "",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "type": "affected_count",
+        "unit": "users",
+        "value": 71400
+       },
+       {
+        "date": "",
+        "evidence": "noms, prénoms, coordonnées personnelles, numéros d'identification personnels, permis de chasser, autorisations de détention d'armes, photographies de profil, documents partagés entre chasseurs, nformations cartographiques",
+        "item_id": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "noms, prénoms, coordonnées personnelles, numéros d'identification personnels, permis de chasser, autorisations de détention d'armes, photographies de profil, documents partagés entre chasseurs, nformations cartographiques",
+        "item_id": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "photographies"
+       },
+       {
+        "date": "",
+        "evidence": "Les noms et prénoms ;",
+        "item_id": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "type": "data_type",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "Les photographies de profil ;",
+        "item_id": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "type": "data_type",
+        "value": "photographies"
+       }
+      ],
+      "data_types": [
+       {
+        "date": "",
+        "evidence": "noms, prénoms, coordonnées personnelles, numéros d'identification personnels, permis de chasser, autorisations de détention d'armes, photographies de profil, documents partagés entre chasseurs, nformations cartographiques",
+        "item_id": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "noms, prénoms, coordonnées personnelles, numéros d'identification personnels, permis de chasser, autorisations de détention d'armes, photographies de profil, documents partagés entre chasseurs, nformations cartographiques",
+        "item_id": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "value": "photographies"
+       },
+       {
+        "date": "",
+        "evidence": "Les noms et prénoms ;",
+        "item_id": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "Les photographies de profil ;",
+        "item_id": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "value": "photographies"
+       }
+      ],
+      "data_volumes": [],
+      "engine": "generic-rich-facts",
+      "profile": {
+       "chars": 4296,
+       "claims": 6,
+       "hypotheses": 3,
+       "semantic_candidate": true,
+       "sentences": 56
+      },
+      "relations": [],
+      "semantic": {
+       "candidate": true,
+       "used": false
+      },
+      "source_adapter": "frenchbreaches",
+      "timeline": [
+       {
+        "date": "2026-11-23",
+        "event": "Le 23 novembre 2026, l'entreprise a été alertée d'une vulnérabilité permettant à des utilisateurs d'accéder sans autorisation aux informations appartenant à d'autres équipes de chasse.",
+        "evidence": "Le 23 novembre 2026, l'entreprise a été alertée d'une vulnérabilité permettant à des utilisateurs d'accéder sans autorisation aux informations appartenant à d'autres équipes de chasse.",
+        "item_id": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown"
+       }
+      ],
+      "version": "2",
+      "vulnerabilities": []
+     }
+    },
+    "summary": "Permis de chasse et données personnelles exposés après un incident de sécurité chez WeHunt WeHunt, une application mobile de chasse et de cartographie GPS disponible en France, confirme avoir été victime d'une violation de données. Selon un premier bilan communiqué le 27 novembre…",
+    "threat": "Fuite de données",
+    "title": "WeHunt",
+    "url": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp"
+   },
+   "exhausted_fields": {},
+   "field_reasons": {
+    "incident_summary": "CONFIDENCE_REJECTED",
+    "summary": "CONFIDENCE_REJECTED"
+   },
+   "first_queued_at": "2026-12-06T16:00:35.425179+00:00",
+   "item": {
+    "Collected_As_Of": "2026-12-06T19:59:59.681114+04:00",
+    "Event_Date": "",
+    "Item_ID": "ITM-09357217252e75db",
+    "Location": "France métropolitaine",
+    "Organisation_Key": "wehunt",
+    "Organisation_Raw": "WeHunt",
+    "Published_Date": "2026-12-06",
+    "Sector": "Inconnu",
+    "Source_ID": "FRENCHBREACHES",
+    "Source_Item_ID": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp",
+    "Threat": "Fuite de données",
+    "Threat_Raw": "Fuite de données",
+    "Title": "WeHunt",
+    "URL": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp"
+   },
+   "key": "ITM-09357217252e75db:5e094b5c8bc24db3bb0d5ef4e194102c757b2abd54a1f61bb23b8dd501e72997",
+   "last_queued_at": "2026-12-06T16:00:35.425179+00:00",
+   "pending_fields": [
+    "incident_summary",
+    "summary"
+   ],
+   "reason": "SEMANTIC_MISS"
+  },
+  {
+   "attempts": 0,
+   "entry": {
+    "content": "SL\nPublié le 05/12/2026 à 22:41\nPar Seblatombe\nMis à jour le 06/12/2026 à 00:49\nSecteur : Technologie\nL’essentiel\nOrganisation\nHotelnet\nDonnées exposées\nnoms, prenoms, adresses e-mail, numéros de téléphone, dates de séjour, détails des réservations hôtelières\nDate de l’incident\n05/12/2026\nStatut\nFuite confirmée par l’organisation\nSecteur\nTechnologie\nSource\nfrenchbreaches.com\nDes voyageurs ciblés par des arnaques sur WhatsApp après le piratage de Hotelnet\nVous avez récemment réservé une chambre d'hôtel ? Méfiez-vous des messages vous invitant à confirmer votre séjour ou à effectuer un paiement. Hotelnet, prestataire de solutions de réservation hôtelière, a été victime d'une cyberattaque le 25 novembre 2026, dont les conséquences financières pour certains voyageurs sont déjà une réalité.\nÀ l'approche des vacances de Noël, le secteur hôtelier est confronté à une nouvelle fuite de données personnelles. Dans une communication publiée le 26 novembre à 8h30, ResaNetWork annonce que deux de ses partenaires, Hotelnet et D-EDGE, ont été victimes d'une cyberattaque visant des informations de réservation.\nL'accès exploité par les pirates aurait été neutralisé le jour même.\nUn prestataire au service des établissements hôteliers\nHotelnet fournit des solutions informatiques destinées aux professionnels de l'hôtellerie, notamment pour la gestion des réservations.\nCes services traitent des informations personnelles relatives aux voyageurs et à leurs séjours. Une compromission chez un tel prestataire peut ainsi affecter plusieurs établissements et leurs clients, y compris ceux ayant réservé par l'intermédiaire de plateformes comme Booking.com ou Expedia.\nQuelles données personnelles sont compromises ?\nLes informations potentiellement exposées comprennent :\nLes noms des clients ;\nLes adresses e-mail ;\nLes numéros de téléphone ;\nLes dates de séjour ;\nLes informations relatives aux réservations hôtelières.\nLes coordonnées bancaires ne seraient pas concernées par cet accès frauduleux.\nLe nombre de voyageurs concernés et la liste des établissements touchés restent inconnus.\nDes données déjà exploitées pour des arnaques sur WhatsApp\nLes conséquences de cette cyberattaque sont particulièrement préoccupantes. ResaNetWork rapporte que des voyageurs ont déjà été contactés sur WhatsApp par des escrocs usurpant l'identité de leur hôtel.\nGrâce aux informations personnelles et aux détails des réservations, les cybercriminels peuvent personnaliser leurs messages afin de tromper leurs victimes.\nCes campagnes de phishing peuvent notamment prendre la forme de fausses demandes de confirmation de séjour, de vérification bancaire ou de règlement d'un acompte.\nDes clients ont déjà perdu de l'argent après avoir donné suite à ces sollicitations frauduleuses.\nMême en l'absence de fuite initiale de données bancaires, les escrocs peuvent tenter de récupérer ces informations directement auprès des voyageurs. Les personnes concernées restent également exposées à de nouvelles tentatives d'hameçonnage par SMS ou par e-mail.\nBooking.com et Expedia : les voyageurs invités à la vigilance\nLes clients ayant effectué une réservation sur Booking.com ou Expedia sont également invités à se montrer prudents.\nIl est recommandé aux établissements de contacter leurs clients par les messageries officielles de ces plateformes afin de les avertir des tentatives d'escroquerie.\nRien n'indique toutefois que Booking.com ou Expedia ont directement été victimes de cette cyberattaque.\nLe secteur hôtelier confronté à une multiplication des cyberattaques\nCette nouvelle fuite de données intervient dans un contexte de multiplication des incidents informatiques visant les prestataires du secteur hôtelier.\nCes dernières semaines, plusieurs fournisseurs de logiciels de réservation et de gestion hôtelière ont été concernés par des incidents similaires, notamment D-EDGE, Misterbooking et Octorate.\nCes compromissions constituent une menace pour les voyageurs, dont les informations de réservation peuvent être exploitées à des fins frauduleuses pendant plusieurs semaines, voire plusieurs mois.\nQue faire en cas de message suspect ?\nLes voyageurs sont invités à ne jamais communiquer leurs coordonnées bancaires ou effectuer un paiement à partir d'un lien reçu sur WhatsApp, par SMS ou par e-mail sans avoir préalablement vérifié son authenticité.\nEn cas de doute, contactez directement votre hôtel en utilisant ses coordonnées officielles.\nSi vous avez déjà effectué un paiement frauduleux, contactez immédiatement votre banque pour contester la transaction et déposez plainte.\nCe que vous devez faire",
+    "entity": "",
+    "event_date": "",
+    "location": "",
+    "organisation": "",
+    "published": "2026-12-05",
+    "sector": "",
+    "source_item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+    "source_metadata": {
+     "detail_hydration": {
+      "chars": 4594,
+      "extractor_version": "editorial-html-2026-09-06.1",
+      "fallback": "",
+      "status": "HYDRATED",
+      "truncated": false
+     },
+     "rich_facts": {
+      "affected_counts": [],
+      "affected_datasets": [
+       {
+        "date": "",
+        "evidence": "Hotelnet, prestataire de solutions de réservation hôteliè…",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "value": "réservations"
+       },
+       {
+        "date": "",
+        "evidence": "Grâce aux informations personnelles et aux détails des réservations, les cybercriminels peuvent personnaliser leurs messages afin de tromper leurs victimes.",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "value": "réservations"
+       }
+      ],
+      "affected_systems": [],
+      "claims": [
+       {
+        "date": "",
+        "evidence": "noms, prenoms, adresses e-mail, numéros de téléphone, dates de séjour, détails des réservations hôtelières",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "noms, prenoms, adresses e-mail, numéros de téléphone, dates de séjour, détails des réservations hôtelières",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "numéros de téléphone"
+       },
+       {
+        "date": "",
+        "evidence": "noms, prenoms, adresses e-mail, numéros de téléphone, dates de séjour, détails des réservations hôtelières",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "noms, prenoms, adresses e-mail, numéros de téléphone, dates de séjour, détails des réservations hôtelières",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "informations de séjour"
+       },
+       {
+        "date": "",
+        "evidence": "Méfiez-vous des messages vous invitant à confirmer votre séjour ou à effectuer un paiement.",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "confirmed",
+        "type": "data_type",
+        "value": "informations de séjour"
+       },
+       {
+        "date": "",
+        "evidence": "Les adresses e-mail ;",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "type": "data_type",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Les numéros de téléphone ;",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "type": "data_type",
+        "value": "numéros de téléphone"
+       },
+       {
+        "date": "",
+        "evidence": "Les dates de séjour ;",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "type": "data_type",
+        "value": "informations de séjour"
+       },
+       {
+        "date": "",
+        "evidence": "Les coordonnées bancaires ne seraient pas concernées par cet accès frauduleux.",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "type": "data_type",
+        "value": "données bancaires"
+       },
+       {
+        "date": "",
+        "evidence": "Hotelnet, prestataire de solutions de réservation hôteliè…",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "type": "dataset",
+        "value": "réservations"
+       },
+       {
+        "date": "",
+        "evidence": "Grâce aux informations personnelles et aux détails des réservations, les cybercriminels peuvent personnaliser leurs messages afin de tromper leurs victimes.",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "type": "dataset",
+        "value": "réservations"
+       }
+      ],
+      "data_types": [
+       {
+        "date": "",
+        "evidence": "noms, prenoms, adresses e-mail, numéros de téléphone, dates de séjour, détails des réservations hôtelières",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "noms, prenoms, adresses e-mail, numéros de téléphone, dates de séjour, détails des réservations hôtelières",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "value": "numéros de téléphone"
+       },
+       {
+        "date": "",
+        "evidence": "noms, prenoms, adresses e-mail, numéros de téléphone, dates de séjour, détails des réservations hôtelières",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "noms, prenoms, adresses e-mail, numéros de téléphone, dates de séjour, détails des réservations hôtelières",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "value": "informations de séjour"
+       },
+       {
+        "date": "",
+        "evidence": "Méfiez-vous des messages vous invitant à confirmer votre séjour ou à effectuer un paiement.",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "confirmed",
+        "value": "informations de séjour"
+       },
+       {
+        "date": "",
+        "evidence": "Les adresses e-mail ;",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Les numéros de téléphone ;",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "value": "numéros de téléphone"
+       },
+       {
+        "date": "",
+        "evidence": "Les dates de séjour ;",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "value": "informations de séjour"
+       },
+       {
+        "date": "",
+        "evidence": "Les coordonnées bancaires ne seraient pas concernées par cet accès frauduleux.",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "value": "données bancaires"
+       }
+      ],
+      "data_volumes": [],
+      "engine": "generic-rich-facts",
+      "profile": {
+       "chars": 4885,
+       "claims": 11,
+       "hypotheses": 5,
+       "semantic_candidate": true,
+       "sentences": 63
+      },
+      "relations": [],
+      "semantic": {
+       "candidate": true,
+       "used": false
+      },
+      "source_adapter": "frenchbreaches",
+      "timeline": [
+       {
+        "date": "2026-11-25",
+        "event": "Hotelnet, prestataire de solutions de réservation hôtelière, a été victime d'une cyberattaque le 25 novembre 2026, dont les conséquences financières pour certains voyageurs sont déjà une réalité.",
+        "evidence": "Hotelnet, prestataire de solutions de réservation hôtelière, a été victime d'une cyberattaque le 25 novembre 2026, dont les conséquences financières pour certains voyageurs sont déjà une réalité.",
+        "item_id": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown"
+       }
+      ],
+      "version": "2",
+      "vulnerabilities": []
+     }
+    },
+    "summary": "Des voyageurs ciblés par des arnaques sur WhatsApp après le piratage de Hotelnet Vous avez récemment réservé une chambre d'hôtel ? Méfiez-vous des messages vous invitant à confirmer votre séjour ou à effectuer un paiement. Hotelnet, prestataire de solutions de réservation hôteliè…",
+    "threat": "Fuite de données",
+    "title": "Hotelnet",
+    "url": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3"
+   },
+   "exhausted_fields": {},
+   "field_reasons": {
+    "summary": "CONFIDENCE_REJECTED"
+   },
+   "first_queued_at": "2026-12-06T16:00:59.513719+00:00",
+   "item": {
+    "Collected_As_Of": "2026-12-06T19:59:59.681114+04:00",
+    "Event_Date": "",
+    "Item_ID": "ITM-159ab3c926056c41",
+    "Location": "France métropolitaine",
+    "Organisation_Key": "hotelnet",
+    "Organisation_Raw": "Hotelnet",
+    "Published_Date": "2026-12-05",
+    "Sector": "Inconnu",
+    "Source_ID": "FRENCHBREACHES",
+    "Source_Item_ID": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+    "Threat": "Incident tiers",
+    "Threat_Raw": "Fuite de données",
+    "Title": "Hotelnet",
+    "URL": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3"
+   },
+   "key": "ITM-159ab3c926056c41:1243cfb3afdb8ecaf0d82797c0fb224dec770b49a322982dee7b3c0630b77208",
+   "last_queued_at": "2026-12-06T16:00:59.513719+00:00",
+   "pending_fields": [
+    "summary"
+   ],
+   "reason": "SEMANTIC_MISS"
+  },
+  {
+   "attempts": 0,
+   "entry": {
+    "content": "La Boîte à Pizza, enseigne française de restauration spécialisée dans la livraison de pizzas, fait l’objet d’une importante fuite de données revendiquée par le hacker Chimera.  Le 5 décembre 2026, le cybercriminel a diffusé une archive contenant des informations attribuées aux clients de la chaîne.  Cyberattaque.org s’est procuré les fichiers et a procédé à leur analyse : 21 707 enregistrements, 21 703 adresses email distinctes et des informations concernant 27 restaurants ont été identifiés.  Plus inquiétant, certains fichiers contiennent des adresses de livraison accompagnées de codes d’accès à des immeubles et de renseignements permettant de localiser précisément les logements. \n\n\n\n  Créée en 1986, La Boîte à Pizza est une enseigne française de restauration rapide spécialisée dans les pizzas gourmandes, proposées en livraison, à emporter ou sur place.  Présente dans plusieurs régions françaises, elle permet notamment aux clients de commander directement depuis son site Internet. Les informations nécessaires au traitement des commandes comprennent les coordonnées des acheteurs et, pour les livraisons, leurs adresses. \n\n\n\n   \n\n\n\n Chimera diffuse plus de 21 000 enregistrements de commandes \n\n\n\n  Le samedi 5 décembre 2026, à 17 h 45, le hacker Chimera publie une archive intitulée « 21K LABOITEAPIZZA.COM ».  Il revendique 21 709 lignes de données, 21 703 adresses email et 21 493 numéros de téléphone. \n\n\n\n L’examen du fichier CSV obtenu par Cyberattaque.org permet d’établir un bilan légèrement différent :  21 707 enregistrements exploitables, 21 703 emails distincts et 21 496 numéros de téléphone distincts.  \n\n\n\n Les données couvrent une période allant du  1er janvier au 28 octobre 2026 , ce qui indique que la base contient des informations commerciales relativement récentes. \n\n\n\n L’archive comprend notamment : \n\n\n\n \n  Noms et prénoms des clients  ; \n\n\n\n Adresses email et numéros de téléphone ; \n\n\n\n  Adresses postales complètes  ; \n\n\n\n Dates et heures des commandes ; \n\n\n\n  Restaurants concernés et modes de livraison  ; \n\n\n\n Montants et moyens de paiement déclarés ; \n\n\n\n Adresses IP enregistrées ; \n\n\n\n  Informations complémentaires de livraison, dont des codes d’accès.  \n \n\n\n\n  Aucun mot de passe ni numéro de carte bancaire n’a été identifié dans les fichiers examinés.  Les données indiquent uniquement le mode de paiement choisi, comme la carte bancaire, les espèces ou les titres-restaurant. \n\n\n\n Des codes de portail et d’entrée d’immeuble dans les données \n\n\n\n  C’est la découverte la plus préoccupante de notre analyse.  Le fichier contient plusieurs colonnes destinées à faciliter la livraison à domicile, notamment le nom de la résidence, le bâtiment, le code du portail et le code d’entrée. \n\n\n\n Cyberattaque.org a identifié : \n\n\n\n \n  1 233 enregistrements  contenant une indication de résidence ; \n\n\n\n  1 580 enregistrements  avec une information de bâtiment ; \n\n\n\n  654 enregistrements  avec un code de portail renseigné ; \n\n\n\n  449 enregistrements  avec un code d’entrée renseigné. \n \n\n\n\n  Au total, 969 enregistrements contiennent au moins l’un des deux champs de code d’accès renseigné.  Ces chiffres concernent des commandes et ne correspondent pas nécessairement à autant de logements distincts. La validité actuelle de ces codes n’a pas été vérifiée. \n\n\n\n La présence de ces informations représente néanmoins un risque supplémentaire.  Un individu malveillant pourrait potentiellement associer une adresse précise, le nom d’un occupant, son numéro de téléphone et des instructions permettant d’accéder à son immeuble.  \n\n\n\n Les codes d’accès ne sont pas reproduits par Cyberattaque.org, pas plus que les identités ou les adresses personnelles figurant dans les fichiers. \n\n\n\n 27 restaurants concernés, de Brest à La Réunion \n\n\n\n  L’analyse montre que les données ne concernent pas un seul établissement.  Les enregistrements sont associés à 27 restaurants répartis sur le territoire français, notamment en métropole et à La Réunion. \n\n\n\n Parmi les établissements les plus représentés figurent : \n\n\n\n \n  Cherbourg :  1 848 enregistrements ; \n\n\n\n  Cholet :  1 583 ; \n\n\n\n  Brest :  1 531 ; \n\n\n\n  Arras :  1 271 ; \n\n\n\n  Rodez :  1 160 ; \n\n\n\n  Ozoir-la-Ferrière :  1 020 ; \n\n\n\n  Caen :  957 ; \n\n\n\n  Colomiers :  952. \n \n\n\n\n D’autres établissements sont présents, notamment à Annemasse, Bayonne, Limoges, Le Mans, Lens, Perpignan et Saint-Denis de La Réunion. \n\n\n\n  Les commandes se répartissent presque équitablement entre 11 044 livraisons à domicile et 10 663 commandes à emporter.  Les informations de codes d’accès renseignées apparaissent uniquement dans les enregistrements de livraison. \n\n\n\n Des informations permettant des fraudes très ciblées \n\n\n\n  Le premier risque concerne les tentatives de phishing utilisant les véritables coordonnées des clients.  Des fraudeurs pourraient se faire passer pour La Boîte à Pizza et réclamer un paiement complémentaire, annoncer un remboursement ou inviter les clients à confirmer une commande. \n\n\n\n La connaissance du restaurant habituellement utilisé, d’une ancienne commande et de l’adresse de livraison pourrait rendre ces sollicitations particulièrement crédibles. \n\n\n\n  Le second risque est plus inhabituel : l’exposition d’informations permettant potentiellement d’accéder à certains immeubles.  Un code de portail ou d’entrée, lorsqu’il reste valide, peut représenter un problème de sécurité physique, indépendamment de toute tentative de fraude informatique. \n\n\n\n Ces données pourraient également faciliter l’usurpation d’identité ou des appels frauduleux utilisant des informations personnelles exactes. \n\n\n\n  Aucune utilisation malveillante effective de ces informations n’est cependant confirmée.  \n\n\n\n Des fichiers détaillés, mais une authenticité encore à confirmer \n\n\n\n  Si l’existence de l’archive et les catégories de données ont été vérifiées par Cyberattaque.org, leur provenance exacte reste inconnue.  L’analyse révèle également plusieurs particularités qui appellent à la prudence. \n\n\n\n La quasi-totalité des adresses email est unique, malgré la présence de plus de 21 000 enregistrements de commandes. Par ailleurs,  7 557 lignes présentent un montant de commande égal à zéro.  Ces anomalies ne démontrent pas que la base est artificielle, mais elles nécessitent des vérifications complémentaires pour en confirmer l’intégrité. \n\n\n\n Il n’est pas possible de déterminer si Chimera a exploité une faille du site, compromis un prestataire, récupéré un export ancien ou obtenu les informations par un autre moyen. \n\n\n\n  Au 5 décembre 2026, aucune confirmation officielle de La Boîte à Pizza concernant cette publication n’a été identifiée.  Le nombre exact de personnes réellement concernées et les circonstances de l’obtention des données restent donc à établir. \n\n\n\n  Cette affaire se distingue par la présence d’informations de livraison particulièrement détaillées.  Au-delà des noms et des coordonnées, les fichiers attribués à La Boîte à Pizza contiennent des données susceptibles de faciliter l’identification d’un domicile et, dans certains cas, son accès. Un risque qui dépasse les conséquences habituelles d’une fuite de données clients dans le commerce en ligne.",
+    "entity": "",
+    "event_date": "",
+    "location": "",
+    "organisation": "",
+    "published": "2026-12-05",
+    "sector": "",
+    "source_item_id": "5949",
+    "source_metadata": {
+     "rich_facts": {
+      "affected_counts": [
+       {
+        "date": "",
+        "evidence": "Il revendique 21 709 lignes de données, 21 703 adresses email et 21 493 numéros de téléphone.",
+        "raw": "21 709 lignes",
+        "scope": "",
+        "status": "claimed",
+        "unit": "records",
+        "value": 21709
+       },
+       {
+        "date": "",
+        "evidence": "Cyberattaque.org s’est procuré les fichiers et a procédé à leur analyse : 21 707 enregistrements, 21 703 adresses email distinctes et des informations concernant 27 restaurants ont été identifiés.",
+        "raw": "21 707 enregistrements",
+        "scope": "",
+        "status": "unknown",
+        "unit": "records",
+        "value": 21707
+       },
+       {
+        "date": "",
+        "evidence": "Chimera diffuse plus de 21 000 enregistrements de commandes",
+        "raw": "21 000 enregistrements",
+        "scope": "",
+        "status": "unknown",
+        "unit": "records",
+        "value": 21000
+       },
+       {
+        "date": "",
+        "evidence": "Par ailleurs,  7 557 lignes présentent un montant de commande égal à zéro.",
+        "raw": "7 557 lignes",
+        "scope": "",
+        "status": "unknown",
+        "unit": "records",
+        "value": 7557
+       },
+       {
+        "date": "",
+        "evidence": "Cherbourg :  1 848 enregistrements ;",
+        "raw": "1 848 enregistrements",
+        "scope": "",
+        "status": "unknown",
+        "unit": "records",
+        "value": 1848
+       },
+       {
+        "date": "",
+        "evidence": "1 580 enregistrements  avec une information de bâtiment ;",
+        "raw": "1 580 enregistrements",
+        "scope": "",
+        "status": "unknown",
+        "unit": "records",
+        "value": 1580
+       },
+       {
+        "date": "",
+        "evidence": "1 233 enregistrements  contenant une indication de résidence ;",
+        "raw": "1 233 enregistrements",
+        "scope": "",
+        "status": "unknown",
+        "unit": "records",
+        "value": 1233
+       },
+       {
+        "date": "",
+        "evidence": "Au total, 969 enregistrements contiennent au moins l’un des deux champs de code d’accès renseigné.",
+        "raw": "969 enregistrements",
+        "scope": "",
+        "status": "unknown",
+        "unit": "records",
+        "value": 969
+       },
+       {
+        "date": "",
+        "evidence": "654 enregistrements  avec un code de portail renseigné ;",
+        "raw": "654 enregistrements",
+        "scope": "",
+        "status": "unknown",
+        "unit": "records",
+        "value": 654
+       },
+       {
+        "date": "",
+        "evidence": "449 enregistrements  avec un code d’entrée renseigné.",
+        "raw": "449 enregistrements",
+        "scope": "",
+        "status": "unknown",
+        "unit": "records",
+        "value": 449
+       }
+      ],
+      "affected_datasets": [
+       {
+        "date": "",
+        "evidence": "Un risque qui dépasse les conséquences habituelles d’une fuite de données clients dans le commerce en ligne.",
+        "status": "unknown",
+        "value": "données clients"
+       }
+      ],
+      "affected_systems": [],
+      "claims": [
+       {
+        "date": "",
+        "evidence": "Il revendique 21 709 lignes de données, 21 703 adresses email et 21 493 numéros de téléphone.",
+        "scope": "",
+        "status": "claimed",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 21709
+       },
+       {
+        "date": "",
+        "evidence": "Cyberattaque.org s’est procuré les fichiers et a procédé à leur analyse : 21 707 enregistrements, 21 703 adresses email distinctes et des informations concernant 27 restaurants ont été identifiés.",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 21707
+       },
+       {
+        "date": "",
+        "evidence": "Chimera diffuse plus de 21 000 enregistrements de commandes",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 21000
+       },
+       {
+        "date": "",
+        "evidence": "Par ailleurs,  7 557 lignes présentent un montant de commande égal à zéro.",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 7557
+       },
+       {
+        "date": "",
+        "evidence": "Cherbourg :  1 848 enregistrements ;",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 1848
+       },
+       {
+        "date": "",
+        "evidence": "1 580 enregistrements  avec une information de bâtiment ;",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 1580
+       },
+       {
+        "date": "",
+        "evidence": "1 233 enregistrements  contenant une indication de résidence ;",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 1233
+       },
+       {
+        "date": "",
+        "evidence": "Au total, 969 enregistrements contiennent au moins l’un des deux champs de code d’accès renseigné.",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 969
+       },
+       {
+        "date": "",
+        "evidence": "654 enregistrements  avec un code de portail renseigné ;",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 654
+       },
+       {
+        "date": "",
+        "evidence": "449 enregistrements  avec un code d’entrée renseigné.",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 449
+       },
+       {
+        "date": "",
+        "evidence": "Cyberattaque.org s’est procuré les fichiers et a procédé à leur analyse : 21 707 enregistrements, 21 703 adresses email distinctes et des informations concernant 27 restaurants ont été identifiés.",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Les informations nécessaires au traitement des commandes comprennent les coordonnées des acheteurs et, pour les livraisons, leurs adresses.",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "informations de commandes"
+       },
+       {
+        "date": "",
+        "evidence": "Il revendique 21 709 lignes de données, 21 703 adresses email et 21 493 numéros de téléphone.",
+        "status": "claimed",
+        "type": "data_type",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Il revendique 21 709 lignes de données, 21 703 adresses email et 21 493 numéros de téléphone.",
+        "status": "claimed",
+        "type": "data_type",
+        "value": "numéros de téléphone"
+       },
+       {
+        "date": "",
+        "evidence": "Noms et prénoms des clients  ;",
+        "status": "reported",
+        "type": "data_type",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "Adresses email et numéros de téléphone ;",
+        "status": "reported",
+        "type": "data_type",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Adresses email et numéros de téléphone ;",
+        "status": "reported",
+        "type": "data_type",
+        "value": "numéros de téléphone"
+       },
+       {
+        "date": "",
+        "evidence": "Adresses postales complètes  ;",
+        "status": "reported",
+        "type": "data_type",
+        "value": "adresses postales"
+       },
+       {
+        "date": "",
+        "evidence": "Dates et heures des commandes ;",
+        "status": "reported",
+        "type": "data_type",
+        "value": "informations de commandes"
+       },
+       {
+        "date": "",
+        "evidence": "Montants et moyens de paiement déclarés ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "montants"
+       },
+       {
+        "date": "",
+        "evidence": "Des fraudeurs pourraient se faire passer pour La Boîte à Pizza et réclamer un paiement complémentaire, annoncer un remboursement ou inviter les clients à confirmer une commande.",
+        "status": "hypothesis",
+        "type": "data_type",
+        "value": "informations de commandes"
+       },
+       {
+        "date": "",
+        "evidence": "Un risque qui dépasse les conséquences habituelles d’une fuite de données clients dans le commerce en ligne.",
+        "status": "unknown",
+        "type": "dataset",
+        "value": "données clients"
+       },
+       {
+        "date": "2026-12-05",
+        "evidence": "Le samedi 5 décembre 2026, à 17 h 45, le hacker Chimera publie une archive intitulée « 21K LABOITEAPIZZA.COM ».",
+        "kind": "statement",
+        "scope": "Chronologie",
+        "status": "unknown",
+        "value": "Le samedi 5 décembre 2026, à 17 h 45, le hacker Chimera publie une archive intitulée « 21K LABOITEAPIZZA.COM »."
+       },
+       {
+        "date": "2026-12-05",
+        "evidence": "Au 5 décembre 2026, aucune confirmation officielle de La Boîte à Pizza concernant cette publication n’a été identifiée.",
+        "kind": "statement",
+        "scope": "Négation · Chronologie",
+        "status": "unknown",
+        "value": "Au 5 décembre 2026, aucune confirmation officielle de La Boîte à Pizza concernant cette publication n’a été identifiée."
+       }
+      ],
+      "data_types": [
+       {
+        "date": "",
+        "evidence": "Cyberattaque.org s’est procuré les fichiers et a procédé à leur analyse : 21 707 enregistrements, 21 703 adresses email distinctes et des informations concernant 27 restaurants ont été identifiés.",
+        "status": "unknown",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Les informations nécessaires au traitement des commandes comprennent les coordonnées des acheteurs et, pour les livraisons, leurs adresses.",
+        "status": "unknown",
+        "value": "informations de commandes"
+       },
+       {
+        "date": "",
+        "evidence": "Il revendique 21 709 lignes de données, 21 703 adresses email et 21 493 numéros de téléphone.",
+        "status": "claimed",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Il revendique 21 709 lignes de données, 21 703 adresses email et 21 493 numéros de téléphone.",
+        "status": "claimed",
+        "value": "numéros de téléphone"
+       },
+       {
+        "date": "",
+        "evidence": "Noms et prénoms des clients  ;",
+        "status": "reported",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "Adresses email et numéros de téléphone ;",
+        "status": "reported",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Adresses email et numéros de téléphone ;",
+        "status": "reported",
+        "value": "numéros de téléphone"
+       },
+       {
+        "date": "",
+        "evidence": "Adresses postales complètes  ;",
+        "status": "reported",
+        "value": "adresses postales"
+       },
+       {
+        "date": "",
+        "evidence": "Dates et heures des commandes ;",
+        "status": "reported",
+        "value": "informations de commandes"
+       },
+       {
+        "date": "",
+        "evidence": "Montants et moyens de paiement déclarés ;",
+        "status": "unknown",
+        "value": "montants"
+       },
+       {
+        "date": "",
+        "evidence": "Des fraudeurs pourraient se faire passer pour La Boîte à Pizza et réclamer un paiement complémentaire, annoncer un remboursement ou inviter les clients à confirmer une commande.",
+        "status": "hypothesis",
+        "value": "informations de commandes"
+       }
+      ],
+      "data_volumes": [],
+      "profile": {
+       "chars": 7371,
+       "claims": 22,
+       "dates": 4,
+       "hypotheses": 1,
+       "numbers": 12,
+       "sentences": 74
+      },
+      "relations": [],
+      "semantic": {
+       "used": false
+      },
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "event": "Le samedi 5 décembre 2026, à 17 h 45, le hacker Chimera publie une archive intitulée « 21K LABOITEAPIZZA.COM ».",
+        "evidence": "Le samedi 5 décembre 2026, à 17 h 45, le hacker Chimera publie une archive intitulée « 21K LABOITEAPIZZA.COM ».",
+        "status": "unknown"
+       },
+       {
+        "date": "2026-12-05",
+        "event": "Au 5 décembre 2026, aucune confirmation officielle de La Boîte à Pizza concernant cette publication n’a été identifiée.",
+        "evidence": "Au 5 décembre 2026, aucune confirmation officielle de La Boîte à Pizza concernant cette publication n’a été identifiée.",
+        "status": "negated"
+       }
+      ],
+      "version": "2",
+      "vulnerabilities": []
+     }
+    },
+    "summary": "La Boîte à Pizza, enseigne française de restauration spécialisée dans la livraison de pizzas, fait l’objet d’une importante…",
+    "threat": "",
+    "title": "La Boîte à Pizza : 21 000 commandes diffusées par un hacker",
+    "url": "https://www.cyberattaque.org/la-boite-a-pizza-21-000-commandes-diffusees-par-un-hacker/"
+   },
+   "exhausted_fields": {},
+   "field_reasons": {
+    "activity_description": "ACTIVITY_NOT_DESCRIBED",
+    "activity_sector_match": "NO_VALID_ACTIVITY_PAIR"
+   },
+   "first_queued_at": "2026-12-06T16:02:56.800474+00:00",
+   "item": {
+    "Collected_As_Of": "2026-12-06T19:59:59.681114+04:00",
+    "Event_Date": "",
+    "Item_ID": "ITM-f3ca9e8b13272d62",
+    "Location": "Inconnu",
+    "Organisation_Key": "la boite a pizza",
+    "Organisation_Raw": "La Boîte à Pizza",
+    "Published_Date": "2026-12-05",
+    "Sector": "Inconnu",
+    "Source_ID": "CYBERATTAQUE_ORG",
+    "Source_Item_ID": "5949",
+    "Threat": "Fuite de données",
+    "Threat_Raw": "",
+    "Title": "La Boîte à Pizza : 21 000 commandes diffusées par un hacker",
+    "URL": "https://www.cyberattaque.org/la-boite-a-pizza-21-000-commandes-diffusees-par-un-hacker/"
+   },
+   "key": "ITM-f3ca9e8b13272d62:162dd76f39268cc15dbbf0b9221f0bd34b6bb505452d08dee90b7f50502068a4",
+   "last_queued_at": "2026-12-06T16:02:56.800474+00:00",
    "pending_fields": [
     "activity_description",
     "activity_sector_match"

@@ -2,6 +2,537 @@
  {
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
+  "date": "2026-12-06",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-E4F7E43D7DDB",
+  "location": "France métropolitaine",
+  "org": "ADEENA",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Construction / BTP",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "ADEENA accompagne les particuliers, les entreprises et les professionnels du bâtiment dans le financement de travaux permettant de réduire leur consommation énergétique. [étiquette source écartée : Industrie]",
+   "evidence_url": "https://frenchbreaches.com/alertes/adeena-via-odice-mxb28depnqzbxcq2wy",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/adeena-via-odice-mxb28depnqzbxcq2wy"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "ADEENA confirme une intrusion informatique potentiellement ayant exposé des avis d'imposition et justificatifs de revenus de bénéficiaires de primes énergie.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-06",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-B95661114925",
+  "location": "France métropolitaine",
+  "org": "WeHunt",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "WeHunt, une application mobile",
+   "evidence_url": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/wehunt-mxbt32ubfy0twauslp"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-06",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-581A4963FAE4",
+  "location": "Inconnu",
+  "org": "Mixpanel",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Si le nom de Mixpanel est relativement peu connu du grand public, ses technologies sont intégrées à de nombreux sites internet et applications mobiles.",
+   "evidence_url": "https://www.cyberattaque.org/mixpanel-une-cyberattaque-menace-les-donnees-de-centaines-dentreprises-francaises/",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/mixpanel-une-cyberattaque-menace-les-donnees-de-centaines-dentreprises-francaises/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Mixpanel confirme une nouvelle cyberattaque liée à l'exploitation d'une vulnérabilité dans son infrastructure.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-06",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-40F612AC93BF",
+  "location": "France métropolitaine",
+  "org": "Archipel Habitat",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/archipel-habitat-via-maileva-mxbstslt357own4apuy",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/archipel-habitat-via-maileva-mxbstslt357own4apuy"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Archipel Habitat affecté par la fuite de données liée à la cyberattaque de Maileva, exposant les coordonnées de 19 locataires et des données de salariés.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-06",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-0C83346BEF43",
+  "location": "France métropolitaine",
+  "org": "Avatacar",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Industrie / Manufacture",
+  "sector_status": {
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Commerce / Distribution"
+   ],
+   "evidence": "Avatacar, spécialiste français de l’entretien automobile et de la vente de pneumatiques en ligne, confirme une cyberattaque ayant entraîné le vol de données personnelles de ses clients.",
+   "evidence_url": "https://www.cyberattaque.org/avatacar-une-cyberattaque-expose-les-donnees-des-clients-et-de-leurs-vehicules/",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/avatacar.png"
+   },
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/avatacar-une-cyberattaque-expose-les-donnees-des-clients-et-de-leurs-vehicules/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/avatacar-mxbuxsyh9cj1wd65d9q"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Avatacar confirme une cyberattaque ayant entraîné le vol de données personnelles et d'informations relatives aux véhicules de ses clients.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-05",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-FCD7029D1240",
+  "location": "France métropolitaine",
+  "org": "La Boîte à Pizza",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/la-bo-te-pizza-mxanzds5c9knyusgklt",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/la-boite-a-pizza-21-000-commandes-diffusees-par-un-hacker/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/la-bo-te-pizza-mxanzds5c9knyusgklt"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "La Boîte à Pizza voit une archive revendiquée par Chimera contenant 21 707 enregistrements clients diffusée le 5 décembre 2026.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-05",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-CE45ECD9111E",
+  "location": "France métropolitaine",
+  "org": "Les produits Naturels",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/les-produits-naturels-via-arobases-mxapf873iewlm5z1wr",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/les-produits-naturels-via-arobases-mxapf873iewlm5z1wr"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "La boutique en ligne Les Produits Naturels confirme une fuite de données exposant des millions d'enregistrements.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-05",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-BF5A45494C40",
+  "location": "France métropolitaine",
+  "org": "Un Jour un Homme",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/un-jour-un-homme-via-arobases-mxao8x0ohagbyc7yrmw",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/un-jour-un-homme-via-arobases-mxao8x0ohagbyc7yrmw"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "La boutique en ligne Un Jour un Homme voit 37 667 adresses e-mail divulguées après un piratage lié au prestataire Arobases.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-05",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-A7D635AA9FA8",
+  "location": "France métropolitaine",
+  "org": "123-Magnet",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/123-magnet-via-arobases-mxapbwfsj19bbiu4j19",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/123-magnet-via-arobases-mxapbwfsj19bbiu4j19"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "123-Magnet (via Arobases)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-05",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-92B40242CA6E",
+  "location": "France métropolitaine",
+  "org": "Technique Extrême",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/technique-extr-me-via-arobases-mxanvv50lvjele04uh",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/technique-extr-me-via-arobases-mxanvv50lvjele04uh"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Technique Extrême (via Arobases)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-05",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-9090FBDC60AF",
+  "location": "France métropolitaine",
+  "org": "Kha Home Design",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/kha-home-design-via-arobases-mxan3q90qe6gb5je45",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/kha-home-design-via-arobases-mxan3q90qe6gb5je45"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Kha Home Design affectée par une fuite de données après le piratage de son prestataire Arobases.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-05",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-8A9A91AE739C",
+  "location": "France métropolitaine",
+  "org": "D-EDGE",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Technologie",
+   "evidence_url": "https://frenchbreaches.com/alertes/d-edge-mxaxtm70xpo0booj2jp",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/d-edge-mxaxtm70xpo0booj2jp"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des données personnelles de clients d'hôtels ont été exposées après un incident de sécurité chez D-EDGE.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-05",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-4712F4C05BD4",
+  "location": "France métropolitaine",
+  "org": "Beauty Success",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/beauty-success-mxan7aj43mmofkfhzw6",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/beauty-success-mxan7aj43mmofkfhzw6"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Beauty Success : un cybercriminel revendique la publication d'une partie de la base clients contenant près de 2 000 adresses e-mail et numéros de téléphone.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-05",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-3978453716E9",
+  "location": "France métropolitaine",
+  "org": "Containers du Monde",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/containers-du-monde-via-arobases-mxansdqtdvcqqu65ekp",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/containers-du-monde-via-arobases-mxansdqtdvcqqu65ekp"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Containers du Monde : fuite de milliers de données clients publiée après le piratage du prestataire Arobases.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-05",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-328FE08A521F",
+  "location": "France métropolitaine",
+  "org": "Toys Shopping",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/toys-shopping-via-arobases-mxao3r1ucs57q4zd5iu",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/toys-shopping-via-arobases-mxao3r1ucs57q4zd5iu"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Toys Shopping (via Arobases)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
   "date": "2026-12-04",
   "high_sensitivity_data_exposed": false,
   "id": "INC-FAFBFC950BCF",
@@ -4767,6 +5298,40 @@
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-25",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-CC2CEBC73078",
+  "location": "France métropolitaine",
+  "org": "Hotelnet",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Hotelnet fournit des solutions informatiques destinées aux professionnels de l'hôtellerie, notamment pour la gestion des réservations.",
+   "evidence_url": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/hotelnet-mxaxuxg8zoxxhjadd3"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Phishing / fraude",
+  "threat_status": {
+   "status": "reported"
   }
  },
  {
@@ -10926,192 +11491,6 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-11-06",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-EA83064F35C1",
-  "location": "France métropolitaine",
-  "org": "Secours Islamique France",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
-   "evidence_url": "https://frenchbreaches.com/alertes/secours-islamique-france-sif-mw5dy2dqdh2n7otqgxd",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/secours-islamique-france-sif-mw5dy2dqdh2n7otqgxd"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Le Secours Islamique France confirme une cyberattaque ayant exposé des données personnelles de donateurs.",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-11-06",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-DCD15D2C8EC1",
-  "location": "France métropolitaine",
-  "org": "Delcampe",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Delcampe, plateforme de vente en ligne spécialisée dans les objets de collection, confirme un incident de sécurité ayant entraîné l'exposition de données personnelles de certains utilisateurs.",
-   "evidence_url": "https://frenchbreaches.com/alertes/delcampe-mw5j6omoqu90qlrib2",
-   "reason": "ACTIVITY_RULE",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "BonjourLaFuite",
-    "source": "BONJOURLAFUITE",
-    "url": "https://bonjourlafuite.eu.org/img/delcampe.png"
-   },
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/delcampe-les-adresses-et-les-achats-de-collectionneurs-derobes-lors-dune-cyberattaque/"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/delcampe-mw5j6omoqu90qlrib2"
-   }
-  ],
-  "sources": [
-   "BONJOURLAFUITE",
-   "CYBERATTAQUE_ORG",
-   "FRENCHBREACHES"
-  ],
-  "summary": "Delcampe confirme le téléchargement non autorisé de fichiers contenant des données personnelles de certains utilisateurs les 5-6 novembre 2026.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-11-06",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-8E6C49E09413",
-  "location": "Inconnu",
-  "org": "Pharmagest",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Numérique / Technologie",
-  "sector_status": {
-   "confidence": 0.9,
-   "evidence": "Éditeur de logiciels de gestion d’officine",
-   "evidence_url": "https://pharmagest.com/",
-   "reason": "REFERENCE_EXACT",
-   "status": "referenced"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/pharmagest-une-faille-de-securite-pourrait-exposer-les-donnees-de-patients-de-milliers-de-pharmacies-francaises/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Pharmagest : une faille de sécurité pourrait exposer les données de patients de milliers de pharmacies françaises",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-11-06",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-8E6B412709A5",
-  "location": "France métropolitaine",
-  "org": "Ligne Roset",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Industrie / Manufacture",
-  "sector_status": {
-   "confidence": 0.8,
-   "discarded_source_labels": [
-    "Commerce / Distribution"
-   ],
-   "evidence": "Ligne Roset est une marque française de mobilier contemporain créée en 1973, dont les origines remontent à 1860.",
-   "evidence_url": "https://www.cyberattaque.org/ligne-roset-150-go-de-documents-confidentiels-menaces-de-publication-par-un-ransomware/",
-   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/ligne-roset-150-go-de-documents-confidentiels-menaces-de-publication-par-un-ransomware/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG",
-   "RANSOMWARE_LIVE"
-  ],
-  "summary": "Le groupe de ransomware Akira revendique détenir 150 Go de données internes de Ligne Roset, dont des passeports et des documents financiers.",
-  "threat": "Ransomware",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-11-06",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-2E3AE6A9B2EB",
-  "location": "France métropolitaine",
-  "org": "Centre communal d'action sociale de Dunkerque",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Centre communal d'action sociale de Dunkerque",
-   "evidence_url": "https://frenchbreaches.com/alertes/centre-communal-d-action-sociale-de-dunkerque-ccas-mw45w2n69mvn7m090v4",
-   "reason": "ORGANISATION_NAME_RULE",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/centre-communal-d-action-sociale-de-dunkerque-ccas-mw45w2n69mvn7m090v4"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Le CCAS de Dunkerque voit la republication revendiquée de données personnelles de 66 659 usagers sur un forum de cybercriminels.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
   }
  }
 ]
