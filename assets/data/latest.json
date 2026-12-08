@@ -2,6 +2,142 @@
  {
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
+  "date": "2026-12-08",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-B824D69B71A7",
+  "location": "France métropolitaine",
+  "org": "ZEB",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/pointcarr-mxernf5ik0gr16z745d",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/pointcarr-mxernf5ik0gr16z745d"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Plus de 62 000 enregistrements liés au site de vente en ligne de PointCarré figurent dans une archive divulguée revendiquée par des pirates.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-08",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-9B095D65795F",
+  "location": "France métropolitaine",
+  "org": "ZEB",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/zeb-mxerdr5eiw3ivpcfqea",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/zeb-mxerdr5eiw3ivpcfqea"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Les sites marchands français et belges de ZEB sont visés par une revendication de fuite de données impliquant 173 891 enregistrements.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-08",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-86BEDA849EA5",
+  "location": "France métropolitaine",
+  "org": "Elloha",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Technologie",
+   "evidence_url": "https://frenchbreaches.com/alertes/elloha-mxeykg6swgdw5zfiull",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/elloha-mxeykg6swgdw5zfiull"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "La plateforme de réservation elloha confirme une nouvelle fuite de données de réservations survenue le 3 décembre 2026.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-08",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-645C2AF63448",
+  "location": "France métropolitaine",
+  "org": "Selvi & Cie",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Finance / Assurance",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Selvi & Cie, établissement genevois spécialisé dans la gestion de fortune, est visé par une revendication de piratage.",
+   "evidence_url": "https://frenchbreaches.com/alertes/selvi-cie-mxdw73hxk1dww8xzb48",
+   "reason": "SEMANTIC_ACTIVITY_MATCH",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/selvi-cie-mxdw73hxk1dww8xzb48"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Selvi & Cie visé par une revendication d'INC Ransom affirmant détenir 50 Go de dossiers clients et documents financiers.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
   "date": "2026-12-07",
   "high_sensitivity_data_exposed": false,
   "id": "INC-EDE770273A56",
@@ -33,7 +169,7 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "L’Olympique Lyonnais signale un incident chez un prestataire affectant potentiellement les données personnelles des supporters.",
+  "summary": "Olympique Lyonnais : les données personnelles des supporters menacées après une cyberattaque",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -73,7 +209,7 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "BIOPATH : les numéros de sécurité sociale de patients exposés après une cyberattaque",
+  "summary": "BIOPATH signale un accès non autorisé aux données personnelles de patients après un incident chez un prestataire, incluant des numéros de sécurité sociale.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -151,13 +287,16 @@
   "org": "Megalis Bretagne",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Numérique / Technologie",
+  "sector": "Administration / Collectivité",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Technologie",
-   "evidence_url": "https://frenchbreaches.com/alertes/megalis-bretagne-mxdd8hu3vrixzo2ej4g",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Numérique / Technologie"
+   ],
+   "evidence": "Créé en 1999, Mégalis Bretagne est un syndicat mixte de coopération territoriale réunissant la Région Bretagne, les quatre départements bretons et 60 intercommunalités.",
+   "evidence_url": "https://www.cyberattaque.org/megalis-bretagne-84-340-comptes-utilisateurs-et-des-milliers-de-documents-en-fuite/",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -249,7 +388,7 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Oxatis : le leader européen du e-commerce victime d’une cyberattaque",
+  "summary": "Oxatis confirme une intrusion et le vol d'une partie de sa base de données affectant des boutiques hébergées sur sa plateforme.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "reported"
@@ -430,7 +569,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Un cybercriminel revendique avoir divulgué près de 8 300 enregistrements de la solution MULA, simulateur de revenus en portage salarial.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -504,10 +643,10 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Université de Brest : plus de 30 000 adresses email d’étudiants en fuite",
+  "summary": "Plus de 30 000 adresses email d'étudiants de l'Université de Bretagne Occidentale publiées par un hacker sur un forum.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "confirmed"
   }
  },
  {
@@ -3347,50 +3486,6 @@
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-01",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-F3F4BBC3DF3B",
-  "location": "La Réunion",
-  "org": "SOS Oxygène",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Santé",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Santé",
-   "evidence_url": "https://frenchbreaches.com/alertes/sos-oxygene-piratage-fuite-donnees-710000-patients-mx52ktq92fis1pparfn",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/sos-oxyg-ne-mx52ktq92fis1pparfn"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "VEILLE_LLM",
-    "url": "https://frenchbreaches.com/alertes/sos-oxygene-piratage-fuite-donnees-710000-patients-mx52ktq92fis1pparfn"
-   },
-   {
-    "label": "pasivite.fr",
-    "source": "VEILLE_LLM",
-    "url": "https://pasivite.fr/actualites/alerte-1265-sos-oxygene-confirme-une-cyberattaque-une-base-de-plus-de-713-000-dossiers-est-diffusee"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-12-01",
-  "high_sensitivity_data_exposed": false,
   "id": "INC-EB43578A6B89",
   "location": "France métropolitaine",
   "org": "COM Network",
@@ -4230,6 +4325,55 @@
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-11-30",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-F3F4BBC3DF3B",
+  "location": "La Réunion",
+  "org": "SOS Oxygène",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Santé",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Santé",
+   "evidence_url": "https://frenchbreaches.com/alertes/sos-oxygene-piratage-fuite-donnees-710000-patients-mx52ktq92fis1pparfn",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/sos-oxyg-ne-mx52ktq92fis1pparfn"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "VEILLE_LLM",
+    "url": "https://frenchbreaches.com/alertes/sos-oxygene-piratage-fuite-donnees-710000-patients-mx52ktq92fis1pparfn"
+   },
+   {
+    "label": "pasivite.fr",
+    "source": "VEILLE_LLM",
+    "url": "https://pasivite.fr/actualites/alerte-1265-sos-oxygene-confirme-une-cyberattaque-une-base-de-plus-de-713-000-dossiers-est-diffusee"
+   },
+   {
+    "label": "Cyberattaque.org",
+    "source": "VEILLE_LLM",
+    "url": "https://www.cyberattaque.org/sos-oxygene-confirme-une-cyberattaque-710-000-patients-revendiques/"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
   }
  },
  {

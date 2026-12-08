@@ -1547,7 +1547,10 @@
  },
  "INC-1CC8E58FCD81": {
   "display_summary": "Cartes cadeaux : révélations exclusives sur une vague mondiale de cyberattaques dopées à l’IA",
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Cyberattaque.org alerte sur une succession d'incidents visant les entreprises spécialisées dans l'émission, la distribution et la gestion des cartes cadeaux.",
+   "D'après des notes de réunion, les attaques reposeraient sur des agents d'intelligence artificielle automatisés capables d'accélérer l'analyse d'infrastructures."
+  ],
   "version": 3
  },
  "INC-1CDA6F2D1E3B": {
@@ -1669,10 +1672,10 @@
   "version": 3
  },
  "INC-20A6D48EA0B8": {
-  "display_summary": "Université de Brest : plus de 30 000 adresses email d’étudiants en fuite",
+  "display_summary": "Plus de 30 000 adresses email d'étudiants de l'Université de Bretagne Occidentale publiées par un hacker sur un forum.",
   "summary_paragraphs": [
-   "Un cybercriminel a annoncé la publication d’une base contenant plus de 30 000 enregistrements attribués à l’établissement.",
-   "La revendication est attribuée à l'acteur « Chimera » qui publia la base sur un forum durant la nuit du 6 au 7 décembre 2026."
+   "Un hacker a publié une base de données contenant 30 645 enregistrements avec 30 642 adresses email uniques de l'Université de Bretagne Occidentale.",
+   "Les données exposées se limitent à identifiants internes, identifiants de comptes universitaires, noms et prénoms, et adresses email."
   ],
   "version": 3
  },
@@ -2741,8 +2744,11 @@
   "version": 3
  },
  "INC-3A2AF93E2BB4": {
-  "display_summary": "",
-  "summary_paragraphs": [],
+  "display_summary": "Un cybercriminel revendique avoir divulgué près de 8 300 enregistrements de la solution MULA, simulateur de revenus en portage salarial.",
+  "summary_paragraphs": [
+   "Le pirate affirme avoir publié une base de données volée au site associé à MULA contenant environ 8 300 enregistrements.",
+   "Les données revendiquées comprendraient noms, e-mails, téléphones et départements; pas de mots de passe ni RIB ou SSN dans les extraits."
+  ],
   "version": 3
  },
  "INC-3A4CFEB0905F": {
@@ -4569,6 +4575,27 @@
   ],
   "version": 3
  },
+ "INC-645C2AF63448": {
+  "display_summary": "Selvi & Cie visé par une revendication d'INC Ransom affirmant détenir 50 Go de dossiers clients et documents financiers.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "claimed",
+     "value": "pièces d'identité"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Le groupe INC Ransom affirme détenir 50 Go de données comprenant dossiers d'ouverture de comptes, informations personnelles et documents financiers.",
+   "Aucun élément officiel de Selvi & Cie ne confirme la compromission à la date du 8 décembre 2026."
+  ],
+  "version": 3
+ },
  "INC-64F708830C0C": {
   "display_summary": "RGIS : 30 366 candidatures de son site de recrutement en fuite après une cyberattaque",
   "summary_paragraphs": [
@@ -6322,6 +6349,14 @@
   ],
   "version": 3
  },
+ "INC-86BEDA849EA5": {
+  "display_summary": "La plateforme de réservation elloha confirme une nouvelle fuite de données de réservations survenue le 3 décembre 2026.",
+  "summary_paragraphs": [
+   "Des pirates ont accédé à des dossiers de réservation par une attaque par énumération, consultant noms, coordonnées, dates de séjour et montants.",
+   "Elloha indique que aucune donnée bancaire ni mot de passe n'ont été exposés et que l'attaque a été bloquée le 3 décembre à 21 heures."
+  ],
+  "version": 3
+ },
  "INC-86CBCA54E40B": {
   "display_summary": "Groupe d’imagerie médicale du bassin lorientais (IMBL via Softway Medical)",
   "sensitive_data": {
@@ -7293,6 +7328,14 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-9B095D65795F": {
+  "display_summary": "Les sites marchands français et belges de ZEB sont visés par une revendication de fuite de données impliquant 173 891 enregistrements.",
+  "summary_paragraphs": [
+   "Le groupe N0n revendique une fuite visant ZEB avec 173 891 enregistrements liés aux sites marchands français et belges.",
+   "L'archive divulguée contient 236 846 enregistrements au total et 118,4 Mo de données, couvrant la période du 10 juillet au 8 août 2026."
+  ],
+  "version": 3
+ },
  "INC-9B11A8F11CE1": {
   "display_summary": "",
   "regional_watch": [
@@ -7745,7 +7788,7 @@
   "version": 3
  },
  "INC-A71C37DD1AE4": {
-  "display_summary": "Oxatis : le leader européen du e-commerce victime d’une cyberattaque",
+  "display_summary": "Oxatis confirme une intrusion et le vol d'une partie de sa base de données affectant des boutiques hébergées sur sa plateforme.",
   "sensitive_data": {
    "types": [
     {
@@ -7761,7 +7804,7 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Oxatis reconnaît qu'un tiers non autorisé a copié une partie de sa base de données contenant des données personnelles, des mots de passe et des clés d'accès."
+   "Oxatis a subi une intrusion ayant entraîné le vol d'une partie de sa base de données, dont des données de boutiques hébergées."
   ],
   "version": 3
  },
@@ -8630,7 +8673,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "BlackHatSect0r affirme avoir accédé à un environnement de préproduction de Mégalis Bretagne et exfiltré plusieurs bases de données et des milliers de fichiers."
+   "Le groupe de pirates BlackHatSect0r revendique le piratage de Mégalis Bretagne et l'exfiltration de 373 Mo de données depuis un environnement de préproduction.",
+   "Les fichiers revendiqués comprendraient 2 495 fichiers incluant 84 340 comptes utilisateurs, des données personnelles et des documents administratifs sensibles."
   ],
   "version": 3
  },
@@ -8738,7 +8782,10 @@
  },
  "INC-B5BE0532A690": {
   "display_summary": "Cyberattaque chez LG : la plus grande usine de batteries d’Europe à l’arrêt",
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "LG Energy Solution a interrompu la production de l’ensemble de ses 15 sites industriels pour empêcher la propagation de la cyberattaque.",
+   "L’immense usine polonaise de LG, présentée comme la plus grande d’Europe, restait à l’arrêt parmi les huit sites encore stoppés."
+  ],
   "version": 3
  },
  "INC-B5C36F07A2F9": {
@@ -8876,6 +8923,13 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-B824D69B71A7": {
+  "display_summary": "Plus de 62 000 enregistrements liés au site de vente en ligne de PointCarré figurent dans une archive divulguée revendiquée par des pirates.",
+  "summary_paragraphs": [
+   "Plus de 62 000 enregistrements associés aux sites marchands francophone et néerlandophone de PointCarré figurent dans une archive divulguée."
+  ],
   "version": 3
  },
  "INC-B8A2C026BAC1": {
@@ -11402,9 +11456,10 @@
   "version": 3
  },
  "INC-EACDFCDFFF92": {
-  "display_summary": "BIOPATH : les numéros de sécurité sociale de patients exposés après une cyberattaque",
+  "display_summary": "BIOPATH signale un accès non autorisé aux données personnelles de patients après un incident chez un prestataire, incluant des numéros de sécurité sociale.",
   "summary_paragraphs": [
-   "BIOPATH signale un accès non autorisé aux données de ses patients après un incident chez un prestataire informatique."
+   "BIOPATH a informé ses patients d'un accès non autorisé à certaines données personnelles suite à un incident chez un prestataire.",
+   "Parmi les données potentiellement exposées figurent les numéros de sécurité sociale, dates de naissance et coordonnées."
   ],
   "version": 3
  },
@@ -11662,9 +11717,9 @@
   "version": 3
  },
  "INC-EDE770273A56": {
-  "display_summary": "L’Olympique Lyonnais signale un incident chez un prestataire affectant potentiellement les données personnelles des supporters.",
+  "display_summary": "Olympique Lyonnais : les données personnelles des supporters menacées après une cyberattaque",
   "summary_paragraphs": [
-   "Le club indique qu’une tentative d’intrusion a été détectée le 25 novembre 2026 chez un prestataire technique liée à l’application Groupama Stadium."
+   "Une tentative d’intrusion a été détectée dans un environnement hébergeant des données des utilisateurs de l’application Groupama Stadium."
   ],
   "version": 3
  },
@@ -11923,12 +11978,12 @@
   "regional_watch": [
    {
     "acteur": "36dock (revendiqué, non confirmé)",
-    "admission_reason": "SOS Oxygène confirme une cyberattaque contre son extranet Oxyweb Médecin V1. FrenchBreaches recense dans une base attribuée à l’entreprise 8 475 enregistrements associés au libellé « CPAM de La Réunion », mais SOS Oxygène ne confirme pas que cette base provient de l’extranet attaqué et aucune répartition des patients par territoire n’est publiée. Le périmètre réunionnais est documenté et plausible, mais non démontré.",
-    "impact_connu": "La base diffusée contient des identités, adresses postales, dates de naissance, numéros de Sécurité sociale et organismes de rattachement. 8 475 lignes sont associées au libellé « CPAM de La Réunion » ; ce total ne correspond pas nécessairement à des patients distincts et ne démontre pas leur résidence à La Réunion.",
+    "admission_reason": "SOS Oxygène confirme avoir détecté le 30 novembre 2026 à 8 h 47 un accès externe malveillant à certaines données administratives d’un logiciel et avoir informé des patients d’une violation de données personnelles. FrenchBreaches recense dans une base attribuée à l’entreprise 8 475 enregistrements associés au libellé « CPAM de La Réunion », mais SOS Oxygène ne confirme ni que cette base provient de l’incident détecté ni la répartition des patients par territoire. Le périmètre réunionnais reste documenté et plausible, mais non démontré.",
+    "impact_connu": "SOS Oxygène indique qu’un accès malveillant a pu permettre la consultation de données administratives et a informé des patients par SMS le 7 décembre. La base revendiquée contient des identités, adresses postales, dates de naissance, numéros de Sécurité sociale et organismes de rattachement ; 8 475 lignes sont associées au libellé « CPAM de La Réunion ». Ce total ne correspond pas nécessairement à des patients distincts, ne démontre pas leur résidence à La Réunion et le lien de la base avec l’incident du 30 novembre n’est pas confirmé.",
     "localisation": "La Réunion (périmètre exact non confirmé)",
-    "score": 65,
+    "score": 75,
     "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
-    "statut": "Cyberattaque confirmée ; fuite attribuée et périmètre réunionnais à confirmer"
+    "statut": "Violation de données personnelles confirmée par SOS Oxygène ; périmètre réunionnais et lien avec la base revendiquée à confirmer"
    }
   ],
   "sensitive_data": {
