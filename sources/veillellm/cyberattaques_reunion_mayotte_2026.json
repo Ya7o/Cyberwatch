@@ -5,20 +5,20 @@
       "Mayotte"
     ],
     "year": 2026,
-    "generated_at": "2026-12-07T09:14:29+04:00",
+    "generated_at": "2026-12-08T08:51:45+04:00",
     "record_count": 22,
     "accepted_count": 11,
     "candidate_count": 11,
     "schema": "cyberwatch-veille-v2",
     "watch_result": {
       "new_incidents": 0,
-      "enriched_incidents": 0,
-      "corrected_incidents": 0,
-      "note": "Veille complémentaire menée le 7 décembre 2026 depuis le snapshot courant de main. Aucun nouvel incident, enrichissement ni correctif métier n’est retenu. Les 22 dossiers et leurs dates sont conservés, dont l’enrichissement Jean Joly du 29 septembre, SOS Oxygène du 1er décembre et le suivi BRED du 4 décembre."
+      "enriched_incidents": 1,
+      "corrected_incidents": 1,
+      "note": "Veille complémentaire menée le 8 décembre 2026 depuis le snapshot courant de main. Aucun nouvel incident n’est retenu. Le signal CANDIDATE SOS Oxygène est enrichi par la confirmation d’une violation de données personnelles et corrigé sur sa date : la victime indique avoir détecté l’accès malveillant le 30 novembre 2026 à 8 h 47, et non le 1er décembre. Le lien avec la base revendiquée et le périmètre réel de patients réunionnais restent non confirmés. Les 21 autres dossiers et leurs dates sont conservés, dont Jean Joly du 29 septembre."
     },
     "coverage": {
-      "method": "Veille cumulative Réunion/Mayotte vérifiée le 7 décembre 2026 depuis le snapshot courant de main. Les nouveaux incidents ou signaux publiés les 6 et 7 décembre ont été recherchés séparément des enrichissements des dossiers existants, en privilégiant autorités, communications des victimes et presse locale, puis les sources cyber. Les sources effectivement consultées comprennent BRED Banque Populaire, LINFO.re, Zinfos974, Imaz Press, L’Info Kwezi, Le Journal de Mayotte, ZAP Réunion, Pasivite et La Poste Groupe. Les recherches d’enrichissement ont porté sur BRED, SOS Oxygène, Maileva/Mayotte, Jean Joly, DTPN 974, Transcontinents, Leader Price de Saint-André, L’Île en Glace, Le Tampon/Qilin et CSSM. Aucun changement métier n’a été établi.",
-      "limitations": "La recherche publique indexée n’est pas exhaustive et certaines pages de presse, publications sociales ou communications de victimes peuvent être inaccessibles aux robots. Pour la BRED, aucun élément nouveau ne ventile par territoire les moins de 3 % de clients dont les données sont concernées ; l’exposition de données réunionnaises reste à confirmer. L’Info Kwezi indique explicitement qu’aucune information ne permet de déterminer si des entreprises mahoraises figurent parmi les victimes de Macompta.fr : ce signal reste exclu et la seule utilisation locale du logiciel ne suffit pas. Pour SOS Oxygène, aucune confirmation nouvelle ne relie la base diffusée à l’extranet attaqué ni ne précise la part réunionnaise. Aucune nouvelle notification Maileva n’identifie un organisme client mahorais. Aucun suivi public nouveau n’a été trouvé pour Transcontinents, L’Île en Glace, Le Tampon/Qilin, CSSM, Jean Joly ou DTPN 974. La seconde enseigne réunionnaise touchée par la campagne contre les réfrigérateurs connectés reste non nommée.",
+      "method": "Veille cumulative Réunion/Mayotte vérifiée le 8 décembre 2026 depuis le snapshot courant de main. Les nouveaux incidents ou signaux publiés les 7 et 8 décembre ont été recherchés séparément des enrichissements des dossiers existants, en privilégiant autorités, communications des victimes et presse locale, puis les sources cyber. Les sources effectivement consultées comprennent SOS Oxygène via sa notification aux patients relayée par Cyberattaque.org, FrenchBreaches, Pasivite, BRED Banque Populaire, LINFO.re, Zinfos974, Imaz Press, L’Info Kwezi, Le Journal de Mayotte, Fildactu et Piratage.fr. Les recherches d’enrichissement ont porté sur SOS Oxygène, BRED, Maileva/Mayotte, Jean Joly, DTPN 974, Transcontinents, Leader Price de Saint-André, L’Île en Glace, Le Tampon/Qilin et CSSM. Un enrichissement et une correction datée sont retenus pour SOS Oxygène ; aucun autre changement métier n’a été établi.",
+      "limitations": "La recherche publique indexée n’est pas exhaustive et certaines pages de presse, publications sociales ou communications de victimes peuvent être inaccessibles aux robots. Pour SOS Oxygène, la violation de données administratives et la date de détection sont désormais confirmées par la victime, mais celle-ci ne confirme toujours pas le lien avec la base de 713 492 lignes ni la part réunionnaise ; 8 475 lignes citant la CPAM de La Réunion ne représentent pas nécessairement autant de patients réunionnais. Pour la BRED, aucun élément nouveau ne ventile par territoire les moins de 3 % de clients concernés. Macompta.fr reste exclu faute de victime mahoraise identifiée. Aucune nouvelle notification Maileva n’identifie un organisme client mahorais. Aucun suivi public nouveau n’a été trouvé pour Transcontinents, L’Île en Glace, Le Tampon/Qilin, CSSM, Jean Joly ou DTPN 974. La seconde enseigne réunionnaise touchée par la campagne contre les réfrigérateurs connectés reste non nommée.",
       "excluded_candidates": [
         {
           "organisation": "SFR — cyberattaque nationale de juillet 2026",
@@ -488,24 +488,25 @@
       "evolution": "nouveau"
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-11-30",
       "organisation": "SOS Oxygène",
       "admission": "CANDIDATE",
-      "admission_reason": "SOS Oxygène confirme une cyberattaque contre son extranet Oxyweb Médecin V1. FrenchBreaches recense dans une base attribuée à l’entreprise 8 475 enregistrements associés au libellé « CPAM de La Réunion », mais SOS Oxygène ne confirme pas que cette base provient de l’extranet attaqué et aucune répartition des patients par territoire n’est publiée. Le périmètre réunionnais est documenté et plausible, mais non démontré.",
+      "admission_reason": "SOS Oxygène confirme avoir détecté le 30 novembre 2026 à 8 h 47 un accès externe malveillant à certaines données administratives d’un logiciel et avoir informé des patients d’une violation de données personnelles. FrenchBreaches recense dans une base attribuée à l’entreprise 8 475 enregistrements associés au libellé « CPAM de La Réunion », mais SOS Oxygène ne confirme ni que cette base provient de l’incident détecté ni la répartition des patients par territoire. Le périmètre réunionnais reste documenté et plausible, mais non démontré.",
       "territoire": "La Réunion",
       "localisation": "La Réunion (périmètre exact non confirmé)",
       "secteur": "Santé",
       "type_menace": "Fuite de données",
       "acteur": "36dock (revendiqué, non confirmé)",
-      "statut": "Cyberattaque confirmée ; fuite attribuée et périmètre réunionnais à confirmer",
-      "score_cyberattaque": 65,
-      "impact_connu": "La base diffusée contient des identités, adresses postales, dates de naissance, numéros de Sécurité sociale et organismes de rattachement. 8 475 lignes sont associées au libellé « CPAM de La Réunion » ; ce total ne correspond pas nécessairement à des patients distincts et ne démontre pas leur résidence à La Réunion.",
+      "statut": "Violation de données personnelles confirmée par SOS Oxygène ; périmètre réunionnais et lien avec la base revendiquée à confirmer",
+      "score_cyberattaque": 75,
+      "impact_connu": "SOS Oxygène indique qu’un accès malveillant a pu permettre la consultation de données administratives et a informé des patients par SMS le 7 décembre. La base revendiquée contient des identités, adresses postales, dates de naissance, numéros de Sécurité sociale et organismes de rattachement ; 8 475 lignes sont associées au libellé « CPAM de La Réunion ». Ce total ne correspond pas nécessairement à des patients distincts, ne démontre pas leur résidence à La Réunion et le lien de la base avec l’incident du 30 novembre n’est pas confirmé.",
       "sources": [
         "https://frenchbreaches.com/alertes/sos-oxygene-piratage-fuite-donnees-710000-patients-mx52ktq92fis1pparfn",
-        "https://pasivite.fr/actualites/alerte-1265-sos-oxygene-confirme-une-cyberattaque-une-base-de-plus-de-713-000-dossiers-est-diffusee"
+        "https://pasivite.fr/actualites/alerte-1265-sos-oxygene-confirme-une-cyberattaque-une-base-de-plus-de-713-000-dossiers-est-diffusee",
+        "https://www.cyberattaque.org/sos-oxygene-confirme-une-cyberattaque-710-000-patients-revendiques/"
       ],
-      "synthese": "SOS Oxygène a confirmé le 1er décembre une cyberattaque contre son extranet médical. Une base diffusée le 28 novembre et attribuée à l’entreprise contient 8 475 lignes citant la CPAM de La Réunion selon l’analyse de FrenchBreaches. Le lien entre la base et l’extranet ainsi que le périmètre réel des patients réunionnais restent non confirmés, justifiant le classement CANDIDATE.",
-      "evolution": "nouveau"
+      "synthese": "SOS Oxygène a informé ses patients le 7 décembre d’une violation de données personnelles après avoir détecté le 30 novembre à 8 h 47 un accès externe malveillant à certaines données administratives d’un logiciel. Une base diffusée le 28 novembre et attribuée à l’entreprise contient 8 475 lignes citant la CPAM de La Réunion selon FrenchBreaches. Le lien entre cette base et l’incident ainsi que le périmètre réel des patients réunionnais restent non confirmés, justifiant le maintien en CANDIDATE.",
+      "evolution": "corrige"
     },
     {
       "date": "2026-12-01",
