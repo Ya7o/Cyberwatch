@@ -1,6 +1,463 @@
 [
  {
   "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-09",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-7572524A356D",
+  "location": "France métropolitaine",
+  "org": "Addveo",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Technologie",
+   "evidence_url": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-09",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-FC4F6A4E903B",
+  "location": "France métropolitaine",
+  "org": "AG Insurance",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Finance / Assurance",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Finance",
+   "evidence_url": "https://frenchbreaches.com/alertes/ag-insurance-mxgfxc72tc2xes2xbf",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/ag-insurance-mxgfxc72tc2xes2xbf"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "AG Insurance confirme une fuite potentielle de données clients, incluant des coordonnées bancaires et des numéros de registre national.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-09",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-1CAF326ED6AC",
+  "location": "France métropolitaine",
+  "org": "Bonjour la fuite",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/bonjour-la-fuite.png"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE"
+  ],
+  "summary": "BonjourLaFuite signale une fuite de données concernant Bonjour la fuite.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-09",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-F25B651DED1B",
+  "location": "France métropolitaine",
+  "org": "Cliniques Moncucco et Santa Chiara",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Santé",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Santé",
+   "evidence_url": "https://frenchbreaches.com/alertes/cliniques-moncucco-et-santa-chiara-mxgg0821ima1z3yqaa8",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/cliniques-moncucco-et-santa-chiara-mxgg0821ima1z3yqaa8"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Les cliniques Moncucco et Santa Chiara ont confirmé une fuite liée à une attaque par ransomware.",
+  "threat": "Ransomware",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-09",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-287535C4E576",
+  "location": "France métropolitaine",
+  "org": "Haut-Commissariat des Nations unies pour les réfugiés",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Administration / Collectivité",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "public",
+   "evidence_url": "https://frenchbreaches.com/alertes/haut-commissariat-des-nations-unies-pour-les-r-fugi-s-hcr-mxfvw4xn16jiv92oi9j",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/haut-commissariat-des-nations-unies-pour-les-r-fugi-s-hcr-mxfvw4xn16jiv92oi9j"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Le HCR confirme une violation de données personnelles susceptible de toucher environ 660 000 personnes.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-09",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-7B8EB9CA0D68",
+  "location": "France métropolitaine",
+  "org": "Imo Direct",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/imodirect-mxgbszfuxxgpigoexur",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/imo-direct.png"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/imodirect-mxgbszfuxxgpigoexur"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Fuite confirmée chez Imodirect : documents d’identité et RIB téléchargés sans autorisation.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-09",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-64DA2F389DA8",
+  "location": "France métropolitaine",
+  "org": "La Bonne App",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "La Bonne App permet aux consommateurs de cumuler des points de fidélité et de bénéficier de réductions dans les restaurants participants de cinq enseignes : [étiquette source écartée : Technologie]",
+   "evidence_url": "https://frenchbreaches.com/alertes/la-bonne-app-mxgcorztjooj5euvq6",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/cyberattaque-la-bonne-app-piratee-les-donnees-des-clients-dau-bureau-hippopotamus-et-leon-exposees/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/la-bonne-app-mxgcorztjooj5euvq6"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "La Bonne App signale une violation de données personnelles liée à un incident chez l'un de ses sous-traitants détecté le 29 octobre 2026.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-09",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-3065CC5D6FDF",
+  "location": "France métropolitaine",
+  "org": "La Maison des Travaux",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/maison-travaux.png"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE"
+  ],
+  "summary": "BonjourLaFuite signale une fuite de données concernant La Maison des Travaux.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-09",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-8E4761711353",
+  "location": "France métropolitaine",
+  "org": "Le Five",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/le-five-mxfekuiwkaihvp6dw4",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/le-five-mxfekuiwkaihvp6dw4"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Un cybercriminel revendique la mise en vente d'une base attribuée à Le Five contenant près de 800 000 enregistrements, dont 192 299 adresses e-mail.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-09",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-575386C25644",
+  "location": "Inconnu",
+  "org": "Le Five et 4PADEL",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/le-five-et-4padel-un-hacker-met-en-vente-une-base-de-192-000-adresses-email-de-joueurs/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Un hacker revendique la mise en vente d'une base contenant 799 711 enregistrements incluant des données de clients du réseau Le Five et de 4PADEL.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-09",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-9D08C95992BF",
+  "location": "France métropolitaine",
+  "org": "Printemps",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.9,
+   "evidence": "Audit 2026-09-09 : enseigne de grands magasins de mode luxe beauté et lifestyle.",
+   "evidence_url": "https://www.groupe-printemps.com/printemps",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/printemps-mxferto4t13vyy7c7t"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Printemps fait l'objet d'une revendication crédible pour une fuite de près de 24 000 fiches clients incluant listes de mariage et rendez‑vous.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-09",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-3C6BA7A03C35",
+  "location": "France métropolitaine",
+  "org": "Soulet",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/soulet-mxgcb5kgg3htpz1dg0b",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/soulet-les-donnees-clients-du-specialiste-des-jeux-pour-enfants-en-fuite-apres-une-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/soulet-mxgcb5kgg3htpz1dg0b"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Soulet, fabricant français de jeux de plein air pour enfants, signale une cyberattaque et une fuite potentielle de données clients.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-08",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-D49896D474C5",
+  "location": "France métropolitaine",
+  "org": "Bleu",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Technologie",
+   "evidence_url": "https://frenchbreaches.com/alertes/bleu-via-flatchr-mxgbwocw2huo3jxwvb5",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/bleu.png"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/bleu-via-flatchr-mxgbwocw2huo3jxwvb5"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Bleu signale une possible fuite de données de candidats suite à un incident chez son prestataire de recrutement Flatchr.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-08",
   "high_sensitivity_data_exposed": false,
@@ -31,6 +488,46 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-08",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-D66C0B3CE7AF",
+  "location": "France métropolitaine",
+  "org": "FamilyWall",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Technologie",
+   "evidence_url": "https://frenchbreaches.com/alertes/familywall-mxf42zoppqhr61ujsk",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/familywall-143-millions-de-parents-et-leurs-enfants-revendiques/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/familywall-mxf42zoppqhr61ujsk"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "L'application FamilyWall fait l'objet d'une revendication de ransomware et Kotik affirme avoir dérobé les données de 14,3 millions d'utilisateurs.",
+  "threat": "Ransomware",
+  "threat_status": {
+   "status": "reported"
   }
  },
  {
@@ -1507,6 +2004,40 @@
   "threat": "Ransomware",
   "threat_status": {
    "status": "claimed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-04",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-B07A3D3E61CD",
+  "location": "Inconnu",
+  "org": "Decántalo",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Decántalo, spécialiste espagnol de la vente de vin en ligne également implanté sur le marché français, a été victime d’une cyberattaque le 4 décembre 2026.",
+   "evidence_url": "https://www.cyberattaque.org/decantalo-les-donnees-des-clients-du-caviste-en-ligne-en-fuite-apres-une-cyberattaque/",
+   "reason": "SEMANTIC_ACTIVITY_MATCH",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/decantalo-les-donnees-des-clients-du-caviste-en-ligne-en-fuite-apres-une-cyberattaque/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Decántalo a subi une intrusion via l'infrastructure de son hébergeur le 4 décembre 2026, entraînant l'accès à des données clients.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
   }
  },
  {
@@ -17185,6 +17716,40 @@
   }
  },
  {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-10-22",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-3E6CC9AF2560",
+  "location": "France métropolitaine",
+  "org": "Bazaarvoice",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
   "admission": "CANDIDATE",
   "admission_reason": "Impact opérationnel territorial documenté à Mayotte à la suite d’un incident de sécurité informatique national ; aucune compromission locale, exploitation des vulnérabilités ou fuite de données démontrée. À confirmer.",
   "credentials_or_secrets_exposed": false,
@@ -22354,15 +22919,21 @@
   },
   "source_links": [
    {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/saint-pierre-des-corps-une-cyberattaque-perturbe-ses-systemes/"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/mairie-de-saint-pierre-des-corps-muzs72wmvuffv5f3x98"
    }
   ],
   "sources": [
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "La mairie de Saint-Pierre-des-Corps confirme une cyberattaque paralysant son réseau téléphonique et perturbant une partie de ses services informatiques.",
+  "summary": "Saint-Pierre-des-Corps : une cyberattaque perturbe ses systèmes",
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
@@ -22449,37 +23020,6 @@
   "threat": "Ransomware",
   "threat_status": {
    "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-10-08",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-EF6AF4F03502",
-  "location": "Inconnu",
-  "org": "Saint-Pierre-des-Corps",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/saint-pierre-des-corps-une-cyberattaque-perturbe-ses-systemes/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Saint-Pierre-des-Corps : une cyberattaque perturbe ses systèmes",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
   }
  },
  {

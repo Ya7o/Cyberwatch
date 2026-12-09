@@ -4317,145 +4317,7 @@
    "reason": "SEMANTIC_REJECTED"
   },
   {
-   "attempts": 3,
-   "entry": {
-    "content": "OpenCode  confirme avoir subi une violation de sécurité dans la nuit du  16 au 17 octobre 2026 . L’incident touche  1,4 % des utilisateurs d’OpenCode Console  et concerne exclusivement, selon l’entreprise, un sous-ensemble d’utilisateurs ayant connecté des fournisseurs d’intelligence artificielle externes. \n\n\n\n Dans les notifications adressées aux personnes concernées, OpenCode indique qu’un  accès non autorisé à un ancien système en cours de démantèlement  pourrait avoir exposé les clés de fournisseurs tiers enregistrées dans leurs espaces de travail, notamment des clés permettant d’utiliser les API d’ OpenAI, Anthropic ou Google . \n\n\n\n   \n\n\n\n OpenCode avait les clés permettant d’utiliser les modèles au nom de ses clients \n\n\n\n OpenCode est un agent de développement open source permettant d’utiliser de nombreux modèles d’intelligence artificielle. Son service  OpenCode Console  permet notamment aux entreprises et développeurs de connecter leurs propres comptes chez des fournisseurs comme OpenAI, Anthropic ou Google. \n\n\n\n La documentation d’OpenCode précise que, dans cette configuration,  Console conserve l’identifiant du fournisseur dans le workspace  et l’ajoute automatiquement aux requêtes envoyées vers son API. Les utilisateurs d’une équipe peuvent ainsi exploiter les modèles sans connaître directement la clé enregistrée. \n\n\n\n C’est précisément cette fonctionnalité qui est concernée par l’incident. Les clés enregistrées uniquement en local dans le client OpenCode ne sont pas mentionnées dans l’alerte actuelle. \n\n\n\n Un ancien système aurait permis d’atteindre les clés API \n\n\n\n Les premiers éléments disponibles permettent également de mieux comprendre la formulation utilisée par OpenCode. L’entreprise parle publiquement d’une  « attaque de distillation à grande échelle » , mais la distillation ne semble pas constituer en elle-même le moyen utilisé pour pénétrer dans son infrastructure. \n\n\n\n La notification envoyée aux utilisateurs concernés évoque d’abord un  accès non autorisé à un système legacy  qu’OpenCode était en train de retirer. Des clés de fournisseurs enregistrées dans les workspaces auraient ensuite pu être exposées. \n\n\n\n Ces clés pourraient alors avoir été utilisées pour générer massivement des requêtes vers différents modèles. C’est cette deuxième étape qu’OpenCode associe à une opération de distillation. \n\n\n\n Pourquoi quelqu’un lancerait des millions de requêtes vers GPT, Claude ou Gemini ? \n\n\n\n Dans le domaine de l’intelligence artificielle, la  distillation  consiste à utiliser les réponses d’un modèle puissant pour entraîner ou améliorer un autre modèle. La technique est parfaitement légitime lorsqu’elle est réalisée avec autorisation, mais peut devenir une attaque lorsqu’un acteur cherche à aspirer industriellement les capacités d’un modèle concurrent. \n\n\n\n Anthropic et OpenAI ont justement documenté en 2026 plusieurs campagnes de  distillation adversariale utilisant des centaines de milliers, voire des millions de requêtes  afin de collecter les réponses ou le raisonnement de modèles avancés. \n\n\n\n Dans le cas d’OpenCode, des clés API compromises offriraient un moyen particulièrement intéressant pour un attaquant : les requêtes seraient effectuées  avec les comptes et les quotas des véritables propriétaires des clés , compliquant la détection tout en faisant supporter la consommation à ces derniers. \n\n\n\n Des factures peuvent grimper très rapidement \n\n\n\n Le risque immédiat pour les personnes concernées est donc principalement financier. Une clé API permet d’envoyer des requêtes qui sont ensuite  facturées directement par le fournisseur . La documentation d’OpenCode confirme d’ailleurs que, pour les fournisseurs externes connectés à Console, ce sont bien ces derniers qui facturent les tokens consommés. \n\n\n\n Plusieurs utilisateurs ont déjà signalé en ligne des consommations inhabituelles sur leurs comptes Anthropic ou Google. Ces témoignages restent individuels et  OpenCode n’a pas communiqué de montant global lié à l’incident . \n\n\n\n 1,4 % des utilisateurs de Console, pas 1,4 % de tous les utilisateurs d’OpenCode \n\n\n\n Le chiffre annoncé doit également être correctement interprété. OpenCode ne dit pas que 1,4 % de l’ensemble des utilisateurs de son logiciel open source sont touchés, mais  1,4 % des utilisateurs de son service OpenCode Console . \n\n\n\n L’entreprise n’a pas communiqué le nombre absolu de comptes concernés ni la proportion exacte des utilisateurs de Console qui avaient enregistré un fournisseur externe. Impossible donc, pour le moment, de traduire ce pourcentage en nombre de victimes. \n\n\n\n Les personnes concernées ont reçu un email \n\n\n\n OpenCode affirme avoir identifié les comptes concernés et les avoir  tous prévenus par email dans la matinée du 17 octobre . L’entreprise précise explicitement que les utilisateurs n’ayant reçu aucune notification ne sont pas concernés par l’incident actuellement identifié. \n\n\n\n Les utilisateurs avertis doivent notamment  révoquer et remplacer les clés de fournisseurs enregistrées dans leur workspace  et contrôler leurs historiques d’utilisation chez OpenAI, Anthropic, Google ou tout autre service connecté afin de détecter d’éventuelles requêtes qu’ils n’auraient pas générées. \n\n\n\n L’incident est toujours en cours \n\n\n\n OpenCode indique travailler directement avec  Anthropic, OpenAI et Google  pour contenir l’opération. Au moment de la publication de cette alerte, l’entreprise considère toujours l’incident comme en cours et refuse donc de détailler davantage la méthode employée par l’attaquant. \n\n\n\n Aucune indication ne permet pour l’instant d’affirmer que des mots de passe, conversations, dépôts de code ou données bancaires d’utilisateurs ont été récupérés.  Le périmètre confirmé concerne pour le moment les clés de fournisseurs externes potentiellement exposées dans certains workspaces Console . Un retour technique complet sera nécessaire pour comprendre comment un système en cours de démantèlement permettait encore d’atteindre des secrets capables de générer des dépenses chez plusieurs géants de l’IA.",
-    "entity": "",
-    "event_date": "",
-    "location": "",
-    "organisation": "",
-    "published": "2026-10-17",
-    "sector": "",
-    "source_item_id": "4347",
-    "source_metadata": {
-     "rich_facts": {
-      "affected_counts": [],
-      "affected_datasets": [],
-      "affected_systems": [],
-      "claims": [
-       {
-        "date": "",
-        "evidence": "La documentation d’OpenCode précise que, dans cette configuration,  Console conserve l’identifiant du fournisseur dans le workspace  et l’ajoute automatiquement aux requêtes envoyées vers son API.",
-        "status": "hypothesis",
-        "type": "data_type",
-        "value": "identifiants"
-       },
-       {
-        "date": "",
-        "evidence": "Des factures peuvent grimper très rapidement",
-        "status": "hypothesis",
-        "type": "data_type",
-        "value": "factures"
-       },
-       {
-        "date": "",
-        "evidence": "Les personnes concernées ont reçu un email",
-        "status": "unknown",
-        "type": "data_type",
-        "value": "adresses e-mail"
-       },
-       {
-        "date": "",
-        "evidence": "OpenCode affirme avoir identifié les comptes concernés et les avoir  tous prévenus par email dans la matinée du 17 octobre .",
-        "status": "claimed",
-        "type": "data_type",
-        "value": "adresses e-mail"
-       },
-       {
-        "date": "2026-10-17",
-        "evidence": "OpenCode confirme avoir subi une violation de sécurité dans la nuit du 16 au 17 octobre 2026.",
-        "kind": "statement",
-        "scope": "Chronologie",
-        "status": "confirmed",
-        "value": "OpenCode confirme avoir subi une violation de sécurité dans la nuit du 16 au 17 octobre 2026."
-       }
-      ],
-      "data_types": [
-       {
-        "date": "",
-        "evidence": "La documentation d’OpenCode précise que, dans cette configuration,  Console conserve l’identifiant du fournisseur dans le workspace  et l’ajoute automatiquement aux requêtes envoyées vers son API.",
-        "status": "hypothesis",
-        "value": "identifiants"
-       },
-       {
-        "date": "",
-        "evidence": "Des factures peuvent grimper très rapidement",
-        "status": "hypothesis",
-        "value": "factures"
-       },
-       {
-        "date": "",
-        "evidence": "Les personnes concernées ont reçu un email",
-        "status": "unknown",
-        "value": "adresses e-mail"
-       },
-       {
-        "date": "",
-        "evidence": "OpenCode affirme avoir identifié les comptes concernés et les avoir  tous prévenus par email dans la matinée du 17 octobre .",
-        "status": "claimed",
-        "value": "adresses e-mail"
-       }
-      ],
-      "data_volumes": [],
-      "profile": {
-       "chars": 6249,
-       "claims": 4,
-       "dates": 2,
-       "hypotheses": 2,
-       "numbers": 0,
-       "sentences": 46
-      },
-      "relations": [],
-      "semantic": {
-       "used": false
-      },
-      "timeline": [
-       {
-        "date": "2026-10-17",
-        "event": "OpenCode confirme avoir subi une violation de sécurité dans la nuit du 16 au 17 octobre 2026.",
-        "evidence": "OpenCode confirme avoir subi une violation de sécurité dans la nuit du 16 au 17 octobre 2026.",
-        "status": "confirmed"
-       }
-      ],
-      "version": "2",
-      "vulnerabilities": []
-     }
-    },
-    "summary": "OpenCode confirme avoir subi une violation de sécurité dans la nuit du 16 au 17 octobre 2026. L’incident…",
-    "threat": "",
-    "title": "OpenCode piraté : les clés API OpenAI, Anthropic et Google exposées",
-    "url": "https://www.cyberattaque.org/cyberattaque-opencode-pirate-les-cles-api-openai-anthropic-et-google-exposees/"
-   },
-   "exhausted_fields": {},
-   "field_reasons": {
-    "threat_candidate": "CONFIDENCE_REJECTED"
-   },
-   "first_queued_at": "2026-10-18T11:49:41.067919+00:00",
-   "item": {
-    "Collected_As_Of": "2026-10-18T15:49:09.262003+04:00",
-    "Event_Date": "",
-    "Item_ID": "ITM-08a82a92c382def3",
-    "Location": "Inconnu",
-    "Organisation_Key": "opencode",
-    "Organisation_Raw": "OpenCode",
-    "Published_Date": "2026-10-17",
-    "Sector": "Inconnu",
-    "Source_ID": "CYBERATTAQUE_ORG",
-    "Source_Item_ID": "4347",
-    "Threat": "Incident tiers",
-    "Threat_Raw": "",
-    "Title": "OpenCode piraté : les clés API OpenAI, Anthropic et Google exposées",
-    "URL": "https://www.cyberattaque.org/cyberattaque-opencode-pirate-les-cles-api-openai-anthropic-et-google-exposees/"
-   },
-   "key": "ITM-08a82a92c382def3:45ae7cfdf27dfe3bc6884def5491893e2162fe955ad889a3dd5009824e6a3af1",
-   "last_queued_at": "2026-12-08T19:12:21.800754+00:00",
-   "pending_fields": [
-    "threat_candidate"
-   ],
-   "reason": "TECHNICAL_FAILURE"
-  },
-  {
-   "attempts": 3,
+   "attempts": 4,
    "entry": {
     "content": "Des  passeports, cartes d’identité, RIB, documents de Sécurité sociale et certificats médicaux  figurent dans une nouvelle fuite revendiquée par le hacker  ChimeraZ . La cible :  Vackelys , une plateforme française utilisée pour gérer les inscriptions à des colonies de vacances, stages sportifs, séjours linguistiques et classes de découverte. \n\n\n\n Le pirate affirme avoir récupéré  17 348 lignes concernant 3 553 personnes , accompagnées de  2 070 fichiers pour un volume total de 5,75 Go . L’ensemble est proposé à la vente depuis le 17 octobre 2026. \n\n\n\n   \n\n\n\n Vackelys centralise précisément les documents nécessaires aux séjours \n\n\n\n Développé par  CUBIQ , une société du groupe AXALTIS, Vackelys est un logiciel web destiné notamment aux organisateurs de séjours pour enfants. La plateforme gère les réservations, les participants, leurs représentants légaux, les paiements et les documents administratifs nécessaires avant un départ. \n\n\n\n La documentation officielle de Vackelys indique elle-même que son « dossier de voyage » peut centraliser  fiches sanitaires, attestations d’assurance maladie, cartes européennes d’assurance maladie, cartes d’identité, passeports, autorisations de sortie du territoire et certificats médicaux . Les familles peuvent directement envoyer ces pièces depuis leur espace personnel. \n\n\n\n L’échantillon contient réellement des centaines de références à ces documents \n\n\n\n  Cyberattaque.org s’est procuré les échantillons diffusés par ChimeraZ.  Nous avons notamment analysé 950 dossiers de participants. Ils correspondent à 779 identifiants de participants différents, confirmant qu’une même personne peut apparaître dans plusieurs lignes. \n\n\n\n Dans ce seul échantillon, les fichiers effectivement référencés comprennent notamment  54 cartes d’identité, 48 passeports, 30 documents liés à la vaccination, 22 autorisations parentales de sortie du territoire, 21 attestations de droits à l’Assurance maladie, 20 cartes européennes d’assurance maladie et 12 certificats médicaux . \n\n\n   \n\n\n La présence d’un document dans les formalités d’un dossier ne signifie pas systématiquement qu’il a été transmis. Mais de nombreux enregistrements contiennent bien un chemin vers un fichier PDF ou une image réellement téléversée sur la plateforme. \n\n\n\n Des mineurs avec leurs données de santé et celles de leurs parents \n\n\n\n La nature des documents rend cette fuite particulièrement préoccupante. Cyberattaque.org a pu consulter des exemples d’ autorisations de sortie du territoire concernant des mineurs . Ces formulaires contiennent notamment identité, date et lieu de naissance de l’enfant, identité du parent, adresse familiale, téléphone, email et signature. \n\n\n\n D’autres pièces sont encore plus sensibles. Un dossier d’inscription à un séjour comporte une véritable  fiche sanitaire  avec allergies, antécédents, hospitalisations, traitements, vaccinations et informations sur l’état de santé de l’enfant. \n\n\n\n Des certificats médicaux concernant des enfants apparaissent également, ainsi que des attestations de droits à l’Assurance maladie comportant des  numéros de Sécurité sociale . \n\n\n   \n\n\n Des RIB associés aux cautions de 500 euros \n\n\n\n Les données financières sont elles aussi concernées. Une formalité baptisée  « Caution (500€) »  apparaît dans la quasi-totalité des 950 lignes étudiées. Plusieurs des documents correspondants analysés par Cyberattaque.org sont directement des  relevés d’identité bancaire contenant titulaire, adresse, IBAN et BIC . \n\n\n   \n\n\n La combinaison est particulièrement dangereuse : une même infrastructure peut donc associer l’identité d’un participant ou de ses parents avec des documents d’identité, informations médicales et coordonnées bancaires. \n\n\n\n Les fichiers étaient encore alimentés en septembre 2026 \n\n\n\n Il ne s’agit pas uniquement d’anciens dossiers archivés. Dans l’échantillon analysé, les horodatages associés aux pièces envoyées s’étendent de  mars à septembre 2026 . Le fichier le plus récent observé est daté du  21 septembre 2026 , moins d’un mois avant la revendication. \n\n\n\n Plusieurs documents concernent directement des séjours organisés pendant l’été 2026. Certains formulaires et autorisations restent même valables jusqu’en 2027. \n\n\n\n Les Compagnons des Jours Heureux apparaissent dans plusieurs dossiers \n\n\n\n Les fichiers montrent également que les personnes concernées ne sont pas nécessairement des clients directs de Vackelys. Plusieurs documents proviennent par exemple des  Compagnons des Jours Heureux (CJH) , une association organisant depuis plusieurs décennies des séjours de vacances pour des jeunes. \n\n\n\n C’est cohérent avec le fonctionnement de Vackelys : le logiciel est utilisé par des organisateurs de séjours qui y centralisent ensuite les données et documents de leurs propres participants. Le périmètre pourrait donc concerner plusieurs structures clientes de la plateforme, même si l’échantillon disponible ne permet pas encore d’en dresser une liste exhaustive. \n\n\n\n Des chemins internes du serveur apparaissent directement dans les données \n\n\n\n La structure technique des enregistrements est également intéressante. Plusieurs lignes contiennent non seulement le nom du fichier, mais également son  chemin absolu sur le serveur , sous une forme de type  /var/www/html/public/assets/pdf/formaliterempir/... , ainsi qu’un horodatage. \n\n\n\n Cela évoque davantage une extraction depuis l’application, sa base de données ou une API interne qu’un simple scraping du site public. Le fait que le chemin comporte le répertoire « public » ne permet toutefois pas d’affirmer que ces documents étaient directement accessibles sur Internet sans authentification. \n\n\n\n Une faille de contrôle d’accès, un compte compromis, une API insuffisamment protégée ou un accès direct au stockage documentaire pourraient expliquer l’extraction.  ChimeraZ ne fournit cependant aucun élément technique permettant de déterminer le point d’entrée utilisé.  \n\n\n\n Pour des mineurs, certains documents resteront sensibles pendant des années \n\n\n\n Contrairement à un mot de passe, une copie de passeport, une ancienne signature, une date de naissance ou un numéro de Sécurité sociale ne peuvent pas simplement être remplacés après une fuite. \n\n\n\n Ces informations peuvent faciliter des  usurpations d’identité, fraudes bancaires, faux messages adressés aux parents ou tentatives de phishing  en se faisant passer pour l’organisateur d’un séjour. Dans le cas des mineurs, les autorisations parentales et fiches sanitaires exposent en plus des informations sur toute la cellule familiale. \n\n\n\n À ce stade,  Cyberattaque.org n’a identifié aucune confirmation publique de Vackelys ou de CUBIQ . Les 3 553 personnes et les 2 070 fichiers restent donc des volumes revendiqués par ChimeraZ. Mais les échantillons suffisent déjà à montrer que la fuite porte sur des documents administratifs bien réels et, pour certains, extrêmement sensibles.",
     "entity": "",
@@ -4803,7 +4665,10 @@
     "url": "https://www.cyberattaque.org/cyberattaque-contre-vackelys-passeports-rib-et-donnees-medicales-de-mineurs-en-fuite/"
    },
    "exhausted_fields": {},
-   "field_reasons": {},
+   "field_reasons": {
+    "activity_description": "ACTIVITY_NOT_DESCRIBED",
+    "activity_sector_match": "NO_VALID_ACTIVITY_PAIR"
+   },
    "first_queued_at": "2026-10-18T11:49:41.433352+00:00",
    "item": {
     "Collected_As_Of": "2026-10-18T15:49:09.262003+04:00",
@@ -4822,15 +4687,15 @@
     "URL": "https://www.cyberattaque.org/cyberattaque-contre-vackelys-passeports-rib-et-donnees-medicales-de-mineurs-en-fuite/"
    },
    "key": "ITM-845c80dd90d3096b:fc41a9f229fb17bba341303002e2720c2c4279e5e4de2560e75374ca663ad986",
-   "last_queued_at": "2026-12-08T19:12:22.056803+00:00",
+   "last_queued_at": "2026-12-09T21:54:43.496539+00:00",
    "pending_fields": [
     "activity_description",
     "activity_sector_match"
    ],
-   "reason": "TECHNICAL_FAILURE"
+   "reason": "SEMANTIC_REJECTED"
   },
   {
-   "attempts": 2,
+   "attempts": 3,
    "entry": {
     "content": "Un mois après une première exposition massive de données liée à la   Centrale Canine  , le hacker  ChimeraZ  revendique cette fois la mise en vente d’une base beaucoup plus volumineuse :  1 484 442 lignes  provenant selon lui de Centrale-Canine.fr. \n\n\n\n Attention au chiffre : il ne s’agit pas de 1,48 million de personnes. Les enregistrements correspondent essentiellement à des  fiches de chiens enregistrés dans les bases de la Centrale Canine , auxquelles sont associées des informations sur leurs éleveurs. ChimeraZ annonce notamment  39 893 adresses email . \n\n\n\n   \n\n\n\n Noms des chiens, races, puces et identité des éleveurs \n\n\n\n  Cyberattaque.org s’est procuré l’échantillon de 1 000 lignes diffusé par ChimeraZ  et en a analysé le contenu. Les fiches comportent systématiquement le nom du chien, sa race, son sexe, sa date de naissance et un identifiant interne. \n\n\n\n Dans cet échantillon,  981 fiches sur 1 000 comportent également un numéro d’identification , généralement une puce électronique mais parfois un ancien tatouage. Le nom de l’éleveur apparaît dans 972 enregistrements et un affixe d’élevage dans 627. \n\n\n\n Les  1 000 lignes contiennent toutes une adresse email d’éleveur . Cyberattaque.org en dénombre 607 différentes, ce qui illustre parfaitement pourquoi le nombre de lignes ne doit pas être assimilé au nombre de personnes : un même éleveur peut apparaître avec plusieurs chiens. \n\n\n\n L’échantillon remonte jusqu’aux années 1980 \n\n\n\n Les données paraissent couvrir une période particulièrement longue. Parmi les 1 000 fiches étudiées, les dates de naissance des chiens s’étendent de  1980 à septembre 2021 . \n\n\n\n Aucun animal né après 2021 n’apparaît dans cet échantillon. Cela ne signifie pas nécessairement que la base complète s’arrête à cette date, mais ce constat laisse envisager un  export historique  plutôt qu’une copie fidèle et actuelle de l’ensemble des données détenues en octobre 2026. \n\n\n\n Un mois plus tôt, 122 147 personnes avaient déjà été exposées \n\n\n\n La Centrale Canine avait déjà fait parler d’elle en  septembre 2026 , après la récupération massive de données concernant  122 147 personnes . \n\n\n\n Mais l’organisation avait alors apporté une précision importante :  ses systèmes n’avaient pas été piratés . Les informations avaient été récupérées en interrogeant massivement un point d’accès accessible publiquement et lié notamment à son environnement d’expositions canines. Il s’agissait donc d’un phénomène de scraping plutôt que d’une intrusion dans son système d’information. \n\n\n\n Cette nouvelle « base » pourrait elle aussi provenir de données consultables publiquement \n\n\n\n La revendication de ChimeraZ doit donc être considérée avec prudence. La Centrale Canine exploite notamment  LOF Select , un service qui permet au public de consulter les informations détenues sur les chiens de race : généalogie, identification, résultats, santé ou encore descendance. \n\n\n\n La Centrale Canine présente elle-même LOF Select comme un outil ouvert permettant de rechercher les chiens enregistrés, y compris à partir de leur nom ou de leur numéro d’identification. \n\n\n\n La structure de l’échantillon – nom du chien, race, sexe, naissance, affixe, identification et éleveur – est donc  compatible avec des informations issues de cet écosystème public . La présence des emails d’éleveurs pose néanmoins la question du niveau exact d’information accessible et de la méthode utilisée pour constituer l’archive. \n\n\n\n À ce stade,  aucun élément fourni par ChimeraZ ne démontre une intrusion dans les serveurs de la Centrale Canine . Un scraping massif, comme lors de l’incident de septembre, reste donc une hypothèse crédible. \n\n\n\n Le LOF constitue une gigantesque base historique du monde canin français \n\n\n\n La Centrale Canine est l’organisme chargé de tenir le  Livre des Origines Français (LOF) , registre généalogique officiel des chiens de race en France. Créé en 1885, il contient naturellement un très grand nombre de chiens enregistrés au fil des décennies. \n\n\n\n La présence de plus d’un million de fiches animales dans une extraction est donc parfaitement plausible sans que cela représente pour autant plus d’un million de propriétaires ou d’éleveurs. En 2025 seulement, près de  200 000 nouvelles inscriptions de chiens au LOF  ont encore été enregistrées. \n\n\n\n Le risque concerne surtout les éleveurs identifiables derrière les chiens \n\n\n\n Les données relatives aux animaux ne présentent pas le même risque qu’une base contenant des mots de passe ou des coordonnées bancaires. En revanche, la présence simultanée de  l’adresse email d’un éleveur, de son identité ou de son affixe et des informations précises sur ses chiens  permet de construire des messages extrêmement crédibles. \n\n\n\n Un attaquant pourrait par exemple se faire passer pour la Centrale Canine en citant le nom, la race ou le numéro d’identification réel d’un animal pour réclamer un paiement, annoncer un problème de dossier LOF ou diriger l’éleveur vers une fausse interface de connexion. \n\n\n\n Cette deuxième affaire en seulement quelques semaines pose surtout une question différente de celle d’une cyberattaque classique :  combien de données peut-on extraire automatiquement des services publics de la Centrale Canine avant qu’une consultation légitime ne devienne une aspiration massive de sa base ?",
     "entity": "",
@@ -5042,7 +4907,10 @@
     "url": "https://www.cyberattaque.org/cyberattaque-centrale-canine-148-million-de-chiens-avec-puces-et-emails-deleveurs-en-fuite/"
    },
    "exhausted_fields": {},
-   "field_reasons": {},
+   "field_reasons": {
+    "activity_description": "ACTIVITY_NOT_DESCRIBED",
+    "activity_sector_match": "CONFIDENCE_REJECTED"
+   },
    "first_queued_at": "2026-10-18T11:49:41.805177+00:00",
    "item": {
     "Collected_As_Of": "2026-10-18T15:49:09.262003+04:00",
@@ -5061,15 +4929,15 @@
     "URL": "https://www.cyberattaque.org/cyberattaque-centrale-canine-148-million-de-chiens-avec-puces-et-emails-deleveurs-en-fuite/"
    },
    "key": "ITM-2870ee5f5146e15f:bc2e4a151c039608a51d93a68c98b657ceac45931e69c346c26645a996f1e406",
-   "last_queued_at": "2026-12-08T19:12:22.285227+00:00",
+   "last_queued_at": "2026-12-09T21:54:47.120644+00:00",
    "pending_fields": [
     "activity_description",
     "activity_sector_match"
    ],
-   "reason": "TECHNICAL_FAILURE"
+   "reason": "SEMANTIC_REJECTED"
   },
   {
-   "attempts": 2,
+   "attempts": 3,
    "entry": {
     "content": "Une nouvelle obédience maçonnique française apparaît dans une fuite de données. Le hacker  ChimeraZ  revendique la publication d’une base attribuée à la  Grande Loge Féminine de France (GLFF) , avec  987 comptes  annoncés. \n\n\n\n La fuite a été publiée le  17 octobre 2026 . Elle est particulièrement sensible car les fichiers ne contiennent pas seulement des adresses email : ils permettent d’associer des identités à la Grande Loge Féminine de France et comprennent également un fichier distinct consacré à des  comptes disposant de droits d’administration . \n\n\n\n Une obédience qui rassemble près de 14 000 femmes \n\n\n\n Créée en 1945, la  Grande Loge Féminine de France  est une obédience maçonnique exclusivement féminine. Elle indique aujourd’hui réunir près de  14 000 membres au sein de plus de 450 loges , en France mais également en Outre-mer et à l’étranger. \n\n\n\n Dans ce contexte, l’identification d’une personne comme membre ou responsable d’une organisation maçonnique constitue déjà une information particulièrement sensible. La GLFF elle-même rappelle sur son site que certaines membres souhaitent conserver une forme de discrétion autour de cet engagement personnel. \n\n\n\n Des noms, emails et mots de passe très courts dans le premier fichier \n\n\n\n  Cyberattaque.org s’est procuré les deux fichiers diffusés par ChimeraZ et a analysé leur contenu.  Le principal export contient  961 fiches utilisateurs exploitables , malgré un fichier présenté comme comprenant 964 utilisateurs. \n\n\n\n On y retrouve notamment des  noms et prénoms, adresses email, identifiants internes, catégories de compte et un champ explicitement nommé « motdepasse » . \n\n\n\n Ce dernier attire particulièrement l’attention : dans l’immense majorité des enregistrements examinés, il contient une  courte valeur numérique de quatre ou cinq chiffres , sans apparence de hachage cryptographique. Il serait néanmoins imprudent d’affirmer sans connaître le fonctionnement de l’ancienne application que ces valeurs correspondent encore à des mots de passe utilisables aujourd’hui. \n\n\n\n Les emails ne sont pas exclusivement hébergés sur le domaine glff.org : l’export comporte également de nombreuses adresses personnelles provenant de services comme Gmail, Orange, Wanadoo, Yahoo, Free ou Hotmail. \n\n\n\n 22 comptes administratifs apparaissent dans un second fichier \n\n\n\n Le deuxième CSV est encore plus intéressant. Cyberattaque.org y compte  22 comptes  après exclusion de la ligne d’en-tête, répartis entre  18 administrateurs, trois super-administrateurs et un éditeur . \n\n\n\n Les adresses concernées correspondent à différentes fonctions ou structures de la GLFF. Les mots de passe ne sont cette fois pas présents sous forme lisible : le fichier contient des  empreintes hexadécimales de 32 caractères , un format compatible avec d’anciens mécanismes de hachage. \n\n\n\n Autre faiblesse visible : plusieurs comptes administratifs partagent exactement la  même empreinte de mot de passe . Dans le fichier analysé, une même valeur est utilisée par cinq comptes différents et une seconde par deux autres comptes, ce qui suggère une réutilisation de secrets entre plusieurs accès. \n\n\n\n 987 lignes revendiquées, mais 983 enregistrements présents dans les fichiers analysés \n\n\n\n Les chiffres publiés par ChimeraZ présentent une petite incohérence avec les fichiers récupérés par Cyberattaque.org. Le hacker annonce  987 lignes  et présente ses deux exports comme contenant 964 utilisateurs et 23 administrateurs. \n\n\n\n Après lecture des CSV et exclusion des en-têtes, Cyberattaque.org compte en réalité  961 enregistrements utilisateurs et 22 comptes administratifs, soit 983 lignes de données . Cette différence de quatre enregistrements peut provenir d’une version légèrement différente des fichiers ou du mode de comptage utilisé par le pirate. \n\n\n\n La fuite semble viser un ancien extranet de la GLFF \n\n\n\n Un élément découvert lors de nos recherches permet de nuancer le risque immédiat lié aux identifiants. La GLFF dispose aujourd’hui d’un nouvel espace membres baptisé  EPONA , pour « Espace Partagé d’Outils de Navigation et d’Administration ». \n\n\n\n L’ancien extranet de l’organisation affiche désormais explicitement qu’il est  fermé  et renvoie les utilisatrices vers EPONA. Plus important encore, la GLFF indique que  « votre mot de passe extranet n’est plus valable »  et impose la génération d’un nouveau mot de passe lors de la première connexion au nouvel outil. \n\n\n\n La structure des fichiers publiés et la présence d’adresses fonctionnelles liées à l’extranet rendent donc plausible l’hypothèse d’une  ancienne base issue du précédent système . Les CSV ne contiennent toutefois aucune date permettant d’établir quand cette extraction aurait été réalisée. \n\n\n\n Le risque dépasse la simple compromission d’un mot de passe \n\n\n\n Même si les anciens mots de passe ne fonctionnent plus sur EPONA, la fuite conserve une valeur importante pour des attaquants. Elle fournit une liste permettant potentiellement d’ identifier plusieurs centaines de femmes liées à la Grande Loge Féminine de France , avec leurs coordonnées électroniques et parfois leur rôle au sein de l’organisation. \n\n\n\n Ces informations peuvent faciliter du  phishing extrêmement ciblé  en usurpant l’identité de la GLFF, de son grand secrétariat ou d’une structure régionale. La réutilisation éventuelle d’un ancien mot de passe sur un autre service constitue également un risque pour les personnes concernées. \n\n\n\n Cette publication arrive enfin dans un contexte inhabituel : en moins de 24 heures, une autre fuite a été revendiquée contre la  Grande Loge Traditionnelle de France , avec cette fois plusieurs milliers de documents annoncés. Les deux publications proviennent toutefois de hackers différents et  rien ne permet à ce stade de relier techniquement les deux incidents .",
     "entity": "",
@@ -5381,7 +5249,10 @@
     "url": "https://www.cyberattaque.org/franc-maconnerie-987-comptes-de-la-grande-loge-feminine-de-france-diffuses-dont-des-acces-administrateurs/"
    },
    "exhausted_fields": {},
-   "field_reasons": {},
+   "field_reasons": {
+    "activity_description": "ACTIVITY_IDENTITY_AMBIGUOUS",
+    "activity_sector_match": "NO_VALID_ACTIVITY_PAIR"
+   },
    "first_queued_at": "2026-10-18T11:49:41.979940+00:00",
    "item": {
     "Collected_As_Of": "2026-10-18T15:49:09.262003+04:00",
@@ -5400,15 +5271,15 @@
     "URL": "https://www.cyberattaque.org/franc-maconnerie-987-comptes-de-la-grande-loge-feminine-de-france-diffuses-dont-des-acces-administrateurs/"
    },
    "key": "ITM-5713b1ba160bb60e:c2542334aa10cf9762742ecdaf27504224b521a3a572268660f0a062c64a653d",
-   "last_queued_at": "2026-12-08T19:12:22.514546+00:00",
+   "last_queued_at": "2026-12-09T21:54:49.872886+00:00",
    "pending_fields": [
     "activity_description",
     "activity_sector_match"
    ],
-   "reason": "TECHNICAL_FAILURE"
+   "reason": "SEMANTIC_REJECTED"
   },
   {
-   "attempts": 2,
+   "attempts": 3,
    "entry": {
     "content": "La  Région Hauts-de-France  apparaît une nouvelle fois dans les revendications du hacker  ChimeraZ . Le pirate affirme avoir récupéré  270 Mo de données provenant de la plateforme PRREL , un service régional destiné à accompagner les lycéens et étudiants vers les études supérieures. \n\n\n\n La fuite publiée le  17 octobre 2026  concernerait  1 066 personnes , dont 469 élèves et 597 parents ou représentants légaux. Elle comprendrait également  723 fichiers , avec des dossiers de candidature, attestations d’assurance, chartes signées et autres justificatifs transmis dans le cadre du dispositif. \n\n\n\n   \n\n\n\n Le PRREL accompagne notamment des lycéens en difficulté ou boursiers \n\n\n\n Le  Programme Régional de Réussite en Études Longues (PRREL)  est porté par la Région Hauts-de-France avec plusieurs établissements d’enseignement supérieur. Il propose notamment du tutorat, une aide à l’orientation et un accompagnement pédagogique aux jeunes préparant leur entrée dans le supérieur. \n\n\n\n La plateforme  prrel.hautsdefrance.fr  centralise les candidatures au dispositif. Les dossiers peuvent donc contenir des informations dépassant largement une simple identité ou une adresse email. \n\n\n\n Les fichiers correspondent précisément aux chiffres avancés par le hacker \n\n\n\n  Cyberattaque.org s’est procuré les fichiers diffusés par ChimeraZ et a analysé leur contenu.  Un premier export contient  533 demandes . Après dédoublonnage des noms présents dans ces dossiers, Cyberattaque.org retrouve bien  469 élèves différents , soit exactement le chiffre annoncé par le pirate. \n\n\n\n Les données contiennent également  551 adresses email différentes et 543 numéros de téléphone différents , là encore exactement les volumes communiqués dans la revendication. \n\n\n\n Un autre détail renforce la cohérence de l’ensemble : les 533 candidatures référencent au total  721 documents déposés . En ajoutant les deux fichiers JSON servant d’index aux données, on retombe précisément sur les  723 fichiers  annoncés par ChimeraZ. \n\n\n\n Orientation, difficultés scolaires et coordonnées des parents \n\n\n\n Les dossiers exposent une quantité importante d’informations sur le parcours des élèves :  niveau scolaire précédent et actuel, niveau d’études envisagé, études souhaitées, métier envisagé, origine de la candidature au dispositif et motivations personnelles . \n\n\n\n Certains champs sont rédigés librement par les jeunes et peuvent révéler leurs  difficultés dans certaines matières, leurs inquiétudes pour le baccalauréat ou Parcoursup et leurs projets professionnels . \n\n\n\n Les représentants légaux sont également largement exposés avec leurs  noms, prénoms, emails, téléphones et adresses postales complètes . Plusieurs demandes comportent les coordonnées des deux parents. \n\n\n\n Des attestations d’assurance et des documents signés dans l’archive \n\n\n\n Le deuxième ensemble analysé par Cyberattaque.org permet de comprendre ce qui se cache derrière les simples références aux documents. On y trouve notamment des  chartes PRREL, attestations d’assurance scolaire et extrascolaire, attestations de responsabilité civile et justificatifs administratifs . \n\n\n\n Certains documents comportent des  dates de naissance, adresses personnelles, références de contrats d’assurance et informations concernant les responsables légaux . Des attestations d’hébergement apparaissent également dans les fichiers. \n\n\n\n Plusieurs chartes sont destinées à être signées par l’élève et, lorsqu’il est mineur, par ses représentants légaux. La fuite ne concerne donc pas uniquement des données saisies dans un formulaire :  de véritables documents administratifs transmis par les familles sont concernés . \n\n\n\n Des documents de l’année scolaire 2026-2027 \n\n\n\n L’archive contient des dossiers provenant de plusieurs années scolaires, mais elle ne ressemble pas à une vieille sauvegarde abandonnée. Cyberattaque.org a notamment retrouvé des  attestations valables pour l’année scolaire 2026-2027 , dont certaines ont été établies en septembre 2026. \n\n\n\n Les données semblent donc avoir été alimentées jusqu’à une période très proche de la publication de la fuite. \n\n\n\n Les Hauts-de-France avaient déjà été frappés deux semaines plus tôt \n\n\n\n Cette nouvelle revendication intervient seulement deux semaines après une  cyberattaque majeure touchant déjà des données traitées pour la Région Hauts-de-France . Début octobre, la collectivité avait confirmé des compromissions chez deux de ses prestataires,  Atexo et Docaposte . \n\n\n\n ChimeraZ avait alors revendiqué deux ensembles particulièrement importants liés aux services régionaux : une base de  782 583 lignes concernant 708 068 personnes  ainsi qu’environ  48 Go et 90 000 documents . La Région avait ensuite évoqué près de 545 000 personnes potentiellement concernées par les incidents chez ses prestataires. \n\n\n\n Le même hacker cible donc aujourd’hui directement  prrel.hautsdefrance.fr . Rien ne permet toutefois d’affirmer que les fichiers PRREL proviennent de la même compromission technique que les données diffusées début octobre. \n\n\n\n La structure évoque un accès à la base et au stockage documentaire \n\n\n\n Les données permettent de relier chaque candidature à ses pièces jointes grâce à des identifiants de demandes. Cette organisation évoque une extraction provenant directement de l’application :  d’un côté les informations stockées dans la base, de l’autre les documents envoyés par les utilisateurs . \n\n\n\n Une compromission du serveur, d’un compte disposant de privilèges importants, d’une API ou un défaut de contrôle d’accès pourraient expliquer une telle extraction. ChimeraZ ne communique cependant aucune information technique permettant de déterminer le point d’entrée utilisé. \n\n\n\n Des mineurs et leurs familles désormais faciles à cibler \n\n\n\n Le danger de cette fuite vient surtout de la richesse du contexte disponible. Un attaquant peut connaître  l’identité d’un élève, son niveau scolaire, ses projets d’études, les coordonnées de ses parents et parfois le contenu de documents administratifs réels . \n\n\n\n Ces informations permettraient de construire des attaques extrêmement crédibles en se faisant passer pour la Région, un lycée, une université, une compagnie d’assurance ou un responsable du PRREL. \n\n\n\n Et contrairement à une simple liste d’emails, certaines informations exposées ne peuvent pas être changées après l’incident :  une adresse peut être modifiée, mais le parcours scolaire d’un adolescent, son identité, sa date de naissance ou les informations familiales présentes dans ses anciens dossiers resteront exploitables pendant des années.",
     "entity": "",
@@ -5733,7 +5604,7 @@
     "URL": "https://www.cyberattaque.org/hauts-de-france-encore-cibles-1-066-eleves-et-parents-exposes-dans-une-fuite-du-prrel/"
    },
    "key": "ITM-69f3b51b59f601bf:368f7bdad60b00ee0ae59cb34bb0643b090987597c78f963f2b03e7bab3b8d9d",
-   "last_queued_at": "2026-12-08T19:12:22.767760+00:00",
+   "last_queued_at": "2026-12-09T21:54:50.168084+00:00",
    "pending_fields": [
     "activity_description",
     "activity_sector_match"
@@ -52225,6 +52096,2070 @@
    "last_queued_at": "2026-12-08T19:11:17.142545+00:00",
    "pending_fields": [
     "activity_description",
+    "activity_sector_match"
+   ],
+   "reason": "SEMANTIC_REJECTED"
+  },
+  {
+   "attempts": 0,
+   "entry": {
+    "content": "SL\nPublié le 09/12/2026 à 19:12\nPar Seblatombe\nMis à jour le 09/12/2026 à 19:15\nSecteur : Technologie\nL’essentiel\nOrganisation\nAddveo\nDonnées exposées\nadresses e-mail, pseudonymes, noms, prénoms, mots de passe sous une forme protégée\nDate de l’incident\n09/12/2026\nStatut\nFuite confirmée par l’organisation\nSecteur\nTechnologie\nCyberattaque chez Addveo : des données personnelles et des mots de passe potentiellement dérobés\nUn hébergeur français spécialisé dans les serveurs de jeux vidéo a été victime d'une intrusion informatique suivie d'une tentative d'extorsion. Addveo, une entreprise proposant notamment des solutions d'hébergement pour les serveurs GTA Roleplay (FiveM), alerte ses clients sur une possible fuite de données personnelles.\nDans une notification adressée à ses utilisateurs, l'entreprise indique que son infrastructure informatique a fait l'objet d'un accès non autorisé entre le 28 novembre et le 1er décembre 2026.\nL'auteur de l'intrusion aurait ensuite réclamé de l'argent à la société, qui affirme avoir refusé de céder à ses exigences.\nUn ancien accès à l'origine de la cyberattaque\nSelon la notification adressée aux clients, l'auteur de l'intrusion aurait utilisé un accès informatique provenant d'une ancienne collaboration avec Addveo.\nL'entreprise précise que l'incident ne résulte pas d'une faille de sécurité de sa plateforme, mais de l'utilisation non autorisée d'un accès préexistant.\nAprès s'être introduite dans les systèmes informatiques de l'hébergeur, la personne à l'origine de l'incident aurait tenté d'obtenir de l'argent auprès de l'entreprise.\nAddveo affirme avoir refusé cette demande et indique qu'aucun paiement ne sera effectué.\nDes données personnelles et des mots de passe potentiellement compromis\nSelon les premières informations communiquées par Addveo, les données susceptibles d'avoir été copiées comprennent :\nLes adresses e-mail ;\nLes pseudonymes ;\nLes noms et prénoms, lorsqu'ils ont été renseignés ;\nLes mots de passe sous une forme protégée, décrite comme chiffrée par l'entreprise.\nAddveo précise que les mots de passe ne sont jamais stockés en clair.\nLes coordonnées bancaires ne seraient pas concernées par cet incident, les paiements étant traités par le prestataire Stripe.\nLe nombre de clients potentiellement touchés et le volume de données éventuellement dérobées n'ont pas été communiqués.\nLes accès aux serveurs renouvelés et la CNIL informée\nÀ la suite de l'intrusion, Addveo indique avoir désactivé l'accès utilisé par l'auteur de l'incident et renouvelé l'ensemble des accès à son infrastructure informatique, y compris ceux des serveurs de ses clients.\nL'entreprise confirme également avoir notifié l'incident à la Commission nationale de l'informatique et des libertés (CNIL).\nUn dossier d'investigation technique a été transmis à son avocat en vue d'un dépôt de plainte.\nLa notification ne précise toutefois pas combien de serveurs ont été affectés ni si les données hébergées sur les infrastructures des clients ont été consultées ou copiées.\nLes clients invités à changer leurs mots de passe\nAddveo recommande à ses utilisateurs de modifier leur mot de passe ainsi que ceux des autres services sur lesquels ils utiliseraient un mot de passe identique.\nL'entreprise appelle également ses clients à rester vigilants face aux tentatives d'hameçonnage et aux éventuelles sollicitations de personnes affirmant détenir leurs données personnelles.\nLes utilisateurs concernés sont invités à ne procéder à aucun paiement et à transmettre les messages suspects au support de l'hébergeur.\nPour toute question concernant cet incident ou pour savoir si leur serveur est concerné, les clients peuvent contacter Addveo via son support Discord ou à l'adresse [email protected].\nUn hébergeur spécialisé dans les serveurs GTA Roleplay\nBasée à Paris, Addveo est une entreprise française spécialisée dans l'hébergement de serveurs informatiques, les solutions de cybersécurité et la création de serveurs GTA Roleplay via FiveM.\nElle propose notamment des serveurs privés virtuels (VPS), des serveurs dédiés et des dispositifs de protection contre les attaques informatiques.\nÀ ce stade, l'intrusion et la tentative d'extorsion sont confirmées dans la notification adressée aux clients, mais l'ampleur de l'éventuelle fuite de données reste inconnue.\nSource : notification de sécurité adressée aux clients d'Addveo et transmise à FrenchBreaches.\nCe que vous devez faire",
+    "entity": "",
+    "event_date": "",
+    "location": "",
+    "organisation": "",
+    "published": "2026-12-09",
+    "sector": "",
+    "source_item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+    "source_metadata": {
+     "detail_hydration": {
+      "chars": 4427,
+      "extractor_version": "editorial-html-2026-09-06.1",
+      "fallback": "",
+      "status": "HYDRATED",
+      "truncated": false
+     },
+     "rich_facts": {
+      "affected_counts": [],
+      "affected_datasets": [],
+      "affected_systems": [],
+      "claims": [
+       {
+        "date": "",
+        "evidence": "Cyberattaque chez Addveo : des données personnelles et des mots de passe potentiellement dérobés Un hébergeur français spécialisé dans les serveurs de jeux vidéo a été victime d'une intrusion informatique suivie d'une tentative d'extorsion.",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "type": "data_type",
+        "value": "mots de passe"
+       },
+       {
+        "date": "",
+        "evidence": "adresses e-mail, pseudonymes, noms, prénoms, mots de passe sous une forme protégée",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "adresses e-mail, pseudonymes, noms, prénoms, mots de passe sous une forme protégée",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "adresses e-mail, pseudonymes, noms, prénoms, mots de passe sous une forme protégée",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "mots de passe"
+       },
+       {
+        "date": "",
+        "evidence": "Addveo, une entreprise proposant notamment des solutions d'hébergement pour les serveurs GTA Roleplay (FiveM), alerte ses clients sur une possible fuite de données personnelles.",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "type": "data_type",
+        "value": "informations de séjour"
+       },
+       {
+        "date": "",
+        "evidence": "Les adresses e-mail ;",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "reported",
+        "type": "data_type",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Les noms et prénoms, lorsqu'ils ont été renseignés ;",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "reported",
+        "type": "data_type",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "Les mots de passe sous une forme protégée, décrite comme chiffrée par l'entreprise.",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "reported",
+        "type": "data_type",
+        "value": "mots de passe"
+       },
+       {
+        "date": "",
+        "evidence": "Les coordonnées bancaires ne seraient pas concernées par cet incident, les paiements étant traités par le prestataire Stripe.",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "type": "data_type",
+        "value": "données bancaires"
+       },
+       {
+        "date": "",
+        "evidence": "Pour toute question concernant cet incident ou pour savoir si leur serveur est concerné, les clients peuvent contacter Addveo via son support Discord ou à l'adresse [email protected].",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "type": "data_type",
+        "value": "adresses e-mail"
+       }
+      ],
+      "data_types": [
+       {
+        "date": "",
+        "evidence": "Cyberattaque chez Addveo : des données personnelles et des mots de passe potentiellement dérobés Un hébergeur français spécialisé dans les serveurs de jeux vidéo a été victime d'une intrusion informatique suivie d'une tentative d'extorsion.",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "value": "mots de passe"
+       },
+       {
+        "date": "",
+        "evidence": "adresses e-mail, pseudonymes, noms, prénoms, mots de passe sous une forme protégée",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "adresses e-mail, pseudonymes, noms, prénoms, mots de passe sous une forme protégée",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "adresses e-mail, pseudonymes, noms, prénoms, mots de passe sous une forme protégée",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "value": "mots de passe"
+       },
+       {
+        "date": "",
+        "evidence": "Addveo, une entreprise proposant notamment des solutions d'hébergement pour les serveurs GTA Roleplay (FiveM), alerte ses clients sur une possible fuite de données personnelles.",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "value": "informations de séjour"
+       },
+       {
+        "date": "",
+        "evidence": "Les adresses e-mail ;",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "reported",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Les noms et prénoms, lorsqu'ils ont été renseignés ;",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "reported",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "Les mots de passe sous une forme protégée, décrite comme chiffrée par l'entreprise.",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "reported",
+        "value": "mots de passe"
+       },
+       {
+        "date": "",
+        "evidence": "Les coordonnées bancaires ne seraient pas concernées par cet incident, les paiements étant traités par le prestataire Stripe.",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "value": "données bancaires"
+       },
+       {
+        "date": "",
+        "evidence": "Pour toute question concernant cet incident ou pour savoir si leur serveur est concerné, les clients peuvent contacter Addveo via son support Discord ou à l'adresse [email protected].",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "value": "adresses e-mail"
+       }
+      ],
+      "data_volumes": [],
+      "engine": "generic-rich-facts",
+      "profile": {
+       "chars": 4716,
+       "claims": 10,
+       "hypotheses": 4,
+       "semantic_candidate": true,
+       "sentences": 54
+      },
+      "relations": [
+       {
+        "evidence": "Les coordonnées bancaires ne seraient pas concernées par cet incident, les paiements étant traités par le prestataire Stripe.",
+        "item_id": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+        "object": "Stripe.",
+        "relation": "compromised_via",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "subject": "victime"
+       }
+      ],
+      "semantic": {
+       "candidate": true,
+       "used": false
+      },
+      "source_adapter": "frenchbreaches",
+      "timeline": [],
+      "version": "2",
+      "vulnerabilities": []
+     }
+    },
+    "summary": "Cyberattaque chez Addveo : des données personnelles et des mots de passe potentiellement dérobés Un hébergeur français spécialisé dans les serveurs de jeux vidéo a été victime d'une intrusion informatique suivie d'une tentative d'extorsion. Addveo, une entreprise proposant notamm…",
+    "threat": "Fuite de données",
+    "title": "Addveo",
+    "url": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r"
+   },
+   "exhausted_fields": {},
+   "field_reasons": {
+    "summary": "HEADLINE_TOO_LONG"
+   },
+   "first_queued_at": "2026-12-09T21:52:18.394515+00:00",
+   "item": {
+    "Collected_As_Of": "2026-12-10T01:51:54.289016+04:00",
+    "Event_Date": "",
+    "Item_ID": "ITM-c3ef4ad5f7b0a4c7",
+    "Location": "France métropolitaine",
+    "Organisation_Key": "addveo",
+    "Organisation_Raw": "Addveo",
+    "Published_Date": "2026-12-09",
+    "Sector": "Inconnu",
+    "Source_ID": "FRENCHBREACHES",
+    "Source_Item_ID": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r",
+    "Threat": "Fuite de données",
+    "Threat_Raw": "Fuite de données",
+    "Title": "Addveo",
+    "URL": "https://frenchbreaches.com/alertes/addveo-mxgg8jakblo80mwx58r"
+   },
+   "key": "ITM-c3ef4ad5f7b0a4c7:5240101adbe9c3af76a6a1a289b3831c0a0ca9254ee7bf6b5584bb07e068e80a",
+   "last_queued_at": "2026-12-09T21:52:18.394515+00:00",
+   "pending_fields": [
+    "summary"
+   ],
+   "reason": "SEMANTIC_MISS"
+  },
+  {
+   "attempts": 0,
+   "entry": {
+    "content": "SL\nPublié le 09/12/2026 à 19:09\nPar Seblatombe\nMis à jour le 09/12/2026 à 19:11\nSecteur : Commerce\nL’essentiel\nOrganisation\nBazaarvoice\nDonnées exposées\nnoms, prénoms, adresses e-mail, villes de résidence, dates de commandes, numéros de commandes, montants des achats, adresses IP partielles\nDate de l’incident\n09/12/2026\nStatut\nFuite confirmée par l’organisation\nSecteur\nCommerce\nHEMA, JBC, Manor, Hornbach… Plusieurs grandes enseignes sont touchées par une vaste cyberattaque visant l'un de leurs prestataires informatiques, entraînant la compromission de données personnelles de centaines de milliers de consommateurs.\nBazaarvoice, un géant américain spécialisé dans la collecte et la gestion des avis clients sur les sites de commerce en ligne, confirme avoir été victime d'une intrusion informatique entre le 15 et le 22 octobre 2026.\nDans un communiqué actualisé le 7 décembre, l'entreprise apporte de nouvelles précisions sur cet incident de sécurité aux répercussions internationales.\nPlusieurs grandes enseignes touchées en Europe\nUtilisé par des milliers de marques et de distributeurs dans le monde, Bazaarvoice permet notamment aux commerçants d'envoyer des invitations à leurs clients afin qu'ils donnent leur avis sur les produits achetés.\nPlusieurs enseignes ont annoncé avoir été affectées par le piratage de ce prestataire :\nHEMA, chaîne néerlandaise de magasins également implantée en France et en Belgique ;\nJBC, enseigne belge de prêt-à-porter ;\ndm, chaîne allemande de drogueries ;\nHornbach, enseigne spécialisée dans le bricolage ;\nManor, groupe suisse de grands magasins ;\nBetty Bossi, entreprise suisse spécialisée dans l'univers culinaire ;\nNoel Leeming, enseigne néo-zélandaise de produits électroniques.\nLa liste complète des entreprises concernées n'a pas été rendue publique.\nLa présence d'une enseigne en France ne signifie toutefois pas que ses clients français sont nécessairement concernés.\nEnviron 500 000 clients de HEMA et 26 000 clients de JBC concernés\nDans un communiqué publié le 1er décembre, HEMA confirme avoir informé par e-mail les clients concernés par l'incident.\nSelon une porte-parole de l'enseigne citée par BNR, environ 500 000 clients sont concernés.\nIl s'agit de consommateurs ayant effectué des achats en ligne entre le 10 septembre et le 22 octobre 2026.\nEn Belgique, la chaîne de magasins de vêtements JBC a également indiqué qu'environ 26 000 de ses clients étaient concernés, selon RetailDetail.\nCes deux enseignes représentent à elles seules environ 526 000 clients concernés, sans tenir compte des autres entreprises touchées ni d'éventuels doublons.\nLe nombre total de personnes affectées à travers le monde reste inconnu.\nDes informations personnelles et des détails de commandes exposés\nLa nature des données compromises varie selon les entreprises concernées.\nParmi les informations auxquelles le pirate a pu accéder figurent notamment :\nLes noms et prénoms des consommateurs ;\nLes adresses e-mail ;\nLes villes de résidence ;\nLes dates de commandes ;\nLes numéros de commandes ;\nLes montants des achats ;\nDes informations techniques, notamment des adresses IP partielles.\nBazaarvoice précise que son enquête n'a pas identifié de compromission de mots de passe, de numéros de pièces d'identité ou de données de paiement.\nCes informations pourraient néanmoins permettre à des cybercriminels de mener des campagnes d'hameçonnage particulièrement convaincantes, en se faisant passer pour une enseigne auprès de laquelle la victime a récemment effectué un achat.\nUne intrusion découverte plus d'un mois après les faits\nSelon les conclusions de l'enquête menée par Bazaarvoice, une personne non autorisée a utilisé des identifiants appartenant à un tiers pour accéder à un environnement informatique hébergé chez Amazon Web Services (AWS).\nCet accès s'est déroulé entre le 15 et le 22 octobre 2026.\nL'entreprise indique avoir découvert l'activité malveillante le 24 novembre, soit plus d'un mois après la fin de la période d'intrusion identifiée.\nL'accès compromis a alors été désactivé et des investigations ont été engagées avec les spécialistes d'AWS et un cabinet indépendant.\nBazaarvoice affirme n'avoir constaté aucune interruption de ses services à la suite de cet incident.\nLe pirate n0n identifié par Bazaarvoice\nDans sa communication actualisée le 7 décembre 2026, Bazaarvoice attribue officiellement l'intrusion à un cybercriminel connu sous le pseudonyme de n0n.\nL'entreprise indique avoir identifié cet auteur au cours de ses investigations et précise que celui-ci a publiquement désigné Bazaarvoice comme l'une de ses cibles.\nÀ la date de cette communication, le prestataire affirme n'avoir identifié aucune diffusion publique ni utilisation frauduleuse des données compromises.\nL'enquête reste toutefois en cours.\nDes similitudes avec la cyberattaque touchant Thule\nLe fabricant suédois Thule, spécialisé dans les équipements de transport et de loisirs, a récemment alerté ses clients à la suite d'un incident informatique survenu chez un prestataire chargé de la gestion des avis consommateurs.\nLes dates d'accès non autorisé, du 15 au 22 octobre 2026, ainsi que celle de la découverte de l'incident, le 24 novembre, correspondent exactement à la chronologie communiquée par Bazaarvoice.\nCes similitudes suggèrent un lien entre les deux incidents.\nToutefois, en l'absence de confirmation nominative du prestataire dans la notification de Thule, ce rapprochement doit encore être confirmé officiellement.\nLes consommateurs appelés à la vigilance\nLes clients des enseignes concernées sont invités à rester particulièrement attentifs aux messages faisant référence à leurs commandes, notamment ceux proposant un remboursement, une indemnisation, un bon d'achat ou une livraison.\nLa connaissance du montant ou du numéro d'une commande pourrait être utilisée pour rendre une tentative d'escroquerie plus crédible.\nBazaarvoice recommande aux consommateurs souhaitant obtenir davantage d'informations de contacter directement l'enseigne auprès de laquelle ils ont effectué leurs achats.\nLe nombre total de victimes, la liste exhaustive des entreprises concernées et l'ampleur exacte de la fuite de données restent inconnus.\nCe que vous devez faire",
+    "entity": "",
+    "event_date": "",
+    "location": "",
+    "organisation": "",
+    "published": "2026-12-09",
+    "sector": "",
+    "source_item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+    "source_metadata": {
+     "detail_hydration": {
+      "chars": 6213,
+      "extractor_version": "editorial-html-2026-09-06.1",
+      "fallback": "",
+      "status": "HYDRATED",
+      "truncated": false
+     },
+     "rich_facts": {
+      "affected_counts": [
+       {
+        "date": "",
+        "evidence": "Selon une porte-parole de l'enseigne citée par BNR, environ 500 000 clients sont concernés.",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "raw": "500 000 clients",
+        "scope": "",
+        "source_id": "FRENCHBREACHES",
+        "status": "reported",
+        "unit": "clients",
+        "value": 500000
+       },
+       {
+        "date": "",
+        "evidence": "Ces deux enseignes représentent à elles seules environ 526 000 clients concernés, sans tenir compte des autres entreprises touchées ni d'éventuels doublons.",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "raw": "526 000 clients",
+        "scope": "",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "unit": "clients",
+        "value": 526000
+       },
+       {
+        "date": "",
+        "evidence": "Environ 500 000 clients de HEMA et 26 000 clients de JBC concernés",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "raw": "500 000 clients",
+        "scope": "",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "unit": "clients",
+        "value": 500000
+       },
+       {
+        "date": "",
+        "evidence": "Environ 500 000 clients de HEMA et 26 000 clients de JBC concernés",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "raw": "26 000 clients",
+        "scope": "",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "unit": "clients",
+        "value": 26000
+       }
+      ],
+      "affected_datasets": [],
+      "affected_systems": [],
+      "claims": [
+       {
+        "date": "",
+        "evidence": "Selon une porte-parole de l'enseigne citée par BNR, environ 500 000 clients sont concernés.",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "scope": "",
+        "source_id": "FRENCHBREACHES",
+        "status": "reported",
+        "type": "affected_count",
+        "unit": "clients",
+        "value": 500000
+       },
+       {
+        "date": "",
+        "evidence": "Ces deux enseignes représentent à elles seules environ 526 000 clients concernés, sans tenir compte des autres entreprises touchées ni d'éventuels doublons.",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "scope": "",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "clients",
+        "value": 526000
+       },
+       {
+        "date": "",
+        "evidence": "Environ 500 000 clients de HEMA et 26 000 clients de JBC concernés",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "scope": "",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "clients",
+        "value": 500000
+       },
+       {
+        "date": "",
+        "evidence": "Environ 500 000 clients de HEMA et 26 000 clients de JBC concernés",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "scope": "",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "clients",
+        "value": 26000
+       },
+       {
+        "date": "",
+        "evidence": "noms, prénoms, adresses e-mail, villes de résidence, dates de commandes, numéros de commandes, montants des achats, adresses IP partielles",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "noms, prénoms, adresses e-mail, villes de résidence, dates de commandes, numéros de commandes, montants des achats, adresses IP partielles",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "noms, prénoms, adresses e-mail, villes de résidence, dates de commandes, numéros de commandes, montants des achats, adresses IP partielles",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "montants"
+       },
+       {
+        "date": "",
+        "evidence": "noms, prénoms, adresses e-mail, villes de résidence, dates de commandes, numéros de commandes, montants des achats, adresses IP partielles",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "informations de commandes"
+       },
+       {
+        "date": "",
+        "evidence": "Dans un communiqué publié le 1er décembre, HEMA confirme avoir informé par e-mail les clients concernés par l'incident.",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "confirmed",
+        "type": "data_type",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Les noms et prénoms des consommateurs ;",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "reported",
+        "type": "data_type",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "Les adresses e-mail ;",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "reported",
+        "type": "data_type",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Les dates de commandes ;",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "reported",
+        "type": "data_type",
+        "value": "informations de commandes"
+       },
+       {
+        "date": "",
+        "evidence": "Les montants des achats ;",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "reported",
+        "type": "data_type",
+        "value": "montants"
+       },
+       {
+        "date": "",
+        "evidence": "La connaissance du montant ou du numéro d'une commande pourrait être utilisée pour rendre une tentative d'escroquerie plus crédible.",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "type": "data_type",
+        "value": "montants"
+       },
+       {
+        "date": "",
+        "evidence": "La connaissance du montant ou du numéro d'une commande pourrait être utilisée pour rendre une tentative d'escroquerie plus crédible.",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "type": "data_type",
+        "value": "informations de commandes"
+       }
+      ],
+      "data_types": [
+       {
+        "date": "",
+        "evidence": "noms, prénoms, adresses e-mail, villes de résidence, dates de commandes, numéros de commandes, montants des achats, adresses IP partielles",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "noms, prénoms, adresses e-mail, villes de résidence, dates de commandes, numéros de commandes, montants des achats, adresses IP partielles",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "noms, prénoms, adresses e-mail, villes de résidence, dates de commandes, numéros de commandes, montants des achats, adresses IP partielles",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "value": "montants"
+       },
+       {
+        "date": "",
+        "evidence": "noms, prénoms, adresses e-mail, villes de résidence, dates de commandes, numéros de commandes, montants des achats, adresses IP partielles",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "unknown",
+        "value": "informations de commandes"
+       },
+       {
+        "date": "",
+        "evidence": "Dans un communiqué publié le 1er décembre, HEMA confirme avoir informé par e-mail les clients concernés par l'incident.",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "confirmed",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Les noms et prénoms des consommateurs ;",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "reported",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "Les adresses e-mail ;",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "reported",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Les dates de commandes ;",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "reported",
+        "value": "informations de commandes"
+       },
+       {
+        "date": "",
+        "evidence": "Les montants des achats ;",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "reported",
+        "value": "montants"
+       },
+       {
+        "date": "",
+        "evidence": "La connaissance du montant ou du numéro d'une commande pourrait être utilisée pour rendre une tentative d'escroquerie plus crédible.",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "value": "montants"
+       },
+       {
+        "date": "",
+        "evidence": "La connaissance du montant ou du numéro d'une commande pourrait être utilisée pour rendre une tentative d'escroquerie plus crédible.",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "hypothesis",
+        "value": "informations de commandes"
+       }
+      ],
+      "data_volumes": [],
+      "engine": "generic-rich-facts",
+      "profile": {
+       "chars": 6507,
+       "claims": 15,
+       "hypotheses": 2,
+       "semantic_candidate": true,
+       "sentences": 74
+      },
+      "relations": [],
+      "semantic": {
+       "candidate": true,
+       "used": false
+      },
+      "source_adapter": "frenchbreaches",
+      "timeline": [
+       {
+        "date": "2026-10-22",
+        "event": "Bazaarvoice, un géant américain spécialisé dans la collecte et la gestion des avis clients sur les sites de commerce en ligne, confirme avoir été victime d'une intrusion informatique entre le 15 et le 22 octobre 2026.",
+        "evidence": "Bazaarvoice, un géant américain spécialisé dans la collecte et la gestion des avis clients sur les sites de commerce en ligne, confirme avoir été victime d'une intrusion informatique entre le 15 et le 22 octobre 2026.",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "confirmed"
+       },
+       {
+        "date": "2026-12-07",
+        "event": "Dans sa communication actualisée le 7 décembre 2026, Bazaarvoice attribue officiellement l'intrusion à un cybercriminel connu sous le pseudonyme de n0n.",
+        "evidence": "Dans sa communication actualisée le 7 décembre 2026, Bazaarvoice attribue officiellement l'intrusion à un cybercriminel connu sous le pseudonyme de n0n.",
+        "item_id": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+        "source_id": "FRENCHBREACHES",
+        "status": "confirmed"
+       }
+      ],
+      "version": "2",
+      "vulnerabilities": []
+     }
+    },
+    "summary": "Un géant des avis clients victime d'une cyberattaque aux répercussions internationales HEMA, JBC, Manor, Hornbach… Plusieurs grandes enseignes sont touchées par une vaste cyberattaque visant l'un de leurs prestataires informatiques, entraînant la compromission de données personne…",
+    "threat": "Fuite de données",
+    "title": "Bazaarvoice",
+    "url": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9"
+   },
+   "exhausted_fields": {},
+   "field_reasons": {
+    "summary": "CONFIDENCE_REJECTED"
+   },
+   "first_queued_at": "2026-12-09T21:52:23.854462+00:00",
+   "item": {
+    "Collected_As_Of": "2026-12-10T01:51:54.289016+04:00",
+    "Event_Date": "",
+    "Item_ID": "ITM-00ad61d0d5936f82",
+    "Location": "France métropolitaine",
+    "Organisation_Key": "bazaarvoice",
+    "Organisation_Raw": "Bazaarvoice",
+    "Published_Date": "2026-12-09",
+    "Sector": "Inconnu",
+    "Source_ID": "FRENCHBREACHES",
+    "Source_Item_ID": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9",
+    "Threat": "Fuite de données",
+    "Threat_Raw": "Fuite de données",
+    "Title": "Bazaarvoice",
+    "URL": "https://frenchbreaches.com/alertes/bazaarvoice-mxgg2uep63v8xlzhat9"
+   },
+   "key": "ITM-00ad61d0d5936f82:64c76a6e2d89e3573a0d0a9f84ff023e63d723c3e1b47bbd025a96b8aa6a1ee1",
+   "last_queued_at": "2026-12-09T21:52:23.854462+00:00",
+   "pending_fields": [
+    "summary"
+   ],
+   "reason": "SEMANTIC_MISS"
+  },
+  {
+   "attempts": 0,
+   "entry": {
+    "content": "Soulet, marque française historique spécialisée dans la fabrication de jeux de plein air pour enfants, est victime d’une cyberattaque. Cyberattaque.org s’est procuré une copie de l’email adressé aux clients de la boutique en ligne soulet.com, dans lequel la société Cerland France confirme avoir découvert une intrusion informatique le 30 novembre 2026. Les données personnelles des clients, mais également les empreintes de leurs mots de passe, sont potentiellement compromises. \n\n\n\n   \n\n\n\n Une marque française vieille de 180 ans victime d’une cyberattaque \n\n\n\n Fondée en 1846 en Vendée, Soulet est spécialisée dans les balançoires, les toboggans, les maisonnettes et les aires de jeux pour enfants. La marque appartient depuis 2017 au groupe Cerland, spécialisé dans l’aménagement extérieur en bois et dont le siège social se situe à Wambrechies, dans le Nord. \n\n\n\n Les produits Soulet sont commercialisés sur sa propre boutique en ligne, mais également auprès de grandes enseignes de distribution françaises. \n\n\n\n Dans sa notification, Cerland France indique avoir mené des investigations approfondies et des opérations de sécurisation avec ses prestataires spécialisés à la suite de la découverte de l’intrusion. \n\n\n\n Les données personnelles et les empreintes des mots de passe potentiellement compromises \n\n\n\n Les investigations ont mis en évidence un risque d’accès non autorisé à la base de données clients de la boutique en ligne. Selon la notification obtenue par Cyberattaque.org, cette base contient notamment les informations suivantes : \n\n\n\n \n Nom et prénom ; \n\n\n\n Adresse postale ; \n\n\n\n Numéro de téléphone ; \n\n\n\n Adresse email ; \n\n\n\n Informations relatives aux commandes ; \n\n\n\n Empreintes informatiques des mots de passe associés aux comptes clients. \n \n\n\n\n L’entreprise précise toutefois qu’à ce stade, aucune extraction de cette base de données n’a été démontrée. Le nombre de clients potentiellement impactés n’a pas été communiqué. \n\n\n\n Les mots de passe des clients réinitialisés par précaution \n\n\n\n La présence d’empreintes informatiques de mots de passe dans la base de données potentiellement compromise constitue un risque supplémentaire. Selon les mécanismes de hachage utilisés et la robustesse des mots de passe, des attaquants pourraient tenter de retrouver les mots de passe d’origine s’ils parvenaient à récupérer ces empreintes. \n\n\n\n La méthode de protection des mots de passe utilisée par Soulet n’est pas précisée dans la notification. \n\n\n\n Par mesure de précaution, l’entreprise indique avoir engagé la réinitialisation des mots de passe des comptes clients. Elle recommande également aux personnes concernées de modifier leurs mots de passe sur les autres services pour lesquels elles utiliseraient un mot de passe identique ou similaire. \n\n\n\n Des composants malveillants neutralisés, la CNIL informée \n\n\n\n Cerland France indique avoir engagé des opérations de neutralisation de composants malveillants, de sécurisation de son site internet et de renforcement de ses dispositifs de protection. \n\n\n\n Une notification a été effectuée auprès de la Commission nationale de l’informatique et des libertés (CNIL) et une plainte a été déposée auprès des services de police. Les dates de ces démarches n’ont pas été communiquées. \n\n\n\n Le mode opératoire des attaquants, la durée de l’intrusion et la nature des composants malveillants découverts restent inconnus. \n\n\n\n Attention aux arnaques faisant référence à vos commandes \n\n\n\n La présence d’informations relatives aux commandes dans la base de données potentiellement compromise pourrait permettre à des cybercriminels de mener des campagnes de phishing particulièrement crédibles, notamment en prétextant un problème de livraison, un remboursement ou une demande de paiement complémentaire. \n\n\n\n Soulet invite ses clients à rester vigilants face aux emails, SMS et appels téléphoniques inhabituels, et à définir un nouveau mot de passe dès que la réouverture sécurisée de son site internet sera confirmée. \n\n\n\n À ce stade, Cyberattaque.org n’a identifié aucune revendication publique de cette cyberattaque. Rien ne permet également d’établir que les autres marques du groupe Cerland ou les distributeurs des produits Soulet sont impactés par cet incident.",
+    "entity": "",
+    "event_date": "",
+    "location": "",
+    "organisation": "",
+    "published": "2026-12-09",
+    "sector": "",
+    "source_item_id": "6112",
+    "source_metadata": {
+     "rich_facts": {
+      "affected_counts": [],
+      "affected_datasets": [
+       {
+        "date": "",
+        "evidence": "Soulet : les données clients du spécialiste des jeux pour enfants en fuite après une cyberattaque",
+        "status": "unknown",
+        "value": "données clients"
+       }
+      ],
+      "affected_systems": [],
+      "claims": [
+       {
+        "date": "2026-11-30",
+        "evidence": "Cyberattaque.org s’est procuré une copie de l’email adressé aux clients de la boutique en ligne soulet.com, dans lequel la société Cerland France confirme avoir découvert une intrusion informatique le 30 novembre 2026.",
+        "status": "confirmed",
+        "type": "data_type",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Les données personnelles des clients, mais également les empreintes de leurs mots de passe, sont potentiellement compromises.",
+        "status": "hypothesis",
+        "type": "data_type",
+        "value": "mots de passe"
+       },
+       {
+        "date": "",
+        "evidence": "Nom et prénom ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "Adresse postale ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "adresses postales"
+       },
+       {
+        "date": "",
+        "evidence": "Numéro de téléphone ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "numéros de téléphone"
+       },
+       {
+        "date": "",
+        "evidence": "Adresse email ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Informations relatives aux commandes ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "informations de commandes"
+       },
+       {
+        "date": "",
+        "evidence": "Empreintes informatiques des mots de passe associés aux comptes clients.",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "mots de passe"
+       },
+       {
+        "date": "",
+        "evidence": "Par mesure de précaution, l’entreprise indique avoir engagé la réinitialisation des mots de passe des comptes clients.",
+        "status": "reported",
+        "type": "data_type",
+        "value": "mots de passe"
+       },
+       {
+        "date": "",
+        "evidence": "La présence d’informations relatives aux commandes dans la base de données potentiellement compromise pourrait permettre à des cybercriminels de mener des campagnes de phishing particulièrement crédibles, notamment en prétextant un problème de livraison, un remboursement ou une demande de paiement complémentaire.",
+        "status": "hypothesis",
+        "type": "data_type",
+        "value": "informations de commandes"
+       },
+       {
+        "date": "",
+        "evidence": "Soulet invite ses clients à rester vigilants face aux emails, SMS et appels téléphoniques inhabituels, et à définir un nouveau mot de passe dès que la réouverture sécurisée de son site internet sera confirmée.",
+        "status": "confirmed",
+        "type": "data_type",
+        "value": "mots de passe"
+       },
+       {
+        "date": "",
+        "evidence": "Soulet : les données clients du spécialiste des jeux pour enfants en fuite après une cyberattaque",
+        "status": "unknown",
+        "type": "dataset",
+        "value": "données clients"
+       }
+      ],
+      "data_types": [
+       {
+        "date": "2026-11-30",
+        "evidence": "Cyberattaque.org s’est procuré une copie de l’email adressé aux clients de la boutique en ligne soulet.com, dans lequel la société Cerland France confirme avoir découvert une intrusion informatique le 30 novembre 2026.",
+        "status": "confirmed",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Les données personnelles des clients, mais également les empreintes de leurs mots de passe, sont potentiellement compromises.",
+        "status": "hypothesis",
+        "value": "mots de passe"
+       },
+       {
+        "date": "",
+        "evidence": "Nom et prénom ;",
+        "status": "unknown",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "Adresse postale ;",
+        "status": "unknown",
+        "value": "adresses postales"
+       },
+       {
+        "date": "",
+        "evidence": "Numéro de téléphone ;",
+        "status": "unknown",
+        "value": "numéros de téléphone"
+       },
+       {
+        "date": "",
+        "evidence": "Adresse email ;",
+        "status": "unknown",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Informations relatives aux commandes ;",
+        "status": "unknown",
+        "value": "informations de commandes"
+       },
+       {
+        "date": "",
+        "evidence": "Empreintes informatiques des mots de passe associés aux comptes clients.",
+        "status": "unknown",
+        "value": "mots de passe"
+       },
+       {
+        "date": "",
+        "evidence": "Par mesure de précaution, l’entreprise indique avoir engagé la réinitialisation des mots de passe des comptes clients.",
+        "status": "reported",
+        "value": "mots de passe"
+       },
+       {
+        "date": "",
+        "evidence": "La présence d’informations relatives aux commandes dans la base de données potentiellement compromise pourrait permettre à des cybercriminels de mener des campagnes de phishing particulièrement crédibles, notamment en prétextant un problème de livraison, un remboursement ou une demande de paiement complémentaire.",
+        "status": "hypothesis",
+        "value": "informations de commandes"
+       },
+       {
+        "date": "",
+        "evidence": "Soulet invite ses clients à rester vigilants face aux emails, SMS et appels téléphoniques inhabituels, et à définir un nouveau mot de passe dès que la réouverture sécurisée de son site internet sera confirmée.",
+        "status": "confirmed",
+        "value": "mots de passe"
+       }
+      ],
+      "data_volumes": [],
+      "profile": {
+       "chars": 4459,
+       "claims": 12,
+       "dates": 1,
+       "hypotheses": 2,
+       "numbers": 0,
+       "sentences": 37
+      },
+      "relations": [],
+      "semantic": {
+       "used": false
+      },
+      "timeline": [
+       {
+        "date": "2026-11-30",
+        "event": "Cyberattaque.org s’est procuré une copie de l’email adressé aux clients de la boutique en ligne soulet.com, dans lequel la société Cerland France confirme avoir découvert une intrusion informatique le 30 novembre 2026.",
+        "evidence": "Cyberattaque.org s’est procuré une copie de l’email adressé aux clients de la boutique en ligne soulet.com, dans lequel la société Cerland France confirme avoir découvert une intrusion informatique le 30 novembre 2026.",
+        "status": "confirmed"
+       }
+      ],
+      "version": "2",
+      "vulnerabilities": []
+     }
+    },
+    "summary": "Soulet, marque française historique spécialisée dans la fabrication de jeux de plein air pour enfants, est victime d’une…",
+    "threat": "",
+    "title": "Soulet : les données clients du spécialiste des jeux pour enfants en fuite après une cyberattaque",
+    "url": "https://www.cyberattaque.org/soulet-les-donnees-clients-du-specialiste-des-jeux-pour-enfants-en-fuite-apres-une-cyberattaque/"
+   },
+   "exhausted_fields": {},
+   "field_reasons": {
+    "activity_description": "ACTIVITY_NOT_DESCRIBED",
+    "activity_sector_match": "NO_VALID_ACTIVITY_PAIR"
+   },
+   "first_queued_at": "2026-12-09T21:53:47.509524+00:00",
+   "item": {
+    "Collected_As_Of": "2026-12-10T01:51:54.289016+04:00",
+    "Event_Date": "",
+    "Item_ID": "ITM-eb9e979549043fd2",
+    "Location": "Inconnu",
+    "Organisation_Key": "soulet",
+    "Organisation_Raw": "Soulet",
+    "Published_Date": "2026-12-09",
+    "Sector": "Inconnu",
+    "Source_ID": "CYBERATTAQUE_ORG",
+    "Source_Item_ID": "6112",
+    "Threat": "Phishing / fraude",
+    "Threat_Raw": "",
+    "Title": "Soulet : les données clients du spécialiste des jeux pour enfants en fuite après une cyberattaque",
+    "URL": "https://www.cyberattaque.org/soulet-les-donnees-clients-du-specialiste-des-jeux-pour-enfants-en-fuite-apres-une-cyberattaque/"
+   },
+   "key": "ITM-eb9e979549043fd2:31b68d86fd0e605e9226053647da8b49d08d5844085dc357ae3f878a931d2de2",
+   "last_queued_at": "2026-12-09T21:53:47.509524+00:00",
+   "pending_fields": [
+    "activity_description",
+    "activity_sector_match"
+   ],
+   "reason": "SEMANTIC_REJECTED"
+  },
+  {
+   "attempts": 0,
+   "entry": {
+    "content": "La Bonne App, le programme de fidélité multi-enseignes de Bertrand Franchise, qui rassemble notamment les restaurants Au Bureau, Hippopotamus, Léon, Le Paradis du Fruit et Volfoni, a été victime d’une cyberattaque. Cyberattaque.org s’est procuré une copie de l’email adressé aux clients concernés, dans lequel l’entreprise confirme une violation de données personnelles survenue le 29 octobre 2026 chez l’un de ses sous-traitants. \n\n\n\n Le programme de fidélité revendique plus de 500 000 membres acquis en moins d’un an. Le nombre de personnes impactées par cette cyberattaque n’a toutefois pas été communiqué. \n\n\n\n Un sous-traitant à l’origine de la violation de données \n\n\n\n Dans sa notification, La Bonne App indique avoir identifié, le 29 octobre 2026, un incident informatique chez l’un de ses sous-traitants ayant permis un accès non autorisé à certaines données personnelles associées aux comptes de ses membres. \n\n\n\n L’entreprise affirme avoir immédiatement mobilisé ses équipes pour sécuriser ses systèmes et empêcher tout nouvel accès non autorisé. Une enquête approfondie a également été engagée afin de déterminer les circonstances et les conséquences de cet incident. \n\n\n\n L’identité du sous-traitant concerné, le mode opératoire des attaquants et l’étendue de la compromission n’ont pas été précisés. \n\n\n\n Identité, coordonnées et restaurants préférés exposés \n\n\n\n Selon l’email obtenu par Cyberattaque.org, les données personnelles susceptibles d’avoir été consultées sont les suivantes : \n\n\n\n \n\n Nom et prénom ; \n\n\n Date de naissance ; \n\n\n Numéro de téléphone ; \n\n\n Adresse email ; \n\n\n Solde de points et avantages de fidélité ; \n\n\n Restaurant préféré ; \n\n\n Adresse postale, lorsqu’elle a été renseignée lors de l’inscription. \n\n \n\n\n\n La Bonne App précise que les coordonnées bancaires et les mots de passe de ses membres ne sont pas concernés par cette violation de données. \n\n\n\n Si l’accès non autorisé aux données personnelles est confirmé par l’entreprise, leur éventuelle extraction par les attaquants n’est pas précisée dans la notification. \n\n\n\n Plus de 500 000 membres, parfois inscrits directement au restaurant \n\n\n\n Développée par Bertrand Franchise Services, La Bonne App permet aux consommateurs de cumuler des points de fidélité dans les établissements participants de cinq grandes enseignes de restauration : Au Bureau, Hippopotamus, Léon, Le Paradis du Fruit et Volfoni. \n\n\n\n Particularité de ce programme : il n’est pas nécessaire d’avoir téléchargé l’application pour s’y inscrire. L’adhésion peut également être réalisée depuis un terminal de paiement, en caisse, lors d’une réservation, en scannant un QR code à table ou encore en se connectant au réseau Wi-Fi d’un restaurant participant. \n\n\n\n Des consommateurs n’ayant jamais installé La Bonne App sur leur smartphone pourraient donc être concernés par cette violation de données s’ils ont adhéré au programme par l’un de ces moyens. \n\n\n\n La CNIL informée six jours après la détection de l’incident \n\n\n\n La Bonne App confirme avoir notifié la violation de données à la Commission nationale de l’informatique et des libertés (CNIL) le 4 novembre 2026, soit six jours après avoir identifié l’incident. \n\n\n\n Le règlement général sur la protection des données (RGPD) prévoit, lorsqu’une violation présente un risque pour les personnes concernées, une notification à l’autorité compétente dans les meilleurs délais et, si possible, dans les 72 heures suivant sa prise de connaissance. Les éléments communiqués ne permettent toutefois pas de déterminer à quel moment l’entreprise a acquis une connaissance suffisamment précise de la violation ni les raisons de ce délai. \n\n\n\n Ce mercredi 9 décembre 2026, soit 41 jours après la détection de l’incident, Cyberattaque.org a obtenu une copie de la notification adressée aux clients. La date de début de la campagne d’information des personnes concernées reste inconnue. \n\n\n\n Des risques de vol de points de fidélité et d’usurpation d’identité \n\n\n\n Au-delà des traditionnelles campagnes de phishing, La Bonne App reconnaît un risque d’utilisation frauduleuse des points et des avantages de fidélité de ses membres, ainsi qu’un risque d’usurpation d’identité. \n\n\n\n La connaissance du restaurant préféré d’un client, de sa date de naissance ou de son solde de points pourrait notamment permettre à des cybercriminels de personnaliser leurs tentatives d’escroquerie en proposant de fausses offres promotionnelles, des cadeaux d’anniversaire ou des bons de réduction. \n\n\n\n L’entreprise indique avoir renforcé la surveillance des opérations liées aux points et aux bons de fidélité, mais également mis en place une surveillance d’Internet afin de détecter une éventuelle exploitation des données personnelles compromises. \n\n\n\n Selon La Bonne App, aucune anomalie n’a été constatée à la date de rédaction de sa notification. \n\n\n\n Que faire si vous êtes client de La Bonne App ? \n\n\n\n Les membres du programme de fidélité sont invités à redoubler de vigilance face aux emails, SMS et appels téléphoniques prétendant provenir de l’une des enseignes partenaires. Il est également recommandé de vérifier régulièrement son solde de points et ses avantages directement depuis l’application officielle. \n\n\n\n Pour toute question concernant cette violation de données, les clients peuvent contacter le service chargé de la protection des données personnelles à l’adresse vosdonneespersonnelles@labonneapp.restaurant. \n\n\n\n À ce stade, le nombre de personnes impactées, l’identité du sous-traitant et l’éventuelle extraction des données restent inconnus.",
+    "entity": "",
+    "event_date": "",
+    "location": "",
+    "organisation": "",
+    "published": "2026-12-09",
+    "sector": "",
+    "source_item_id": "6108",
+    "source_metadata": {
+     "rich_facts": {
+      "affected_counts": [],
+      "affected_datasets": [
+       {
+        "date": "",
+        "evidence": "L’adhésion peut également être réalisée depuis un terminal de paiement, en caisse, lors d’une réservation, en scannant un QR code à table ou encore en se connectant au réseau Wi-Fi d’un restaurant participant.",
+        "status": "hypothesis",
+        "value": "réservations"
+       }
+      ],
+      "affected_systems": [],
+      "claims": [
+       {
+        "date": "2026-10-29",
+        "evidence": "Cyberattaque.org s’est procuré une copie de l’email adressé aux clients concernés, dans lequel l’entreprise confirme une violation de données personnelles survenue le 29 octobre 2026 chez l’un de ses sous-traitants.",
+        "status": "confirmed",
+        "type": "data_type",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Selon l’email obtenu par Cyberattaque.org, les données personnelles susceptibles d’avoir été consultées sont les suivantes :",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Nom et prénom ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "Date de naissance ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "dates de naissance"
+       },
+       {
+        "date": "",
+        "evidence": "Numéro de téléphone ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "numéros de téléphone"
+       },
+       {
+        "date": "",
+        "evidence": "Adresse postale, lorsqu’elle a été renseignée lors de l’inscription.",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "adresses postales"
+       },
+       {
+        "date": "",
+        "evidence": "La connaissance du restaurant préféré d’un client, de sa date de naissance ou de son solde de points pourrait notamment permettre à des cybercriminels de personnaliser leurs tentatives d’escroquerie en proposant de fausses offres promotionnelles, des cadeaux d’anniversaire ou des bons de réduction.",
+        "status": "hypothesis",
+        "type": "data_type",
+        "value": "dates de naissance"
+       },
+       {
+        "date": "",
+        "evidence": "Les membres du programme de fidélité sont invités à redoubler de vigilance face aux emails, SMS et appels téléphoniques prétendant provenir de l’une des enseignes partenaires.",
+        "status": "reported",
+        "type": "data_type",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "L’adhésion peut également être réalisée depuis un terminal de paiement, en caisse, lors d’une réservation, en scannant un QR code à table ou encore en se connectant au réseau Wi-Fi d’un restaurant participant.",
+        "status": "hypothesis",
+        "type": "dataset",
+        "value": "réservations"
+       },
+       {
+        "date": "2026-10-29",
+        "evidence": "Dans sa notification, La Bonne App indique avoir identifié, le 29 octobre 2026, un incident informatique chez l’un de ses sous-traitants ayant permis un accès non autorisé à certaines données personnelles associées aux comptes de ses membres.",
+        "kind": "statement",
+        "scope": "Chronologie",
+        "status": "reported",
+        "value": "Dans sa notification, La Bonne App indique avoir identifié, le 29 octobre 2026, un incident informatique chez l’un de ses sous-traitants ayant permis un accès non autorisé à certaines données personnelles associées aux comptes de ses membre"
+       },
+       {
+        "date": "2026-11-04",
+        "evidence": "La Bonne App confirme avoir notifié la violation de données à la Commission nationale de l’informatique et des libertés (CNIL) le 4 novembre 2026, soit six jours après avoir identifié l’incident.",
+        "kind": "statement",
+        "scope": "Chronologie",
+        "status": "confirmed",
+        "value": "La Bonne App confirme avoir notifié la violation de données à la Commission nationale de l’informatique et des libertés (CNIL) le 4 novembre 2026, soit six jours après avoir identifié l’incident."
+       },
+       {
+        "date": "2026-12-09",
+        "evidence": "Ce mercredi 9 décembre 2026, soit 41 jours après la détection de l’incident, Cyberattaque.org a obtenu une copie de la notification adressée aux clients.",
+        "kind": "statement",
+        "scope": "Chronologie",
+        "status": "unknown",
+        "value": "Ce mercredi 9 décembre 2026, soit 41 jours après la détection de l’incident, Cyberattaque.org a obtenu une copie de la notification adressée aux clients."
+       }
+      ],
+      "data_types": [
+       {
+        "date": "2026-10-29",
+        "evidence": "Cyberattaque.org s’est procuré une copie de l’email adressé aux clients concernés, dans lequel l’entreprise confirme une violation de données personnelles survenue le 29 octobre 2026 chez l’un de ses sous-traitants.",
+        "status": "confirmed",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Selon l’email obtenu par Cyberattaque.org, les données personnelles susceptibles d’avoir été consultées sont les suivantes :",
+        "status": "unknown",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Nom et prénom ;",
+        "status": "unknown",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "Date de naissance ;",
+        "status": "unknown",
+        "value": "dates de naissance"
+       },
+       {
+        "date": "",
+        "evidence": "Numéro de téléphone ;",
+        "status": "unknown",
+        "value": "numéros de téléphone"
+       },
+       {
+        "date": "",
+        "evidence": "Adresse postale, lorsqu’elle a été renseignée lors de l’inscription.",
+        "status": "unknown",
+        "value": "adresses postales"
+       },
+       {
+        "date": "",
+        "evidence": "La connaissance du restaurant préféré d’un client, de sa date de naissance ou de son solde de points pourrait notamment permettre à des cybercriminels de personnaliser leurs tentatives d’escroquerie en proposant de fausses offres promotionnelles, des cadeaux d’anniversaire ou des bons de réduction.",
+        "status": "hypothesis",
+        "value": "dates de naissance"
+       },
+       {
+        "date": "",
+        "evidence": "Les membres du programme de fidélité sont invités à redoubler de vigilance face aux emails, SMS et appels téléphoniques prétendant provenir de l’une des enseignes partenaires.",
+        "status": "reported",
+        "value": "adresses e-mail"
+       }
+      ],
+      "data_volumes": [],
+      "profile": {
+       "chars": 5783,
+       "claims": 9,
+       "dates": 4,
+       "hypotheses": 2,
+       "numbers": 0,
+       "sentences": 43
+      },
+      "relations": [],
+      "semantic": {
+       "used": false
+      },
+      "timeline": [
+       {
+        "date": "2026-10-29",
+        "event": "Cyberattaque.org s’est procuré une copie de l’email adressé aux clients concernés, dans lequel l’entreprise confirme une violation de données personnelles survenue le 29 octobre 2026 chez l’un de ses sous-traitants.",
+        "evidence": "Cyberattaque.org s’est procuré une copie de l’email adressé aux clients concernés, dans lequel l’entreprise confirme une violation de données personnelles survenue le 29 octobre 2026 chez l’un de ses sous-traitants.",
+        "status": "confirmed"
+       },
+       {
+        "date": "2026-10-29",
+        "event": "Dans sa notification, La Bonne App indique avoir identifié, le 29 octobre 2026, un incident informatique chez l’un de ses sous-traitants ayant permis un accès non autorisé à certaines données personnelles associées aux comptes de ses membre",
+        "evidence": "Dans sa notification, La Bonne App indique avoir identifié, le 29 octobre 2026, un incident informatique chez l’un de ses sous-traitants ayant permis un accès non autorisé à certaines données personnelles associées aux comptes de ses membres.",
+        "status": "reported"
+       },
+       {
+        "date": "2026-11-04",
+        "event": "La Bonne App confirme avoir notifié la violation de données à la Commission nationale de l’informatique et des libertés (CNIL) le 4 novembre 2026, soit six jours après avoir identifié l’incident.",
+        "evidence": "La Bonne App confirme avoir notifié la violation de données à la Commission nationale de l’informatique et des libertés (CNIL) le 4 novembre 2026, soit six jours après avoir identifié l’incident.",
+        "status": "confirmed"
+       },
+       {
+        "date": "2026-12-09",
+        "event": "Ce mercredi 9 décembre 2026, soit 41 jours après la détection de l’incident, Cyberattaque.org a obtenu une copie de la notification adressée aux clients.",
+        "evidence": "Ce mercredi 9 décembre 2026, soit 41 jours après la détection de l’incident, Cyberattaque.org a obtenu une copie de la notification adressée aux clients.",
+        "status": "unknown"
+       }
+      ],
+      "version": "2",
+      "vulnerabilities": []
+     }
+    },
+    "summary": "La Bonne App, le programme de fidélité multi-enseignes de Bertrand Franchise, qui rassemble notamment les restaurants Au Bureau,…",
+    "threat": "",
+    "title": "La Bonne App piratée : les données des clients d’Au Bureau, Hippopotamus et Léon exposées",
+    "url": "https://www.cyberattaque.org/cyberattaque-la-bonne-app-piratee-les-donnees-des-clients-dau-bureau-hippopotamus-et-leon-exposees/"
+   },
+   "exhausted_fields": {},
+   "field_reasons": {
+    "activity_description": "ACTIVITY_NOT_DESCRIBED",
+    "activity_sector_match": "NO_VALID_ACTIVITY_PAIR"
+   },
+   "first_queued_at": "2026-12-09T21:53:54.898694+00:00",
+   "item": {
+    "Collected_As_Of": "2026-12-10T01:51:54.289016+04:00",
+    "Event_Date": "",
+    "Item_ID": "ITM-8ae860450be1dc54",
+    "Location": "Inconnu",
+    "Organisation_Key": "la bonne app",
+    "Organisation_Raw": "La Bonne App",
+    "Published_Date": "2026-12-09",
+    "Sector": "Inconnu",
+    "Source_ID": "CYBERATTAQUE_ORG",
+    "Source_Item_ID": "6108",
+    "Threat": "Fuite de données",
+    "Threat_Raw": "",
+    "Title": "La Bonne App piratée : les données des clients d’Au Bureau, Hippopotamus et Léon exposées",
+    "URL": "https://www.cyberattaque.org/cyberattaque-la-bonne-app-piratee-les-donnees-des-clients-dau-bureau-hippopotamus-et-leon-exposees/"
+   },
+   "key": "ITM-8ae860450be1dc54:54642c6b1ea9e7d5966d5f1e2841278f11152263c21b5c154def773b77cac945",
+   "last_queued_at": "2026-12-09T21:53:54.898694+00:00",
+   "pending_fields": [
+    "activity_description",
+    "activity_sector_match"
+   ],
+   "reason": "SEMANTIC_REJECTED"
+  },
+  {
+   "attempts": 0,
+   "entry": {
+    "content": "Le Five, réseau français de centres sportifs spécialisé dans le football à cinq, est visé par une importante revendication de cyberattaque. Ce mercredi 9 décembre 2026, un hacker opérant sous le pseudonyme  Chimera  a annoncé la mise en vente d’une base de données contenant près de 800 000 enregistrements et plus de 192 000 adresses email. \n\n\n\n Cyberattaque.org s’est procuré les échantillons diffusés par le hacker. Notre analyse révèle que les données ne concernent pas uniquement les joueurs de football du réseau Le Five, mais également les pratiquants de padel de l’enseigne  4PADEL . Coordonnées personnelles, historiques de réservations, montants de remboursements et informations relatives aux paiements figurent notamment dans les fichiers. \n\n\n\n Les deux enseignes appartiennent au groupe PLAYERS, spécialisé dans l’exploitation de complexes sportifs. Créée en 2018 par Le Five, la marque 4PADEL s’est développée avec la popularisation du padel en France. \n\n\n\n   \n\n\n\n Près de 800 000 enregistrements mis en vente \n\n\n\n Dans sa publication sur un forum cybercriminel, Chimera affirme détenir une base de données de 153 Mo au format CSV contenant : \n\n\n\n \n 799 711 enregistrements ; \n\n\n\n 192 299 adresses email ; \n\n\n\n 177 772 numéros de téléphone ; \n\n\n\n 28 042 adresses postales. \n \n\n\n\n La différence importante entre le nombre d’enregistrements et celui des adresses email s’explique vraisemblablement par la présence de plusieurs catégories de données associées aux mêmes utilisateurs. Un joueur peut notamment apparaître plusieurs fois dans le fichier, en tant que titulaire d’un compte ou participant à différentes réservations. \n\n\n\n Notre analyse des données diffusées par Chimera \n\n\n\n L’archive présentée par le hacker comme contenant 1 000 échantillons renferme en réalité  998 enregistrements structurés autour de 37 colonnes . Après normalisation des adresses email, notre analyse permet d’identifier 424 adresses distinctes, confirmant la présence de nombreuses répétitions entre les différentes entrées. \n\n\n\n Les informations personnelles et commerciales identifiées dans les échantillons comprennent notamment : \n\n\n\n \n Noms, prénoms et pseudonymes ; \n\n\n\n Adresses email personnelles et professionnelles ; \n\n\n\n Numéros de téléphone fixes et mobiles ; \n\n\n\n Dates de naissance ; \n\n\n\n Adresses postales, villes et codes postaux ; \n\n\n\n Identifiants internes des utilisateurs ; \n\n\n\n Statuts d’activation des comptes ; \n\n\n\n Nombre de réservations confirmées, annulées ou manquées ; \n\n\n\n Montants associés aux réservations et aux remboursements ; \n\n\n\n Statuts de présence et de paiement des participants ; \n\n\n\n Préférences de communication ; \n\n\n\n Identifiants associés à des services applicatifs tiers. \n \n\n\n\n Sur les 998 enregistrements analysés, 739 contiennent un numéro de téléphone mobile, 128 une adresse postale et 103 une date de naissance. Ces informations ne sont donc pas systématiquement renseignées pour l’ensemble des utilisateurs. \n\n\n\n Plusieurs dates de naissance présentent par ailleurs des valeurs incohérentes ou atypiques, ce qui rappelle que les informations enregistrées dans ce type de base commerciale ne sont pas nécessairement vérifiées. \n\n\n\n Les joueurs de 4PADEL également concernés \n\n\n\n C’est l’un des principaux enseignements de notre analyse. Alors que la revendication de Chimera mentionne uniquement le domaine lefive.fr, les échantillons contiennent explicitement des données associées à l’application 4PADEL. \n\n\n\n Dans le détail, les 998 enregistrements se répartissent de la manière suivante : \n\n\n\n \n  752 enregistrements associés à LE FIVE ;  \n\n\n\n  227 enregistrements associés à 4PADEL ;  \n\n\n\n 19 enregistrements sans application renseignée. \n \n\n\n\n Notre analyse a également permis d’identifier 42 adresses email présentes dans des enregistrements associés aux deux enseignes. \n\n\n\n Cette coexistence des données s’explique notamment par la mutualisation des comptes utilisateurs. Les conditions générales de vente de 4PADEL précisent que les clients disposent d’un compte unique leur permettant d’accéder aux services Le Five et 4PADEL avec les mêmes identifiants, de gérer leurs réservations et d’utiliser leur portefeuille électronique. \n\n\n\n Le périmètre apparent de la fuite dépasse donc celui du seul football à cinq. La proportion exacte de joueurs de padel concernés dans l’intégralité de la base reste toutefois inconnue. \n\n\n\n Des informations sur les habitudes sportives et les paiements des joueurs \n\n\n\n Les données analysées se distinguent d’une simple base de contacts commerciaux. Elles contiennent également des informations relatives à l’utilisation des services de réservation et à la participation des joueurs. \n\n\n\n Le fichier distingue trois catégories d’enregistrements : 589 participants, 381 titulaires et 28 créateurs, selon la terminologie utilisée dans les données. \n\n\n\n Les fiches associées aux comptes contiennent notamment des compteurs de réservations confirmées, annulées ou manquées. Les enregistrements associés aux participants comprennent quant à eux des informations sur leur statut de présence, le prix associé à leur participation et leur statut de paiement. \n\n\n\n Parmi les 589 enregistrements de participants, 38 sont indiqués comme payés et 108 présentent un statut de présence confirmé. Ces données ne permettent toutefois pas d’établir la situation financière actuelle des joueurs, ni de reconstituer précisément l’ensemble de leurs déplacements. \n\n\n\n Des montants sont également renseignés dans des champs associés aux remboursements. Leur signification comptable exacte reste inconnue : il pourrait notamment s’agir de crédits internes ou de valeurs utilisées dans le cadre de la gestion des réservations. \n\n\n\n  Aucun numéro de carte bancaire, RIB ou mot de passe n’a été identifié dans les échantillons analysés.  Les informations relatives aux paiements ne doivent donc pas être confondues avec des coordonnées bancaires. \n\n\n\n Des comptes administrateurs et des membres du personnel dans les fichiers \n\n\n\n Autre particularité, les données ne concernent pas exclusivement des clients particuliers. Le fichier contient une colonne permettant de distinguer différents rôles associés aux comptes utilisateurs. \n\n\n\n Parmi les 409 enregistrements disposant d’un rôle renseigné, notre analyse identifie notamment : \n\n\n\n \n 369 comptes clients ; \n\n\n\n 14 comptes d’entreprises ; \n\n\n\n 9 comptes associés au personnel des centres ; \n\n\n\n 7 comptes administrateurs de centres ; \n\n\n\n 6 comptes d’associations ; \n\n\n\n 3 comptes disposant d’un rôle intitulé « Admin ». \n \n\n\n\n Un dernier enregistrement comporte un autre rôle interne. La présence de ces différentes catégories de comptes suggère que les données revendiquées proviennent d’un environnement regroupant plusieurs profils d’utilisateurs, allant des simples joueurs aux personnes chargées de l’administration des centres sportifs. \n\n\n\n La divulgation de ces informations ne signifie cependant pas que les hackers disposent des mots de passe ou des permissions nécessaires pour accéder aux espaces d’administration. \n\n\n\n Des données actualisées quatre jours avant la revendication \n\n\n\n L’analyse des dates de création et de modification apporte également des éléments intéressants concernant l’ancienneté des données. \n\n\n\n Les dates de création renseignées dans les échantillons s’étendent de janvier 2011 à juillet 2020, avec une forte concentration d’enregistrements datant de 2019. \n\n\n\n En revanche, les dates de dernière modification s’étendent jusqu’au  5 décembre 2026 , soit seulement quatre jours avant la publication de la revendication de Chimera. Au total, 72 enregistrements présentent une date de modification en 2026, dont 12 au cours du mois de décembre. \n\n\n\n La base contient donc des informations anciennes, mais également des enregistrements portant des traces de mises à jour très récentes. Ces horodatages suggèrent que les données ne proviennent pas uniquement d’une ancienne archive datant de 2019, sans pour autant permettre de dater précisément leur extraction. \n\n\n\n Une base issue d’un environnement de gestion des réservations ? \n\n\n\n La structure du fichier présente plusieurs caractéristiques d’un environnement de gestion centralisée des utilisateurs et des réservations sportives. Les données associent des identifiants internes, des informations commerciales, des rôles utilisateurs et des statuts de participation. \n\n\n\n Plusieurs références à Qoodos et OneSignal apparaissent également dans les colonnes du fichier. OneSignal est notamment une solution utilisée par les applications pour gérer l’envoi de notifications et les communications avec leurs utilisateurs. \n\n\n\n La présence de ces identifiants suggère que les données sont liées à un environnement applicatif connecté à différents services. Elle ne permet cependant pas d’attribuer l’origine de la compromission à l’un de ces prestataires. \n\n\n\n Une extraction depuis une interface de programmation insuffisamment sécurisée, la compromission d’un accès interne ou la récupération d’un export de base de données constituent différentes hypothèses. Aucun élément disponible ne permet actuellement de déterminer laquelle correspond à la méthode utilisée par Chimera. \n\n\n\n De faux remboursements et de fausses réservations pour piéger les joueurs \n\n\n\n Le principal risque pour les clients de Le Five et de 4PADEL concerne les campagnes de phishing par email, SMS ou téléphone. Les informations disponibles pourraient permettre à des individus malveillants de se faire passer pour les enseignes sportives avec un niveau de personnalisation particulièrement convaincant. \n\n\n\n Les risques concernent notamment les fausses notifications de réservation, les demandes frauduleuses de paiement, les remboursements fictifs ou encore les messages invitant les utilisateurs à régulariser leur portefeuille électronique. \n\n\n\n La présence de données concernant des entreprises, des associations et des membres du personnel élargit également le périmètre des risques à des tentatives de fraude professionnelle ou d’usurpation d’identité. \n\n\n\n Pour les joueurs, il est recommandé de vérifier directement toute demande de paiement ou de remboursement depuis les applications officielles, plutôt que de suivre un lien reçu dans un message inattendu. \n\n\n\n Si l’absence de mots de passe et de coordonnées bancaires dans les échantillons limite le risque immédiat de compromission directe des comptes, la combinaison des coordonnées personnelles et des informations commerciales reste particulièrement intéressante pour les escrocs. \n\n\n\n Une cyberattaque qui reste à confirmer par le groupe PLAYERS \n\n\n\n Au 9 décembre 2026, aucune confirmation officielle de cette cyberattaque par Le Five, 4PADEL ou le groupe PLAYERS n’a été identifiée par Cyberattaque.org. \n\n\n\n Si les échantillons analysés présentent une structure cohérente avec les services proposés par les deux enseignes, leur authenticité n’a pas pu être confirmée de manière indépendante. Les 799 711 enregistrements et 192 299 adresses email annoncés restent des chiffres revendiqués par Chimera, l’intégralité de la base n’ayant pas pu être analysée. \n\n\n\n Le nombre réel de personnes concernées, l’origine technique de la fuite et l’existence éventuelle d’un accès toujours exploitable restent à établir.",
+    "entity": "",
+    "event_date": "",
+    "location": "",
+    "organisation": "",
+    "published": "2026-12-09",
+    "sector": "",
+    "source_item_id": "6103",
+    "source_metadata": {
+     "rich_facts": {
+      "affected_counts": [
+       {
+        "date": "",
+        "evidence": "Parmi les 589 enregistrements de participants, 38 sont indiqués comme payés et 108 présentent un statut de présence confirmé.",
+        "raw": "589 enregistrements",
+        "scope": "",
+        "status": "confirmed",
+        "unit": "records",
+        "value": 589
+       },
+       {
+        "date": "",
+        "evidence": "Les 799 711 enregistrements et 192 299 adresses email annoncés restent des chiffres revendiqués par Chimera, l’intégralité de la base n’ayant pas pu être analysée.",
+        "raw": "799 711 enregistrements",
+        "scope": "",
+        "status": "claimed",
+        "unit": "records",
+        "value": 799711
+       },
+       {
+        "date": "2026-12-09",
+        "evidence": "Ce mercredi 9 décembre 2026, un hacker opérant sous le pseudonyme  Chimera  a annoncé la mise en vente d’une base de données contenant près de 800 000 enregistrements et plus de 192 000 adresses email.",
+        "raw": "800 000 enregistrements",
+        "scope": "",
+        "status": "unknown",
+        "unit": "records",
+        "value": 800000
+       },
+       {
+        "date": "",
+        "evidence": "799 711 enregistrements ;",
+        "raw": "799 711 enregistrements",
+        "scope": "",
+        "status": "unknown",
+        "unit": "records",
+        "value": 799711
+       },
+       {
+        "date": "",
+        "evidence": "L’archive présentée par le hacker comme contenant 1 000 échantillons renferme en réalité  998 enregistrements structurés autour de 37 colonnes .",
+        "raw": "998 enregistrements",
+        "scope": "",
+        "status": "unknown",
+        "unit": "records",
+        "value": 998
+       },
+       {
+        "date": "",
+        "evidence": "752 enregistrements associés à LE FIVE ;",
+        "raw": "752 enregistrements",
+        "scope": "",
+        "status": "unknown",
+        "unit": "records",
+        "value": 752
+       },
+       {
+        "date": "",
+        "evidence": "Parmi les 409 enregistrements disposant d’un rôle renseigné, notre analyse identifie notamment :",
+        "raw": "409 enregistrements",
+        "scope": "",
+        "status": "unknown",
+        "unit": "records",
+        "value": 409
+       },
+       {
+        "date": "",
+        "evidence": "369 comptes clients ;",
+        "raw": "369 comptes",
+        "scope": "",
+        "status": "unknown",
+        "unit": "accounts",
+        "value": 369
+       },
+       {
+        "date": "",
+        "evidence": "227 enregistrements associés à 4PADEL ;",
+        "raw": "227 enregistrements",
+        "scope": "",
+        "status": "unknown",
+        "unit": "records",
+        "value": 227
+       },
+       {
+        "date": "",
+        "evidence": "Au total, 72 enregistrements présentent une date de modification en 2026, dont 12 au cours du mois de décembre.",
+        "raw": "72 enregistrements",
+        "scope": "",
+        "status": "unknown",
+        "unit": "records",
+        "value": 72
+       },
+       {
+        "date": "",
+        "evidence": "19 enregistrements sans application renseignée.",
+        "raw": "19 enregistrements",
+        "scope": "",
+        "status": "unknown",
+        "unit": "records",
+        "value": 19
+       },
+       {
+        "date": "",
+        "evidence": "14 comptes d’entreprises ;",
+        "raw": "14 comptes",
+        "scope": "",
+        "status": "unknown",
+        "unit": "accounts",
+        "value": 14
+       },
+       {
+        "date": "",
+        "evidence": "9 comptes associés au personnel des centres ;",
+        "raw": "9 comptes",
+        "scope": "",
+        "status": "unknown",
+        "unit": "accounts",
+        "value": 9
+       },
+       {
+        "date": "",
+        "evidence": "7 comptes administrateurs de centres ;",
+        "raw": "7 comptes",
+        "scope": "",
+        "status": "unknown",
+        "unit": "accounts",
+        "value": 7
+       },
+       {
+        "date": "",
+        "evidence": "6 comptes d’associations ;",
+        "raw": "6 comptes",
+        "scope": "",
+        "status": "unknown",
+        "unit": "accounts",
+        "value": 6
+       },
+       {
+        "date": "",
+        "evidence": "3 comptes disposant d’un rôle intitulé « Admin ».",
+        "raw": "3 comptes",
+        "scope": "",
+        "status": "unknown",
+        "unit": "accounts",
+        "value": 3
+       }
+      ],
+      "affected_datasets": [
+       {
+        "date": "",
+        "evidence": "Coordonnées personnelles, historiques de réservations, montants de remboursements et informations relatives aux paiements figurent notamment dans les fichiers.",
+        "status": "unknown",
+        "value": "réservations"
+       },
+       {
+        "date": "",
+        "evidence": "Un joueur peut notamment apparaître plusieurs fois dans le fichier, en tant que titulaire d’un compte ou participant à différentes réservations.",
+        "status": "hypothesis",
+        "value": "réservations"
+       },
+       {
+        "date": "",
+        "evidence": "Nombre de réservations confirmées, annulées ou manquées ;",
+        "status": "confirmed",
+        "value": "réservations"
+       }
+      ],
+      "affected_systems": [],
+      "claims": [
+       {
+        "date": "",
+        "evidence": "Parmi les 589 enregistrements de participants, 38 sont indiqués comme payés et 108 présentent un statut de présence confirmé.",
+        "scope": "",
+        "status": "confirmed",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 589
+       },
+       {
+        "date": "",
+        "evidence": "Les 799 711 enregistrements et 192 299 adresses email annoncés restent des chiffres revendiqués par Chimera, l’intégralité de la base n’ayant pas pu être analysée.",
+        "scope": "",
+        "status": "claimed",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 799711
+       },
+       {
+        "date": "2026-12-09",
+        "evidence": "Ce mercredi 9 décembre 2026, un hacker opérant sous le pseudonyme  Chimera  a annoncé la mise en vente d’une base de données contenant près de 800 000 enregistrements et plus de 192 000 adresses email.",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 800000
+       },
+       {
+        "date": "",
+        "evidence": "799 711 enregistrements ;",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 799711
+       },
+       {
+        "date": "",
+        "evidence": "L’archive présentée par le hacker comme contenant 1 000 échantillons renferme en réalité  998 enregistrements structurés autour de 37 colonnes .",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 998
+       },
+       {
+        "date": "",
+        "evidence": "752 enregistrements associés à LE FIVE ;",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 752
+       },
+       {
+        "date": "",
+        "evidence": "Parmi les 409 enregistrements disposant d’un rôle renseigné, notre analyse identifie notamment :",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 409
+       },
+       {
+        "date": "",
+        "evidence": "369 comptes clients ;",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "accounts",
+        "value": 369
+       },
+       {
+        "date": "",
+        "evidence": "227 enregistrements associés à 4PADEL ;",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 227
+       },
+       {
+        "date": "",
+        "evidence": "Au total, 72 enregistrements présentent une date de modification en 2026, dont 12 au cours du mois de décembre.",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 72
+       },
+       {
+        "date": "",
+        "evidence": "19 enregistrements sans application renseignée.",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 19
+       },
+       {
+        "date": "",
+        "evidence": "14 comptes d’entreprises ;",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "accounts",
+        "value": 14
+       },
+       {
+        "date": "",
+        "evidence": "9 comptes associés au personnel des centres ;",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "accounts",
+        "value": 9
+       },
+       {
+        "date": "",
+        "evidence": "7 comptes administrateurs de centres ;",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "accounts",
+        "value": 7
+       },
+       {
+        "date": "",
+        "evidence": "6 comptes d’associations ;",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "accounts",
+        "value": 6
+       },
+       {
+        "date": "",
+        "evidence": "3 comptes disposant d’un rôle intitulé « Admin ».",
+        "scope": "",
+        "status": "unknown",
+        "type": "affected_count",
+        "unit": "accounts",
+        "value": 3
+       },
+       {
+        "date": "",
+        "evidence": "Dans sa publication sur un forum cybercriminel, Chimera affirme détenir une base de données de 153 Mo au format CSV contenant :",
+        "scope": "",
+        "status": "claimed",
+        "type": "data_volume",
+        "unit": "MO",
+        "value": 153.0
+       },
+       {
+        "date": "2026-12-09",
+        "evidence": "Ce mercredi 9 décembre 2026, un hacker opérant sous le pseudonyme  Chimera  a annoncé la mise en vente d’une base de données contenant près de 800 000 enregistrements et plus de 192 000 adresses email.",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "192 299 adresses email ;",
+        "status": "claimed",
+        "type": "data_type",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "177 772 numéros de téléphone ;",
+        "status": "claimed",
+        "type": "data_type",
+        "value": "numéros de téléphone"
+       },
+       {
+        "date": "",
+        "evidence": "28 042 adresses postales.",
+        "status": "claimed",
+        "type": "data_type",
+        "value": "adresses postales"
+       },
+       {
+        "date": "",
+        "evidence": "Noms, prénoms et pseudonymes ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "Numéros de téléphone fixes et mobiles ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "numéros de téléphone"
+       },
+       {
+        "date": "",
+        "evidence": "Dates de naissance ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "dates de naissance"
+       },
+       {
+        "date": "",
+        "evidence": "Adresses postales, villes et codes postaux ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "adresses postales"
+       },
+       {
+        "date": "",
+        "evidence": "Identifiants internes des utilisateurs ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "identifiants techniques"
+       },
+       {
+        "date": "",
+        "evidence": "Identifiants internes des utilisateurs ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "identifiants"
+       },
+       {
+        "date": "",
+        "evidence": "Montants associés aux réservations et aux remboursements ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "montants"
+       },
+       {
+        "date": "",
+        "evidence": "Les enregistrements associés aux participants comprennent quant à eux des informations sur leur statut de présence, le prix associé à leur participation et leur statut de paiement.",
+        "status": "reported",
+        "type": "data_type",
+        "value": "montants"
+       },
+       {
+        "date": "",
+        "evidence": "Si l’absence de mots de passe et de coordonnées bancaires dans les échantillons limite le risque immédiat de compromission directe des comptes, la combinaison des coordonnées personnelles et des informations commerciales reste particulièrement intéressante pour les escrocs.",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "mots de passe"
+       },
+       {
+        "date": "",
+        "evidence": "Si l’absence de mots de passe et de coordonnées bancaires dans les échantillons limite le risque immédiat de compromission directe des comptes, la combinaison des coordonnées personnelles et des informations commerciales reste particulièrement intéressante pour les escrocs.",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "données bancaires"
+       },
+       {
+        "date": "",
+        "evidence": "Coordonnées personnelles, historiques de réservations, montants de remboursements et informations relatives aux paiements figurent notamment dans les fichiers.",
+        "status": "unknown",
+        "type": "dataset",
+        "value": "réservations"
+       },
+       {
+        "date": "",
+        "evidence": "Un joueur peut notamment apparaître plusieurs fois dans le fichier, en tant que titulaire d’un compte ou participant à différentes réservations.",
+        "status": "hypothesis",
+        "type": "dataset",
+        "value": "réservations"
+       },
+       {
+        "date": "",
+        "evidence": "Nombre de réservations confirmées, annulées ou manquées ;",
+        "status": "confirmed",
+        "type": "dataset",
+        "value": "réservations"
+       },
+       {
+        "date": "2026-12-05",
+        "evidence": "En revanche, les dates de dernière modification s’étendent jusqu’au  5 décembre 2026 , soit seulement quatre jours avant la publication de la revendication de Chimera.",
+        "kind": "statement",
+        "scope": "Chronologie",
+        "status": "unknown",
+        "value": "En revanche, les dates de dernière modification s’étendent jusqu’au  5 décembre 2026 , soit seulement quatre jours avant la publication de la revendication de Chimera."
+       },
+       {
+        "date": "2026-12-09",
+        "evidence": "Au 9 décembre 2026, aucune confirmation officielle de cette cyberattaque par Le Five, 4PADEL ou le groupe PLAYERS n’a été identifiée par Cyberattaque.org.",
+        "kind": "statement",
+        "scope": "Négation · Chronologie",
+        "status": "unknown",
+        "value": "Au 9 décembre 2026, aucune confirmation officielle de cette cyberattaque par Le Five, 4PADEL ou le groupe PLAYERS n’a été identifiée par Cyberattaque.org."
+       }
+      ],
+      "data_types": [
+       {
+        "date": "2026-12-09",
+        "evidence": "Ce mercredi 9 décembre 2026, un hacker opérant sous le pseudonyme  Chimera  a annoncé la mise en vente d’une base de données contenant près de 800 000 enregistrements et plus de 192 000 adresses email.",
+        "status": "unknown",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "192 299 adresses email ;",
+        "status": "claimed",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "177 772 numéros de téléphone ;",
+        "status": "claimed",
+        "value": "numéros de téléphone"
+       },
+       {
+        "date": "",
+        "evidence": "28 042 adresses postales.",
+        "status": "claimed",
+        "value": "adresses postales"
+       },
+       {
+        "date": "",
+        "evidence": "Noms, prénoms et pseudonymes ;",
+        "status": "unknown",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "Numéros de téléphone fixes et mobiles ;",
+        "status": "unknown",
+        "value": "numéros de téléphone"
+       },
+       {
+        "date": "",
+        "evidence": "Dates de naissance ;",
+        "status": "unknown",
+        "value": "dates de naissance"
+       },
+       {
+        "date": "",
+        "evidence": "Adresses postales, villes et codes postaux ;",
+        "status": "unknown",
+        "value": "adresses postales"
+       },
+       {
+        "date": "",
+        "evidence": "Identifiants internes des utilisateurs ;",
+        "status": "unknown",
+        "value": "identifiants techniques"
+       },
+       {
+        "date": "",
+        "evidence": "Identifiants internes des utilisateurs ;",
+        "status": "unknown",
+        "value": "identifiants"
+       },
+       {
+        "date": "",
+        "evidence": "Montants associés aux réservations et aux remboursements ;",
+        "status": "unknown",
+        "value": "montants"
+       },
+       {
+        "date": "",
+        "evidence": "Les enregistrements associés aux participants comprennent quant à eux des informations sur leur statut de présence, le prix associé à leur participation et leur statut de paiement.",
+        "status": "reported",
+        "value": "montants"
+       },
+       {
+        "date": "",
+        "evidence": "Si l’absence de mots de passe et de coordonnées bancaires dans les échantillons limite le risque immédiat de compromission directe des comptes, la combinaison des coordonnées personnelles et des informations commerciales reste particulièrement intéressante pour les escrocs.",
+        "status": "unknown",
+        "value": "mots de passe"
+       },
+       {
+        "date": "",
+        "evidence": "Si l’absence de mots de passe et de coordonnées bancaires dans les échantillons limite le risque immédiat de compromission directe des comptes, la combinaison des coordonnées personnelles et des informations commerciales reste particulièrement intéressante pour les escrocs.",
+        "status": "unknown",
+        "value": "données bancaires"
+       }
+      ],
+      "data_volumes": [
+       {
+        "date": "",
+        "evidence": "Dans sa publication sur un forum cybercriminel, Chimera affirme détenir une base de données de 153 Mo au format CSV contenant :",
+        "scope": "",
+        "status": "claimed",
+        "unit": "MO",
+        "value": 153.0
+       }
+      ],
+      "profile": {
+       "chars": 11469,
+       "claims": 34,
+       "dates": 3,
+       "hypotheses": 1,
+       "numbers": 19,
+       "sentences": 101
+      },
+      "relations": [],
+      "semantic": {
+       "used": false
+      },
+      "timeline": [
+       {
+        "date": "2026-12-05",
+        "event": "En revanche, les dates de dernière modification s’étendent jusqu’au  5 décembre 2026 , soit seulement quatre jours avant la publication de la revendication de Chimera.",
+        "evidence": "En revanche, les dates de dernière modification s’étendent jusqu’au  5 décembre 2026 , soit seulement quatre jours avant la publication de la revendication de Chimera.",
+        "status": "unknown"
+       },
+       {
+        "date": "2026-12-09",
+        "event": "Au 9 décembre 2026, aucune confirmation officielle de cette cyberattaque par Le Five, 4PADEL ou le groupe PLAYERS n’a été identifiée par Cyberattaque.org.",
+        "evidence": "Au 9 décembre 2026, aucune confirmation officielle de cette cyberattaque par Le Five, 4PADEL ou le groupe PLAYERS n’a été identifiée par Cyberattaque.org.",
+        "status": "negated"
+       }
+      ],
+      "version": "2",
+      "vulnerabilities": []
+     }
+    },
+    "summary": "Le Five, réseau français de centres sportifs spécialisé dans le football à cinq, est visé par une importante…",
+    "threat": "",
+    "title": "Le Five et 4PADEL : un hacker met en vente une base de 192 000 joueurs après une cyberattaque",
+    "url": "https://www.cyberattaque.org/le-five-et-4padel-un-hacker-met-en-vente-une-base-de-192-000-adresses-email-de-joueurs/"
+   },
+   "exhausted_fields": {},
+   "field_reasons": {
+    "activity_description": "ACTIVITY_IDENTITY_AMBIGUOUS",
+    "activity_sector_match": "NO_VALID_ACTIVITY_PAIR"
+   },
+   "first_queued_at": "2026-12-09T21:54:02.068126+00:00",
+   "item": {
+    "Collected_As_Of": "2026-12-10T01:51:54.289016+04:00",
+    "Event_Date": "",
+    "Item_ID": "ITM-33ebd668fbf12d1f",
+    "Location": "Inconnu",
+    "Organisation_Key": "le five et4padel",
+    "Organisation_Raw": "Le Five et 4PADEL",
+    "Published_Date": "2026-12-09",
+    "Sector": "Inconnu",
+    "Source_ID": "CYBERATTAQUE_ORG",
+    "Source_Item_ID": "6103",
+    "Threat": "Fuite de données",
+    "Threat_Raw": "",
+    "Title": "Le Five et 4PADEL : un hacker met en vente une base de 192 000 joueurs après une cyberattaque",
+    "URL": "https://www.cyberattaque.org/le-five-et-4padel-un-hacker-met-en-vente-une-base-de-192-000-adresses-email-de-joueurs/"
+   },
+   "key": "ITM-33ebd668fbf12d1f:b7b8f744de7148d16163a8eab78fb275cf429bdc2b7a46cf65525916a2efe1cf",
+   "last_queued_at": "2026-12-09T21:54:02.068126+00:00",
+   "pending_fields": [
+    "activity_description",
+    "activity_sector_match"
+   ],
+   "reason": "SEMANTIC_REJECTED"
+  },
+  {
+   "attempts": 0,
+   "entry": {
+    "content": "L’application française FamilyWall, spécialisée dans l’organisation de la vie familiale, est visée par une revendication de cyberattaque ce mardi 8 décembre 2026. Le groupe cybercriminel Kotik affirme avoir dérobé les données de plus de 14,3 millions d’utilisateurs. Les premiers échantillons diffusés contiennent des informations particulièrement sensibles, notamment des adresses de domicile, des dates de naissance et des références à des photographies personnelles, y compris de mineurs. \n\n\n\n Fondée en 2011 par Nicolas Frattaroli et Eric Vieillevigne, FamilyWall est une application française permettant aux familles de centraliser leur quotidien : agendas partagés, messagerie privée, albums photo, documents personnels, gestion du budget ou encore géolocalisation en temps réel des enfants et des proches. \n\n\n\n FamilyWall fait aujourd’hui partie du groupe américain In Tandem, qui possède également les applications Cozi et OurFamilyWizard et bénéficie du soutien du fonds d’investissement Spectrum Equity. \n\n\n\n   \n\n\n\n Plus de 14,3 millions d’utilisateurs potentiellement concernés \n\n\n\n Le groupe cybercriminel Kotik affirme avoir récupéré une base de données contenant  14 322 955 enregistrements utilisateurs , répartis en 13 segments, pour un volume total de 8,2 Go. \n\n\n\n Pour appuyer sa revendication, le groupe a diffusé plusieurs échantillons de données au format JSON, dont certains concernent des profils français. \n\n\n\n L’examen de ces échantillons permet d’identifier plusieurs catégories d’informations : \n\n\n\n \n Noms et prénoms ; \n\n\n\n Adresses email ; \n\n\n\n Numéros de téléphone ; \n\n\n\n Adresses postales des domiciles ; \n\n\n\n Dates de naissance ; \n\n\n\n Sexe ; \n\n\n\n Langues et fuseaux horaires ; \n\n\n\n Identifiants de comptes et de groupes familiaux ; \n\n\n\n Liens vers des photographies personnelles ; \n\n\n\n Métadonnées associées aux fichiers multimédias. \n \n\n\n\n  Les données présentées par les pirates comportent également des informations relatives à des utilisateurs mineurs.  \n\n\n\n Des données permettant de reconstituer la composition des familles \n\n\n\n Au-delà d’une fuite classique de données personnelles, la nature même de FamilyWall rend cette revendication particulièrement préoccupante. \n\n\n\n Les échantillons diffusés comportent des identifiants permettant d’associer certains profils et contenus à un groupe familial. Ces informations pourraient, si la fuite est authentique, permettre de reconstituer la composition de certains foyers et d’identifier leurs membres. \n\n\n\n La présence d’adresses de domicile, de dates de naissance et de références à des photographies soulève également des inquiétudes en matière de sécurité physique, notamment pour les enfants. \n\n\n\n Ces informations pourraient être exploitées dans le cadre de tentatives d’usurpation d’identité, d’escroqueries ciblées ou de campagnes de phishing particulièrement personnalisées. \n\n\n\n Qu’en est-il des données de géolocalisation des enfants ? \n\n\n\n FamilyWall propose une fonctionnalité permettant aux parents de localiser leurs enfants en temps réel et de recevoir des notifications lorsqu’ils arrivent ou quittent certains lieux, comme leur domicile ou leur établissement scolaire. \n\n\n\n L’application permet également de stocker des documents importants, des conversations privées et des informations relatives aux finances du foyer. \n\n\n\n  À ce stade, rien ne permet toutefois d’affirmer que les historiques de géolocalisation, les conversations privées ou les documents personnels ont été compromis.  \n\n\n\n L’étendue exacte de l’intrusion revendiquée reste inconnue, tout comme l’éventuel accès aux autres applications du groupe In Tandem. \n\n\n\n Kotik, un nouveau groupe cybercriminel encore peu connu \n\n\n\n Kotik est un acteur récemment apparu dans le paysage cybercriminel. Encore peu documenté, il est notamment identifié par la société de cybersécurité WatchGuard comme un acteur spécialisé dans le vol et l’exploitation de données. \n\n\n\n Contrairement aux groupes de ransomware historiques, ses capacités techniques et la fiabilité de ses revendications restent difficiles à évaluer. \n\n\n\n Si les échantillons diffusés présentent une structure cohérente avec les fonctionnalités de FamilyWall, ils ne permettent pas, à eux seuls, de confirmer l’authenticité de l’intégralité des données revendiquées ni le nombre de personnes réellement concernées.",
+    "entity": "",
+    "event_date": "",
+    "location": "",
+    "organisation": "",
+    "published": "2026-12-08",
+    "sector": "",
+    "source_item_id": "6050",
+    "source_metadata": {
+     "rich_facts": {
+      "affected_counts": [
+       {
+        "date": "",
+        "evidence": "Le groupe cybercriminel Kotik affirme avoir récupéré une base de données contenant  14 322 955 enregistrements utilisateurs , répartis en 13 segments, pour un volume total de 8,2 Go.",
+        "raw": "14 322 955 enregistrements",
+        "scope": "",
+        "status": "claimed",
+        "unit": "records",
+        "value": 14322955
+       },
+       {
+        "date": "",
+        "evidence": "Le groupe cybercriminel Kotik affirme avoir dérobé les données de plus de 14,3 millions d’utilisateurs.",
+        "raw": "14,3 millions d’utilisateurs",
+        "scope": "",
+        "status": "claimed",
+        "unit": "users",
+        "value": 14300000
+       },
+       {
+        "date": "",
+        "evidence": "Plus de 14,3 millions d’utilisateurs potentiellement concernés",
+        "raw": "14,3 millions d’utilisateurs",
+        "scope": "",
+        "status": "hypothesis",
+        "unit": "users",
+        "value": 14300000
+       }
+      ],
+      "affected_datasets": [],
+      "affected_systems": [],
+      "claims": [
+       {
+        "date": "",
+        "evidence": "Le groupe cybercriminel Kotik affirme avoir récupéré une base de données contenant  14 322 955 enregistrements utilisateurs , répartis en 13 segments, pour un volume total de 8,2 Go.",
+        "scope": "",
+        "status": "claimed",
+        "type": "affected_count",
+        "unit": "records",
+        "value": 14322955
+       },
+       {
+        "date": "",
+        "evidence": "Le groupe cybercriminel Kotik affirme avoir dérobé les données de plus de 14,3 millions d’utilisateurs.",
+        "scope": "",
+        "status": "claimed",
+        "type": "affected_count",
+        "unit": "users",
+        "value": 14300000
+       },
+       {
+        "date": "",
+        "evidence": "Plus de 14,3 millions d’utilisateurs potentiellement concernés",
+        "scope": "",
+        "status": "hypothesis",
+        "type": "affected_count",
+        "unit": "users",
+        "value": 14300000
+       },
+       {
+        "date": "",
+        "evidence": "Le groupe cybercriminel Kotik affirme avoir récupéré une base de données contenant  14 322 955 enregistrements utilisateurs , répartis en 13 segments, pour un volume total de 8,2 Go.",
+        "scope": "",
+        "status": "claimed",
+        "type": "data_volume",
+        "unit": "GO",
+        "value": 8.2
+       },
+       {
+        "date": "",
+        "evidence": "Les premiers échantillons diffusés contiennent des informations particulièrement sensibles, notamment des adresses de domicile, des dates de naissance et des références à des photographies personnelles, y compris de mineurs.",
+        "status": "claimed",
+        "type": "data_type",
+        "value": "dates de naissance"
+       },
+       {
+        "date": "",
+        "evidence": "Les premiers échantillons diffusés contiennent des informations particulièrement sensibles, notamment des adresses de domicile, des dates de naissance et des références à des photographies personnelles, y compris de mineurs.",
+        "status": "claimed",
+        "type": "data_type",
+        "value": "photographies"
+       },
+       {
+        "date": "",
+        "evidence": "Noms et prénoms ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "Adresses email ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Numéros de téléphone ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "numéros de téléphone"
+       },
+       {
+        "date": "",
+        "evidence": "Adresses postales des domiciles ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "adresses postales"
+       },
+       {
+        "date": "",
+        "evidence": "Dates de naissance ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "dates de naissance"
+       },
+       {
+        "date": "",
+        "evidence": "Identifiants de comptes et de groupes familiaux ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "identifiants"
+       },
+       {
+        "date": "",
+        "evidence": "Liens vers des photographies personnelles ;",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "photographies"
+       },
+       {
+        "date": "",
+        "evidence": "Métadonnées associées aux fichiers multimédias.",
+        "status": "unknown",
+        "type": "data_type",
+        "value": "métadonnées techniques"
+       },
+       {
+        "date": "",
+        "evidence": "La présence d’adresses de domicile, de dates de naissance et de références à des photographies soulève également des inquiétudes en matière de sécurité physique, notamment pour les enfants.",
+        "status": "hypothesis",
+        "type": "data_type",
+        "value": "dates de naissance"
+       },
+       {
+        "date": "",
+        "evidence": "La présence d’adresses de domicile, de dates de naissance et de références à des photographies soulève également des inquiétudes en matière de sécurité physique, notamment pour les enfants.",
+        "status": "hypothesis",
+        "type": "data_type",
+        "value": "photographies"
+       },
+       {
+        "date": "2026-12-08",
+        "evidence": "L’application française FamilyWall, spécialisée dans l’organisation de la vie familiale, est visée par une revendication de cyberattaque ce mardi 8 décembre 2026.",
+        "kind": "statement",
+        "scope": "Chronologie",
+        "status": "unknown",
+        "value": "L’application française FamilyWall, spécialisée dans l’organisation de la vie familiale, est visée par une revendication de cyberattaque ce mardi 8 décembre 2026."
+       }
+      ],
+      "data_types": [
+       {
+        "date": "",
+        "evidence": "Les premiers échantillons diffusés contiennent des informations particulièrement sensibles, notamment des adresses de domicile, des dates de naissance et des références à des photographies personnelles, y compris de mineurs.",
+        "status": "claimed",
+        "value": "dates de naissance"
+       },
+       {
+        "date": "",
+        "evidence": "Les premiers échantillons diffusés contiennent des informations particulièrement sensibles, notamment des adresses de domicile, des dates de naissance et des références à des photographies personnelles, y compris de mineurs.",
+        "status": "claimed",
+        "value": "photographies"
+       },
+       {
+        "date": "",
+        "evidence": "Noms et prénoms ;",
+        "status": "unknown",
+        "value": "noms et prénoms"
+       },
+       {
+        "date": "",
+        "evidence": "Adresses email ;",
+        "status": "unknown",
+        "value": "adresses e-mail"
+       },
+       {
+        "date": "",
+        "evidence": "Numéros de téléphone ;",
+        "status": "unknown",
+        "value": "numéros de téléphone"
+       },
+       {
+        "date": "",
+        "evidence": "Adresses postales des domiciles ;",
+        "status": "unknown",
+        "value": "adresses postales"
+       },
+       {
+        "date": "",
+        "evidence": "Dates de naissance ;",
+        "status": "unknown",
+        "value": "dates de naissance"
+       },
+       {
+        "date": "",
+        "evidence": "Identifiants de comptes et de groupes familiaux ;",
+        "status": "unknown",
+        "value": "identifiants"
+       },
+       {
+        "date": "",
+        "evidence": "Liens vers des photographies personnelles ;",
+        "status": "unknown",
+        "value": "photographies"
+       },
+       {
+        "date": "",
+        "evidence": "Métadonnées associées aux fichiers multimédias.",
+        "status": "unknown",
+        "value": "métadonnées techniques"
+       },
+       {
+        "date": "",
+        "evidence": "La présence d’adresses de domicile, de dates de naissance et de références à des photographies soulève également des inquiétudes en matière de sécurité physique, notamment pour les enfants.",
+        "status": "hypothesis",
+        "value": "dates de naissance"
+       },
+       {
+        "date": "",
+        "evidence": "La présence d’adresses de domicile, de dates de naissance et de références à des photographies soulève également des inquiétudes en matière de sécurité physique, notamment pour les enfants.",
+        "status": "hypothesis",
+        "value": "photographies"
+       }
+      ],
+      "data_volumes": [
+       {
+        "date": "",
+        "evidence": "Le groupe cybercriminel Kotik affirme avoir récupéré une base de données contenant  14 322 955 enregistrements utilisateurs , répartis en 13 segments, pour un volume total de 8,2 Go.",
+        "scope": "",
+        "status": "claimed",
+        "unit": "GO",
+        "value": 8.2
+       }
+      ],
+      "profile": {
+       "chars": 4561,
+       "claims": 16,
+       "dates": 1,
+       "hypotheses": 3,
+       "numbers": 3,
+       "sentences": 38
+      },
+      "relations": [
+       {
+        "evidence": "Le groupe cybercriminel Kotik affirme avoir dérobé les données de plus de 14,3 millions d’utilisateurs.",
+        "object": "incident",
+        "relation": "claimed_by",
+        "status": "claimed",
+        "subject": "cybercriminel"
+       }
+      ],
+      "semantic": {
+       "used": false
+      },
+      "timeline": [
+       {
+        "date": "2026-12-08",
+        "event": "L’application française FamilyWall, spécialisée dans l’organisation de la vie familiale, est visée par une revendication de cyberattaque ce mardi 8 décembre 2026.",
+        "evidence": "L’application française FamilyWall, spécialisée dans l’organisation de la vie familiale, est visée par une revendication de cyberattaque ce mardi 8 décembre 2026.",
+        "status": "unknown"
+       }
+      ],
+      "version": "2",
+      "vulnerabilities": []
+     }
+    },
+    "summary": "L’application française FamilyWall, spécialisée dans l’organisation de la vie familiale, est visée par une revendication de cyberattaque ce…",
+    "threat": "",
+    "title": "FamilyWall : 14,3 millions de parents et leurs enfants menacés par un ransomware",
+    "url": "https://www.cyberattaque.org/familywall-143-millions-de-parents-et-leurs-enfants-revendiques/"
+   },
+   "exhausted_fields": {},
+   "field_reasons": {
+    "activity_sector_match": "EVIDENCE_TOO_LONG"
+   },
+   "first_queued_at": "2026-12-09T21:54:22.004597+00:00",
+   "item": {
+    "Collected_As_Of": "2026-12-10T01:51:54.289016+04:00",
+    "Event_Date": "",
+    "Item_ID": "ITM-d542197178c52545",
+    "Location": "Inconnu",
+    "Organisation_Key": "familywall",
+    "Organisation_Raw": "FamilyWall",
+    "Published_Date": "2026-12-08",
+    "Sector": "Inconnu",
+    "Source_ID": "CYBERATTAQUE_ORG",
+    "Source_Item_ID": "6050",
+    "Threat": "Ransomware",
+    "Threat_Raw": "",
+    "Title": "FamilyWall : 14,3 millions de parents et leurs enfants menacés par un ransomware",
+    "URL": "https://www.cyberattaque.org/familywall-143-millions-de-parents-et-leurs-enfants-revendiques/"
+   },
+   "key": "ITM-d542197178c52545:a4359ef79a010aa47c4284b5a47fb81fbccbc854ecdc728f32ef1151c7a4ea40",
+   "last_queued_at": "2026-12-09T21:54:22.004597+00:00",
+   "pending_fields": [
     "activity_sector_match"
    ],
    "reason": "SEMANTIC_REJECTED"
