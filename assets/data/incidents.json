@@ -1,6 +1,637 @@
 [
  {
   "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-10",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-F623AC037B27",
+  "location": "France métropolitaine",
+  "org": "Adista",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/adista-via-limpide-mxhyo5aao45jjw95n7"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Adista indique qu'une faille a potentiellement exposé les données de plusieurs milliers de prospects.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-10",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-73D1A61B7FB9",
+  "location": "Inconnu",
+  "org": "Appart’City",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/appartcity-cyberattaque-fuite-donnees-clients-reservations/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Appart’City signale que des données personnelles et des informations de réservations ont pu être consultées après un incident chez un prestataire technique.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-10",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-60E041AAE1F8",
+  "location": "France métropolitaine",
+  "org": "Biopath Laboratoires",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/biopath.jpg"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE"
+  ],
+  "summary": "BonjourLaFuite signale une fuite de données concernant Biopath Laboratoires.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "date": "2026-12-10",
+  "id": "INC-4278D6CA42B2",
+  "location": "France métropolitaine",
+  "org": "Bodum",
+  "organisation_links": [],
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/bodum-mxhhh9u0vi5xlunbr6e"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-10",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-4BFC23F3BD3B",
+  "location": "France métropolitaine",
+  "org": "Clermont Auvergne Métropole",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Administration / Collectivité",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Clermont Auvergne Métropole",
+   "evidence_url": "https://frenchbreaches.com/alertes/clermont-auvergne-m-tropole-via-mailjet-mxhpajmqtsd6cjtdtt",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/clermont-auvergne-m-tropole-via-mailjet-mxhpajmqtsd6cjtdtt"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Clermont Auvergne Métropole signale une fuite de données personnelles liée au piratage de Mailjet.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-10",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-679AB839827B",
+  "location": "France métropolitaine",
+  "org": "Clermont Métropole",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Administration / Collectivité",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Clermont Métropole",
+   "evidence_url": "https://bonjourlafuite.eu.org/img/clermont-metropole.png",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/clermont-metropole.png"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE"
+  ],
+  "summary": "BonjourLaFuite signale une fuite de données concernant Clermont Métropole.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-10",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-4B90FDB3D935",
+  "location": "France métropolitaine",
+  "org": "Click Outil",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/click-outil.jpeg"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE"
+  ],
+  "summary": "BonjourLaFuite signale une fuite de données concernant Click Outil.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-10",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-BBD44B4932EC",
+  "location": "France métropolitaine",
+  "org": "Click Outils",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/click-outils-mxhgwx5u5oj43zzpxny"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-10",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-FB1B98B4F7A1",
+  "location": "Inconnu",
+  "org": "Clickoutil",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Clickoutil, spécialiste français de la vente en ligne d’outillage professionnel, informe ses clients avoir été victime d’une cyberattaque.",
+   "evidence_url": "https://www.cyberattaque.org/clickoutil-les-donnees-personnelles-et-les-commandes-des-clients-exposees-apres-une-cyberattaque/",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/clickoutil-les-donnees-personnelles-et-les-commandes-des-clients-exposees-apres-une-cyberattaque/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Clickoutil signale une intrusion ayant permis l'accès à une sauvegarde contenant des données personnelles et des informations de commandes.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-10",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-E180AE45E5D7",
+  "location": "France métropolitaine",
+  "org": "Company #365",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
+   "status": "unknown"
+  },
+  "source_links": [],
+  "sources": [
+   "RANSOMWARE_LIVE"
+  ],
+  "summary": "",
+  "threat": "Ransomware",
+  "threat_status": {
+   "status": "claimed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-10",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-678AF72B4B1C",
+  "location": "France métropolitaine",
+  "org": "Documentissime",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/documentissime-mxhvw6mqs3kdnseupvl"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-10",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-6F056DE58410",
+  "location": "France métropolitaine",
+  "org": "Electro Dépôt",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/electro-depot-donnees-clients-informations-bancaires-et-cartes-cadeaux-derobees-apres-une-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/electro-d-p-t-mxhgoffv2k7fbmbp8nc"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Electro Dépôt : données clients, informations bancaires et cartes cadeaux dérobées après une cyberattaque",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-10",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-AF222AA6E3D3",
+  "location": "France métropolitaine",
+  "org": "Groupe Ozitem",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/groupe-ozitem-via-flatchr-mxhm4z6504mgqg6i885t"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Les données de recrutement du groupe Ozitem compromises après le piratage d'un prestataire.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-10",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-48C785FB811F",
+  "location": "France métropolitaine",
+  "org": "Gîtes de France Savoie",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/g-tes-de-france-savoie-mxhtqctdxqkb6udpgpa"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Gîtes de France Savoie signale un accès non autorisé à des informations personnelles de réservation.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-10",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-A8F152587583",
+  "location": "France métropolitaine",
+  "org": "Hey",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/hey.png"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE"
+  ],
+  "summary": "BonjourLaFuite signale une fuite de données concernant Hey.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-10",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-1DE7337E2AC0",
+  "location": "France métropolitaine",
+  "org": "Interfel",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/interfel-via-limpide-mxhykd3a3s8q7lvbnjd"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Interfel indique qu'environ 6 000 comptes professionnels pourraient avoir été exposés après une faille de sécurité.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-10",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-6B9B8DCE2D22",
+  "location": "Inconnu",
+  "org": "PayPal",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/paypal-des-clients-informes-cyberattaque-dune-fuite-de-donnees-chez-un-prestataire/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "PayPal a informé certains clients d’un incident de sécurité impliquant des données personnelles chez un prestataire tiers.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-10",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-5BBDE017FF59",
+  "location": "Inconnu",
+  "org": "Simpliciti",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Transport / Logistique",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Spécialisée dans les solutions numériques destinées aux collectivités territoriales et aux opérateurs privés, Simpliciti accompagne de nombreux acteurs français dans la gestion des transports publics, scolaires et adaptés aux personnes en situation de handicap.",
+   "evidence_url": "https://www.cyberattaque.org/simpliciti-les-plateformes-de-reservation-de-transports-a-larret-en-france-apres-une-cyberattaque/",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/simpliciti-les-plateformes-de-reservation-de-transports-a-larret-en-france-apres-une-cyberattaque/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Simpliciti : les plateformes de réservation de transports à l’arrêt en France après une cyberattaque",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-10",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-86FFEE05A913",
+  "location": "France métropolitaine",
+  "org": "SNIPES",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "SNIPES, l’enseigne internationale spécialisée dans les baskets et le streetwear, confirme avoir subi une cyberattaque ayant exposé des informations personnelles liées aux achats de ses clients.",
+   "evidence_url": "https://www.cyberattaque.org/snipes-victime-dune-cyberattaque-les-factures-des-clients-en-fuite/",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/snipes.png"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE"
+  ],
+  "summary": "BonjourLaFuite signale une fuite de données concernant SNIPES.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-10",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-C57911B1C26A",
+  "location": "France métropolitaine",
+  "org": "Soclova",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/soclova-via-limpide-mxhyho880sm95krzkiq"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Soclova (via Limpide)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-09",
   "high_sensitivity_data_exposed": false,
@@ -990,7 +1621,7 @@
   "date": "2026-12-07",
   "high_sensitivity_data_exposed": true,
   "id": "INC-9C80C4079C7B",
-  "location": "Inconnu",
+  "location": "France métropolitaine",
   "org": "Nestlé",
   "organisation_links": [],
   "personal_data_exposed": true,
@@ -1004,10 +1635,16 @@
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/nestle-un-groupe-ransomware-reclame-80-millions-de-dollars-et-menace-de-diffuser-des-donnees-internes/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/nestl-mxhm8wmc7c6qcmkfk18"
    }
   ],
   "sources": [
-   "CYBERATTAQUE_ORG"
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
   ],
   "summary": "Nestlé : un groupe ransomware réclame 80 millions de dollars et menace de diffuser des données internes",
   "threat": "Ransomware",
@@ -8644,6 +9281,37 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-20",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-90BFE045863E",
+  "location": "Inconnu",
+  "org": "Dedoles",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/cyberattaque-chez-dedoles-pres-de-cinq-ans-de-donnees-clients-derobees/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Dedoles signale une fuite de près de cinq ans de données clients suite à une intrusion chez son ancien prestataire informatique.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
   }
  },
  {
@@ -19722,10 +20390,13 @@
   "org": "Hauts-de-France encore ciblés",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Administration / Collectivité",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Le Programme Régional de Réussite en Études Longues (PRREL) est porté par la Région Hauts-de-France avec plusieurs établissements d’enseignement supérieur. Il propose notamment du tutorat, une aide à l’orientation et un accompagnement pédagogique aux jeunes préparant leur entrée dans le supérieur.",
+   "evidence_url": "https://www.cyberattaque.org/hauts-de-france-encore-cibles-1-066-eleves-et-parents-exposes-dans-une-fuite-du-prrel/",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
