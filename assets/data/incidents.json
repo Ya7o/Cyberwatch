@@ -2,6 +2,438 @@
  {
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
+  "date": "2026-12-11",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-C0FE1AC59BE8",
+  "location": "France métropolitaine",
+  "org": "Aqua-Techniques",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/aqua-techniques-mxibyvc07gto24r4e9a",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/aqua-techniques-mxibyvc07gto24r4e9a"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Inconnu",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-11",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-3173BCCAEC20",
+  "location": "France métropolitaine",
+  "org": "Cuisine-à-Crocs",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/cuisine---crocs-mxj5rnm3llebtrj9slr",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/cuisine---crocs-mxj5rnm3llebtrj9slr"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-11",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-0048FB77C4BE",
+  "location": "Inconnu",
+  "org": "ENGIE",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/engie-vol-massif-donnees-clients-chatgpt-swapp/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "ENGIE : un commercial soupçonné d’avoir utilisé ChatGPT pour siphonner massivement les données clients",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-11",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-577268E1A2CF",
+  "location": "France métropolitaine",
+  "org": "La Malle Postale",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Transport / Logistique",
+  "sector_status": {
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Commerce / Distribution"
+   ],
+   "evidence": "La Malle Postale, spécialiste français du transport de bagages et des services aux randonneurs, a été victime d’une…",
+   "evidence_url": "https://www.cyberattaque.org/la-malle-postale-alerte-ses-clients-apres-la-decouverte-dune-cyberattaque/",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/la-malle-postale-alerte-ses-clients-apres-la-decouverte-dune-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/la-malle-postale-mxje7sygd8rmt7qm1w"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "La Malle Postale alerte ses clients après la découverte d’une cyberattaque",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-11",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-9DAFF99A5D75",
+  "location": "France métropolitaine",
+  "org": "Ledger",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Technologie",
+   "evidence_url": "https://frenchbreaches.com/alertes/ledger-mxixsbfjnlxlpnpz7kj",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/ledger-mxixsbfjnlxlpnpz7kj"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-11",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-64010BBAE0A5",
+  "location": "France métropolitaine",
+  "org": "Lighthouse",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/lighthouse-mxitsmn541rb1tuj71l",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/lighthouse-mxitsmn541rb1tuj71l"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Inconnu",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-11",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-D0A91FEE2367",
+  "location": "France métropolitaine",
+  "org": "MonClub",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Technologie",
+   "evidence_url": "https://frenchbreaches.com/alertes/monclub-mxixc0h4slje0qrhrc9",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/cyberattaque-monclub-les-donnees-personnelles-des-adherents-de-clubs-sportifs-en-fuite/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/monclub-mxixc0h4slje0qrhrc9"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "MonClub : les données personnelles des adhérents de clubs sportifs en fuite",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-11",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-4E2FB6FCEC4B",
+  "location": "France métropolitaine",
+  "org": "Optic 2000",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Santé",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Santé",
+   "evidence_url": "https://frenchbreaches.com/alertes/optic-2000-via-essilor-mxic29bshrdwm26jmgw",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/optic-2000-via-essilor-mxic29bshrdwm26jmgw"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Optic 2000 (via Essilor)",
+  "threat": "Inconnu",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-11",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-379312E47DA6",
+  "location": "France métropolitaine",
+  "org": "Paris Université Club",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/paris-universit-club-via-monclub-mxiutauimu4yzofsju",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/paris-universit-club-via-monclub-mxiutauimu4yzofsju"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Paris Université Club (via MonClub)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-11",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-4239A30DF44C",
+  "location": "France métropolitaine",
+  "org": "Point.P",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/point-p-mxje41gltlcd80iy86l",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/point-p-alerte-ses-clients-par-sms-apres-une-cyberattaque-sur-son-service-de-reservation/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/point-p-mxje41gltlcd80iy86l"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Inconnu",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-11",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-F1C1D08E6D54",
+  "location": "France métropolitaine",
+  "org": "Rennes",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/rennes-la-tour-d-auvergne-via-monclub-mxix7peuo54zjtjrtqr",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/rennes-la-tour-d-auvergne-via-monclub-mxix7peuo54zjtjrtqr"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Rennes : La Tour d'Auvergne (via MonClub)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-11",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-31134A47A850",
+  "location": "France métropolitaine",
+  "org": "Vestiaire Collective",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/vestiaire-collective-mxj3nbllk09z99in1m",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/vestiaire-collective-victime-dune-cyberattaque-les-donnees-personnelles-de-ses-clients-compromises/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/vestiaire-collective-mxj3nbllk09z99in1m"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Vestiaire Collective victime d’une cyberattaque : les données personnelles de ses clients compromises",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
   "date": "2026-12-10",
   "high_sensitivity_data_exposed": false,
   "id": "INC-F623AC037B27",
@@ -36,24 +468,33 @@
   "date": "2026-12-10",
   "high_sensitivity_data_exposed": false,
   "id": "INC-73D1A61B7FB9",
-  "location": "Inconnu",
-  "org": "Appart’City",
+  "location": "France métropolitaine",
+  "org": "Appart'City",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/appart-city-mxic6d4epm2re2ozub",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/appartcity-cyberattaque-fuite-donnees-clients-reservations/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/appart-city-mxic6d4epm2re2ozub"
    }
   ],
   "sources": [
-   "CYBERATTAQUE_ORG"
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
   ],
   "summary": "Appart’City signale que des données personnelles et des informations de réservations ont pu être consultées après un incident chez un prestataire technique.",
   "threat": "Intrusion",
@@ -450,7 +891,7 @@
   "personal_data_exposed": true,
   "sector": "Inconnu",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
+   "reason": "NO_ACTIVITY_EVIDENCE | SOURCE_SECTOR_RAW_AMBIGUOUS",
    "status": "unknown"
   },
   "source_links": [
@@ -458,12 +899,18 @@
     "label": "BonjourLaFuite",
     "source": "BONJOURLAFUITE",
     "url": "https://bonjourlafuite.eu.org/img/hey.png"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/hey-mxic8n7876qstf8lhw5"
    }
   ],
   "sources": [
-   "BONJOURLAFUITE"
+   "BONJOURLAFUITE",
+   "FRENCHBREACHES"
   ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant Hey.",
+  "summary": "",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -1730,6 +2177,46 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-07",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-C4E16B93C3F7",
+  "location": "France métropolitaine",
+  "org": "Stuart",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/stuart-mxiss7zi8dgct4pl5kn",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/stuart-victime-dune-cyberattaque-les-donnees-personnelles-des-livreurs-derobees/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/stuart-mxiss7zi8dgct4pl5kn"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Stuart victime d’une cyberattaque : les données personnelles des livreurs dérobées",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
   }
  },
  {
@@ -9289,24 +9776,33 @@
   "date": "2026-11-20",
   "high_sensitivity_data_exposed": true,
   "id": "INC-90BFE045863E",
-  "location": "Inconnu",
+  "location": "France métropolitaine",
   "org": "Dedoles",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/dedoles-via-ui42-mxiuf6crrlcygiopumi",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/cyberattaque-chez-dedoles-pres-de-cinq-ans-de-donnees-clients-derobees/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/dedoles-via-ui42-mxiuf6crrlcygiopumi"
    }
   ],
   "sources": [
-   "CYBERATTAQUE_ORG"
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
   ],
   "summary": "Dedoles signale une fuite de près de cinq ans de données clients suite à une intrusion chez son ancien prestataire informatique.",
   "threat": "Fuite de données",
