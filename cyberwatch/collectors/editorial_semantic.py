@@ -9,12 +9,13 @@ from __future__ import annotations
 import os
 
 from . import semantic_claims
+from .. import llm_runtime
 
 # Le contrat sémantique reste compatible avec la version précédente : conserver
 # cette version permet de réutiliser les caches déjà validés. Structured Outputs
 # est une amélioration de transport, pas une nouvelle interprétation métier.
 PROMPT_VERSION = "2026-08-20.editorial-rich-facts.1"
-DEFAULT_MODEL = "gpt-5-nano"
+DEFAULT_MODEL = llm_runtime.DEFAULT_MODEL
 MAX_EVIDENCE = semantic_claims.MAX_EVIDENCE
 STATUSES = semantic_claims.STATUSES
 CLAIM_TYPES = semantic_claims.CLAIM_TYPES

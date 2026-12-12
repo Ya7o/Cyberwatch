@@ -277,3 +277,30 @@ def test_metric_row_suit_les_nouvelles_qualifications_et_la_file(make_item):
     assert row["New_Threat_Unknown_Pct"] == "100.00"
     assert row["New_Location_Unknown_Pct"] == "100.00"
     assert row["SourceFacts_Retry_Attempted"] == 2
+
+
+def test_editorial_replay_uses_current_totals_and_preserves_history(monkeypatch):
+    from cyberwatch import site_status
+
+    run = {"Run_ID": "RUN-X", "Incidents_Count": "3", "Items_Count": "4",
+           "Items_Hash": "old-items", "Incidents_Hash": "old-incidents"}
+    snapshot = {**run, "Incidents_Count": 2, "Items_Count": 3,
+                "Items_Hash": "items", "Incidents_Hash": "incidents",
+                "Editorial_Dedup": {"potential_duplicate_pairs": 1, "pending_review_pairs": 2}}
+    monkeypatch.setattr(store, "snapshot_state", lambda: (store.BASE_VALID, []))
+    monkeypatch.setattr(store, "load_snapshot", lambda: snapshot)
+    monkeypatch.setattr(store, "load_run_log", lambda: [run])
+    monkeypatch.setattr(store, "load_run_sources", lambda: [])
+    monkeypatch.setattr(store, "load_incidents", lambda: [Incident(), Incident()])
+    monkeypatch.setattr(store, "load_production_metrics", lambda: [
+        {"Run_ID": "RUN-X", "Published": "true", "Pending_Review_Pairs": "5"},
+    ])
+    result = site_status.build({})
+    assert result["run"]["incidents"] == 2
+    assert result["run"]["items"] == 3
+    assert result["run"]["incidents_hash"] == "incidents"
+    assert result["run"]["items_hash"] == "items"
+    assert result["history"][-1]["incidents"] == 3
+    assert result["production"]["quality"]["pending_review_pairs"] == 2
+    assert result["production"]["quality"]["potential_duplicate_rate_pct"] == 50
+    assert production.snapshot_payload([run], "OLD")["quality"]["pending_review_pairs"] is None

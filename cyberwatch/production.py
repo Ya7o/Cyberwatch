@@ -175,6 +175,7 @@ def dedup_quality_counts(
         if row.get("pair_key") and row.get("status") not in {"APPLIED", "DIFFERENT"}
     }
     return {
+        "potential_duplicate_pairs": len(audit_candidates),
         "missed_duplicate_candidate_pairs": len(missed),
         "weak_merge_review_pairs": len(weak),
         "validated_same_not_grouped_pairs": len(same_not_grouped),
@@ -210,13 +211,13 @@ def metric_row(
     new_sector_unknown = sum(item.Sector == config.SECTOR_UNKNOWN for item in new_items)
     new_threat_unknown = sum(item.Threat == config.THREAT_UNKNOWN for item in new_items)
     new_location_unknown = sum(item.Location == config.LOC_INCONNU for item in new_items)
-    duplicate_pairs = len(duplicate_audit.find_audit_candidates(items))
     dedup_quality = dedup_quality_counts(
         items,
         dedup_review_rows=dedup_review_rows,
         incident_decision_rows=incident_decision_rows,
         organisation_identity_rows=organisation_identity_rows,
     )
+    duplicate_pairs = dedup_quality["potential_duplicate_pairs"]
     corpus = evaluate_business_corpus()
     dedup = evaluate_dedup_corpus()
     fact_quality = source_fact_quality_counts(source_facts_rows or [])
@@ -340,6 +341,18 @@ def scheduled_reliability(run_log: list[dict]) -> dict:
     }
 
 
+def _editorial_quality(snapshot: dict, run_id: str, incident_count: int) -> dict:
+    if not run_id or snapshot.get("Run_ID") != run_id:
+        return {}
+    counts = snapshot.get("Editorial_Dedup") or {}
+    if not counts:
+        return {}
+    return {
+        **counts,
+        "potential_duplicate_rate_pct": _pct(counts["potential_duplicate_pairs"], incident_count),
+    }
+
+
 def snapshot_payload(run_log: list[dict], run_id: str) -> dict:
     """État déterministe publiable dans status.json (sans horloge courante)."""
     latest: dict[str, object] = next(
@@ -373,6 +386,7 @@ def snapshot_payload(run_log: list[dict], run_id: str) -> dict:
                 latest.get("Validated_Same_Not_Grouped_Pairs")
             ),
             "pending_review_pairs": _optional_int(latest.get("Pending_Review_Pairs")),
+            **_editorial_quality(store.load_snapshot(), run_id, len(incidents)),
             "corpus_false_positive_rate_pct": _float(latest.get("Corpus_False_Positive_Rate_Pct")),
             "corpus_false_negatives": int(_float(latest.get("Corpus_False_Negatives"))),
             "corpus_classification_errors": int(_float(latest.get("Corpus_Classification_Errors"))),
@@ -559,6 +573,7 @@ def health_payload(*, now: dt.datetime | None = None) -> dict:
                 latest.get("Validated_Same_Not_Grouped_Pairs")
             ),
             "pending_review_pairs": _optional_int(latest.get("Pending_Review_Pairs")),
+            **_editorial_quality(snapshot, str(latest.get("Run_ID") or ""), len(incidents)),
             "corpus_false_positive_rate_pct": _float(latest.get("Corpus_False_Positive_Rate_Pct")),
             "corpus_false_negatives": int(_float(latest.get("Corpus_False_Negatives"))),
             "corpus_classification_errors": int(_float(latest.get("Corpus_Classification_Errors"))),

@@ -31,8 +31,8 @@ from .source_facts_ai_contract import CONFIDENCE_THRESHOLD
 #: Nom de tâche du runtime LLM. Il ne contient DÉLIBÉRÉMENT aucun marqueur de
 #: `llm_runtime.RICH_TASK_MARKERS` ("semantic", "source_facts", "dedup") : ce
 #: mapper reçoit une phrase et dix-sept libellés, pas un article. Le renommer
-#: en « sector_semantic » le routerait silencieusement vers gpt-5-mini et
-#: quintuplerait son coût — un test verrouille ce point.
+#: en « sector_semantic » le routerait silencieusement vers le modèle riche et
+#: augmenterait son coût — un test verrouille ce point.
 TASK = "sector_taxonomy"
 PROMPT_VERSION = "2026-09-12.sector-taxonomy.1"
 SCHEMA_NAME = "sector_semantic_match"

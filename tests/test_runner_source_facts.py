@@ -35,3 +35,16 @@ def test_published_values_prune_non_material_retries(tmp_path, monkeypatch):
 
     [pending] = source_facts_retry.load()
     assert pending["pending_fields"] == ["activity_description"]
+
+
+def test_un_nom_de_victime_et_un_prefixe_url_ne_soldent_pas_la_reprise(tmp_path, monkeypatch):
+    monkeypatch.setenv("SOURCE_FACTS_RETRY_QUEUE_PATH", str(tmp_path / "queue.json"))
+    item = Item(Item_ID="ITM-x", Organisation_Raw="Acme", URL="https://example.test/acme")
+    entry = RawEntry(title="Acme (via Tiers)", url=item.URL)
+    fields = {"summary", "incident_summary", "threat_candidate"}
+    source_facts_retry.enqueue(item, entry, fields, "TECHNICAL_FAILURE")
+    other = Incident(Menace=config.THREAT_INTRUSION, Source_URLs=item.URL + "-other")
+    runner_source_facts.settle_published_fields(
+        [{"Item_ID": item.Item_ID, "Summary": entry.title}], [item], [other],
+    )
+    assert set(source_facts_retry.load()[0]["pending_fields"]) == fields

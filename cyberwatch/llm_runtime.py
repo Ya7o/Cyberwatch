@@ -22,13 +22,15 @@ import requests
 
 from . import llm_provider
 
-DEFAULT_MODEL = "gpt-5-nano"
-RICH_MODEL = "gpt-5-mini"
+DEFAULT_MODEL = "gpt-6-luna"
+RICH_MODEL = "gpt-6.1-terra"
 OPENAI_URL = "https://api.openai.com/v1/responses"
 DEFAULT_TIMEOUT_SECONDS = 30
 DEFAULT_MAX_RETRIES = 0
 _PERMANENT_QUOTA_ERRORS = llm_provider.QUOTA_ERRORS
 DEFAULT_PRICING = {
+    "gpt-6-luna": {"input": 0.10, "cached_input": 0.01, "cache_write": 0.125, "output": 0.50},
+    "gpt-6.1-terra": {"input": 1.00, "cached_input": 0.05, "cache_write": 1.25, "output": 5.00},
     "gpt-5-nano": {"input": 0.05, "cached_input": 0.005, "output": 0.40},
     "gpt-4o-mini": {"input": 0.15, "cached_input": 0.075, "output": 0.60},
     "gpt-5-mini": {"input": 0.25, "cached_input": 0.025, "output": 2.00},
@@ -73,8 +75,8 @@ def model_for_task(task: str, explicit: str | None = None) -> str:
     Ordre : override tâche, override global, modèle explicite réellement
     spécifique, puis politique par tâche. Le cas ``explicit == DEFAULT_MODEL``
     est traité comme un ancien default métier afin qu'il ne court-circuite plus
-    le routage riche. Pour forcer nano sur une tâche riche, utiliser
-    ``<TASK>_MODEL=gpt-5-nano``.
+    le routage riche. Pour forcer Luna sur une tâche riche, utiliser
+    ``<TASK>_MODEL=gpt-6-luna``.
     """
     override = os.getenv(f"{_task_env_key(task)}_MODEL", "").strip()
     if override:
@@ -82,7 +84,7 @@ def model_for_task(task: str, explicit: str | None = None) -> str:
     global_override = os.getenv("OPENAI_MODEL", "").strip()
     if global_override:
         return global_override
-    if explicit and explicit.strip() and explicit.strip() != DEFAULT_MODEL:
+    if explicit and explicit.strip() and explicit.strip() not in {DEFAULT_MODEL, "gpt-5-nano"}:
         return explicit.strip()
     return RICH_MODEL if _is_rich_task(task) else DEFAULT_MODEL
 
@@ -341,6 +343,8 @@ class LlmRuntime:
         pricing_for(model)  # Un modèle non tarifé ne doit pas contourner le budget.
         if model.startswith("gpt-4o"):
             request_body.pop("reasoning", None)
+        elif model.startswith("gpt-6") and (request_body.get("reasoning") or {}).get("effort") == "minimal":
+            request_body["reasoning"] = {**request_body["reasoning"], "effort": "none"}
         self._reserve_call(task)
         headers = {"Authorization": f"Bearer {key}", "Content-Type": "application/json"}
         started = _monotonic()
@@ -445,11 +449,13 @@ def pricing_for(model: str) -> dict:
 
 
 def estimate_cost(model: str, input_tokens: int, output_tokens: int,
-                  cached_input_tokens: int = 0) -> float:
+                  cached_input_tokens: int = 0, cache_write_tokens: int = 0) -> float:
     rates = pricing_for(model)
     cached = max(0, min(cached_input_tokens, input_tokens))
+    written = max(0, min(cache_write_tokens, input_tokens - cached))
     return (
-        (input_tokens - cached) / 1_000_000 * rates["input"]
+        (input_tokens - cached - written) / 1_000_000 * rates["input"]
+        + written / 1_000_000 * rates.get("cache_write", rates["input"])
         + cached / 1_000_000 * rates["cached_input"]
         + output_tokens / 1_000_000 * rates["output"]
     )
@@ -458,11 +464,13 @@ def estimate_cost(model: str, input_tokens: int, output_tokens: int,
 def extract_usage(payload: dict, model: str = DEFAULT_MODEL) -> LlmUsage:
     u = payload.get("usage") or {}
     i = int(u.get("input_tokens", 0) or 0)
-    c = int((u.get("input_tokens_details") or {}).get("cached_tokens", 0) or 0)
+    details = u.get("input_tokens_details") or {}
+    c = int(details.get("cached_tokens") or 0)
+    written = int(details.get("cache_write_tokens") or 0)
     o = int(u.get("output_tokens", 0) or 0)
     r = int((u.get("output_tokens_details") or {}).get("reasoning_tokens", 0) or 0)
     total = int(u.get("total_tokens") or i + o)
-    return LlmUsage(i, c, o, r, total, estimate_cost(model, i, o, c))
+    return LlmUsage(i, c, o, r, total, estimate_cost(model, i, o, c, written))
 
 
 def ensure_response_completed(payload: dict) -> None:

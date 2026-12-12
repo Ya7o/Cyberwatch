@@ -15,7 +15,7 @@ from .. import llm_runtime
 # version évite de rendre froid le cache et le backfill pour un simple changement
 # de transport.
 PROMPT_VERSION = "2026-08-20.cyberattaque-claims.1"
-DEFAULT_MODEL = "gpt-5-nano"
+DEFAULT_MODEL = llm_runtime.DEFAULT_MODEL
 MAX_EVIDENCE = semantic_claims.MAX_EVIDENCE
 STATUSES = semantic_claims.STATUSES
 CLAIM_TYPES = semantic_claims.CLAIM_TYPES

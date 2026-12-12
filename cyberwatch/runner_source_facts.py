@@ -3,9 +3,11 @@ from __future__ import annotations
 
 import json
 import os
+import re
 
 from . import config, source_facts, source_facts_ai, source_facts_retry, sources
 from .collectors.base import RawEntry, SourceSpec
+from .headline import is_publishable_for_organisation
 from .model import Incident, Item
 
 
@@ -200,10 +202,11 @@ def settle_published_fields(
     justifient pas un nouvel appel au run suivant.
     """
     facts = {str(row.get("Item_ID") or ""): row for row in rows}
-    threat_urls = "\n".join(
-        incident.Source_URLs for incident in incidents
+    threat_urls = {
+        url.strip() for incident in incidents
         if incident.Menace and incident.Menace != config.THREAT_UNKNOWN
-    )
+        for url in incident.Source_URLs.split(" | ")
+    }
     items_by_id = {item.Item_ID: item for item in items}
     for pending in source_facts_retry.load():
         try:
@@ -213,7 +216,10 @@ def settle_published_fields(
         current = items_by_id.get(item.Item_ID, item)
         fact = facts.get(item.Item_ID, {})
         resolved: set[str] = set()
-        if str(fact.get("Summary") or "").strip():
+        summary = str(fact.get("Summary") or "").strip()
+        # Un libellé de victime « Acme (via X) » ne résume pas un incident.
+        headline = re.sub(r"\s*\(via [^()]+\)$", "", summary, flags=re.I)
+        if is_publishable_for_organisation(headline, current.Organisation_Raw):
             resolved.update({"summary", "incident_summary"})
         if current.URL and current.URL in threat_urls:
             resolved.add("threat_candidate")

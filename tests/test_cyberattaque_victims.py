@@ -195,3 +195,13 @@ def test_fixture_benchmark_cyberattaque_est_complete_et_figee():
     assert payload["source"] == "Cyberattaque.org WordPress API"
     assert payload["article_count"] == 408
     assert len(payload["articles"]) == 408
+
+
+def test_victim_corroborated_by_the_lead():
+    identify = organisation_from_cyberattaque_entry
+    title = "Les données d’usagers de Clermont Auvergne Métropole en fuite après une cyberattaque"
+    assert identify(entry(title, "Clermont Auvergne Métropole, collectivité du Puy-de-Dôme, informe ses usagers."), {}) == "Clermont Auvergne Métropole"
+    assert not identify(entry(title, "Un autre établissement informe ses clients."), {})
+    assert identify(entry("Cyberattaque chez hey! (Orange) : vol de données",
+                          "hey!, la marque de télécommunications, est victime d’une cyberattaque."), {}).lower() == "hey"
+    assert not identify(entry("Cartes cadeaux : une vague mondiale de cyberattaques"), {})

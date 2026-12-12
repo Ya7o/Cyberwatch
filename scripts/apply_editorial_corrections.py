@@ -24,7 +24,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from cyberwatch import enrichment, identity, site, source_facts, store  # noqa: E402
+from cyberwatch import (  # noqa: E402
+    dedup, editorial_corrections, enrichment, identity, incident_dedup, production, site, source_facts, store,
+)
 
 #: Journal de la réparation, distinct des journaux du run historique : ceux-ci
 #: décrivent une collecte, celui-ci décrit une intervention sur son résultat.
@@ -96,7 +98,7 @@ def _redirects(registry: list[dict]) -> dict[str, str]:
     }
 
 
-def _reconcile_dedup_queue(merged_items: set[str]) -> list[str]:
+def _reconcile_dedup_queue(groups: list[set[str]], excluded: set[str]) -> list[str]:
     """Retire de la file de revue les paires que la fusion vient de résoudre.
 
     Les demandes réellement non résolues sont conservées : une reprise ciblée
@@ -108,15 +110,24 @@ def _reconcile_dedup_queue(merged_items: set[str]) -> list[str]:
         return []
     if not isinstance(rows, list):
         return []
+    membership = {item: index for index, group in enumerate(groups) for item in group}
+
+    def settled(left: str, right: str) -> bool:
+        if left in excluded or right in excluded:
+            return True
+        return left in membership and membership[left] == membership.get(right)
+
     resolved = [
         row for row in rows
         if isinstance(row, dict)
-        and {str(row.get("left") or ""), str(row.get("right") or "")} <= merged_items
+        and settled(row.get("left", ""), row.get("right", ""))
     ]
     if not resolved:
         return []
     kept = [row for row in rows if row not in resolved]
-    store.write_json(DEDUP_REVIEW_QUEUE_PATH, kept)
+    temporary = DEDUP_REVIEW_QUEUE_PATH.with_suffix(".tmp")
+    temporary.write_text(json.dumps(kept, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    temporary.replace(DEDUP_REVIEW_QUEUE_PATH)
     return [str(row.get("pair_key") or "") for row in resolved]
 
 
@@ -139,7 +150,7 @@ def _guard(summary: dict, scope: set[str], out_of_scope: dict) -> list[str]:
             "incidents hors périmètre modifiés : "
             + ", ".join(sorted(out_of_scope["incidents"]))
         )
-    missing = sorted(scope - set(summary["known_items"]))
+    missing = sorted(scope - set(summary["known_items"]) - editorial_corrections.excluded_item_ids())
     if missing:
         problems.append("observations absentes du snapshot : " + ", ".join(missing))
     return problems
@@ -171,9 +182,12 @@ def main(argv: list[str] | None = None) -> int:
     }
 
     # --- application des corrections ciblées --------------------------------
-    facts, corrected_facts = source_facts.sanitize_source_facts(copy.deepcopy(facts_before))
+    excluded = editorial_corrections.excluded_item_ids() & set(before["items"])
+    retained = [item for item in items_before if item.Item_ID not in excluded]
+    retained_facts = [row for row in facts_before if row.get("Item_ID") not in excluded]
+    facts, corrected_facts = source_facts.sanitize_source_facts(copy.deepcopy(retained_facts))
     report = enrichment.finalize_snapshot(
-        copy.deepcopy(items_before),
+        copy.deepcopy(retained),
         facts,
         run_id=str(snapshot.get("Run_ID") or "EDITORIAL-CORRECTION"),
         as_of=str(snapshot.get("As_Of") or snapshot.get("as_of")
@@ -212,6 +226,10 @@ def main(argv: list[str] | None = None) -> int:
     problems: list[str] = []
     if scope:
         members = _items_by_incident(items_before, incidents_before)
+        # Une URL peut être citée par plusieurs observations, ou être masquée
+        # dans la publication. Les ancres attestent aussi de l'appartenance.
+        for row in registry_before:
+            members.setdefault(row["Incident_ID"], set()).add(row["Anchor_Item_ID"])
         scoped_incidents = _scoped_incidents(incidents_before, scope, members)
         # Un incident qui disparaît en redirigeant vers un incident du périmètre
         # est le résultat attendu d'une fusion, pas une dérive hors périmètre.
@@ -236,6 +254,12 @@ def main(argv: list[str] | None = None) -> int:
         store.save_items(report.items)
         store.save_incidents(report.incidents)
         store.save_incident_id_registry(report.incident_id_registry)
+        # Une reprise du même run conserve le secteur antérieur à la collecte.
+        previous = {row["Item_ID"]: row for row in store.load_sector_resolution()}
+        for row in report.sector_resolution_rows:
+            old = previous.get(row["Item_ID"])
+            if old and old["Run_ID"] == row["Run_ID"]:
+                row["Previous_Sector"] = old["Previous_Sector"]
         store.save_sector_resolution(report.sector_resolution_rows)
         snapshot.update(
             Items_Count=len(report.items),
@@ -243,12 +267,25 @@ def main(argv: list[str] | None = None) -> int:
             Items_Hash=identity.items_hash(report.items),
             Incidents_Hash=identity.incidents_hash(report.incidents),
         )
+        decisions = incident_dedup.decision_map(store.load_incident_dedup_registry())
+        touched = scope or set(changes["items"]) | {
+            row["Anchor_Item_ID"] for row in registry_before if row["Incident_ID"] in new_redirects
+        }
+        groups = [
+            {item.Item_ID for item in group}
+            for group in dedup.group_components(report.items, decisions)
+            if any(item.Item_ID in touched for item in group)
+        ]
+        summary["dedup_pairs_reconciled"] = _reconcile_dedup_queue(groups, excluded)
+        # La télémétrie de la collecte reste historique. Mémoriser les compteurs
+        # recalculés évite de relancer l’audit des paires à chaque build du site.
+        queue = (json.loads(DEDUP_REVIEW_QUEUE_PATH.read_text(encoding="utf-8"))
+                 if DEDUP_REVIEW_QUEUE_PATH.exists() else [])
+        snapshot["Editorial_Dedup"] = production.dedup_quality_counts(
+            report.items, dedup_review_rows=queue,
+            incident_decision_rows=store.load_incident_dedup_registry(),
+        )
         store.save_snapshot(snapshot)
-        merged_items = {
-            item_id for incident in new_redirects
-            for item_id in _items_by_incident(items_before, incidents_before).get(incident, set())
-        } | scope
-        summary["dedup_pairs_reconciled"] = _reconcile_dedup_queue(merged_items)
         site.build()
         summary["written"] = True
 

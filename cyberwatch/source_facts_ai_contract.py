@@ -29,7 +29,7 @@ from .normalize import searchable
 from .headline import MAX_HEADLINE_CHARS, is_organisation_name_only, is_publishable_headline
 
 TARGET_SOURCES = {"FRENCHBREACHES", "CYBERATTAQUE_ORG"}
-DEFAULT_MODEL = "gpt-5-nano"
+DEFAULT_MODEL = llm_runtime.DEFAULT_MODEL
 OPENAI_URL = "https://api.openai.com/v1/responses"
 PROMPT_VERSION = "2026-09-11.source-facts.20"
 SCHEMA_VERSION = "11"

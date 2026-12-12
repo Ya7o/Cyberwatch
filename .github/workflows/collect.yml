@@ -57,6 +57,9 @@ jobs:
           CYBERWATCH_API_MODE: ${{ inputs.api_mode || 'STANDARD' }}
           # L'extraction s'exécute avant le mapper sectoriel et la déduplication.
           # Son plafond laisse une marge à ces étapes dans le budget partagé.
+          # Luna pour toutes les tâches de production afin de conserver la
+          # couverture des articles et des paires dans le budget quotidien.
+          OPENAI_MODEL: "gpt-6-luna"
           LLM_MAX_COST_USD_PER_RUN: "0.035"
           LLM_SOURCE_FACTS_MAX_COST_USD_PER_RUN: "0.029"
           DEDUP_AI_DAILY_ENABLED: "1"

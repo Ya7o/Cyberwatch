@@ -179,7 +179,8 @@ def build(metadata: dict[str, dict]) -> dict:
     if base_state != store.BASE_VALID:
         return empty_payload(base_state, base_problems)
 
-    if store.load_snapshot().get("Operation") == "PURGE":
+    snapshot = store.load_snapshot()
+    if snapshot.get("Operation") == "PURGE":
         payload = empty_payload(store.BASE_UNINITIALIZED, [])
         payload["message"] = "Base vidée. Lancez MAJ pour collecter les dernières publications."
         return payload
@@ -187,6 +188,11 @@ def build(metadata: dict[str, dict]) -> dict:
     run_log = store.load_run_log()
     last_run = run_log[-1] if run_log else {}
     last_run_id = last_run.get("Run_ID", "")
+    # Une reprise éditoriale modifie le corpus publié sans réécrire le journal.
+    if last_run_id and snapshot.get("Run_ID") == last_run_id:
+        last_run = {**last_run, **{key: snapshot[key] for key in (
+            "Items_Count", "Incidents_Count", "Items_Hash", "Incidents_Hash",
+        ) if key in snapshot}}
     rows = source_rows(
         [row for row in store.load_run_sources() if row.get("Run_ID") == last_run_id],
         metadata,

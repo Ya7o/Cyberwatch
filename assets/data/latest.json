@@ -6,16 +6,16 @@
   "high_sensitivity_data_exposed": false,
   "id": "INC-F1C1D08E6D54",
   "location": "France métropolitaine",
-  "org": "Rennes",
+  "org": "La Tour d’Auvergne de Rennes",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Sport",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
+   "confidence": 0.9,
+   "evidence": "Club omnisports rennais",
    "evidence_url": "https://frenchbreaches.com/alertes/rennes-la-tour-d-auvergne-via-monclub-mxix7peuo54zjtjrtqr",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -27,10 +27,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Rennes : La Tour d'Auvergne (via MonClub)",
+  "summary": "La Tour d’Auvergne de Rennes informe ses adhérents d’une fuite de données chez MonClub.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -147,17 +147,17 @@
   "date": "2026-12-11",
   "high_sensitivity_data_exposed": false,
   "id": "INC-64010BBAE0A5",
-  "location": "France métropolitaine",
+  "location": "Inconnu",
   "org": "Lighthouse",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
+   "confidence": 0.9,
+   "evidence": "Fournisseur de logiciels pour les professionnels de l’hôtellerie",
    "evidence_url": "https://frenchbreaches.com/alertes/lighthouse-mxitsmn541rb1tuj71l",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -302,13 +302,13 @@
   "org": "Paris Université Club",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Sport",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
+   "confidence": 0.9,
+   "evidence": "Club omnisports parisien",
    "evidence_url": "https://frenchbreaches.com/alertes/paris-universit-club-via-monclub-mxiutauimu4yzofsju",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -320,10 +320,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Paris Université Club (via MonClub)",
+  "summary": "Le Paris Université Club signale une fuite de données de ses adhérents chez MonClub.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -410,10 +410,13 @@
   "org": "ENGIE",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Énergie / Utilities",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Fournisseur d’électricité et de gaz",
+   "evidence_url": "https://www.cyberattaque.org/engie-vol-massif-donnees-clients-chatgpt-swapp/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -429,40 +432,6 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-10",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-FB1B98B4F7A1",
-  "location": "Inconnu",
-  "org": "Clickoutil",
-  "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Clickoutil, spécialiste français de la vente en ligne d’outillage professionnel, informe ses clients avoir été victime d’une cyberattaque.",
-   "evidence_url": "https://www.cyberattaque.org/clickoutil-les-donnees-personnelles-et-les-commandes-des-clients-exposees-apres-une-cyberattaque/",
-   "reason": "ACTIVITY_RULE",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/clickoutil-les-donnees-personnelles-et-les-commandes-des-clients-exposees-apres-une-cyberattaque/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Clickoutil signale une intrusion ayant permis l'accès à une sauvegarde contenant des données personnelles et des informations de commandes.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
   }
  },
  {
@@ -557,37 +526,6 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-10",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-BBD44B4932EC",
-  "location": "France métropolitaine",
-  "org": "Click Outils",
-  "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/click-outils-mxhgwx5u5oj43zzpxny"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-10",
-  "high_sensitivity_data_exposed": false,
   "id": "INC-AF222AA6E3D3",
   "location": "France métropolitaine",
   "org": "Groupe Ozitem",
@@ -620,7 +558,7 @@
   "date": "2026-12-10",
   "high_sensitivity_data_exposed": true,
   "id": "INC-A8F152587583",
-  "location": "France métropolitaine",
+  "location": "Inconnu",
   "org": "Hey",
   "organisation_links": [],
   "personal_data_exposed": true,
@@ -695,13 +633,13 @@
   "org": "Appart'City",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Hébergement / Tourisme / Restauration",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/appart-city-mxic6d4epm2re2ozub",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Exploitation d’appart-hôtels",
+   "evidence_url": "https://www.cyberattaque.org/appartcity-cyberattaque-fuite-donnees-clients-reservations/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -735,10 +673,13 @@
   "org": "Electro Dépôt",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Distribution de produits électroménagers",
+   "evidence_url": "https://www.cyberattaque.org/electro-depot-donnees-clients-informations-bancaires-et-cartes-cadeaux-derobees-apres-une-cyberattaque/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -772,10 +713,13 @@
   "org": "PayPal",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Finance / Assurance",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Prestataire de paiement en ligne",
+   "evidence_url": "https://www.cyberattaque.org/paypal-des-clients-informes-cyberattaque-dune-fuite-de-donnees-chez-un-prestataire/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -791,40 +735,6 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-10",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-679AB839827B",
-  "location": "France métropolitaine",
-  "org": "Clermont Métropole",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Clermont Métropole",
-   "evidence_url": "https://bonjourlafuite.eu.org/img/clermont-metropole.png",
-   "reason": "ORGANISATION_NAME_RULE",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "BonjourLaFuite",
-    "source": "BONJOURLAFUITE",
-    "url": "https://bonjourlafuite.eu.org/img/clermont-metropole.png"
-   }
-  ],
-  "sources": [
-   "BONJOURLAFUITE"
-  ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant Clermont Métropole.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
   }
  },
  {
@@ -862,50 +772,19 @@
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-10",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-60E041AAE1F8",
-  "location": "France métropolitaine",
-  "org": "Biopath Laboratoires",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "BonjourLaFuite",
-    "source": "BONJOURLAFUITE",
-    "url": "https://bonjourlafuite.eu.org/img/biopath.jpg"
-   }
-  ],
-  "sources": [
-   "BONJOURLAFUITE"
-  ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant Biopath Laboratoires.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-10",
   "high_sensitivity_data_exposed": false,
   "id": "INC-5BBDE017FF59",
   "location": "Inconnu",
   "org": "Simpliciti",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Transport / Logistique",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Spécialisée dans les solutions numériques destinées aux collectivités territoriales et aux opérateurs privés, Simpliciti accompagne de nombreux acteurs français dans la gestion des transports publics, scolaires et adaptés aux personnes en situation de handicap.",
+   "confidence": 0.9,
+   "evidence": "Éditeur de plateformes de réservation pour le transport à la demande",
    "evidence_url": "https://www.cyberattaque.org/simpliciti-les-plateformes-de-reservation-de-transports-a-larret-en-france-apres-une-cyberattaque/",
-   "reason": "ACTIVITY_RULE",
-   "status": "inferred"
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -937,11 +816,16 @@
   "sector_status": {
    "confidence": 0.8,
    "evidence": "Clermont Auvergne Métropole",
-   "evidence_url": "https://frenchbreaches.com/alertes/clermont-auvergne-m-tropole-via-mailjet-mxhpajmqtsd6cjtdtt",
+   "evidence_url": "https://bonjourlafuite.eu.org/img/clermont-metropole.png",
    "reason": "ORGANISATION_NAME_RULE",
    "status": "inferred"
   },
   "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/clermont-metropole.png"
+   },
    {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
@@ -949,12 +833,13 @@
    }
   ],
   "sources": [
+   "BONJOURLAFUITE",
    "FRENCHBREACHES"
   ],
   "summary": "Clermont Auvergne Métropole signale une fuite de données personnelles liée au piratage de Mailjet.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "confirmed"
   }
  },
  {
@@ -964,26 +849,41 @@
   "high_sensitivity_data_exposed": false,
   "id": "INC-4B90FDB3D935",
   "location": "France métropolitaine",
-  "org": "Click Outil",
+  "org": "Clickoutil",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Vente en ligne d’outillage professionnel",
+   "evidence_url": "https://www.cyberattaque.org/clickoutil-les-donnees-personnelles-et-les-commandes-des-clients-exposees-apres-une-cyberattaque/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
     "label": "BonjourLaFuite",
     "source": "BONJOURLAFUITE",
     "url": "https://bonjourlafuite.eu.org/img/click-outil.jpeg"
+   },
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/clickoutil-les-donnees-personnelles-et-les-commandes-des-clients-exposees-apres-une-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/click-outils-mxhgwx5u5oj43zzpxny"
    }
   ],
   "sources": [
-   "BONJOURLAFUITE"
+   "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
   ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant Click Outil.",
-  "threat": "Fuite de données",
+  "summary": "Clickoutil signale une intrusion ayant permis l'accès à une sauvegarde contenant des données personnelles et des informations de commandes.",
+  "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
   }
@@ -1023,13 +923,16 @@
   "admission": "ACCEPTED",
   "date": "2026-12-10",
   "id": "INC-4278D6CA42B2",
-  "location": "France métropolitaine",
+  "location": "Inconnu",
   "org": "Bodum",
   "organisation_links": [],
-  "sector": "Inconnu",
+  "sector": "Industrie / Manufacture",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Fabricant de cafetières et d’accessoires de cuisine",
+   "evidence_url": "https://frenchbreaches.com/alertes/bodum-mxhhh9u0vi5xlunbr6e",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -1083,7 +986,7 @@
   "date": "2026-12-09",
   "high_sensitivity_data_exposed": false,
   "id": "INC-FC4F6A4E903B",
-  "location": "France métropolitaine",
+  "location": "Inconnu",
   "org": "AG Insurance",
   "organisation_links": [],
   "personal_data_exposed": true,
@@ -1117,7 +1020,7 @@
   "date": "2026-12-09",
   "high_sensitivity_data_exposed": false,
   "id": "INC-F25B651DED1B",
-  "location": "France métropolitaine",
+  "location": "Inconnu",
   "org": "Cliniques Moncucco et Santa Chiara",
   "organisation_links": [],
   "personal_data_exposed": false,
@@ -1174,40 +1077,6 @@
    "FRENCHBREACHES"
   ],
   "summary": "Printemps fait l'objet d'une revendication crédible pour une fuite de près de 24 000 fiches clients incluant listes de mariage et rendez‑vous.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-09",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-8E4761711353",
-  "location": "France métropolitaine",
-  "org": "Le Five",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/le-five-mxfekuiwkaihvp6dw4",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/le-five-mxfekuiwkaihvp6dw4"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Un cybercriminel revendique la mise en vente d'une base attribuée à Le Five contenant près de 800 000 enregistrements, dont 192 299 adresses e-mail.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -1333,24 +1202,33 @@
   "date": "2026-12-09",
   "high_sensitivity_data_exposed": false,
   "id": "INC-575386C25644",
-  "location": "Inconnu",
+  "location": "France métropolitaine",
   "org": "Le Five et 4PADEL",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Sport",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Exploitation de centres de football à cinq et de padel",
+   "evidence_url": "https://www.cyberattaque.org/le-five-et-4padel-un-hacker-met-en-vente-une-base-de-192-000-adresses-email-de-joueurs/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/le-five-et-4padel-un-hacker-met-en-vente-une-base-de-192-000-adresses-email-de-joueurs/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/le-five-mxfekuiwkaihvp6dw4"
    }
   ],
   "sources": [
-   "CYBERATTAQUE_ORG"
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
   ],
   "summary": "Un hacker revendique la mise en vente d'une base contenant 799 711 enregistrements incluant des données de clients du réseau Le Five et de 4PADEL.",
   "threat": "Fuite de données",
@@ -1580,8 +1458,8 @@
   "date": "2026-12-08",
   "high_sensitivity_data_exposed": false,
   "id": "INC-B824D69B71A7",
-  "location": "France métropolitaine",
-  "org": "ZEB",
+  "location": "Inconnu",
+  "org": "PointCarré",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
@@ -1714,47 +1592,7 @@
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-07",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-EDE770273A56",
-  "location": "France métropolitaine",
-  "org": "Olympique Lyonnais",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/olympique-lyonnais-mxdguppds50mzdaaykq",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/olympique-lyonnais-les-donnees-personnelles-des-supporters-exposees-apres-une-cyberattaque/"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/olympique-lyonnais-mxdguppds50mzdaaykq"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG",
-   "FRENCHBREACHES"
-  ],
-  "summary": "Olympique Lyonnais : les données personnelles des supporters menacées après une cyberattaque",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-07",
-  "high_sensitivity_data_exposed": false,
+  "high_sensitivity_data_exposed": true,
   "id": "INC-EACDFCDFFF92",
   "location": "France métropolitaine",
   "org": "BIOPATH",
@@ -1762,13 +1600,18 @@
   "personal_data_exposed": true,
   "sector": "Santé",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Santé",
-   "evidence_url": "https://frenchbreaches.com/alertes/biopath-mxdcegz0m8f3fwb5yeh",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Réseau de laboratoires de biologie médicale",
+   "evidence_url": "https://www.cyberattaque.org/biopath-les-numeros-de-securite-sociale-de-patients-exposes-apres-une-cyberattaque/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/biopath.jpg"
+   },
    {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
@@ -1781,6 +1624,7 @@
    }
   ],
   "sources": [
+   "BONJOURLAFUITE",
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
@@ -1800,13 +1644,13 @@
   "org": "Stuart",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Transport / Logistique",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/stuart-mxiss7zi8dgct4pl5kn",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Services de livraison du dernier kilomètre",
+   "evidence_url": "https://www.cyberattaque.org/stuart-victime-dune-cyberattaque-les-donnees-personnelles-des-livreurs-derobees/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -1828,37 +1672,6 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-07",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-B74FF73BF215",
-  "location": "Inconnu",
-  "org": "Le FC Lorient",
-  "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/le-fc-lorient-alerte-a-son-tour-ses-supporters-dune-cyberattaque/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Le FC Lorient informe ses supporters d'un incident le 25 novembre impliquant un prestataire ayant potentiellement exposé leurs données personnelles.",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "reported"
   }
  },
  {
@@ -2013,16 +1826,19 @@
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-07",
-  "high_sensitivity_data_exposed": true,
+  "high_sensitivity_data_exposed": false,
   "id": "INC-9C80C4079C7B",
   "location": "France métropolitaine",
   "org": "Nestlé",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Agriculture / Agroalimentaire",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Groupe agroalimentaire suisse",
+   "evidence_url": "https://www.cyberattaque.org/nestle-un-groupe-ransomware-reclame-80-millions-de-dollars-et-menace-de-diffuser-des-donnees-internes/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -2201,40 +2017,6 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-07",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-3750B3C041EA",
-  "location": "France métropolitaine",
-  "org": "FC Lorient",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/fc-lorient-mxdkolbaq97bpns8cr",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/fc-lorient-mxdkolbaq97bpns8cr"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Le FC Lorient signale une possible fuite de données personnelles de ses supporters suite à un incident survenu chez un prestataire le 25 novembre 2026.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-07",
-  "high_sensitivity_data_exposed": false,
   "id": "INC-20A6D48EA0B8",
   "location": "France métropolitaine",
   "org": "Université de Brest",
@@ -2266,71 +2048,6 @@
   ],
   "summary": "Plus de 30 000 adresses email d'étudiants de l'Université de Bretagne Occidentale publiées par un hacker sur un forum.",
   "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-07",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-1CC8E58FCD81",
-  "location": "Inconnu",
-  "org": "Cartes cadeaux",
-  "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/cartes-cadeaux-revelations-exclusives-sur-une-vague-mondiale-de-cyberattaques-dopees-a-lia/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Cartes cadeaux : révélations exclusives sur une vague mondiale de cyberattaques dopées à l’IA",
-  "threat": "Inconnu",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-06",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-E4F7E43D7DDB",
-  "location": "France métropolitaine",
-  "org": "ADEENA",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Construction / BTP",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "ADEENA accompagne les particuliers, les entreprises et les professionnels du bâtiment dans le financement de travaux permettant de réduire leur consommation énergétique. [étiquette source écartée : Industrie]",
-   "evidence_url": "https://frenchbreaches.com/alertes/adeena-via-odice-mxb28depnqzbxcq2wy",
-   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/adeena-via-odice-mxb28depnqzbxcq2wy"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "ADEENA confirme une intrusion informatique potentiellement ayant exposé des avis d'imposition et justificatifs de revenus de bénéficiaires de primes énergie.",
-  "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
   }
@@ -3462,6 +3179,7 @@
    }
   ],
   "sources": [
+   "BONJOURLAFUITE",
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
@@ -3764,37 +3482,6 @@
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-04",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-656932E9FB8C",
-  "location": "France métropolitaine",
-  "org": "Plateforme de dématérialisation administrative en Gironde",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "BONJOURLAFUITE",
-    "url": "https://www.cyberattaque.org/gironde-un-pirate-revendique-le-vol-de-17-to-de-donnees-des-documents-administratifs-confidentiels-diffuses/"
-   }
-  ],
-  "sources": [
-   "BONJOURLAFUITE"
-  ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant Plateforme de dématérialisation administrative en Gironde.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-04",
   "high_sensitivity_data_exposed": false,
   "id": "INC-63E350E1A725",
   "location": "France métropolitaine",
@@ -3900,13 +3587,13 @@
    "https://cours-thales.fr"
   ],
   "personal_data_exposed": false,
-  "sector": "Administration / Collectivité",
+  "sector": "Éducation / Formation",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Government & Defense",
-   "evidence_url": "https://cours-thales.fr",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Établissement privé de préparation aux concours et aux études supérieures",
+   "evidence_url": "https://www.cours-thales.fr/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [],
   "sources": [
@@ -5234,40 +4921,6 @@
    "CYBERATTAQUE_ORG"
   ],
   "summary": "Antibes : les IBAN d’anciens agents municipaux exposés après une cyberattaque",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-01",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-CE841B3FB829",
-  "location": "Inconnu",
-  "org": "ADEENA",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Énergie / Utilities",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "ADEENA est un groupe français spécialisé dans les économies d’énergie et le financement de la rénovation énergétique.",
-   "evidence_url": "https://www.cyberattaque.org/adeena-odicee-abokine-dossiers-de-primes-energie-francais/",
-   "reason": "ACTIVITY_RULE",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/adeena-odicee-abokine-dossiers-de-primes-energie-francais/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "ADEENA : une cyberattaque menace les dossiers de primes énergie des Français",
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
@@ -7692,6 +7345,46 @@
  },
  {
   "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-25",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-EDE770273A56",
+  "location": "France métropolitaine",
+  "org": "Olympique Lyonnais",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Sport",
+  "sector_status": {
+   "confidence": 0.9,
+   "evidence": "Club de football professionnel de Lyon",
+   "evidence_url": "https://www.cyberattaque.org/olympique-lyonnais-les-donnees-personnelles-des-supporters-exposees-apres-une-cyberattaque/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/olympique-lyonnais-les-donnees-personnelles-des-supporters-exposees-apres-une-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/olympique-lyonnais-mxdguppds50mzdaaykq"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Olympique Lyonnais : les données personnelles des supporters menacées après une cyberattaque",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unconfirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-11-25",
   "high_sensitivity_data_exposed": false,
@@ -8121,6 +7814,46 @@
  },
  {
   "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-25",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-3750B3C041EA",
+  "location": "France métropolitaine",
+  "org": "FC Lorient",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Sport",
+  "sector_status": {
+   "confidence": 0.9,
+   "evidence": "Club de football professionnel de Lorient",
+   "evidence_url": "https://www.cyberattaque.org/le-fc-lorient-alerte-a-son-tour-ses-supporters-dune-cyberattaque/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/le-fc-lorient-alerte-a-son-tour-ses-supporters-dune-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/fc-lorient-mxdkolbaq97bpns8cr"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Le FC Lorient informe ses supporters d'un incident le 25 novembre impliquant un prestataire ayant potentiellement exposé leurs données personnelles.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unconfirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-11-25",
   "high_sensitivity_data_exposed": true,
@@ -8281,6 +8014,46 @@
    "FRENCHBREACHES"
   ],
   "summary": "La ville de Quimper et Quimper Bretagne Occidentale annoncent être victimes d'une intrusion informatique affectant leurs systèmes d'information.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-24",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-CE841B3FB829",
+  "location": "France métropolitaine",
+  "org": "ADEENA",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Énergie / Utilities",
+  "sector_status": {
+   "confidence": 0.9,
+   "evidence": "Gestion et financement de dispositifs d’économies d’énergie",
+   "evidence_url": "https://www.cyberattaque.org/adeena-odicee-abokine-dossiers-de-primes-energie-francais/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/adeena-odicee-abokine-dossiers-de-primes-energie-francais/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/adeena-via-odice-mxb28depnqzbxcq2wy"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "ADEENA : une cyberattaque menace les dossiers de primes énergie des Français",
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"

@@ -182,3 +182,17 @@ def test_une_observation_absente_est_signalee(audited_snapshot, capsys):
     assert _repair("--items", "ITM-inexistant", "--write") == 1
     summary = json.loads(capsys.readouterr().out)
     assert any("ITM-inexistant" in problem for problem in summary["problems"])
+
+
+def test_reconcile_only_actual_merges_and_exclusions(tmp_path, monkeypatch):
+    import apply_editorial_corrections as repair
+
+    path = tmp_path / "queue.json"
+    monkeypatch.setattr(repair, "DEDUP_REVIEW_QUEUE_PATH", path)
+    rows = [{"left": a, "right": b, "pair_key": a + b}
+            for a, b in [("a", "b"), ("a", "c"), ("c", "d"), ("e", "f")]]
+    store.write_json(path, rows)
+    groups = [{"a", "b"}, {"c", "d"}]
+    assert repair._reconcile_dedup_queue(groups, {"e"}) == ["ab", "cd", "ef"]
+    assert repair._reconcile_dedup_queue(groups, {"e"}) == []
+    assert json.loads(path.read_text()) == [rows[1]]

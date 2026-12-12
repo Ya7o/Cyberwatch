@@ -39,7 +39,10 @@ _START = r"(?:^|[:.!?]\s+)(?:(?:la|le)\s+|l['’]\s*)?"
 # Une marque stylisée peut commencer par une minuscule. Exiger le même
 # sujet dans le chapô et un titre qui lui attribue précisément l’incident.
 _SUBJECT_NAME = r"(?P<name>[\wÀ-ÿ][\wÀ-ÿ .’'-]{0,58}?)"
-_NAMED_TARGET = re.compile(r"^cyberattaque chez " + _SUBJECT_NAME + r"\s*:", re.I)
+_NAMED_TARGET = re.compile(r"^cyberattaque chez " + _SUBJECT_NAME + r"!?(?: \([^()]{1,40}\))?\s*:", re.I)
+_LEAK_TARGET = re.compile(
+    r"^les données (?:d[’']usagers|clients) de " + _SUBJECT_NAME + r" en fuite après ", re.I,
+)
 _CORROBORATED_SUBJECT = re.compile(
     r"^(?:la |le )?" + _SUBJECT_NAME
     + r"(?:\s+confirme une cyberattaque(?=\s*[:.]|\s+contre (?:son|sa|ses)\b)"
@@ -140,7 +143,7 @@ def _clean_candidate(value: str, *, corroborated: bool = False) -> str:
     candidate = re.sub(r"^l[’'](?=(?:mairie|ville|federation)\b)", "", candidate, flags=re.I)
     candidate = re.sub(r"^le\s+(?=domaine\s+des\s+tournels\b)", "", candidate, flags=re.I)
     blob = searchable(candidate)
-    if blob == "chat control":
+    if blob in {"chat control", "cartes cadeaux"}:
         return ""
     if not candidate or len(candidate.split()) > 10:
         return ""
@@ -250,7 +253,10 @@ def organisation_from_cyberattaque_entry(
     expanded = _expanded_victim(entry.title or "", entry.summary or "")
     if expanded:
         return expanded
-    subject = _NAMED_TARGET.match(entry.title or "") or _CORROBORATED_SUBJECT.match(entry.title or "")
+    subject = (
+        _NAMED_TARGET.match(texts[0]) or _CORROBORATED_SUBJECT.match(texts[0])
+        or _LEAK_TARGET.match(texts[0])
+    )
     if subject:
         name = subject.group("name").strip()
         intro = searchable(entry.summary)

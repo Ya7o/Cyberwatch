@@ -52,19 +52,19 @@ def test_model_routing_defaults_and_legacy_default(monkeypatch):
     monkeypatch.delenv("CYBERATTAQUE_SEMANTIC_MODEL", raising=False)
     monkeypatch.delenv("EDITORIAL_SEMANTIC_MODEL", raising=False)
     monkeypatch.delenv("DEDUP_MODEL", raising=False)
-    assert llm_runtime.model_for_task("identity") == "gpt-5-nano"
-    assert llm_runtime.model_for_task("source_facts") == "gpt-5-mini"
-    assert llm_runtime.model_for_task("cyberattaque_semantic") == "gpt-5-mini"
-    assert llm_runtime.model_for_task("editorial_semantic") == "gpt-5-mini"
-    assert llm_runtime.model_for_task("dedup") == "gpt-5-mini"
+    assert llm_runtime.model_for_task("identity") == "gpt-6-luna"
+    assert llm_runtime.model_for_task("source_facts") == "gpt-6.1-terra"
+    assert llm_runtime.model_for_task("cyberattaque_semantic") == "gpt-6.1-terra"
+    assert llm_runtime.model_for_task("editorial_semantic") == "gpt-6.1-terra"
+    assert llm_runtime.model_for_task("dedup") == "gpt-6.1-terra"
     # Un ancien DEFAULT_MODEL métier ne doit plus neutraliser le routage riche.
-    assert llm_runtime.model_for_task("source_facts", "gpt-5-nano") == "gpt-5-mini"
+    assert llm_runtime.model_for_task("source_facts", "gpt-6-luna") == "gpt-6.1-terra"
 
 
 def test_model_routing_task_override_wins(monkeypatch):
     monkeypatch.setenv("OPENAI_MODEL", "gpt-4o")
-    monkeypatch.setenv("SOURCE_FACTS_MODEL", "gpt-5-nano")
-    assert llm_runtime.model_for_task("source_facts") == "gpt-5-nano"
+    monkeypatch.setenv("SOURCE_FACTS_MODEL", "gpt-6-luna")
+    assert llm_runtime.model_for_task("source_facts") == "gpt-6-luna"
     assert llm_runtime.model_for_task("identity") == "gpt-4o"
 
 
@@ -76,8 +76,8 @@ def test_runtime_does_not_retry_by_default(monkeypatch):
 
 
 @pytest.mark.parametrize("task, expected_model, expected_cost", [
-    ("unit", "gpt-5-nano", 0.00001255),
-    ("source_facts", "gpt-5-mini", 0.00006275),
+    ("unit", "gpt-6-luna", 0.0000191),
+    ("source_facts", "gpt-6.1-terra", 0.0001905),
 ])
 def test_runtime_uses_strict_structured_outputs(monkeypatch, task, expected_model, expected_cost):
     monkeypatch.setenv("OPENAI_API_KEY", "test")
@@ -93,7 +93,7 @@ def test_runtime_uses_strict_structured_outputs(monkeypatch, task, expected_mode
     monkeypatch.setattr(llm_runtime.requests, "post", fake_post)
     result = runtime.call_json(
         task=task,
-        model="gpt-5-nano",
+        model="gpt-6-luna",
         system_prompt="system",
         user_content="user",
         schema_name="unit_schema",
@@ -104,7 +104,7 @@ def test_runtime_uses_strict_structured_outputs(monkeypatch, task, expected_mode
     assert result.data == {"value": "ok"}
     assert seen["text"]["format"]["type"] == "json_schema"
     assert seen["text"]["format"]["strict"] is True
-    assert seen["reasoning"] == {"effort": "minimal"}
+    assert seen["reasoning"] == {"effort": "none"}
     assert result.usage.input_tokens == 100
     assert seen["model"] == expected_model
     assert result.model == expected_model
@@ -129,10 +129,20 @@ def test_post_response_enforces_rich_model_for_legacy_body(monkeypatch):
         task="source_facts",
         body={"model": "gpt-5-nano", "input": [], "reasoning": {"effort": "minimal"}},
     )
-    assert seen["model"] == "gpt-5-mini"
-    assert seen["reasoning"] == {"effort": "minimal"}
-    assert result.model == "gpt-5-mini"
-    assert runtime.stats.by_task["source_facts"]["last_model"] == "gpt-5-mini"
+    assert seen["model"] == "gpt-6.1-terra"
+    assert seen["reasoning"] == {"effort": "none"}
+    assert result.model == "gpt-6.1-terra"
+    assert runtime.stats.by_task["source_facts"]["last_model"] == "gpt-6.1-terra"
+
+
+def test_production_model_and_cache_write_cost(monkeypatch):
+    monkeypatch.setenv("OPENAI_MODEL", "gpt-6-luna")
+    for task in ("source_facts", "dedup", "sector_taxonomy"):
+        monkeypatch.delenv(f"{task.upper()}_MODEL", raising=False)
+        assert llm_runtime.model_for_task(task) == "gpt-6-luna"
+    payload = _payload({})
+    payload["usage"]["input_tokens_details"]["cache_write_tokens"] = 60
+    assert llm_runtime.extract_usage(payload).estimated_cost_usd == pytest.approx(0.0000206)
 
 
 def test_runtime_retries_429(monkeypatch):
