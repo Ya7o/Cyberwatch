@@ -1,6 +1,6 @@
 {
  "analytics": {
-  "dated_incidents": 956,
+  "dated_incidents": 951,
   "focus": {
    "by_location": {
     "La Réunion": 12,
@@ -13,20 +13,20 @@
      "FRENCHBREACHES": 673,
      "RANSOMWARE_LIVE": 97
     },
-    "dominant_source_pct": 71.4,
-    "incidents": 943,
-    "ransomware_pct": 13.5,
+    "dominant_source_pct": 71.8,
+    "incidents": 938,
+    "ransomware_pct": 13.4,
     "sectors": [
      {
-      "count": 272,
+      "count": 271,
       "label": "Commerce / Distribution"
      },
      {
-      "count": 98,
+      "count": 107,
       "label": "Numérique / Technologie"
      },
      {
-      "count": 97,
+      "count": 96,
       "label": "Administration / Collectivité"
      },
      {
@@ -37,15 +37,15 @@
     "threat_profile_reliable": false,
     "threats": [
      {
-      "count": 643,
+      "count": 641,
       "label": "Fuite de données"
      },
      {
-      "count": 137,
+      "count": 135,
       "label": "Intrusion"
      },
      {
-      "count": 127,
+      "count": 126,
       "label": "Ransomware"
      },
      {
@@ -131,20 +131,20 @@
      "FRENCHBREACHES": 673,
      "RANSOMWARE_LIVE": 96
     },
-    "dominant_source_pct": 71.4,
-    "incidents": 942,
-    "ransomware_pct": 13.4,
+    "dominant_source_pct": 71.8,
+    "incidents": 937,
+    "ransomware_pct": 13.3,
     "sectors": [
      {
-      "count": 272,
+      "count": 271,
       "label": "Commerce / Distribution"
      },
      {
-      "count": 98,
+      "count": 107,
       "label": "Numérique / Technologie"
      },
      {
-      "count": 97,
+      "count": 96,
       "label": "Administration / Collectivité"
      },
      {
@@ -155,15 +155,15 @@
     "threat_profile_reliable": false,
     "threats": [
      {
-      "count": 643,
+      "count": 641,
       "label": "Fuite de données"
      },
      {
-      "count": 137,
+      "count": 135,
       "label": "Intrusion"
      },
      {
-      "count": 126,
+      "count": 125,
       "label": "Ransomware"
      },
      {
@@ -238,18 +238,18 @@
    "silence_is_unusual": false
   },
   "quality": {
-   "corroborated_pct": 39.1,
+   "corroborated_pct": 39.4,
    "first_date": "2022-10-13",
    "history_months": 36,
-   "incidents": 956,
+   "incidents": 951,
    "last_date": "2026-12-16",
-   "mono_source": 582,
-   "mono_source_pct": 60.9,
-   "organisations": 901,
+   "mono_source": 576,
+   "mono_source_pct": 60.6,
+   "organisations": 896,
    "sources": 5,
    "unknown_pct": {
-    "location": 15.9,
-    "sector": 15.1,
+    "location": 15.7,
+    "sector": 11.5,
     "threat": 1.7
    },
    "with_summary_pct": 87.7
@@ -258,7 +258,7 @@
    "all": {
     "30": {
      "first_date": "2026-11-17",
-     "incidents": 361,
+     "incidents": 356,
      "last_date": "2026-12-16",
      "months": [
       {
@@ -266,30 +266,30 @@
        "label": "2026-11"
       },
       {
-       "count": 230,
+       "count": 225,
        "label": "2026-12"
       }
      ],
-     "organisations": 354,
+     "organisations": 349,
      "sector": [
       {
-       "count": 117,
+       "count": 118,
        "label": "Commerce / Distribution"
       },
       {
-       "count": 74,
-       "label": "Inconnu"
+       "count": 54,
+       "label": "Numérique / Technologie"
       },
       {
-       "count": 46,
-       "label": "Numérique / Technologie"
+       "count": 40,
+       "label": "Inconnu"
       },
       {
        "count": 25,
        "label": "Santé"
       },
       {
-       "count": 21,
+       "count": 20,
        "label": "Administration / Collectivité"
       },
       {
@@ -297,24 +297,32 @@
        "label": "Finance / Assurance"
       },
       {
-       "count": 11,
+       "count": 15,
        "label": "Industrie / Manufacture"
       },
       {
-       "count": 9,
+       "count": 13,
        "label": "Sport"
+      },
+      {
+       "count": 10,
+       "label": "Hébergement / Tourisme / Restauration"
       },
       {
        "count": 9,
        "label": "Éducation / Formation"
       },
       {
-       "count": 7,
+       "count": 8,
        "label": "Transport / Logistique"
       },
       {
        "count": 6,
-       "label": "Hébergement / Tourisme / Restauration"
+       "label": "Association / Syndicat"
+      },
+      {
+       "count": 6,
+       "label": "Services aux entreprises"
       },
       {
        "count": 5,
@@ -322,36 +330,28 @@
       },
       {
        "count": 4,
-       "label": "Association / Syndicat"
+       "label": "Construction / BTP"
       },
       {
        "count": 4,
-       "label": "Services aux entreprises"
-      },
-      {
-       "count": 3,
        "label": "Énergie / Utilities"
       },
       {
        "count": 2,
        "label": "Culture / Médias / Loisirs"
-      },
-      {
-       "count": 1,
-       "label": "Construction / BTP"
       }
      ],
      "threat": [
       {
-       "count": 228,
+       "count": 226,
        "label": "Fuite de données"
       },
       {
-       "count": 67,
+       "count": 66,
        "label": "Ransomware"
       },
       {
-       "count": 53,
+       "count": 51,
        "label": "Intrusion"
       },
       {
@@ -371,7 +371,7 @@
     },
     "365": {
      "first_date": "2026-02-19",
-     "incidents": 954,
+     "incidents": 949,
      "last_date": "2026-12-16",
      "months": [
       {
@@ -403,92 +403,92 @@
        "label": "2026-11"
       },
       {
-       "count": 230,
+       "count": 225,
        "label": "2026-12"
       }
      ],
-     "organisations": 900,
+     "organisations": 895,
      "sector": [
       {
-       "count": 273,
+       "count": 272,
        "label": "Commerce / Distribution"
       },
       {
-       "count": 143,
+       "count": 108,
        "label": "Inconnu"
       },
       {
-       "count": 101,
-       "label": "Administration / Collectivité"
+       "count": 107,
+       "label": "Numérique / Technologie"
       },
       {
-       "count": 98,
-       "label": "Numérique / Technologie"
+       "count": 100,
+       "label": "Administration / Collectivité"
       },
       {
        "count": 76,
        "label": "Santé"
       },
       {
-       "count": 41,
-       "label": "Éducation / Formation"
+       "count": 42,
+       "label": "Sport"
       },
       {
-       "count": 37,
-       "label": "Sport"
+       "count": 41,
+       "label": "Éducation / Formation"
       },
       {
        "count": 35,
        "label": "Finance / Assurance"
       },
       {
-       "count": 28,
+       "count": 33,
        "label": "Industrie / Manufacture"
       },
       {
-       "count": 24,
+       "count": 27,
        "label": "Construction / BTP"
       },
       {
-       "count": 21,
+       "count": 23,
        "label": "Services aux entreprises"
       },
       {
-       "count": 21,
+       "count": 22,
        "label": "Transport / Logistique"
       },
       {
-       "count": 17,
+       "count": 21,
        "label": "Hébergement / Tourisme / Restauration"
+      },
+      {
+       "count": 13,
+       "label": "Association / Syndicat"
       },
       {
        "count": 12,
        "label": "Culture / Médias / Loisirs"
       },
       {
-       "count": 11,
-       "label": "Association / Syndicat"
+       "count": 9,
+       "label": "Énergie / Utilities"
       },
       {
        "count": 8,
        "label": "Agriculture / Agroalimentaire"
-      },
-      {
-       "count": 8,
-       "label": "Énergie / Utilities"
       }
      ],
      "threat": [
       {
-       "count": 649,
+       "count": 647,
        "label": "Fuite de données"
       },
       {
-       "count": 138,
+       "count": 136,
        "label": "Intrusion"
       },
       {
-       "count": 128,
+       "count": 127,
        "label": "Ransomware"
       },
       {
@@ -520,7 +520,7 @@
     },
     "90": {
      "first_date": "2026-09-18",
-     "incidents": 900,
+     "incidents": 895,
      "last_date": "2026-12-16",
      "months": [
       {
@@ -536,66 +536,66 @@
        "label": "2026-11"
       },
       {
-       "count": 230,
+       "count": 225,
        "label": "2026-12"
       }
      ],
-     "organisations": 854,
+     "organisations": 849,
      "sector": [
       {
-       "count": 264,
+       "count": 263,
        "label": "Commerce / Distribution"
       },
       {
-       "count": 138,
+       "count": 103,
        "label": "Inconnu"
       },
       {
-       "count": 92,
-       "label": "Administration / Collectivité"
+       "count": 101,
+       "label": "Numérique / Technologie"
       },
       {
-       "count": 92,
-       "label": "Numérique / Technologie"
+       "count": 91,
+       "label": "Administration / Collectivité"
       },
       {
        "count": 74,
        "label": "Santé"
       },
       {
-       "count": 36,
-       "label": "Éducation / Formation"
+       "count": 40,
+       "label": "Sport"
       },
       {
-       "count": 35,
-       "label": "Sport"
+       "count": 36,
+       "label": "Éducation / Formation"
       },
       {
        "count": 33,
        "label": "Finance / Assurance"
       },
       {
-       "count": 26,
+       "count": 31,
        "label": "Industrie / Manufacture"
       },
       {
-       "count": 21,
+       "count": 24,
        "label": "Construction / BTP"
       },
       {
-       "count": 20,
+       "count": 22,
        "label": "Services aux entreprises"
       },
       {
-       "count": 19,
+       "count": 20,
        "label": "Transport / Logistique"
       },
       {
-       "count": 15,
+       "count": 19,
        "label": "Hébergement / Tourisme / Restauration"
       },
       {
-       "count": 11,
+       "count": 13,
        "label": "Association / Syndicat"
       },
       {
@@ -603,25 +603,25 @@
        "label": "Culture / Médias / Loisirs"
       },
       {
-       "count": 7,
-       "label": "Agriculture / Agroalimentaire"
+       "count": 8,
+       "label": "Énergie / Utilities"
       },
       {
        "count": 7,
-       "label": "Énergie / Utilities"
+       "label": "Agriculture / Agroalimentaire"
       }
      ],
      "threat": [
       {
-       "count": 611,
+       "count": 609,
        "label": "Fuite de données"
       },
       {
-       "count": 134,
+       "count": 132,
        "label": "Intrusion"
       },
       {
-       "count": 121,
+       "count": 120,
        "label": "Ransomware"
       },
       {
@@ -653,7 +653,7 @@
     },
     "all": {
      "first_date": "2022-10-13",
-     "incidents": 956,
+     "incidents": 951,
      "last_date": "2026-12-16",
      "months": [
       {
@@ -693,92 +693,92 @@
        "label": "2026-11"
       },
       {
-       "count": 230,
+       "count": 225,
        "label": "2026-12"
       }
      ],
-     "organisations": 902,
+     "organisations": 897,
      "sector": [
       {
-       "count": 273,
+       "count": 272,
        "label": "Commerce / Distribution"
       },
       {
-       "count": 144,
+       "count": 109,
        "label": "Inconnu"
       },
       {
-       "count": 102,
-       "label": "Administration / Collectivité"
+       "count": 107,
+       "label": "Numérique / Technologie"
       },
       {
-       "count": 98,
-       "label": "Numérique / Technologie"
+       "count": 101,
+       "label": "Administration / Collectivité"
       },
       {
        "count": 76,
        "label": "Santé"
       },
       {
-       "count": 41,
-       "label": "Éducation / Formation"
+       "count": 42,
+       "label": "Sport"
       },
       {
-       "count": 37,
-       "label": "Sport"
+       "count": 41,
+       "label": "Éducation / Formation"
       },
       {
        "count": 35,
        "label": "Finance / Assurance"
       },
       {
-       "count": 28,
+       "count": 33,
        "label": "Industrie / Manufacture"
       },
       {
-       "count": 24,
+       "count": 27,
        "label": "Construction / BTP"
       },
       {
-       "count": 21,
+       "count": 23,
        "label": "Services aux entreprises"
       },
       {
-       "count": 21,
+       "count": 22,
        "label": "Transport / Logistique"
       },
       {
-       "count": 17,
+       "count": 21,
        "label": "Hébergement / Tourisme / Restauration"
+      },
+      {
+       "count": 13,
+       "label": "Association / Syndicat"
       },
       {
        "count": 12,
        "label": "Culture / Médias / Loisirs"
       },
       {
-       "count": 11,
-       "label": "Association / Syndicat"
+       "count": 9,
+       "label": "Énergie / Utilities"
       },
       {
        "count": 8,
        "label": "Agriculture / Agroalimentaire"
-      },
-      {
-       "count": 8,
-       "label": "Énergie / Utilities"
       }
      ],
      "threat": [
       {
-       "count": 650,
+       "count": 648,
        "label": "Fuite de données"
       },
       {
-       "count": 139,
+       "count": 137,
        "label": "Intrusion"
       },
       {
-       "count": 128,
+       "count": 127,
        "label": "Ransomware"
       },
       {
@@ -1074,7 +1074,7 @@
    "metro": {
     "30": {
      "first_date": "2026-11-17",
-     "incidents": 303,
+     "incidents": 301,
      "last_date": "2026-12-16",
      "months": [
       {
@@ -1082,30 +1082,30 @@
        "label": "2026-11"
       },
       {
-       "count": 199,
+       "count": 197,
        "label": "2026-12"
       }
      ],
-     "organisations": 297,
+     "organisations": 295,
      "sector": [
       {
        "count": 113,
        "label": "Commerce / Distribution"
       },
       {
-       "count": 47,
-       "label": "Inconnu"
+       "count": 43,
+       "label": "Numérique / Technologie"
       },
       {
-       "count": 36,
-       "label": "Numérique / Technologie"
+       "count": 29,
+       "label": "Inconnu"
       },
       {
        "count": 20,
        "label": "Santé"
       },
       {
-       "count": 19,
+       "count": 17,
        "label": "Administration / Collectivité"
       },
       {
@@ -1113,24 +1113,32 @@
        "label": "Finance / Assurance"
       },
       {
+       "count": 12,
+       "label": "Sport"
+      },
+      {
        "count": 9,
        "label": "Industrie / Manufacture"
       },
       {
-       "count": 9,
-       "label": "Sport"
+       "count": 8,
+       "label": "Hébergement / Tourisme / Restauration"
       },
       {
        "count": 8,
        "label": "Éducation / Formation"
       },
       {
-       "count": 7,
+       "count": 6,
        "label": "Transport / Logistique"
       },
       {
-       "count": 6,
-       "label": "Hébergement / Tourisme / Restauration"
+       "count": 5,
+       "label": "Association / Syndicat"
+      },
+      {
+       "count": 5,
+       "label": "Services aux entreprises"
       },
       {
        "count": 4,
@@ -1138,28 +1146,20 @@
       },
       {
        "count": 4,
-       "label": "Association / Syndicat"
+       "label": "Construction / BTP"
       },
       {
        "count": 3,
-       "label": "Services aux entreprises"
+       "label": "Énergie / Utilities"
       },
       {
        "count": 2,
        "label": "Culture / Médias / Loisirs"
-      },
-      {
-       "count": 2,
-       "label": "Énergie / Utilities"
-      },
-      {
-       "count": 1,
-       "label": "Construction / BTP"
       }
      ],
      "threat": [
       {
-       "count": 204,
+       "count": 202,
        "label": "Fuite de données"
       },
       {
@@ -1187,7 +1187,7 @@
     },
     "365": {
      "first_date": "2026-09-02",
-     "incidents": 786,
+     "incidents": 784,
      "last_date": "2026-12-16",
      "months": [
       {
@@ -1203,66 +1203,66 @@
        "label": "2026-11"
       },
       {
-       "count": 199,
+       "count": 197,
        "label": "2026-12"
       }
      ],
-     "organisations": 748,
+     "organisations": 746,
      "sector": [
       {
-       "count": 259,
+       "count": 257,
        "label": "Commerce / Distribution"
       },
       {
-       "count": 83,
-       "label": "Administration / Collectivité"
-      },
-      {
-       "count": 81,
+       "count": 88,
        "label": "Numérique / Technologie"
       },
       {
-       "count": 80,
-       "label": "Inconnu"
+       "count": 81,
+       "label": "Administration / Collectivité"
       },
       {
        "count": 63,
        "label": "Santé"
       },
       {
+       "count": 62,
+       "label": "Inconnu"
+      },
+      {
        "count": 34,
        "label": "Éducation / Formation"
+      },
+      {
+       "count": 31,
+       "label": "Sport"
       },
       {
        "count": 29,
        "label": "Finance / Assurance"
       },
       {
-       "count": 27,
-       "label": "Sport"
-      },
-      {
-       "count": 23,
+       "count": 26,
        "label": "Construction / BTP"
       },
       {
-       "count": 23,
+       "count": 24,
        "label": "Industrie / Manufacture"
       },
       {
-       "count": 19,
+       "count": 21,
        "label": "Services aux entreprises"
       },
       {
        "count": 17,
-       "label": "Transport / Logistique"
-      },
-      {
-       "count": 15,
        "label": "Hébergement / Tourisme / Restauration"
       },
       {
-       "count": 11,
+       "count": 16,
+       "label": "Transport / Logistique"
+      },
+      {
+       "count": 12,
        "label": "Association / Syndicat"
       },
       {
@@ -1274,13 +1274,13 @@
        "label": "Agriculture / Agroalimentaire"
       },
       {
-       "count": 6,
+       "count": 7,
        "label": "Énergie / Utilities"
       }
      ],
      "threat": [
       {
-       "count": 567,
+       "count": 565,
        "label": "Fuite de données"
       },
       {
@@ -1316,7 +1316,7 @@
     },
     "90": {
      "first_date": "2026-09-18",
-     "incidents": 743,
+     "incidents": 741,
      "last_date": "2026-12-16",
      "months": [
       {
@@ -1332,66 +1332,66 @@
        "label": "2026-11"
       },
       {
-       "count": 199,
+       "count": 197,
        "label": "2026-12"
       }
      ],
-     "organisations": 713,
+     "organisations": 711,
      "sector": [
       {
-       "count": 250,
+       "count": 248,
        "label": "Commerce / Distribution"
       },
       {
-       "count": 78,
-       "label": "Administration / Collectivité"
-      },
-      {
-       "count": 77,
-       "label": "Inconnu"
-      },
-      {
-       "count": 75,
+       "count": 82,
        "label": "Numérique / Technologie"
+      },
+      {
+       "count": 76,
+       "label": "Administration / Collectivité"
       },
       {
        "count": 61,
        "label": "Santé"
       },
       {
+       "count": 59,
+       "label": "Inconnu"
+      },
+      {
        "count": 31,
        "label": "Éducation / Formation"
+      },
+      {
+       "count": 30,
+       "label": "Sport"
       },
       {
        "count": 27,
        "label": "Finance / Assurance"
       },
       {
-       "count": 26,
-       "label": "Sport"
-      },
-      {
-       "count": 21,
+       "count": 24,
        "label": "Construction / BTP"
       },
       {
-       "count": 21,
+       "count": 22,
        "label": "Industrie / Manufacture"
       },
       {
-       "count": 18,
+       "count": 20,
        "label": "Services aux entreprises"
       },
       {
-       "count": 16,
-       "label": "Transport / Logistique"
-      },
-      {
-       "count": 13,
+       "count": 15,
        "label": "Hébergement / Tourisme / Restauration"
       },
       {
-       "count": 11,
+       "count": 15,
+       "label": "Transport / Logistique"
+      },
+      {
+       "count": 12,
        "label": "Association / Syndicat"
       },
       {
@@ -1403,13 +1403,13 @@
        "label": "Agriculture / Agroalimentaire"
       },
       {
-       "count": 5,
+       "count": 6,
        "label": "Énergie / Utilities"
       }
      ],
      "threat": [
       {
-       "count": 537,
+       "count": 535,
        "label": "Fuite de données"
       },
       {
@@ -1441,7 +1441,7 @@
     },
     "all": {
      "first_date": "2025-05-26",
-     "incidents": 787,
+     "incidents": 785,
      "last_date": "2026-12-16",
      "months": [
       {
@@ -1461,27 +1461,27 @@
        "label": "2026-11"
       },
       {
-       "count": 199,
+       "count": 197,
        "label": "2026-12"
       }
      ],
-     "organisations": 749,
+     "organisations": 747,
      "sector": [
       {
-       "count": 259,
+       "count": 257,
        "label": "Commerce / Distribution"
       },
       {
-       "count": 83,
+       "count": 88,
+       "label": "Numérique / Technologie"
+      },
+      {
+       "count": 81,
        "label": "Administration / Collectivité"
       },
       {
-       "count": 81,
+       "count": 63,
        "label": "Inconnu"
-      },
-      {
-       "count": 81,
-       "label": "Numérique / Technologie"
       },
       {
        "count": 63,
@@ -1492,35 +1492,35 @@
        "label": "Éducation / Formation"
       },
       {
+       "count": 31,
+       "label": "Sport"
+      },
+      {
        "count": 29,
        "label": "Finance / Assurance"
       },
       {
-       "count": 27,
-       "label": "Sport"
-      },
-      {
-       "count": 23,
+       "count": 26,
        "label": "Construction / BTP"
       },
       {
-       "count": 23,
+       "count": 24,
        "label": "Industrie / Manufacture"
       },
       {
-       "count": 19,
+       "count": 21,
        "label": "Services aux entreprises"
       },
       {
        "count": 17,
-       "label": "Transport / Logistique"
-      },
-      {
-       "count": 15,
        "label": "Hébergement / Tourisme / Restauration"
       },
       {
-       "count": 11,
+       "count": 16,
+       "label": "Transport / Logistique"
+      },
+      {
+       "count": 12,
        "label": "Association / Syndicat"
       },
       {
@@ -1532,13 +1532,13 @@
        "label": "Agriculture / Agroalimentaire"
       },
       {
-       "count": 6,
+       "count": 7,
        "label": "Énergie / Utilities"
       }
      ],
      "threat": [
       {
-       "count": 568,
+       "count": 566,
        "label": "Fuite de données"
       },
       {
@@ -1932,7 +1932,7 @@
      0,
      15,
      47,
-     21,
+     20,
      15
     ],
     "Commerce / Distribution": [
@@ -1969,9 +1969,9 @@
      0,
      0,
      35,
-     83,
-     83,
-     72
+     82,
+     81,
+     74
     ],
     "Numérique / Technologie": [
      0,
@@ -2008,8 +2008,8 @@
      0,
      21,
      18,
-     29,
-     30
+     30,
+     38
     ],
     "Santé": [
      0,
@@ -2083,9 +2083,9 @@
      0,
      0,
      10,
-     15,
-     7,
-     5
+     16,
+     8,
+     8
     ],
     "Éducation / Formation": [
      0,
@@ -2239,7 +2239,7 @@
      115,
      201,
      192,
-     136
+     134
     ],
     "Intrusion": [
      0,
@@ -2277,7 +2277,7 @@
      12,
      51,
      46,
-     29
+     27
     ],
     "Malware": [
      0,
@@ -2391,7 +2391,7 @@
      20,
      23,
      31,
-     54
+     53
     ]
    },
    "total": [
@@ -2430,12 +2430,12 @@
     153,
     288,
     277,
-    230
+    225
    ]
   },
   "signals": [
    {
-    "base_rate_pct": 1664.7,
+    "base_rate_pct": 1654.9,
     "change_pct": 100.0,
     "confidence": {
      "incidents": 27,
@@ -2469,51 +2469,17 @@
     "window_days": 90
    },
    {
-    "base_rate_pct": 1664.7,
-    "change_pct": 1800.0,
-    "confidence": {
-     "incidents": 19,
-     "known_ratio": 0.947,
-     "level": "high",
-     "multi_source_incidents": 10,
-     "score": 87
-    },
-    "current": 19,
-    "delta": 18,
-    "dimension": "sector",
-    "excess_points": 135.3,
-    "incident_ids": [
-     "INC-0424DB3DCB26",
-     "INC-093564B3F7F6",
-     "INC-0981AAF62C2E",
-     "INC-0F2CC6586F2C",
-     "INC-200DAD8FFFDF",
-     "INC-577268E1A2CF",
-     "INC-5B46AA1EFE08",
-     "INC-624936F92BC4",
-     "INC-745CC3BD768D",
-     "INC-815F5BAAFCF0",
-     "INC-8FC4F9CEBF2A",
-     "INC-9D94800B90F1"
-    ],
-    "kind": "acceleration",
-    "label": "Transport / Logistique",
-    "previous": 1,
-    "share_pct": 2.1,
-    "window_days": 90
-   },
-   {
-    "base_rate_pct": 1664.7,
+    "base_rate_pct": 1654.9,
     "change_pct": 100.0,
     "confidence": {
-     "incidents": 11,
+     "incidents": 12,
      "known_ratio": 1.0,
      "level": "high",
      "multi_source_incidents": 6,
-     "score": 84
+     "score": 88
     },
-    "current": 11,
-    "delta": 11,
+    "current": 12,
+    "delta": 12,
     "dimension": "threat_sector",
     "excess_points": null,
     "incident_ids": [
@@ -2527,16 +2493,85 @@
      "INC-CF29FF598695",
      "INC-DFE22B730AB6",
      "INC-E9675AF741BE",
-     "INC-EB848A190BEB"
+     "INC-EB848A190BEB",
+     "INC-F08FD7DE7513"
     ],
     "kind": "new_pair",
     "label": "Fuite de données × Industrie / Manufacture",
     "previous": 0,
-    "share_pct": 1.2,
+    "share_pct": 1.3,
     "window_days": 90
    },
    {
-    "base_rate_pct": 1664.7,
+    "base_rate_pct": 1654.9,
+    "change_pct": 1900.0,
+    "confidence": {
+     "incidents": 20,
+     "known_ratio": 0.917,
+     "level": "high",
+     "multi_source_incidents": 10,
+     "score": 86
+    },
+    "current": 20,
+    "delta": 19,
+    "dimension": "sector",
+    "excess_points": 245.1,
+    "incident_ids": [
+     "INC-0424DB3DCB26",
+     "INC-0981AAF62C2E",
+     "INC-0F2CC6586F2C",
+     "INC-1B1EB61B7CC5",
+     "INC-200DAD8FFFDF",
+     "INC-436C3B5D6888",
+     "INC-577268E1A2CF",
+     "INC-5B46AA1EFE08",
+     "INC-624936F92BC4",
+     "INC-745CC3BD768D",
+     "INC-815F5BAAFCF0",
+     "INC-8FC4F9CEBF2A"
+    ],
+    "kind": "acceleration",
+    "label": "Transport / Logistique",
+    "previous": 1,
+    "share_pct": 2.2,
+    "window_days": 90
+   },
+   {
+    "base_rate_pct": 1654.9,
+    "change_pct": 1900.0,
+    "confidence": {
+     "incidents": 40,
+     "known_ratio": 0.917,
+     "level": "high",
+     "multi_source_incidents": 17,
+     "score": 84
+    },
+    "current": 40,
+    "delta": 38,
+    "dimension": "sector",
+    "excess_points": 245.1,
+    "incident_ids": [
+     "INC-0369B007BDB8",
+     "INC-06EA4DA7F8BB",
+     "INC-0DACE151ECA1",
+     "INC-182F9EE2F8D0",
+     "INC-1B274FA275AE",
+     "INC-2B9ABE7FD227",
+     "INC-2CAC467A2EC3",
+     "INC-2ED7B8C85A9B",
+     "INC-3139AFB2614E",
+     "INC-3750B3C041EA",
+     "INC-379312E47DA6",
+     "INC-3CD401B79A41"
+    ],
+    "kind": "acceleration",
+    "label": "Sport",
+    "previous": 2,
+    "share_pct": 4.5,
+    "window_days": 90
+   },
+   {
+    "base_rate_pct": 1654.9,
     "change_pct": 3600.0,
     "confidence": {
      "incidents": 74,
@@ -2548,7 +2583,7 @@
     "current": 74,
     "delta": 72,
     "dimension": "sector",
-    "excess_points": 1935.3,
+    "excess_points": 1945.1,
     "incident_ids": [
      "INC-01E2E391162C",
      "INC-023E07A844D5",
@@ -2566,23 +2601,23 @@
     "kind": "acceleration",
     "label": "Santé",
     "previous": 2,
-    "share_pct": 8.2,
+    "share_pct": 8.3,
     "window_days": 90
    },
    {
-    "base_rate_pct": 35.7,
-    "change_pct": 64.8,
+    "base_rate_pct": 33.8,
+    "change_pct": 68.6,
     "confidence": {
-     "incidents": 117,
-     "known_ratio": 0.977,
+     "incidents": 118,
+     "known_ratio": 0.975,
      "level": "high",
      "multi_source_incidents": 39,
      "score": 83
     },
-    "current": 117,
-    "delta": 46,
+    "current": 118,
+    "delta": 48,
     "dimension": "sector",
-    "excess_points": 29.1,
+    "excess_points": 34.8,
     "incident_ids": [
      "INC-007697E3C645",
      "INC-040E31EA80A7",
@@ -2599,22 +2634,22 @@
     ],
     "kind": "acceleration",
     "label": "Commerce / Distribution",
-    "previous": 71,
-    "share_pct": 32.4,
+    "previous": 70,
+    "share_pct": 33.1,
     "window_days": 30
    },
    {
-    "base_rate_pct": 1664.7,
+    "base_rate_pct": 1654.9,
     "change_pct": 100.0,
     "confidence": {
-     "incidents": 14,
+     "incidents": 13,
      "known_ratio": 1.0,
      "level": "high",
      "multi_source_incidents": 4,
-     "score": 82
+     "score": 83
     },
-    "current": 14,
-    "delta": 14,
+    "current": 13,
+    "delta": 13,
     "dimension": "threat_sector",
     "excess_points": null,
     "incident_ids": [
@@ -2626,29 +2661,97 @@
      "INC-658EF8921962",
      "INC-70737EF727A7",
      "INC-823A16F66FCB",
-     "INC-8E6497AF298D",
      "INC-8F3E9E9FF29F",
      "INC-9EE84A2D2888",
-     "INC-ED0A531ED447"
+     "INC-ED0A531ED447",
+     "INC-EFC568CADE17"
     ],
     "kind": "new_pair",
     "label": "Ransomware × Commerce / Distribution",
     "previous": 0,
-    "share_pct": 1.6,
+    "share_pct": 1.5,
     "window_days": 90
    },
    {
-    "base_rate_pct": 1664.7,
+    "base_rate_pct": 1654.9,
     "change_pct": 100.0,
     "confidence": {
-     "incidents": 17,
+     "incidents": 18,
+     "known_ratio": 1.0,
+     "level": "high",
+     "multi_source_incidents": 5,
+     "score": 82
+    },
+    "current": 18,
+    "delta": 18,
+    "dimension": "threat_sector",
+    "excess_points": null,
+    "incident_ids": [
+     "INC-1224DC50EA41",
+     "INC-15D8426055A5",
+     "INC-16823A993CB4",
+     "INC-1DBEB1BCC91C",
+     "INC-25FB4E5B300E",
+     "INC-3E8348A36113",
+     "INC-511981FDC803",
+     "INC-8AB57E673A86",
+     "INC-91CF3E89369C",
+     "INC-925E8B7205D4",
+     "INC-AFB021A15908",
+     "INC-B4A3921F44EC"
+    ],
+    "kind": "new_pair",
+    "label": "Ransomware × Numérique / Technologie",
+    "previous": 0,
+    "share_pct": 2.0,
+    "window_days": 90
+   },
+   {
+    "base_rate_pct": 33.8,
+    "change_pct": 170.0,
+    "confidence": {
+     "incidents": 54,
+     "known_ratio": 0.92,
+     "level": "high",
+     "multi_source_incidents": 16,
+     "score": 81
+    },
+    "current": 54,
+    "delta": 34,
+    "dimension": "sector",
+    "excess_points": 136.2,
+    "incident_ids": [
+     "INC-00321751D91C",
+     "INC-1175E5BD9752",
+     "INC-1224DC50EA41",
+     "INC-15D8426055A5",
+     "INC-1B85CA34042E",
+     "INC-1BD16D08800B",
+     "INC-1CB7448AC300",
+     "INC-1DBEB1BCC91C",
+     "INC-28FC1E063509",
+     "INC-2BE07F497A85",
+     "INC-3A2AF93E2BB4",
+     "INC-3E8348A36113"
+    ],
+    "kind": "acceleration",
+    "label": "Numérique / Technologie",
+    "previous": 20,
+    "share_pct": 15.2,
+    "window_days": 30
+   },
+   {
+    "base_rate_pct": 1654.9,
+    "change_pct": 100.0,
+    "confidence": {
+     "incidents": 18,
      "known_ratio": 1.0,
      "level": "high",
      "multi_source_incidents": 4,
      "score": 81
     },
-    "current": 17,
-    "delta": 17,
+    "current": 18,
+    "delta": 18,
     "dimension": "threat_sector",
     "excess_points": null,
     "incident_ids": [
@@ -2668,11 +2771,11 @@
     "kind": "new_pair",
     "label": "Intrusion × Administration / Collectivité",
     "previous": 0,
-    "share_pct": 1.9,
+    "share_pct": 2.0,
     "window_days": 90
    },
    {
-    "base_rate_pct": 35.7,
+    "base_rate_pct": 33.8,
     "change_pct": 142.9,
     "confidence": {
      "incidents": 17,
@@ -2684,7 +2787,7 @@
     "current": 17,
     "delta": 10,
     "dimension": "sector",
-    "excess_points": 107.2,
+    "excess_points": 109.1,
     "incident_ids": [
      "INC-055AA718B97F",
      "INC-113A8013C6CE",
@@ -2702,91 +2805,23 @@
     "kind": "acceleration",
     "label": "Finance / Assurance",
     "previous": 7,
-    "share_pct": 4.7,
+    "share_pct": 4.8,
     "window_days": 30
    },
    {
-    "base_rate_pct": 35.7,
-    "change_pct": 142.1,
+    "base_rate_pct": 1654.9,
+    "change_pct": 3200.0,
     "confidence": {
-     "incidents": 46,
-     "known_ratio": 0.92,
-     "level": "high",
-     "multi_source_incidents": 13,
-     "score": 80
-    },
-    "current": 46,
-    "delta": 27,
-    "dimension": "sector",
-    "excess_points": 106.4,
-    "incident_ids": [
-     "INC-00321751D91C",
-     "INC-1175E5BD9752",
-     "INC-1224DC50EA41",
-     "INC-15D8426055A5",
-     "INC-1B85CA34042E",
-     "INC-1BD16D08800B",
-     "INC-1CB7448AC300",
-     "INC-1DBEB1BCC91C",
-     "INC-28FC1E063509",
-     "INC-2BE07F497A85",
-     "INC-3A2AF93E2BB4",
-     "INC-3E8348A36113"
-    ],
-    "kind": "acceleration",
-    "label": "Numérique / Technologie",
-    "previous": 19,
-    "share_pct": 12.7,
-    "window_days": 30
-   },
-   {
-    "base_rate_pct": 1664.7,
-    "change_pct": 100.0,
-    "confidence": {
-     "incidents": 15,
-     "known_ratio": 1.0,
-     "level": "high",
-     "multi_source_incidents": 3,
-     "score": 80
-    },
-    "current": 15,
-    "delta": 15,
-    "dimension": "threat_sector",
-    "excess_points": null,
-    "incident_ids": [
-     "INC-1224DC50EA41",
-     "INC-15D8426055A5",
-     "INC-16823A993CB4",
-     "INC-1DBEB1BCC91C",
-     "INC-25FB4E5B300E",
-     "INC-3E8348A36113",
-     "INC-8AB57E673A86",
-     "INC-91CF3E89369C",
-     "INC-AFB021A15908",
-     "INC-B4A3921F44EC",
-     "INC-BF28C1353620",
-     "INC-C99889630E9F"
-    ],
-    "kind": "new_pair",
-    "label": "Ransomware × Numérique / Technologie",
-    "previous": 0,
-    "share_pct": 1.7,
-    "window_days": 90
-   },
-   {
-    "base_rate_pct": 1664.7,
-    "change_pct": 3250.0,
-    "confidence": {
-     "incidents": 134,
-     "known_ratio": 0.779,
+     "incidents": 132,
+     "known_ratio": 0.808,
      "level": "high",
      "multi_source_incidents": 43,
      "score": 79
     },
-    "current": 134,
-    "delta": 130,
+    "current": 132,
+    "delta": 128,
     "dimension": "threat",
-    "excess_points": 1585.3,
+    "excess_points": 1545.1,
     "incident_ids": [
      "INC-00321751D91C",
      "INC-01E2E391162C",
@@ -2804,27 +2839,28 @@
     "kind": "acceleration",
     "label": "Intrusion",
     "previous": 4,
-    "share_pct": 14.9,
+    "share_pct": 14.7,
     "window_days": 90
    },
    {
-    "base_rate_pct": 35.7,
-    "change_pct": 139.3,
+    "base_rate_pct": 33.8,
+    "change_pct": 135.7,
     "confidence": {
-     "incidents": 67,
-     "known_ratio": 0.856,
+     "incidents": 66,
+     "known_ratio": 0.899,
      "level": "high",
-     "multi_source_incidents": 14,
-     "score": 77
+     "multi_source_incidents": 15,
+     "score": 79
     },
-    "current": 67,
-    "delta": 39,
+    "current": 66,
+    "delta": 38,
     "dimension": "threat",
-    "excess_points": 103.6,
+    "excess_points": 101.9,
     "incident_ids": [
      "INC-023E07A844D5",
      "INC-06B1F7538FF0",
      "INC-084515427DD5",
+     "INC-093564B3F7F6",
      "INC-0EAC3ACE3C50",
      "INC-1224DC50EA41",
      "INC-15D8426055A5",
@@ -2832,17 +2868,80 @@
      "INC-1DBEB1BCC91C",
      "INC-24176B881BFB",
      "INC-26D9D1FBCCB3",
-     "INC-2E668A341E37",
-     "INC-36B926E1966A"
+     "INC-2E668A341E37"
     ],
     "kind": "acceleration",
     "label": "Ransomware",
     "previous": 28,
-    "share_pct": 18.6,
+    "share_pct": 18.5,
     "window_days": 30
    },
    {
-    "base_rate_pct": 1664.7,
+    "base_rate_pct": 1654.9,
+    "change_pct": 100.0,
+    "confidence": {
+     "incidents": 10,
+     "known_ratio": 1.0,
+     "level": "high",
+     "multi_source_incidents": 5,
+     "score": 78
+    },
+    "current": 10,
+    "delta": 10,
+    "dimension": "threat_sector",
+    "excess_points": null,
+    "incident_ids": [
+     "INC-0196C8D14808",
+     "INC-1DE7337E2AC0",
+     "INC-2DA3198BC93B",
+     "INC-39AC99DC698D",
+     "INC-3C57FBFF266A",
+     "INC-606A74E0F7CF",
+     "INC-A1421571278F",
+     "INC-AE83733D5446",
+     "INC-B2FF769BC74A",
+     "INC-FC3A3176DBEB"
+    ],
+    "kind": "new_pair",
+    "label": "Fuite de données × Association / Syndicat",
+    "previous": 0,
+    "share_pct": 1.1,
+    "window_days": 90
+   },
+   {
+    "base_rate_pct": 33.8,
+    "change_pct": 66.7,
+    "confidence": {
+     "incidents": 10,
+     "known_ratio": 0.933,
+     "level": "medium",
+     "multi_source_incidents": 4,
+     "score": 74
+    },
+    "current": 10,
+    "delta": 4,
+    "dimension": "sector",
+    "excess_points": 32.9,
+    "incident_ids": [
+     "INC-02F4A8DC2225",
+     "INC-03E8C1DE9577",
+     "INC-39C498EBA10E",
+     "INC-48C785FB811F",
+     "INC-73D1A61B7FB9",
+     "INC-80AAE3A755AE",
+     "INC-86B4705DEE1B",
+     "INC-AB9A40C143AB",
+     "INC-BD2D8CB5FD85",
+     "INC-CDB81A9D2679"
+    ],
+    "kind": "acceleration",
+    "label": "Hébergement / Tourisme / Restauration",
+    "previous": 6,
+    "share_pct": 2.8,
+    "window_days": 30
+   },
+   {
+    "base_rate_pct": 1654.9,
     "change_pct": 100.0,
     "confidence": {
      "incidents": 10,
@@ -2874,47 +2973,17 @@
     "window_days": 90
    },
    {
-    "base_rate_pct": 1664.7,
+    "base_rate_pct": 1654.9,
     "change_pct": 100.0,
     "confidence": {
-     "incidents": 8,
-     "known_ratio": 1.0,
-     "level": "medium",
-     "multi_source_incidents": 5,
-     "score": 72
-    },
-    "current": 8,
-    "delta": 8,
-    "dimension": "threat_sector",
-    "excess_points": null,
-    "incident_ids": [
-     "INC-0196C8D14808",
-     "INC-39AC99DC698D",
-     "INC-3C57FBFF266A",
-     "INC-606A74E0F7CF",
-     "INC-A1421571278F",
-     "INC-AE83733D5446",
-     "INC-B2FF769BC74A",
-     "INC-FC3A3176DBEB"
-    ],
-    "kind": "new_pair",
-    "label": "Fuite de données × Association / Syndicat",
-    "previous": 0,
-    "share_pct": 0.9,
-    "window_days": 90
-   },
-   {
-    "base_rate_pct": 1664.7,
-    "change_pct": 100.0,
-    "confidence": {
-     "incidents": 8,
+     "incidents": 9,
      "known_ratio": 1.0,
      "level": "medium",
      "multi_source_incidents": 0,
-     "score": 57
+     "score": 61
     },
-    "current": 8,
-    "delta": 8,
+    "current": 9,
+    "delta": 9,
     "dimension": "threat_sector",
     "excess_points": null,
     "incident_ids": [
@@ -2924,152 +2993,110 @@
      "INC-849E62A7514A",
      "INC-A14712D3B98F",
      "INC-A3B8E9D52A8E",
+     "INC-AC09A150A814",
      "INC-DFBEB9D7610E",
      "INC-FFCBE53FECAC"
     ],
     "kind": "new_pair",
     "label": "Ransomware × Services aux entreprises",
     "previous": 0,
-    "share_pct": 0.9,
+    "share_pct": 1.0,
     "window_days": 90
    },
    {
-    "base_rate_pct": 35.7,
+    "base_rate_pct": 1654.9,
     "change_pct": 100.0,
     "confidence": {
-     "incidents": 5,
-     "known_ratio": 0.933,
+     "incidents": 7,
+     "known_ratio": 1.0,
+     "level": "medium",
+     "multi_source_incidents": 1,
+     "score": 56
+    },
+    "current": 7,
+    "delta": 7,
+    "dimension": "threat_sector",
+    "excess_points": null,
+    "incident_ids": [
+     "INC-7117E04BE176",
+     "INC-7CD8C5D3BC41",
+     "INC-8C617A0F4FB3",
+     "INC-B5BE0532A690",
+     "INC-C25016DE267E",
+     "INC-CE7250BFD562",
+     "INC-F33D4C0903ED"
+    ],
+    "kind": "new_pair",
+    "label": "Intrusion × Industrie / Manufacture",
+    "previous": 0,
+    "share_pct": 0.8,
+    "window_days": 90
+   },
+   {
+    "base_rate_pct": 33.8,
+    "change_pct": 100.0,
+    "confidence": {
+     "incidents": 6,
+     "known_ratio": 0.944,
      "level": "medium",
      "multi_source_incidents": 2,
-     "score": 52
+     "score": 55
     },
-    "current": 5,
-    "delta": 5,
+    "current": 6,
+    "delta": 3,
     "dimension": "sector",
-    "excess_points": 64.3,
+    "excess_points": 66.2,
     "incident_ids": [
-     "INC-24176B881BFB",
-     "INC-6046AF3651A5",
-     "INC-9C80C4079C7B",
-     "INC-C6D3E6576950",
-     "INC-EB699FA9A7F3"
+     "INC-1DE7337E2AC0",
+     "INC-2DA3198BC93B",
+     "INC-3C57FBFF266A",
+     "INC-B2FF769BC74A",
+     "INC-F7E5984D31DC",
+     "INC-FC3A3176DBEB"
     ],
-    "kind": "emerging",
-    "label": "Agriculture / Agroalimentaire",
-    "previous": 0,
-    "share_pct": 1.4,
+    "kind": "acceleration",
+    "label": "Association / Syndicat",
+    "previous": 3,
+    "share_pct": 1.7,
     "window_days": 30
    },
    {
-    "base_rate_pct": 1664.7,
+    "base_rate_pct": 1654.9,
     "change_pct": 100.0,
     "confidence": {
-     "incidents": 4,
+     "incidents": 6,
      "known_ratio": 1.0,
      "level": "medium",
-     "multi_source_incidents": 2,
-     "score": 51
+     "multi_source_incidents": 1,
+     "score": 52
     },
-    "current": 4,
-    "delta": 4,
+    "current": 6,
+    "delta": 6,
     "dimension": "threat_sector",
     "excess_points": null,
     "incident_ids": [
-     "INC-055AA718B97F",
-     "INC-7003F55367D8",
-     "INC-CAD77106D492",
-     "INC-CB116813D04D"
+     "INC-2B7599B47966",
+     "INC-2ECF4B71AF30",
+     "INC-2F23F1FFA0FD",
+     "INC-AF6A27F3AB60",
+     "INC-D93B2D6195C1",
+     "INC-D9A4EA087ED3"
     ],
     "kind": "new_pair",
-    "label": "Intrusion × Finance / Assurance",
+    "label": "Phishing / fraude × Commerce / Distribution",
     "previous": 0,
-    "share_pct": 0.4,
-    "window_days": 90
-   },
-   {
-    "base_rate_pct": 1664.7,
-    "change_pct": 100.0,
-    "confidence": {
-     "incidents": 3,
-     "known_ratio": 1.0,
-     "level": "medium",
-     "multi_source_incidents": 2,
-     "score": 50
-    },
-    "current": 3,
-    "delta": 3,
-    "dimension": "threat_sector",
-    "excess_points": null,
-    "incident_ids": [
-     "INC-5BDF6CC8AB6A",
-     "INC-6046AF3651A5",
-     "INC-EB699FA9A7F3"
-    ],
-    "kind": "new_pair",
-    "label": "Fuite de données × Agriculture / Agroalimentaire",
-    "previous": 0,
-    "share_pct": 0.3,
-    "window_days": 90
-   },
-   {
-    "base_rate_pct": 1664.7,
-    "change_pct": 100.0,
-    "confidence": {
-     "incidents": 3,
-     "known_ratio": 1.0,
-     "level": "medium",
-     "multi_source_incidents": 2,
-     "score": 50
-    },
-    "current": 3,
-    "delta": 3,
-    "dimension": "threat_sector",
-    "excess_points": null,
-    "incident_ids": [
-     "INC-691E4F934EDE",
-     "INC-6C6E65546759",
-     "INC-F7E5984D31DC"
-    ],
-    "kind": "new_pair",
-    "label": "Intrusion × Association / Syndicat",
-    "previous": 0,
-    "share_pct": 0.3,
-    "window_days": 90
-   },
-   {
-    "base_rate_pct": 1664.7,
-    "change_pct": 100.0,
-    "confidence": {
-     "incidents": 3,
-     "known_ratio": 1.0,
-     "level": "medium",
-     "multi_source_incidents": 2,
-     "score": 50
-    },
-    "current": 3,
-    "delta": 3,
-    "dimension": "threat_sector",
-    "excess_points": null,
-    "incident_ids": [
-     "INC-46701BD1F131",
-     "INC-78FAA10FA9DA",
-     "INC-A3EBCA6EA6BA"
-    ],
-    "kind": "new_pair",
-    "label": "Intrusion × Culture / Médias / Loisirs",
-    "previous": 0,
-    "share_pct": 0.3,
+    "share_pct": 0.7,
     "window_days": 90
    }
   ],
   "top_90d": {
    "location": [
     {
-     "count": 743,
+     "count": 741,
      "label": "France métropolitaine"
     },
     {
-     "count": 148,
+     "count": 145,
      "label": "Inconnu"
     },
     {
@@ -3087,32 +3114,32 @@
    ],
    "sector": [
     {
-     "count": 264,
+     "count": 263,
      "label": "Commerce / Distribution"
     },
     {
-     "count": 138,
+     "count": 103,
      "label": "Inconnu"
     },
     {
-     "count": 92,
-     "label": "Administration / Collectivité"
+     "count": 101,
+     "label": "Numérique / Technologie"
     },
     {
-     "count": 92,
-     "label": "Numérique / Technologie"
+     "count": 91,
+     "label": "Administration / Collectivité"
     },
     {
      "count": 74,
      "label": "Santé"
     },
     {
-     "count": 36,
-     "label": "Éducation / Formation"
+     "count": 40,
+     "label": "Sport"
     },
     {
-     "count": 35,
-     "label": "Sport"
+     "count": 36,
+     "label": "Éducation / Formation"
     },
     {
      "count": 33,
@@ -3121,15 +3148,15 @@
    ],
    "threat": [
     {
-     "count": 611,
+     "count": 609,
      "label": "Fuite de données"
     },
     {
-     "count": 134,
+     "count": 132,
      "label": "Intrusion"
     },
     {
-     "count": 121,
+     "count": 120,
      "label": "Ransomware"
     },
     {
@@ -3167,9 +3194,11 @@
  ],
  "incident_redirects": {
   "INC-19A20C8A10E8": "INC-2B9ABE7FD227",
+  "INC-20D9736C425C": "INC-80AAE3A755AE",
   "INC-216C758CC758": "INC-D9091A0211B6",
   "INC-21AE16486F4B": "INC-41D3A5E68E62",
   "INC-2C2D95145031": "INC-B52A1013C987",
+  "INC-3F558BC1C7BB": "INC-093564B3F7F6",
   "INC-4E33287FC026": "INC-4F05D65DCC88",
   "INC-514833CDCCB3": "INC-FB1EC7E5A99A",
   "INC-6076FF16AAF8": "INC-41C93547D81F",
@@ -3181,6 +3210,7 @@
   "INC-6FDE34AF395B": "INC-6F760CFC7E64",
   "INC-75B912C7A455": "INC-6741AD9842BA",
   "INC-7A443660ADFD": "INC-606A74E0F7CF",
+  "INC-84AE41F42291": "INC-08C1D93A8C34",
   "INC-8977F4E00B2B": "INC-2906CE42B265",
   "INC-8A890C06B458": "INC-00C7F75053E1",
   "INC-8E4761711353": "INC-575386C25644",
@@ -3192,12 +3222,14 @@
   "INC-C2248ACAC277": "INC-B7F0248C35F0",
   "INC-C6016C43401F": "INC-2AED69FBA117",
   "INC-C7811D1868FA": "INC-8FC4F9CEBF2A",
+  "INC-D69AC27FE601": "INC-487EFF8B3690",
   "INC-D72A05DFD66E": "INC-1C4D92961F4E",
   "INC-DCADE9E8E394": "INC-3139AFB2614E",
   "INC-E03D86EED03F": "INC-E1DA055D023A",
   "INC-E1DAFF22CE19": "INC-CFA199A7659B",
   "INC-E4D2A28AC615": "INC-60BCEF25FA60",
   "INC-E4F7E43D7DDB": "INC-CE841B3FB829",
+  "INC-EBEB23A792AE": "INC-093564B3F7F6",
   "INC-EE167D8D9DEA": "INC-AA49D64CDD92",
   "INC-EF6AF4F03502": "INC-37F3A66690B2",
   "INC-F624C40BD089": "INC-85B65263A155",
@@ -3262,12 +3294,12 @@
    "corpus_false_negatives": 0,
    "corpus_false_positive_rate_pct": 0.0,
    "dedup_known_false_merges": 0,
-   "location_unknown_pct": 15.72,
+   "location_unknown_pct": 15.49,
    "missed_duplicate_candidate_pairs": 58,
    "pending_review_pairs": 6398,
    "potential_duplicate_pairs": 530,
    "potential_duplicate_rate_pct": 54.81,
-   "sector_unknown_pct": 14.99,
+   "sector_unknown_pct": 11.43,
    "validated_same_not_grouped_pairs": 0,
    "weak_merge_review_pairs": 440
   },
@@ -4735,10 +4767,10 @@
   "as_of": "2026-12-16T16:30:43.183839+04:00",
   "duration": "325.3",
   "id": "RUN-20261216T163043",
-  "incidents": 967,
-  "incidents_hash": "6b682f31238d01be98d49bd81e3e1ebae4d19a7d8643ecd13044032b57ba55ec",
+  "incidents": 962,
+  "incidents_hash": "ef235d5033f56529764cf187c4fcdb5bf426d819caa21ab3e45d5234eab3f10b",
   "items": 1406,
-  "items_hash": "4b6e88afbb953599eebd512409bf23fc61339bf6912869737355c519bc5ad9cc",
+  "items_hash": "7c2deaccf9edfcac5e7d7d6b6ff7843c0f9bb27afbe5506b438aa8265d25fb01",
   "layers": "CORE_DIRECT,REGIONAL_WATCH",
   "mode": "MAJ",
   "new_incidents": 71,

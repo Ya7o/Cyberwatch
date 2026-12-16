@@ -214,11 +214,7 @@ class Budgets:
 class SourcePolicy:
     """Sources autorisées à déclencher le niveau 2, et sous quelles limites.
 
-    ``triggering_source_ids`` n'est **pas** le seul verrou : la garde de
-    composante de :func:`cyberwatch.blf_org_enrichment.enrich` exige déjà une
-    composante exclusivement BONJOURLAFUITE, sans secteur, sans activité et sans
-    rubrique exploitable. Élargir le niveau 2 à une autre source demande donc
-    d'éditer cette garde *aussi* ; ce champ seul n'y suffit pas.
+    La composante doit également être sans preuve locale exploitable.
     """
 
     triggering_source_ids: frozenset[str]
@@ -291,7 +287,10 @@ def load_policy(env: Mapping[str, str] | None = None) -> SourcePolicy:
     max_bytes = int(_number(values, "EXTERNAL_ACTIVITY_MAX_CONTENT_BYTES",
                             config.EXTERNAL_ACTIVITY_MAX_CONTENT_BYTES))
     return SourcePolicy(
-        triggering_source_ids=frozenset({"BONJOURLAFUITE"}),
+        triggering_source_ids=frozenset({"BONJOURLAFUITE"} | (
+            {"FRENCHBREACHES", "CYBERATTAQUE_ORG", "RANSOMWARE_LIVE", "VEILLE_LLM"}
+            if values.get("EXTERNAL_ACTIVITY_MULTISOURCE") == "1" else set()
+        )),
         enabled_providers=frozenset(requested),
         source_types=(
             SourceType(SOURCE_OFFICIAL_SITE, 0, VERIFY_PROSE_LITERAL, frozenset(),

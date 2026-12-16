@@ -661,17 +661,13 @@ def _collect_for_run(
     queued_at_start = source_facts_retry.load()
 
     active_specs = sources.active_sources(context.layers)
-    for spec in active_specs:
-        outcome, items, rows = run_source(
-            client,
-            spec,
-            context,
-            known_orgs,
-            entity_index,
-            territories,
-            reference,
-            new_fact_rows,
-        )
+    pending = sum(bool(r.get("pending_fields")) for r in queued_at_start)
+    for index, spec in enumerate(active_specs):
+        remaining = sum(s.source_id in source_facts_ai.TARGET_SOURCES for s in active_specs[index:])
+        with runner_source_facts.source_share(remaining, pending):
+            outcome, items, rows = run_source(
+                client, spec, context, known_orgs, entity_index, territories, reference, new_fact_rows,
+            )
         report.outcomes.append(outcome)
         collected.extend(items)
         watch_rows.extend(rows)
@@ -906,6 +902,11 @@ def _checkpoint_and_persist(report: RunReport, watch_rows: list[dict], offline: 
     sector_summary = sector_resolution.qualification_summary(
         report.sector_resolution_rows, report.incidents
     )
+    sector_summary.update(sector_resolution.coverage(
+        report.sector_resolution_rows, report.source_facts, report.new_item_ids,
+        pending=source_facts_retry.load(),
+    ))
+    sector_summary["incidents"] = len(report.incidents)
     if publishable:
         source_facts_retry.save(runner_source_facts.current_retry_contexts(
             source_facts_retry.load(), report.source_facts,

@@ -71,37 +71,6 @@
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-16",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-D69AC27FE601",
-  "location": "France métropolitaine",
-  "org": "Floa",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "BONJOURLAFUITE",
-    "url": "https://www.cyberattaque.org/floa-bank-les-iban-de-clients-de-la-filiale-de-bnp-paribas-derobes-lors-dune-cyberattaque/"
-   }
-  ],
-  "sources": [
-   "BONJOURLAFUITE"
-  ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant Floa.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-16",
   "high_sensitivity_data_exposed": false,
   "id": "INC-5D649129D902",
   "location": "France métropolitaine",
@@ -730,11 +699,11 @@
   "personal_data_exposed": true,
   "sector": "Finance / Assurance",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Finance",
-   "evidence_url": "https://frenchbreaches.com/alertes/floa-bank-mxoodq5s6bn9vegwul8",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Spécialiste du paiement fractionné et filiale du groupe BNP Paribas",
+   "evidence_url": "https://www.cyberattaque.org/floa-bank-les-iban-de-clients-de-la-filiale-de-bnp-paribas-derobes-lors-dune-cyberattaque/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -749,6 +718,7 @@
    }
   ],
   "sources": [
+   "BONJOURLAFUITE",
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
@@ -972,10 +942,13 @@
   "org": "Yotpo",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Solutions de marketing pour le commerce en ligne",
+   "evidence_url": "https://www.cyberattaque.org/cyberattaque-chez-yotpo-les-donnees-des-clients-de-milliers-de-marques-menacees/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -1072,6 +1045,40 @@
  },
  {
   "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-14",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-C25016DE267E",
+  "location": "Inconnu",
+  "org": "Alpine Hearing Protection",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Industrie / Manufacture",
+  "sector_status": {
+   "confidence": 0.9,
+   "evidence": "Fabricant de protections auditives et de bouchons d’oreilles",
+   "evidence_url": "https://www.cyberattaque.org/alpine-les-donnees-des-clients-de-sa-boutique-en-ligne-derobees-lors-dune-cyberattaque/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/alpine-les-donnees-des-clients-de-sa-boutique-en-ligne-derobees-lors-dune-cyberattaque/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Le fabricant de protections auditives Alpine victime d’une cyberattaque sur sa boutique en ligne",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-14",
   "high_sensitivity_data_exposed": true,
@@ -1080,11 +1087,13 @@
   "org": "Atlantique Caisses Systèmes",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "evidence": "Finance / Assurance | Numérique / Technologie",
-   "reason": "SOURCE_SECTOR_CONFLICT",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Spécialiste français des solutions d’encaissement pour les commerçants",
+   "evidence_url": "https://www.cyberattaque.org/atlantique-caisses-systemes-les-donnees-de-8-000-clients-et-prospects-en-fuite-apres-une-cyberattaque/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -1141,37 +1150,6 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-14",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-BD2D8CB5FD85",
-  "location": "Inconnu",
-  "org": "Chamonix",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/chamonix-deux-cyberattaques-menacent-les-donnees-des-skieurs-du-mont-blanc/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Chamonix : deux cyberattaques menacent les données des skieurs du Mont-Blanc",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
   }
  },
  {
@@ -1386,10 +1364,13 @@
   "org": "HAIX",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Industrie / Manufacture",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Fabricant allemand de chaussures professionnelles",
+   "evidence_url": "https://www.cyberattaque.org/haix-le-fournisseur-de-chaussures-des-forces-de-lordre-victime-dune-cyberattaque/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -1402,37 +1383,6 @@
    "CYBERATTAQUE_ORG"
   ],
   "summary": "HAIX : le fournisseur de chaussures des forces de l’ordre victime d’une cyberattaque",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-12-14",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-C25016DE267E",
-  "location": "Inconnu",
-  "org": "Le fabricant de protections auditives Alpine",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/alpine-les-donnees-des-clients-de-sa-boutique-en-ligne-derobees-lors-dune-cyberattaque/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Le fabricant de protections auditives Alpine victime d’une cyberattaque sur sa boutique en ligne",
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
@@ -1477,26 +1427,33 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-14",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-EBEB23A792AE",
-  "location": "France métropolitaine",
-  "org": "MASTERRESE",
-  "organisation_links": [
-   "https://rese.fr"
-  ],
-  "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "id": "INC-BD2D8CB5FD85",
+  "location": "Inconnu",
+  "org": "Mont-Blanc Natural Resort",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Hébergement / Tourisme / Restauration",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Exploitation de domaines skiables et excursions",
+   "evidence_url": "https://www.montblancnaturalresort.com/fr/ouvertures-annuelles",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
-  "source_links": [],
-  "sources": [
-   "RANSOMWARE_LIVE"
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/chamonix-deux-cyberattaques-menacent-les-donnees-des-skieurs-du-mont-blanc/"
+   }
   ],
-  "summary": "",
-  "threat": "Ransomware",
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Chamonix : deux cyberattaques menacent les données des skieurs du Mont-Blanc",
+  "threat": "Fuite de données",
   "threat_status": {
-   "status": "claimed"
+   "status": "unknown"
   }
  },
  {
@@ -1509,10 +1466,13 @@
   "org": "Ordre de Malte",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Association / Syndicat",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Association française et ses établissements, distincts du prestataire de recrutement",
+   "evidence_url": "https://www.cyberattaque.org/ordre-de-malte-les-dossiers-de-recrutement-en-fuite-apres-une-cyberattaque/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -1574,10 +1534,13 @@
   "org": "SNCF",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Transport / Logistique",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Groupe de transport ferroviaire",
+   "evidence_url": "https://emploi.sncf.com/travailler-pour-le-groupe-sncf/notre-organisation",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -1749,17 +1712,22 @@
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/coop-rative-u-via-bazaarvoice-mxm3mddzbsoqft7i6uu",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Un des principaux acteurs de la grande distribution française",
+   "evidence_url": "https://www.cyberattaque.org/super-u-les-achats-des-clients-exposes-apres-une-cyberattaque-mondiale/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
     "label": "BonjourLaFuite",
     "source": "BONJOURLAFUITE",
     "url": "https://bonjourlafuite.eu.org/img/cooperative-u.png"
+   },
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/super-u-les-achats-des-clients-exposes-apres-une-cyberattaque-mondiale/"
    },
    {
     "label": "FrenchBreaches",
@@ -1769,9 +1737,10 @@
   ],
   "sources": [
    "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Coopérative U (via Bazaarvoice)",
+  "summary": "Super U : les achats des clients exposés après une cyberattaque mondiale",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -1787,10 +1756,13 @@
   "org": "Gîtes de France",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Hébergement / Tourisme / Restauration",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Réseau de locations de vacances",
+   "evidence_url": "https://www.cyberattaque.org/cyberattaque-chez-gites-de-france-des-vacanciers-cibles-par-de-faux-messages-sur-whatsapp/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -1847,68 +1819,6 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-13",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-20D9736C425C",
-  "location": "Inconnu",
-  "org": "L’office de tourisme d’Auxerre",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/loffice-de-tourisme-dauxerre-alerte-30-000-personnes-apres-une-cyberattaque/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "L’office de tourisme d’Auxerre alerte 30 000 personnes après une cyberattaque",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-13",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-84AE41F42291",
-  "location": "Inconnu",
-  "org": "Super U",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/super-u-les-achats-des-clients-exposes-apres-une-cyberattaque-mondiale/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Super U : les achats des clients exposés après une cyberattaque mondiale",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-13",
-  "high_sensitivity_data_exposed": false,
   "id": "INC-888568CD87E5",
   "location": "France métropolitaine",
   "org": "You Vape",
@@ -1954,10 +1864,13 @@
   "org": "9gag",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Global social media and digital publisher",
+   "evidence_url": "https://about.9gag.com/advertise",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -2015,6 +1928,40 @@
   "threat": "Ransomware",
   "threat_status": {
    "status": "claimed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-12",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-FF7E75E1B5D4",
+  "location": "Inconnu",
+  "org": "Cercle du Marais",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Sport",
+  "sector_status": {
+   "confidence": 0.9,
+   "evidence": "Association sportive parisienne",
+   "evidence_url": "https://www.cyberattaque.org/les-donnees-des-adherents-du-cercle-du-marais-en-fuite/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/les-donnees-des-adherents-du-cercle-du-marais-en-fuite/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Les données des adhérents du Cercle du Marais en fuite",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
   }
  },
  {
@@ -2099,37 +2046,6 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-12",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-3F558BC1C7BB",
-  "location": "Inconnu",
-  "org": "Le principal distributeur d’eau potable de Charente-Maritime",
-  "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/rese-distributeur-eau-potable-de-charente-maritime-cyberattaque/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Le principal distributeur d’eau potable de Charente-Maritime piraté",
-  "threat": "Ransomware",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-12",
-  "high_sensitivity_data_exposed": false,
   "id": "INC-5C08F584C25E",
   "location": "France métropolitaine",
   "org": "MonClub",
@@ -2164,30 +2080,33 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-12",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-FF7E75E1B5D4",
+  "id": "INC-436C3B5D6888",
   "location": "Inconnu",
-  "org": "MonClub continuent de se préciser",
+  "org": "Monta",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Transport / Logistique",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Prestataire logistique commun de plusieurs enseignes de commerce en ligne",
+   "evidence_url": "https://www.cyberattaque.org/une-fuite-de-donnees-chez-une-filiale-de-dhl-touche-plusieurs-enseignes-presentes-en-france/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/les-donnees-des-adherents-du-cercle-du-marais-en-fuite/"
+    "url": "https://www.cyberattaque.org/une-fuite-de-donnees-chez-une-filiale-de-dhl-touche-plusieurs-enseignes-presentes-en-france/"
    }
   ],
   "sources": [
    "CYBERATTAQUE_ORG"
   ],
-  "summary": "Les données des adhérents du Cercle du Marais en fuite",
+  "summary": "Une fuite de données chez une filiale de DHL touche plusieurs enseignes présentes en France",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "confirmed"
   }
  },
  {
@@ -2268,15 +2187,20 @@
   "org": "Office de Tourisme de l'Auxerrois",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
+  "sector": "Hébergement / Tourisme / Restauration",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
-   "evidence_url": "https://frenchbreaches.com/alertes/office-de-tourisme-de-l-auxerrois-via-nurtik-mxm3tc0261dilidg9sv",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Office de tourisme informant ses 30 000 contacts",
+   "evidence_url": "https://www.cyberattaque.org/loffice-de-tourisme-dauxerre-alerte-30-000-personnes-apres-une-cyberattaque/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/loffice-de-tourisme-dauxerre-alerte-30-000-personnes-apres-une-cyberattaque/"
+   },
    {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
@@ -2290,9 +2214,10 @@
   ],
   "sources": [
    "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Office de Tourisme de l'Auxerrois (via Nurtik)",
+  "summary": "L’office de tourisme d’Auxerre alerte 30 000 personnes après une cyberattaque",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -2349,17 +2274,24 @@
   "id": "INC-093564B3F7F6",
   "location": "France métropolitaine",
   "org": "RESE",
-  "organisation_links": [],
+  "organisation_links": [
+   "https://rese.fr"
+  ],
   "personal_data_exposed": true,
-  "sector": "Transport / Logistique",
+  "sector": "Énergie / Utilities",
   "sector_status": {
-   "confidence": 0.8,
-   "evidence": "La RESE est la régie publique chargée d'exploiter les services d'eau potable et d'assainissement du syndicat Eau 17 dans 361 communes de Charente-Maritime. [étiquette source écartée : public]",
-   "evidence_url": "https://frenchbreaches.com/alertes/rese-eau-17-mxkeqqh1qujnpjuxrq9",
-   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
-   "status": "inferred"
+   "confidence": 0.9,
+   "evidence": "Service public de distribution d’eau et d’assainissement",
+   "evidence_url": "https://www.rese.fr/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/rese-distributeur-eau-potable-de-charente-maritime-cyberattaque/"
+   },
    {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
@@ -2367,43 +2299,14 @@
    }
   ],
   "sources": [
-   "FRENCHBREACHES"
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES",
+   "RANSOMWARE_LIVE"
   ],
-  "summary": "RESE (Eau 17)",
-  "threat": "Fuite de données",
+  "summary": "Le principal distributeur d’eau potable de Charente-Maritime piraté",
+  "threat": "Ransomware",
   "threat_status": {
    "status": "claimed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-12",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-436C3B5D6888",
-  "location": "Inconnu",
-  "org": "Une fuite de données chez une filiale de DHL",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/une-fuite-de-donnees-chez-une-filiale-de-dhl-touche-plusieurs-enseignes-presentes-en-france/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Une fuite de données chez une filiale de DHL touche plusieurs enseignes présentes en France",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
   }
  },
  {
@@ -2854,10 +2757,13 @@
   "org": "Adista",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Opérateur de cloud privé hébergé dans ses propres centres de données",
+   "evidence_url": "https://www.adista.fr/plateformes/cloud-prive/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -3066,10 +2972,13 @@
   "org": "Documentissime",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Plateforme en ligne de modèles de lettres rédigées par des juristes",
+   "evidence_url": "https://www.documentissime.fr/modeles-de-lettres/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -3137,10 +3046,13 @@
   "org": "Groupe Ozitem",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Solution Cloud & Services Managés",
+   "evidence_url": "https://www.ozitem.com/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -3168,10 +3080,13 @@
   "org": "Gîtes de France Savoie",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Hébergement / Tourisme / Restauration",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Des données de réservation compromises chez Gîtes de France Savoie, les vacanciers alertés À l'approche des vacances de Noël, Gîtes de France Savoie alerte ses clients après un incident de cybersécurité ayant permis à des individus malveillants d'accéder à des informations person…",
+   "evidence_url": "https://frenchbreaches.com/alertes/g-tes-de-france-savoie-mxhtqctdxqkb6udpgpa",
+   "reason": "HOLIDAY_BOOKINGS",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -3236,10 +3151,13 @@
   "org": "Interfel",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Association / Syndicat",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Interprofession des fruits et légumes frais",
+   "evidence_url": "https://www.interfel.com/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -3369,10 +3287,13 @@
   "org": "Soclova",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Construction / BTP",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Logements sociaux ou intermédiaires à louer",
+   "evidence_url": "https://www.soclova.fr/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -3647,10 +3568,13 @@
   "org": "La Maison des Travaux",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Construction / BTP",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Réseau national de courtiers en travaux de rénovation et construction",
+   "evidence_url": "https://cholet.lamaisondestravaux.com/presentation",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -4162,10 +4086,13 @@
   "org": "LG",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Industrie / Manufacture",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "LG Energy Solution, l’un des plus importants fabricants mondiaux de batteries lithium-ion, a confirmé ce lundi 7 décembre 2026 avoir été victime d’une cyberattaque contre ses systèmes informatiques.",
+   "evidence_url": "https://www.cyberattaque.org/cyberattaque-chez-lg-la-plus-grande-usine-de-batteries-deurope-a-larret/",
+   "reason": "BATTERY_MANUFACTURER",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -5166,10 +5093,13 @@
    "https://bumfot.fr"
   ],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Application web de création et de partage d’albums photo",
+   "evidence_url": "https://www.bumfot.fr/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [],
   "sources": [
@@ -5223,10 +5153,13 @@
    "https://climb-up.fr"
   ],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Sport",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Salles d’escalade Climb Up et MRoc en France",
+   "evidence_url": "https://www.climb-up.fr/les-salles/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [],
   "sources": [
@@ -5732,10 +5665,13 @@
    "https://lnb.fr"
   ],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Sport",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Ligue Nationale de Basket",
+   "evidence_url": "https://lnb.fr",
+   "reason": "SPORTS_LEAGUE",
+   "status": "inferred"
   },
   "source_links": [],
   "sources": [
@@ -5757,13 +5693,13 @@
   "org": "LovSuit",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Culture / Médias / Loisirs",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "confidence": 0.8,
-   "evidence": "LovSuit est une plateforme gratuite de rencontres et de discussions en ligne destinée principalement aux adolescents.",
+   "confidence": 0.9,
+   "evidence": "Plateforme de rencontres et de discussions en ligne",
    "evidence_url": "https://www.cyberattaque.org/lovsuit-les-conversations-intimes-de-25-000-utilisateurs-dont-des-mineurs-diffusees-sur-le-darkweb/",
-   "reason": "SEMANTIC_ACTIVITY_MATCH",
-   "status": "inferred"
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -5860,10 +5796,13 @@
    "https://marinescence.com"
   ],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Services aux entreprises",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Yacht Crew Recruitment & Yacht Jobs",
+   "evidence_url": "https://www.marinescence.com/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [],
   "sources": [
@@ -6710,10 +6649,13 @@
   "org": "Baya Solution",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Services aux entreprises",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Domiciliation d’entreprise et espaces de travail",
+   "evidence_url": "https://www.baya-solution.com/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -7004,10 +6946,13 @@
   "org": "EssilorLuxottica",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Industrie / Manufacture",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Conception, fabrication et distribution de verres ophtalmiques et de montures",
+   "evidence_url": "https://careers.essilorluxottica.com/job/Paris-Charg%C3%A9-de-communication-digitale-%28HF%29/1448574433/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -7285,10 +7230,13 @@
   "org": "Antibes",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Administration / Collectivité",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "La Ville d’Antibes Juan-les-Pins confirme avoir été touchée par une cyberattaque visant l’un de ses prestataires informatiques.",
+   "evidence_url": "https://www.cyberattaque.org/antibes-les-iban-danciens-agents-municipaux-exposes-apres-une-cyberattaque/",
+   "reason": "MUNICIPAL_VICTIM",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -7449,11 +7397,13 @@
    "https://com-network.fr"
   ],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "evidence": "Administration / Collectivité | Commerce / Distribution",
-   "reason": "SOURCE_SECTOR_CONFLICT",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Intégrateur Systèmes, Réseaux et Téléphonie IP",
+   "evidence_url": "https://www.com-network.fr/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -7559,10 +7509,13 @@
   "org": "GoldNord",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "GoldNord, enseigne française spécialisée dans le rachat d’or et de métaux précieux, est visée par une revendication de faille de sécurité accompagnée de captures montrant des informations personnelles et financières de clients.",
+   "evidence_url": "https://www.cyberattaque.org/goldnord-des-hackers-devoilent-les-transactions-du-specialiste-du-rachat-dor/",
+   "reason": "PRECIOUS_METALS_RETAIL",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -7723,10 +7676,13 @@
   "org": "Max Outil",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Outillage électroportatif et quincaillerie en ligne",
+   "evidence_url": "https://www.maxoutil.com/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -8335,11 +8291,11 @@
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/direct-optic-via-opsysweb-mx3xvwik003qar6n361iw",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Enseigne française spécialisée dans la vente de lunettes",
+   "evidence_url": "https://www.cyberattaque.org/direct-optic-les-commandes-de-lunettes-de-ses-clients-diffuses-apres-une-cyberattaque/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -10166,13 +10122,16 @@
   "org": "Ligue Nationale de Basket",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
+  "sector": "Sport",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
-   "evidence_url": "https://frenchbreaches.com/alertes/ligue-nationale-de-basket-lnb-mwwlwpp0qjfg3uqezl",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Administration / Collectivité"
+   ],
+   "evidence": "Ligue nationale de basket",
+   "evidence_url": "https://www.cyberattaque.org/ligue-nationale-de-basket-un-hacker-revendique-40-000-comptes-et-diffuse-une-notification-de-chantage-aux-supporters/",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -11908,13 +11867,13 @@
   "org": "La Maison Des Travaux",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Construction / BTP",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/la-maison-des-travaux-mwqim3512cssbwz8jde",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Réseau national de courtiers en travaux de rénovation et construction",
+   "evidence_url": "https://cholet.lamaisondestravaux.com/presentation",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -12085,11 +12044,11 @@
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/dedoles-via-ui42-mxiuf6crrlcygiopumi",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Marque spécialisée dans la vente de chaussettes, de vêtements et d’accessoires",
+   "evidence_url": "https://www.cyberattaque.org/cyberattaque-chez-dedoles-pres-de-cinq-ans-de-donnees-clients-derobees/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -12900,13 +12859,13 @@
   "org": "EssilorLuxottica",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Commerce / Distribution",
+  "sector": "Industrie / Manufacture",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Retail & E-Commerce",
-   "evidence_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion#v-essilorluxottica",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Conception, fabrication et distribution de verres ophtalmiques et de montures",
+   "evidence_url": "https://careers.essilorluxottica.com/job/Paris-Charg%C3%A9-de-communication-digitale-%28HF%29/1448574433/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [],
   "sources": [
@@ -15865,37 +15824,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-11-08",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-AD3136C9D1D8",
-  "location": "Inconnu",
-  "org": "Le groupe informatique Smile",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/le-groupe-informatique-smile-victime-dune-cyberattaque-des-donnees-derobees-chez-plusieurs-de-ses-clients/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Le groupe informatique Smile victime d’une cyberattaque : des données dérobées chez plusieurs de ses clients",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-11-08",
   "high_sensitivity_data_exposed": false,
@@ -16028,6 +15956,40 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-08",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-AD3136C9D1D8",
+  "location": "Inconnu",
+  "org": "Smile",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.9,
+   "evidence": "Groupe français de services numériques",
+   "evidence_url": "https://www.cyberattaque.org/le-groupe-informatique-smile-victime-dune-cyberattaque-des-donnees-derobees-chez-plusieurs-de-ses-clients/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/le-groupe-informatique-smile-victime-dune-cyberattaque-des-donnees-derobees-chez-plusieurs-de-ses-clients/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Le groupe informatique Smile victime d’une cyberattaque : des données dérobées chez plusieurs de ses clients",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
   }
  },
  {
@@ -24201,13 +24163,13 @@
   "org": "Climb Up",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Sport",
   "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Climb Up est une enseigne française spécialisée dans l'exploitation de salles d'escalade en intérieur.",
-   "evidence_url": "https://frenchbreaches.com/alertes/climb-up-mv88m4y8xbpdjxtdm6n",
-   "reason": "ACTIVITY_RULE",
-   "status": "inferred"
+   "confidence": 0.9,
+   "evidence": "Salles d’escalade Climb Up et MRoc en France",
+   "evidence_url": "https://www.climb-up.fr/les-salles/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {

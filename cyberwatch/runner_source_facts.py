@@ -4,6 +4,8 @@ from __future__ import annotations
 import json
 import os
 import re
+from collections.abc import Iterator
+from contextlib import contextmanager
 
 from . import config, source_facts, source_facts_ai, source_facts_retry, sources
 from .collectors.base import RawEntry, SourceSpec
@@ -77,6 +79,43 @@ def current_retry_contexts(entries: list[dict], facts: list[dict]) -> list[dict]
     return kept
 
 
+@contextmanager
+def source_share(remaining_sources: int, pending: int) -> Iterator[None]:
+    """Partager les appels restants et rendre le solde aux sources suivantes."""
+    runtime = source_facts_ai._runtime()
+    maximum = runtime.max_calls
+    remaining = max(0, maximum - runtime.calls)
+    reserve = min(pending, max(0, int(os.getenv("SOURCE_FACTS_RETRY_MAX_PER_RUN", "5"))),
+                  remaining // 2)
+    runtime.max_calls = runtime.calls + (remaining - reserve) // max(1, remaining_sources)
+    try:
+        yield
+    finally:
+        runtime.max_calls = maximum
+
+
+def retry_order(entries: list[dict]) -> list[dict]:
+    """Alterner ancienneté et reprise sectorielle, sans dépasser le quota commun."""
+    from .sector_activity import ACTIVITY_FIELDS
+
+    ordered = sorted(entries, key=lambda row: (
+        row.get("last_attempt_at") or row.get("first_queued_at", ""), row.get("key", ""),
+    ))
+    sectors = iter(row for row in ordered if ACTIVITY_FIELDS.intersection(row.get("pending_fields", [])))
+    seen = set()
+    result = []
+    for row in ordered:
+        if row["key"] in seen:
+            continue
+        result.append(row)
+        seen.add(row["key"])
+        priority = next((r for r in sectors if r["key"] not in seen), None)
+        if priority:
+            result.append(priority)
+            seen.add(priority["key"])
+    return result
+
+
 def retry_pending(queued_at_start: list[dict], *, fields: set[str] | None = None,
                   current_facts: list[dict] | None = None) -> tuple[list[dict], dict]:
     """Reprend quelques champs différés, même après la fenêtre de collecte."""
@@ -102,9 +141,7 @@ def retry_pending(queued_at_start: list[dict], *, fields: set[str] | None = None
             source_facts_retry.resolve(item, entry, ACTIVITY_FIELDS)
     active = _pending_by_key(scope)
     if source_facts_ai._runtime().enabled:
-        for pending in sorted(queued_at_start, key=lambda row: (
-            row.get("last_attempt_at", ""), row.get("first_queued_at", ""), row.get("key", ""),
-        )):
+        for pending in retry_order([r for r in queued_at_start if r.get("key") in active]):
             key = str(pending.get("key") or "")
             if attempted >= retry_limit:
                 break
@@ -161,14 +198,18 @@ def resolve_activities(items: list[Item], facts: list[dict], incident_rows: list
     ``enrich`` reprend exactement son chemin historique — et les Item_ID dont
     le rapprochement sémantique a changé.
     """
-    from . import blf_org_enrichment, enrichment, organisation_activity_external
+    from . import blf_org_enrichment, editorial_corrections, enrichment, organisation_activity_external
     from . import sector_semantic
 
+    editorial_corrections.apply_items(items, fields={"Organisation_Raw", "Organisation_Key"})
     reference = enrichment.load_reference()
     engine = organisation_activity_external.run_stage(
-        items, facts, reference, offline=offline, run_id=run_id, persist_results=persist)
+        items, facts, reference, offline=offline, run_id=run_id, persist_results=False)
     blf_org_enrichment.enrich(items, facts, incident_decisions=incident_rows,
                               provider=engine)
+    if engine is not None and persist:
+        organisation_activity_external.persist(engine)
+        organisation_activity_external.save_trace(engine.events)
     return engine, sector_semantic.annotate_source_facts(
         items, facts, reference, allow_network=not offline,
     )

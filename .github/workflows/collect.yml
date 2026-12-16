@@ -70,6 +70,7 @@ jobs:
           # 20/20, dix portes bloquantes franchies). Le moteur possède son
           # propre budget réseau et ne peut pas entamer celui de la collecte ;
           # son budget de modèle vit dans DEFAULT_TASK_BUDGETS, pas ici.
+          EXTERNAL_ACTIVITY_MULTISOURCE: "1"
           BLF_EXTERNAL_ACTIVITY_ENABLED: "1"
           EXTERNAL_ACTIVITY_SHADOW_MODE: "0"
         run: |

@@ -472,7 +472,7 @@
   "version": 3
  },
  "INC-08C1D93A8C34": {
-  "display_summary": "Coopérative U (via Bazaarvoice)",
+  "display_summary": "Super U : les achats des clients exposés après une cyberattaque mondiale",
   "summary_paragraphs": [],
   "version": 3
  },
@@ -532,7 +532,7 @@
   "version": 3
  },
  "INC-093564B3F7F6": {
-  "display_summary": "RESE (Eau 17)",
+  "display_summary": "Le principal distributeur d’eau potable de Charente-Maritime piraté",
   "sensitive_data": {
    "types": [
     {
@@ -1864,11 +1864,6 @@
  },
  "INC-20CF82159D79": {
   "display_summary": "PRREL Ambition (Région Hauts-de-France)",
-  "summary_paragraphs": [],
-  "version": 3
- },
- "INC-20D9736C425C": {
-  "display_summary": "L’office de tourisme d’Auxerre alerte 30 000 personnes après une cyberattaque",
   "summary_paragraphs": [],
   "version": 3
  },
@@ -3321,11 +3316,6 @@
   "summary_paragraphs": [],
   "version": 3
  },
- "INC-3F558BC1C7BB": {
-  "display_summary": "Le principal distributeur d’eau potable de Charente-Maritime piraté",
-  "summary_paragraphs": [],
-  "version": 3
- },
  "INC-405E6D1434B1": {
   "display_summary": "BonjourLaFuite signale une fuite de données concernant Saint Barthelemy de Vals.",
   "summary_paragraphs": [
@@ -3744,9 +3734,12 @@
     {
      "sources": [
       "CYBERATTAQUE_ORG",
-      "FRENCHBREACHES"
+      "FRENCHBREACHES",
+      "BONJOURLAFUITE"
      ],
-     "specifics": [],
+     "specifics": [
+      "IBAN"
+     ],
      "status": "confirmed",
      "value": "données bancaires"
     },
@@ -6811,7 +6804,7 @@
   "version": 3
  },
  "INC-80AAE3A755AE": {
-  "display_summary": "Office de Tourisme de l'Auxerrois (via Nurtik)",
+  "display_summary": "L’office de tourisme d’Auxerre alerte 30 000 personnes après une cyberattaque",
   "summary_paragraphs": [],
   "version": 3
  },
@@ -6989,11 +6982,6 @@
  },
  "INC-849E62A7514A": {
   "display_summary": "",
-  "summary_paragraphs": [],
-  "version": 3
- },
- "INC-84AE41F42291": {
-  "display_summary": "Super U : les achats des clients exposés après une cyberattaque mondiale",
   "summary_paragraphs": [],
   "version": 3
  },
@@ -11673,29 +11661,6 @@
   ],
   "version": 3
  },
- "INC-D69AC27FE601": {
-  "display_summary": "BonjourLaFuite signale une fuite de données concernant Floa.",
-  "sensitive_data": {
-   "types": [
-    {
-     "sources": [
-      "BONJOURLAFUITE"
-     ],
-     "specifics": [
-      "IBAN"
-     ],
-     "status": "unknown",
-     "value": "données bancaires"
-    }
-   ],
-   "vulnerable_people": false
-  },
-  "summary_paragraphs": [
-   "BonjourLaFuite signale une fuite de données concernant Floa.",
-   "Les données indiquées comprennent : Nom, prénom ; IBAN."
-  ],
-  "version": 3
- },
  "INC-D6A7F5E9F216": {
   "display_summary": "OPCO EP a suspendu plusieurs de ses portails numériques suite à un incident de cybersécurité.",
   "sensitive_data": {
@@ -12828,11 +12793,6 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
-  "version": 3
- },
- "INC-EBEB23A792AE": {
-  "display_summary": "",
   "summary_paragraphs": [],
   "version": 3
  },

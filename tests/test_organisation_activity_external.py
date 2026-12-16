@@ -431,3 +431,20 @@ def test_un_conflit_historique_n_est_jamais_contourne():
     blf.enrich([item, other, third], facts, provider=engine)
     assert origin(fact) == "BLF_ACTIVITY_CONFLICT"
     assert client.calls == []
+
+
+def test_mixed_component_shares_one_verified_request(monkeypatch):
+    monkeypatch.setenv("EXTERNAL_ACTIVITY_MULTISOURCE", "1")
+    monkeypatch.setenv("EXTERNAL_ACTIVITY_SHADOW_MODE", "0")
+    items = [_item(), _item(item_id="ITM-rich")]
+    items[1].Source_ID = "FRENCHBREACHES"
+    facts = [_fact(i) for i in items]
+    engine, client = _engine(items, facts, {SITE: ok(PAGE)})
+    assert blf.enrich(items, facts, provider=engine) == ["ITM-blf", "ITM-rich"]
+    assert client.calls == [SITE]
+    sector_resolution.resolve_items(items, facts, {})
+    assert sector_resolution.component_sector(items) == config.SECTOR_TRANSPORT
+    assert "blf_origin" not in blf.metadata(facts[1]["Source_Metadata_JSON"])
+    blf.enrich(items, facts)
+    sector_resolution.resolve_items(items, facts, {})
+    assert sector_resolution.component_sector(items) == config.SECTOR_UNKNOWN

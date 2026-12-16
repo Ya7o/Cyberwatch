@@ -2,16 +2,17 @@
 from __future__ import annotations
 
 import json
+from collections import Counter
 from dataclasses import dataclass
 
-from . import config
+from . import config, sector_activity
 from . import sector as sector_policy
 from .collectors.base import RawEntry
 from .model import Incident, Item
 from .normalize import organisation_key
 
 SECTOR_UNKNOWN_TARGET_PCT = 10.0  # Alerte, jamais un secteur par défaut.
-POLICY_VERSION = "2026-12-01.sector.9"
+POLICY_VERSION = "2026-12-16.sector.10"
 
 
 @dataclass(frozen=True)
@@ -40,7 +41,7 @@ def _decision_from_facts(item: Item, fact: dict) -> SectorDecision | None:
     provenance = metadata(fact.get("Source_Metadata_JSON")).get(KEY, {})
     provenance = provenance if isinstance(provenance, dict) else {}
     activity_url = str(provenance.get("evidence_url", item.URL))
-    if item.Source_ID == "BONJOURLAFUITE" and provenance.get("origin") == "BLF_ACTIVITY_CONFLICT":
+    if provenance.get("origin") == "BLF_ACTIVITY_CONFLICT":
         return _unknown("BLF_ACTIVITY_CONFLICT")
     raw = str(fact.get("Source_Sector_Raw") or "").strip()
     sector = sector_policy.classify_source_sector(raw)
@@ -154,6 +155,15 @@ def resolve_item(
     facts = _decision_from_facts(item, fact)
     if facts:
         return facts
+    from .blf_org_enrichment import metadata
+
+    context = metadata(fact.get("Source_Metadata_JSON")).get("editorial_context")
+    local = sector_activity.victim_context(item.Organisation_Raw, context if isinstance(context, str) else "")
+    if local and item.URL and not fact.get("Third_Party"):
+        value, reason, quote = local
+        return SectorDecision(value, "inferred", reason, 0.80, quote, item.URL)
+    if (previous or {}).get("Reason") in CONTEXT_REASONS:
+        return _unresolved_source_sector(fact) or _unknown()
     preserved = _previous_decision(item, previous or {})
     if preserved:
         return preserved
@@ -213,6 +223,7 @@ def component_sector_rows(rows: list[dict]) -> str:
         # décrit mieux la victime qu'une activité sémantique fondée sur sa
         # forme juridique (« établissement public de coopération »).
         reason_rank = {
+            **dict.fromkeys(CONTEXT_REASONS, 1),
             "REFERENCE_EXACT": 3,
             "ORGANISATION_NAME_RULE": 2,
             "ACTIVITY_RULE": 1,
@@ -263,7 +274,11 @@ def unknown_rate(items: list[Item]) -> float:
 
 
 # Une valeur héritée sans preuve n'est pas une qualification achevée.
-SUPPORTED_REASONS = frozenset({
+CONTEXT_REASONS = frozenset({
+    "SPORTS_LEAGUE", "MUNICIPAL_VICTIM", "BATTERY_MANUFACTURER",
+    "HOLIDAY_BOOKINGS", "PRECIOUS_METALS_RETAIL",
+})
+SUPPORTED_REASONS = CONTEXT_REASONS | frozenset({
     "REFERENCE_EXACT", "ORGANISATION_NAME_RULE", "SOURCE_SECTOR_RAW",
     "ACTIVITY_RULE", "ACTIVITY_EVIDENCE_RULE", "SEMANTIC_ACTIVITY_MATCH",
     "ACTIVITY_OVERRIDES_SOURCE_LABEL",
@@ -280,6 +295,39 @@ def entry_sector_decision(item: Item, entry: RawEntry) -> SectorDecision | None:
         raw = _native_frenchbreaches_sector(article_body.body(entry.content)) or raw
     decision = resolve_item(item, {"Source_Sector_Raw": raw}, enrichment.load_reference())
     return decision if decision.reason in SUPPORTED_REASONS and _valid(decision.sector) else None
+
+
+def coverage(rows: list[dict], facts: list[dict], new_ids: set[str],
+             *, pending: list[dict] | None = None) -> dict:
+    from .blf_org_enrichment import KEY, metadata
+
+    by_id = {f.get("Item_ID"): metadata(f.get("Source_Metadata_JSON")) for f in facts}
+    deferred = {
+        row.get("item", {}).get("Item_ID") for row in pending or []
+        if sector_activity.ACTIVITY_FIELDS.intersection(row.get("pending_fields", []))
+        and row.get("reason") in {"CALL_LIMIT", "COST_LIMIT", "BUDGET_EXHAUSTED"}
+    }
+    counts: Counter[str] = Counter()
+    fresh: Counter[str] = Counter()
+    for row in rows:
+        meta = by_id.get(row["Item_ID"], {})
+        status = str(meta.get(KEY, {}).get("external_status", ""))
+        if _valid(row["Resolved_Sector"]):
+            cause = "qualified"
+        elif "CONFLICT" in row["Reason"] or "CONFLICT" in status:
+            cause = "conflict"
+        elif "AMBIGUOUS" in status or "HOMONYM" in status:
+            cause = "ambiguous_identity"
+        elif "BUDGET" in status or "LIMIT" in status or row["Item_ID"] in deferred:
+            cause = "deferred"
+        elif any(token in status for token in ("ERROR", "TIMEOUT", "FAILED", "UNREADABLE")):
+            cause = "technical_failure"
+        else:
+            cause = "insufficient_evidence"
+        counts[cause] += 1
+        if row["Item_ID"] in new_ids:
+            fresh[cause] += 1
+    return {"by_outcome": dict(counts), "new_by_outcome": dict(fresh)}
 
 
 def qualification_summary(rows: list[dict], incidents: list[Incident] | None = None) -> dict:

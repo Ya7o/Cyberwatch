@@ -715,8 +715,7 @@ def _blocked_pass(runtime: _Runtime, item: Item, entry: RawEntry, missing: set[s
                   context_meta: dict) -> str:
     """Motif pour lequel aucun appel ne partira, ou `""` si la passe peut partir.
 
-    Le couple activité/secteur n'est alors ni accepté ni refusé : il est compté
-    comme échec technique, sans consommer de tentative sémantique.
+    Une limite de capacité diffère le couple sans tentative sémantique.
     """
     if not runtime.enabled:
         reason = getattr(runtime, "disabled_reason", "DISABLED")
@@ -730,7 +729,11 @@ def _blocked_pass(runtime: _Runtime, item: Item, entry: RawEntry, missing: set[s
         return ""
     source_facts_ai_retry.defer(item, entry, missing, reason)
     if REJECTING_FIELDS & missing:
-        _record_pair_failure(runtime, item, entry, reason)
+        runtime.record_pair_outcome(
+            item.Item_ID, _content_hash(entry),
+            "deferred" if status == "budget_blocked" else "technical_failure",
+            origin="none", reason=reason,
+        )
     runtime.record_event(item_id=item.Item_ID, url=item.URL, status=status,
                          requested_fields=sorted(missing), content_hash=_content_hash(entry),
                          context=context_meta, effective_model="", reason=reason)

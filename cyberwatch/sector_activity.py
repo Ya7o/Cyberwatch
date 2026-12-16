@@ -328,3 +328,37 @@ def institutional_proof(organisation: str, evidence: str, context: str) -> str:
             continue
         return sentence.strip()
     return ""
+
+
+def victim_context(organisation: str, context: str) -> tuple[str, str, str] | None:
+    """Associe une activité au sujet de la phrase source, jamais au résumé généré."""
+    from . import config
+
+    name = searchable(organisation)
+    if not name:
+        return None
+    if re.fullmatch(r"ligue (?:nationale|regionale|professionnelle) de (?:basket(?: ball)?|football|rugby|handball|volley)", name):
+        return config.SECTOR_SPORT, "SPORTS_LEAGUE", organisation
+    subject = re.escape(name)
+    for sentence in re.split(r"(?<=[.!?])\s+|\n+", context[:5000]):
+        text = searchable(sentence)
+        if not text or len(sentence) > 400:
+            continue
+        if re.match(rf"(?:la )?(?:ville|mairie|commune) d(?:e)? {subject} (?:[a-z]+ ){{0,3}}"
+                    r"(?:confirme avoir ete touchee|a ete victime|a subi|est victime)\b", text):
+            return config.SECTOR_ADMIN, "MUNICIPAL_VICTIM", sentence.strip()
+        # Une marque courte peut désigner une filiale. Exiger dans ce cas
+        # que le texte attribue aussi l'exploitation de l'usine à cette filiale.
+        maker = re.match(rf"(?P<company>{subject}(?: [a-z]+){{0,2}}?) "
+                         r"(?:l un des (?:plus )?(?:importants |principaux )?)?"
+                         r"fabricants? (?:mondiaux? )?de batteries\b", text)
+        if maker and re.search(r"\b(?:avoir ete victime|est victime|a subi)\b", text):
+            company = maker.group("company")
+            if company == name or f"exploitee par {company} " in searchable(context[:1000]):
+                return config.SECTOR_INDUSTRY, "BATTERY_MANUFACTURER", sentence.strip()
+        if (re.match(rf"des donnees de reservation compromises chez {subject} les vacanciers alertes\b", text)
+                and f"{name} alerte ses clients" in searchable(context[:600])):
+            return config.SECTOR_HOSPITALITY, "HOLIDAY_BOOKINGS", sentence.strip()
+        if re.match(rf"{subject} enseigne (?:francaise )?specialisee dans le rachat d or et de metaux precieux est visee\b", text):
+            return config.SECTOR_RETAIL, "PRECIOUS_METALS_RETAIL", sentence.strip()
+    return None

@@ -77,6 +77,7 @@ def enqueue(item: Item, entry: RawEntry, fields: set[str], reason: str,
         "exhausted_fields": dict(previous.get("exhausted_fields", {})) if previous else {},
         "first_queued_at": previous.get("first_queued_at", now) if previous else now,
         "last_queued_at": now,
+        "last_attempt_at": previous.get("last_attempt_at", "") if previous else "",
         "attempts": int(previous.get("attempts", 0)) if previous else 0,
     }
     save([row for row in entries if row["key"] != key] + [record])

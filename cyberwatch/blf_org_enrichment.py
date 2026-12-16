@@ -1,4 +1,4 @@
-"""Activités BLF-only : preuves historiques, puis résolution externe vérifiée.
+"""Activités des victimes : preuves historiques, puis résolution externe vérifiée.
 
 Niveau 1 — réutilisation d'une activité déjà prouvée par une source riche pour
 la même identité canonique, sans extraction ni inférence LLM. Les descriptions
@@ -11,10 +11,8 @@ Ce module ne lui fait **aucune** confiance : tout résultat repasse par les
 portes pures de :mod:`cyberwatch.organisation_activity`, y compris lorsqu'il
 sort d'un cache. Sans resolver, le chemin reste exactement celui du niveau 1.
 
-La garde de composante ci-dessous est le verrou réel du périmètre : elle exige
-une composante exclusivement BONJOURLAFUITE, sans secteur, sans activité et
-sans rubrique exploitable. Autoriser une autre source au niveau 2 demande de
-l'éditer *aussi* — la policy seule n'y suffit pas.
+Les composantes mixtes sont éligibles si la politique le permet et si
+aucune preuve locale ne permet déjà de qualifier la victime.
 """
 from __future__ import annotations
 
@@ -77,7 +75,7 @@ class OrganisationActivityResolver(Protocol):
 def activity_subject(item: Item, fact: dict) -> str:
     """Garde la citation originale d'un alias validé, sans réécrire son sujet."""
     record = metadata(fact.get("Source_Metadata_JSON")).get(KEY, {})
-    if item.Source_ID == BLF and isinstance(record, dict):
+    if isinstance(record, dict):
         name = str(record.get("organisation") or "")
         if name and effective_organisation_key(name) == effective_organisation_key(
             item.Organisation_Raw, item.Organisation_Key
@@ -157,6 +155,15 @@ def published_summary(organisation: str, facts: list[dict]) -> list[str]:
     return []
 
 
+def _same_site(left: dict, right: dict) -> bool:
+    """Pour une réutilisation étendue, un nom seul ne distingue pas deux homonymes."""
+    urls = [str(f.get("Victim_Website") or "") for f in (left, right)]
+    if not all(_url(url) for url in urls):
+        return False
+    hosts = [(urlsplit(url).hostname or "").removeprefix("www.") for url in urls]
+    return bool(hosts[0]) and hosts[0] == hosts[1]
+
+
 def _select(candidates: list[dict]) -> tuple[dict | None, bool]:
     # Pas de compatibilité supposée depuis un secteur commun : seules les
     # descriptions normalisées identiques sont démontrées équivalentes ici.
@@ -210,11 +217,14 @@ def enrich(items: list[Item], facts: list[dict], *, incident_decisions: list[dic
     from .dedup import group_components, incident_decision_map
 
     by_id = {f.get("Item_ID"): f for f in facts}
-    history = _candidates(items, by_id)
+    from .sector_resolution import resolve_item
+
+    policy = getattr(provider, "policy", None)
+    reference = getattr(provider, "reference", {})
     previous = {}
     for item in items:
         fact = by_id.get(item.Item_ID)
-        if item.Source_ID != BLF or fact is None:
+        if fact is None:
             continue
         meta = metadata(fact.get("Source_Metadata_JSON"))
         if isinstance(meta.get(KEY), dict) and meta[KEY].get("origin") in {
@@ -229,6 +239,11 @@ def enrich(items: list[Item], facts: list[dict], *, incident_decisions: list[dic
             fact["Evidence_JSON"] = _dump(proof)
             meta.pop("_activity_sector_semantic", None)
             item.Sector = config.SECTOR_UNKNOWN
+        if item.Source_ID != BLF:
+            if KEY in meta:
+                meta.pop(KEY)
+                fact["Source_Metadata_JSON"] = _dump(meta)
+            continue
         meta.pop(KEY, None)
         summary = build_blf_summary(item, fact)
         if summary and not str(fact.get("Summary") or "").strip():
@@ -239,15 +254,23 @@ def enrich(items: list[Item], facts: list[dict], *, incident_decisions: list[dic
         meta["blf_origin"] = "BLF_NATIVE"
         fact["Source_Metadata_JSON"] = _dump(meta)
 
+    history = _candidates(items, by_id)
     changed = []
-    for component in group_components(items, incident_decision_map(incident_decisions or [])):
-        if {i.Source_ID for i in component} != {BLF} or any(
+    components = group_components(items, incident_decision_map(incident_decisions or []))
+    for component in components:
+        blf_only = all(i.Source_ID == BLF for i in component)
+        if not blf_only and (not policy or not all(policy.authorises(i.Source_ID) for i in component)):
+            continue
+        if any(
             i.Sector not in {"", config.SECTOR_UNKNOWN} for i in component
         ):
             continue
         if any(str(by_id.get(i.Item_ID, {}).get("Activity_Description") or "").strip()
                or classify_source_sector(str(by_id.get(i.Item_ID, {}).get("Source_Sector_Raw") or ""))
                != config.SECTOR_UNKNOWN for i in component):
+            continue
+        if any(resolve_item(i, by_id.get(i.Item_ID, {}), reference).sector != config.SECTOR_UNKNOWN
+               for i in component):
             continue
         for item in component:
             fact = by_id.get(item.Item_ID)
@@ -257,7 +280,9 @@ def enrich(items: list[Item], facts: list[dict], *, incident_decisions: list[dic
                 continue
             candidates = [c for c in history.get(effective_organisation_key(
                 item.Organisation_Raw, item.Organisation_Key), [])
-                if c["date"] and c["date"] <= item.Published_Date]
+                if c["date"] and c["date"] <= item.Published_Date and (
+                    blf_only or (c["evidence_url"] and _same_site(fact, by_id[c["source_item_id"]]))
+                )]
             chosen, conflict = _select(candidates)
             record = {"origin": "BLF_ACTIVITY_CONFLICT" if conflict else "BLF_NO_ACTIVITY_EVIDENCE"}
             if conflict:
