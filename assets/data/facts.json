@@ -1925,7 +1925,7 @@
   "version": 3
  },
  "INC-240B107038E9": {
-  "display_summary": "Cotral Lab : le géant français de la protection auditive ferme son extranet après une cyberattaque",
+  "display_summary": "Cotral Lab confirme une cyberattaque et suspend temporairement l’accès à son extranet client MyCotral.",
   "sensitive_data": {
    "types": [
     {
@@ -1941,8 +1941,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Cotral Lab a détecté une attaque informatique le 14 décembre 2026 et ses équipes sont intervenues pour en stopper la progression.",
-   "Par précaution, l'entreprise a suspendu l'accès à son extranet MyCotral ; aucun vol de données n'a été annoncé."
+   "Cotral Lab confirme avoir été victime d’une cyberattaque le 14 décembre 2026.",
+   "L’entreprise a suspendu l’accès à MyCotral par précaution ; aucune fuite de données n’est confirmée."
   ],
   "version": 3
  },
@@ -2065,10 +2065,10 @@
   "version": 3
  },
  "INC-25FD05C0D8D7": {
-  "display_summary": "Darjeeling : les achats de lingerie de ses clientes exposés après une cyberattaque",
+  "display_summary": "Des données de clientes de Darjeeling ont été accessibles lors d’un incident chez son prestataire informatique Yotpo.",
   "summary_paragraphs": [
-   "Darjeeling confirme un incident chez Yotpo, son prestataire, où un tiers non autorisé a pu accéder à certaines données de ses systèmes.",
-   "Les données concernées comprennent le prénom, l’adresse e-mail, la première lettre du nom de famille et le détail des achats."
+   "Un tiers non autorisé a pu accéder à certaines données de clientes de Darjeeling détenues par son prestataire Yotpo.",
+   "Les données concernées comprennent les prénoms, la première lettre du nom, les adresses email et le détail des achats."
   ],
   "version": 3
  },
@@ -2306,10 +2306,10 @@
   "version": 3
  },
  "INC-2BE07F497A85": {
-  "display_summary": "Cyberattaque chez Nurtik : près de 300 destinations touristiques menacées",
+  "display_summary": "La plateforme Nurtik a été compromise entre le 5 et le 7 décembre 2026, entraînant une violation de données chez plusieurs clients.",
   "summary_paragraphs": [
-   "La plateforme Nurtik a été compromise entre le 5 et le 7 décembre 2026.",
-   "Les notifications signalent des noms, coordonnées, noms d’entreprises et lieux de résidence compromis."
+   "La plateforme Nurtik a été compromise entre le 5 et le 7 décembre 2026, entraînant une violation de données personnelles chez plusieurs clients.",
+   "Des courriels frauduleux ont été envoyés à certains contacts en utilisant le nom d’expéditeur d’un office de tourisme."
   ],
   "version": 3
  },
@@ -2568,7 +2568,10 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Un incident chez un sous-traitant du programme de fidélité a permis à un tiers non autorisé de consulter des informations personnelles d’adhérents.",
+   "Volfoni figure parmi les enseignes partenaires, mais aucune confirmation individuelle de son exposition n’a été identifiée."
+  ],
   "version": 3
  },
  "INC-2F23F1FFA0FD": {
@@ -3042,7 +3045,7 @@
   "version": 3
  },
  "INC-39C498EBA10E": {
-  "display_summary": "Cyberattaque chez Scalingo : les clés d’accès aux services de ses clients dérobées",
+  "display_summary": "Scalingo confirme le vol de clés d’accès et l’exfiltration de données issues des bases de données d’un client.",
   "sensitive_data": {
    "types": [
     {
@@ -3728,7 +3731,7 @@
   "version": 3
  },
  "INC-487EFF8B3690": {
-  "display_summary": "FLOA Bank : les IBAN de clients de la filiale de BNP Paribas dérobés par un employé",
+  "display_summary": "FLOA confirme l’extraction non autorisée de données clients par une personne identifiée en interne.",
   "sensitive_data": {
    "types": [
     {
@@ -3756,8 +3759,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Floa Bank confirme qu’un tiers a accédé sans autorisation à des informations personnelles de clients et les a extraites.",
-   "Les données compromises comprennent les noms, prénoms, adresses e-mail et, pour une partie des clients, les IBAN."
+   "Une personne identifiée en interne chez FLOA a extrait sans autorisation des données de clients.",
+   "La fuite concernerait moins de 80 000 comptes ; les données extraites incluent noms, prénoms, emails et certains IBAN."
   ],
   "version": 3
  },
@@ -3880,7 +3883,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Une vulnérabilité du site cybertek.fr a été exploitée le 7 octobre 2026, permettant l'accès à des informations personnelles clients."
+   "Le 7 octobre 2026, une personne extérieure a exploité une faille du site Cybertek et a pu consulter des données personnelles de clients.",
+   "Cybertek indique avoir détecté l'attaque et bloqué l'accès non autorisé le soir même."
   ],
   "version": 3
  },
@@ -3983,6 +3987,26 @@
   "display_summary": "Néroliane ferait l'objet d'une revendication de divulgation d'une base client contenant environ 101 000 fiches.",
   "summary_paragraphs": [
    "Un individu affirme avoir divulgué une base de données appartenant à Néroliane contenant environ 101 000 fiches clients et divers détails personnels."
+  ],
+  "version": 3
+ },
+ "INC-4CE6DB044416": {
+  "display_summary": "Une intrusion dans une messagerie du Conservatoire pourrait avoir compromis des données personnelles.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Le Conservatoire indique avoir subi une cyberattaque après une intrusion dans une messagerie électronique."
   ],
   "version": 3
  },
@@ -6986,7 +7010,7 @@
   "version": 3
  },
  "INC-8512B07FD0B5": {
-  "display_summary": "Cdiscount victime d’une cyberattaque : les mots de passe de ses clients dérobés",
+  "display_summary": "Des données personnelles, dont des mots de passe, ont pu être interceptées sur le site de Cdiscount.",
   "sensitive_data": {
    "types": [
     {
@@ -7005,8 +7029,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Cdiscount indique que des données saisies sur son site ont pu être captées par un tiers.",
-   "Les mots de passe des clients concernés ont été réinitialisés et le site sécurisé."
+   "Cdiscount indique que des données personnelles renseignées sur son site ont pu être captées par un tiers malveillant.",
+   "Les données potentiellement compromises incluent les mots de passe ; Cdiscount dit avoir réinitialisé ceux des comptes impactés."
   ],
   "version": 3
  },
@@ -7316,7 +7340,7 @@
   "version": 3
  },
  "INC-8906E50A448F": {
-  "display_summary": "Trend Micro victime d’une cyberattaque : les mots de passe de son portail partenaires dérobés",
+  "display_summary": "Trend Micro confirme le vol de données de son portail partenaires, dont des mots de passe.",
   "sensitive_data": {
    "types": [
     {
@@ -7951,7 +7975,7 @@
   "version": 3
  },
  "INC-91EE09006E14": {
-  "display_summary": "Oh My Cream : les achats de ses clients en fuite après la cyberattaque de Yotpo",
+  "display_summary": "Des données de clients d’Oh My Cream ont été dérobées chez son prestataire Yotpo.",
   "sensitive_data": {
    "types": [
     {
@@ -7966,8 +7990,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Un tiers non autorisé a accédé à un système de Yotpo et téléchargé des données concernant des clients d’Oh My Cream.",
-   "Les données compromises peuvent inclure les coordonnées des clients et le détail de leurs commandes ; le nombre de personnes touchées reste inconnu."
+   "Oh My Cream indique que Yotpo l’a informée qu’un tiers avait accédé sans autorisation à un système et téléchargé des données.",
+   "Les données compromises peuvent comprendre les coordonnées des clients et le détail de leurs commandes ; mots de passe et informations bancaires exclus."
   ],
   "version": 3
  },
@@ -9571,7 +9595,7 @@
   "version": 3
  },
  "INC-B120E1628087": {
-  "display_summary": "Gucci et Prada visés par une cyberattaque : les pirates réclament près d’un million de dollars",
+  "display_summary": "Emperador revendique le vol de données appartenant à Gucci et au groupe Prada.",
   "sensitive_data": {
    "types": [
     {
@@ -9585,7 +9609,10 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Emperador affirme avoir dérobé des données appartenant à Gucci et au groupe Prada et réclame 950 000 dollars pour ne pas les diffuser.",
+   "Aucune confirmation officielle des revendications n’a été identifiée à la publication de l’article."
+  ],
   "version": 3
  },
  "INC-B1597B3ED765": {
@@ -10556,8 +10583,11 @@
   "version": 3
  },
  "INC-C2B3E278DBD0": {
-  "display_summary": "Cyberattaque chez Yotpo : les données des clients de milliers de marques menacées",
-  "summary_paragraphs": [],
+  "display_summary": "Un tiers non autorisé a accédé à un système interne de Yotpo et en a extrait des données.",
+  "summary_paragraphs": [
+   "Un tiers non autorisé a accédé à un système interne de Yotpo et en a extrait des données.",
+   "Les données concernées peuvent inclure des noms, coordonnées, dates d’anniversaire, informations de commandes et détails des produits achetés."
+  ],
   "version": 3
  },
  "INC-C3950E2B5797": {

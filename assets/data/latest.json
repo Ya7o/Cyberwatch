@@ -169,7 +169,7 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Oh My Cream : les achats de ses clients en fuite après la cyberattaque de Yotpo",
+  "summary": "Des données de clients d’Oh My Cream ont été dérobées chez son prestataire Yotpo.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -316,6 +316,40 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-16",
   "high_sensitivity_data_exposed": true,
+  "id": "INC-4CE6DB044416",
+  "location": "France métropolitaine",
+  "org": "Conservatoire d'espaces naturels des Pays de la Loire",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/conservatoire-d-espaces-naturels-des-pays-de-la-loire-cen-mxq470ns1y66wzp6hth",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/conservatoire-d-espaces-naturels-des-pays-de-la-loire-cen-mxq470ns1y66wzp6hth"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Une intrusion dans une messagerie du Conservatoire pourrait avoir compromis des données personnelles.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-16",
+  "high_sensitivity_data_exposed": true,
   "id": "INC-39C498EBA10E",
   "location": "France métropolitaine",
   "org": "Scalingo",
@@ -324,9 +358,9 @@
   "sector": "Hébergement / Tourisme / Restauration",
   "sector_status": {
    "confidence": 0.8,
-   "evidence": "Scalingo, spécialiste du cloud et de l'hébergement d'applications, confirme une intrusion dans son in… [étiquette source écartée : Technologie]",
-   "evidence_url": "https://frenchbreaches.com/alertes/scalingo-mxpkqq6xccje3iok4ve",
-   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "evidence": "Fondée en 2015 à Strasbourg, Scalingo est une entreprise française spécialisée dans l’hébergement cloud d’applications et de bases de données.",
+   "evidence_url": "https://www.cyberattaque.org/cyberattaque-chez-scalingo-les-cles-dacces-aux-services-de-ses-clients-derobees/",
+   "reason": "ACTIVITY_RULE",
    "status": "inferred"
   },
   "source_links": [
@@ -345,7 +379,7 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Cyberattaque chez Scalingo : les clés d’accès aux services de ses clients dérobées",
+  "summary": "Scalingo confirme le vol de clés d’accès et l’exfiltration de données issues des bases de données d’un client.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -549,7 +583,7 @@
   "sources": [
    "CYBERATTAQUE_ORG"
   ],
-  "summary": "Cyberattaque chez Yotpo : les données des clients de milliers de marques menacées",
+  "summary": "Un tiers non autorisé a accédé à un système interne de Yotpo et en a extrait des données.",
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
@@ -580,10 +614,10 @@
   "sources": [
    "CYBERATTAQUE_ORG"
   ],
-  "summary": "Gucci et Prada visés par une cyberattaque : les pirates réclament près d’un million de dollars",
-  "threat": "Intrusion",
+  "summary": "Emperador revendique le vol de données appartenant à Gucci et au groupe Prada.",
+  "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "claimed"
   }
  },
  {
@@ -633,7 +667,7 @@
   "sector": "Numérique / Technologie",
   "sector_status": {
    "confidence": 0.8,
-   "evidence": "Trend Micro, éditeur de solutions de cybersécurité basé à Tokyo, confirme ce mardi 15 décembre 2026 le vol…",
+   "evidence": "Trend Micro, éditeur de solutions de cybersécurité basé à Tokyo, confirme ce mardi 15 décembre 2026 le vol de données de son portail partenaires, dont des mots de passe.",
    "evidence_url": "https://www.cyberattaque.org/trend-micro-victime-dune-cyberattaque-via-la-faille-microsoft-nemesiis/",
    "reason": "SEMANTIC_ACTIVITY_MATCH",
    "status": "inferred"
@@ -648,8 +682,8 @@
   "sources": [
    "CYBERATTAQUE_ORG"
   ],
-  "summary": "Trend Micro victime d’une cyberattaque : les mots de passe de son portail partenaires dérobés",
-  "threat": "Intrusion",
+  "summary": "Trend Micro confirme le vol de données de son portail partenaires, dont des mots de passe.",
+  "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
   }
@@ -694,7 +728,7 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Cdiscount victime d’une cyberattaque : les mots de passe de ses clients dérobés",
+  "summary": "Des données personnelles, dont des mots de passe, ont pu être interceptées sur le site de Cdiscount.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -775,7 +809,7 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "FLOA Bank : les IBAN de clients de la filiale de BNP Paribas dérobés par un employé",
+  "summary": "FLOA confirme l’extraction non autorisée de données clients par une personne identifiée en interne.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -815,7 +849,7 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Cyberattaque chez Nurtik : près de 300 destinations touristiques menacées",
+  "summary": "La plateforme Nurtik a été compromise entre le 5 et le 7 décembre 2026, entraînant une violation de données chez plusieurs clients.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "reported"
@@ -861,7 +895,7 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Darjeeling : les achats de lingerie de ses clientes exposés après une cyberattaque",
+  "summary": "Des données de clientes de Darjeeling ont été accessibles lors d’un incident chez son prestataire informatique Yotpo.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -1583,7 +1617,7 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Cotral Lab : le géant français de la protection auditive ferme son extranet après une cyberattaque",
+  "summary": "Cotral Lab confirme une cyberattaque et suspend temporairement l’accès à son extranet client MyCotral.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
