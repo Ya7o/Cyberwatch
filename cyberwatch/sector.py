@@ -291,6 +291,10 @@ def _safe_institutional_name_sector(organisation: str) -> str:
 
 def classify_sector_name(organisation: str) -> str:
     """Classe un nom uniquement avec des preuves nominatives sûres."""
+    if re.fullmatch(r"office de tourisme (?:de |du |des |d )?[a-z0-9 ]+", searchable(organisation)):
+        return config.SECTOR_HOSPITALITY
+    if re.fullmatch(r"(?:la )?ligue francophone de (?:football|rugby|basket|handball)", searchable(organisation)):
+        return config.SECTOR_SPORT
     known = _KNOWN_ORGANISATION_SECTORS.get(organisation_key(organisation))
     if known:
         return known
@@ -322,7 +326,7 @@ def classify_sector_activity(activity_description: str) -> str:
     # software serves hotels, hospitals or schools.
     if re.search(r"\bediteur\b.{0,40}\b(?:logiciels?|applications?)\b", blob):
         return config.SECTOR_TECH
-    if re.search(r"\b(?:hebergement informatique|solutions informatiques destinees aux)\b", blob):
+    if re.search(r"\b(?:hebergement (?:informatique|cloud|d applications|de sites web)|solutions informatiques destinees aux)\b", blob):
         return config.SECTOR_TECH
     # Principal business, not the software used, client industry or a brand.
     if re.search(r"\b(?:commercialis\w*|vend\w*)\b", blob) and any(

@@ -81,3 +81,19 @@ def test_calls_shared_between_sources_and_backlog(monkeypatch):
     with runner_source_facts.source_share(1, 100):
         assert runtime.max_calls == 25
     assert runtime.max_calls == 30
+
+
+def test_explicit_organisation_takes_precedence_over_provider():
+    from cyberwatch.collectors.feed import explicit_frenchbreaches_victim
+
+    text = ("Organisation : Cercle du Marais\nPrestataire : MonClub\n"
+            "Une cyberattaque visant MonClub, la plateforme de gestion, touche ses clients.")
+    assert explicit_frenchbreaches_victim(text) == "Cercle du Marais"
+
+
+def test_application_hosting_and_tourism_are_distinct():
+    from cyberwatch.sector import classify_sector_activity, classify_sector_name
+
+    assert classify_sector_activity("Cloud et hébergement d'applications") == config.SECTOR_TECH
+    assert classify_sector_name("Office de tourisme du Pays Bigouden") == config.SECTOR_HOSPITALITY
+    assert classify_sector_name("Prestataire de l'office de tourisme du Pays Bigouden") != config.SECTOR_HOSPITALITY
