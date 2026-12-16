@@ -5,7 +5,6 @@ from __future__ import annotations
 import datetime as dt
 import time
 import os
-from collections import defaultdict
 from dataclasses import dataclass, field
 
 from . import article_body, config, dedup_ai, dedup_review, editorial_corrections, enrichment, identity, incident_dedup, incident_identity, llm_runtime, org_identity, production, runner_dedup, runner_ingestion, runner_source_facts, sector as sector_policy, sector_resolution, sector_semantic, source_facts, source_facts_ai, source_facts_retry, sources, status, store, watchlists
@@ -505,22 +504,8 @@ def pre_export_checks(
     if len(item_ids) != len(set(item_ids)):
         problems.append("Item_ID dupliqué détecté dans ITEMS")
 
-    natural_keys: dict[tuple[str, str, str, str], list[Item]] = defaultdict(list)
-    for item in items:
-        expected = identity.item_id(
-            item.Source_ID,
-            item.Published_Date,
-            item.Organisation_Key,
-            item.URL,
-            item.Source_Item_ID,
-        )
-        if item.Item_ID != expected:
-            problems.append(f"Item_ID invalide : {item.Item_ID}")
-        natural_keys[(item.Source_ID, item.Published_Date, item.Organisation_Key, item.URL)].append(item)
-
-    duplicate_keys = {key: entries for key, entries in natural_keys.items() if len(entries) > 1}
-    for key, entries in duplicate_keys.items():
-        problems.append("Clé naturelle dupliquée : " + " | ".join(key) + f" ({len(entries)} items)")
+    errors, duplicate_keys = identity.check_source_ids(items)
+    problems.extend(errors)
 
     incident_ids = [i.Incident_ID for i in incidents]
     if len(incident_ids) != len(set(incident_ids)):

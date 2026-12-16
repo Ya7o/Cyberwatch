@@ -8,7 +8,9 @@ quel que soit l'ordre d'arrivée des données (§27).
 from __future__ import annotations
 
 import hashlib
+from collections import defaultdict
 
+from . import editorial_corrections
 from .model import INCIDENT_COLUMNS, ITEM_COLUMNS, Incident, Item
 
 #: Séparateur des composants de hachage. Choisi hors des valeurs attendues afin
@@ -128,3 +130,28 @@ def incidents_hash(incidents: list[Incident]) -> str:
         row = incident.to_row()
         lines.append(SEP.join(row[col] for col in INCIDENT_COLUMNS if col not in excluded))
     return _sha256("\n".join(lines))
+
+
+def check_source_ids(items: list[Item]) -> tuple[list[str], dict]:
+    """Contrôle les empreintes et les doublons sur les identités source."""
+    problems: list[str] = []
+    natural_keys: dict[tuple[str, str, str, str], list[Item]] = defaultdict(list)
+    rules = editorial_corrections.load()["items"]
+    for item in items:
+        source_key = editorial_corrections.source_key(item, rules)
+        expected = item_id(
+            item.Source_ID,
+            item.Published_Date,
+            source_key,
+            item.URL,
+            item.Source_Item_ID,
+        )
+        if item.Item_ID != expected:
+            problems.append(f"Item_ID invalide : {item.Item_ID}")
+        natural_keys[(item.Source_ID, item.Published_Date, source_key, item.URL)].append(item)
+
+    duplicate_keys = {key: entries for key, entries in natural_keys.items() if len(entries) > 1}
+    for key, entries in duplicate_keys.items():
+        problems.append("Clé naturelle dupliquée : " + " | ".join(key) + f" ({len(entries)} items)")
+
+    return problems, duplicate_keys

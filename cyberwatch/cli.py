@@ -139,12 +139,14 @@ def cmd_check(args) -> int:
             print(f"! {problem}")
         return 1
 
-    editorial_problems = editorial_corrections.validate()
+    from .identity import check_source_ids
+    items = store.load_items()
+    editorial_problems, _ = check_source_ids(items)
+    editorial_problems.extend(editorial_corrections.validate())
     if editorial_problems:
         print("BASE INCOHÉRENTE : " + " ; ".join(editorial_problems))
         return 1
 
-    items = store.load_items()
     incidents = store.load_incidents()
     gaps = sector_resolution.fact_transport_gaps(items, store.load_source_facts(), enrichment.load_reference())
     gaps.extend(sector_resolution.transport_gaps(items, store.load_sector_resolution()))

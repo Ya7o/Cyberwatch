@@ -90,6 +90,18 @@ def excluded_item_ids() -> set[str]:
     }
 
 
+def source_key(item, rules: dict) -> str:
+    """Clé avant renommage, uniquement pour une correction effectivement appliquée.
+
+    La clé source est conservée dans le registre versionné avec sa preuve.
+    Une clé métier inattendue doit toujours faire échouer le contrôle du hash.
+    """
+    rule = rules.get(item.Item_ID, {})
+    if not item.Source_Item_ID and rule.get("set", {}).get("Organisation_Key") == item.Organisation_Key:
+        return rule.get("source_organisation_key", item.Organisation_Key)
+    return item.Organisation_Key
+
+
 def apply_items(
     items: list, corrections: dict | None = None, *, fields: set[str] | None = None,
 ) -> list[str]:
