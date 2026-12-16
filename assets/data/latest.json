@@ -147,11 +147,11 @@
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
   "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Oh My Cream, spécialiste des produits de beauté et des soins de la peau, informe ses clients d'une fuite de don…",
+   "confidence": 0.7,
+   "evidence": "Commerce",
    "evidence_url": "https://frenchbreaches.com/alertes/oh-my-cream-via-yotpo-mxq3krf84r56i1polqn",
-   "reason": "SEMANTIC_ACTIVITY_MATCH",
-   "status": "inferred"
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
@@ -241,6 +241,46 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-16",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-60E2A2CEDD12",
+  "location": "France métropolitaine",
+  "org": "Quad Lock",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/quad-lock-via-yotpo-mxqdrstj9gpxh3zysgo",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/quad-lock-les-achats-de-ses-clients-en-fuite-apres-une-cyberattaque-chez-yotpo/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/quad-lock-via-yotpo-mxqdrstj9gpxh3zysgo"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des données de clients de Quad Lock ont été dérobées lors d’une intrusion chez son prestataire Yotpo.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
   }
  },
  {
@@ -339,7 +379,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Une intrusion dans une messagerie du Conservatoire pourrait avoir compromis des données personnelles.",
+  "summary": "Le Conservatoire des Pays de la Loire découvre une intrusion dans une messagerie, avec des données personnelles potentiellement compromises.",
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
@@ -424,6 +464,40 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-16",
   "high_sensitivity_data_exposed": false,
+  "id": "INC-25740BEB16FB",
+  "location": "France métropolitaine",
+  "org": "CadoMaestro",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/cadomaestro-mxq78om18f9cuv528sa",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/cadomaestro-mxq78om18f9cuv528sa"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "CadoMaestro confirme un accès non autorisé à certaines données de comptes clients.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-16",
+  "high_sensitivity_data_exposed": false,
   "id": "INC-247E4F48D9AE",
   "location": "France métropolitaine",
   "org": "Le Paradis du Fruit",
@@ -482,6 +556,80 @@
    "FRENCHBREACHES"
   ],
   "summary": "L’Office de tourisme de Bénodet confirme une fuite de données liée à un incident chez son prestataire Nurtik.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-16",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-0B7F33BCC0EE",
+  "location": "France métropolitaine",
+  "org": "Stade Rennais",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/stade-rennais-mxqdyxk6xqewgk0np",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/stade-rennais-mxqdyxk6xqewgk0np"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Le Stade Rennais a alerté les utilisateurs de son application mobile d’un incident de sécurité susceptible d’avoir compromis des données personnelles.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-16",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-020F293FFE81",
+  "location": "France métropolitaine",
+  "org": "Atida Santédiscount",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/atida-sant-discount-via-yotpo-mxqezxmdmxdoc6qo8cf",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/atida-santediscount-le-geant-francais-de-la-parapharmacie-en-ligne-confirme-une-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/atida-sant-discount-via-yotpo-mxqezxmdmxdoc6qo8cf"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des données personnelles de clients d’Atida Santédiscount ont été téléchargées après un accès non autorisé chez un prestataire.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -1645,6 +1793,49 @@
    "BONJOURLAFUITE"
   ],
   "summary": "BonjourLaFuite signale une fuite de données concernant Alpine.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-14",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-0F4AE694DFD2",
+  "location": "France métropolitaine",
+  "org": "Linxo",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Agriculture / Agroalimentaire",
+  "sector_status": {
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Finance / Assurance"
+   ],
+   "evidence": "Linxo, spécialiste français de l’agrégation de comptes bancaires et filiale du groupe Crédit Agricole, annonce avoir été victime d’une cyberattaque le 14 décembre 2026.",
+   "evidence_url": "https://www.cyberattaque.org/cyberattaque-chez-linxo-les-soldes-et-transactions-bancaires-des-utilisateurs-en-fuite/",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/cyberattaque-chez-linxo-les-soldes-et-transactions-bancaires-des-utilisateurs-en-fuite/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/linxo-mxqcxz96bhw5miv37of"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des données personnelles et financières d’utilisateurs de Linxo ont été dérobées.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"

@@ -148,6 +148,14 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-020F293FFE81": {
+  "display_summary": "Des données personnelles de clients d’Atida Santédiscount ont été téléchargées après un accès non autorisé chez un prestataire.",
+  "summary_paragraphs": [
+   "Un tiers non autorisé a accédé à un système interne du prestataire d’Atida Santédiscount et téléchargé des données de clients.",
+   "Les données concernées comprennent les noms, prénoms, adresses email et numéros de téléphone ; aucun mot de passe ni donnée de paiement n’a été exposé."
+  ],
+  "version": 3
+ },
  "INC-023E07A844D5": {
   "display_summary": "",
   "summary_paragraphs": [],
@@ -703,6 +711,14 @@
   ],
   "version": 3
  },
+ "INC-0B7F33BCC0EE": {
+  "display_summary": "Le Stade Rennais a alerté les utilisateurs de son application mobile d’un incident de sécurité susceptible d’avoir compromis des données personnelles.",
+  "summary_paragraphs": [
+   "Le Stade Rennais a informé les utilisateurs de son application mobile d’un incident de sécurité susceptible d’avoir compromis des données personnelles.",
+   "L’incident remonterait au 25 novembre 2026 ; le club indique en avoir été informé le 7 décembre et avoir alerté les utilisateurs le 15 décembre."
+  ],
+  "version": 3
+ },
  "INC-0BC3880AF7F2": {
   "display_summary": "BonjourLaFuite signale une fuite de données concernant Frichti.",
   "summary_paragraphs": [
@@ -959,6 +975,36 @@
   "summary_paragraphs": [
    "Le Groupe Adéquat indique que des accès non autorisés ont été identifiés sur jobadequat.fr entre le 24 avril et le 22 juillet 2026.",
    "Les données potentiellement consultées comprennent noms, prénoms, adresses e-mail, numéros de téléphone, contenu des candidatures et contenu des messages."
+  ],
+  "version": 3
+ },
+ "INC-0F4AE694DFD2": {
+  "display_summary": "Des données personnelles et financières d’utilisateurs de Linxo ont été dérobées.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG",
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "confirmed",
+     "value": "données bancaires"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Un tiers non autorisé a accédé à des informations d’utilisateurs de Linxo et les a collectées lors d’une intrusion le 14 décembre 2026.",
+   "Les données concernées comprennent notamment les noms, adresses email, IBAN, soldes de comptes et transactions bancaires."
   ],
   "version": 3
  },
@@ -2059,6 +2105,14 @@
   ],
   "version": 3
  },
+ "INC-25740BEB16FB": {
+  "display_summary": "CadoMaestro confirme un accès non autorisé à certaines données de comptes clients.",
+  "summary_paragraphs": [
+   "CadoMaestro indique qu’un tiers a pu accéder à certaines données de comptes clients le 8 décembre 2026.",
+   "Les noms, prénoms, adresses électroniques et dates de naissance pourraient avoir été copiés ; les données bancaires ne sont pas concernées."
+  ],
+  "version": 3
+ },
  "INC-25FB4E5B300E": {
   "display_summary": "",
   "summary_paragraphs": [],
@@ -2835,7 +2889,7 @@
   "version": 3
  },
  "INC-35AE1C30DC17": {
-  "display_summary": "Epitech Paris voit une fuite revendiquée de données personnelles de 351 étudiants des promotions 2028–2031.",
+  "display_summary": "Epitech Paris : les données personnelles de 351 étudiants en fuite",
   "sensitive_data": {
    "types": [
     {
@@ -2849,10 +2903,7 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [
-   "Un hacker revendique la diffusion d'un fichier contenant les informations personnelles de 351 étudiants des promotions 2028 à 2031.",
-   "Les données annoncées comprennent noms, adresses email, numéros de téléphone, dates de naissance, adresses postales et identifiants Discord."
-  ],
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-35D755B349DB": {
@@ -3991,7 +4042,7 @@
   "version": 3
  },
  "INC-4CE6DB044416": {
-  "display_summary": "Une intrusion dans une messagerie du Conservatoire pourrait avoir compromis des données personnelles.",
+  "display_summary": "Le Conservatoire des Pays de la Loire découvre une intrusion dans une messagerie, avec des données personnelles potentiellement compromises.",
   "sensitive_data": {
    "types": [
     {
@@ -4006,7 +4057,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Le Conservatoire indique avoir subi une cyberattaque après une intrusion dans une messagerie électronique."
+   "Le Conservatoire des Pays de la Loire a subi une intrusion dans une messagerie, susceptible d’avoir compromis des informations personnelles.",
+   "Les investigations doivent déterminer si les données ont effectivement été dérobées ; le nombre de personnes touchées n’est pas communiqué."
   ],
   "version": 3
  },
@@ -5074,6 +5126,14 @@
   "summary_paragraphs": [
    "Kairos revendique avoir récupéré environ 645 Go de données et publie des preuves de leur accès.",
    "Les documents publiés incluent cartes d’identité, RIB, numéros de sécurité sociale, adresses, emails, CV et informations RH et salariales."
+  ],
+  "version": 3
+ },
+ "INC-60E2A2CEDD12": {
+  "display_summary": "Des données de clients de Quad Lock ont été dérobées lors d’une intrusion chez son prestataire Yotpo.",
+  "summary_paragraphs": [
+   "Un tiers a extrait des informations de clients de Quad Lock lors d’un accès non autorisé chez son prestataire Yotpo.",
+   "Les informations peuvent inclure des coordonnées et des détails sur les commandes et les produits achetés."
   ],
   "version": 3
  },
@@ -7349,7 +7409,10 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Trend Micro confirme le vol de données de son portail partenaires, dont des mots de passe.",
+   "Les données dérobées comprennent des noms, des adresses email, des identifiants et des mots de passe."
+  ],
   "version": 3
  },
  "INC-89D32A922F66": {
@@ -7945,7 +8008,7 @@
   "version": 3
  },
  "INC-91CC09486E31": {
-  "display_summary": "Renfe signale une cyberattaque du 24 septembre 2026 ayant potentiellement compromis des données personnelles de ses voyageurs.",
+  "display_summary": "Renfe : une cyberattaque expose les données de ses voyageurs français",
   "sensitive_data": {
    "types": [
     {
@@ -7959,9 +8022,7 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [
-   "Un accès non autorisé a été détecté le 24 septembre 2026 et visait des systèmes liés aux processus de vente de billets."
-  ],
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-91CF3E89369C": {
@@ -12470,9 +12531,7 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [
-   "La Halle au Sommeil a découvert une intrusion sur son site de vente en ligne et indique que des données clients ont été copiées."
-  ],
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-E5498DAA0754": {
