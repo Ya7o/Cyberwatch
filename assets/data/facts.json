@@ -361,6 +361,14 @@
   ],
   "version": 3
  },
+ "INC-04B8F2684BFF": {
+  "display_summary": "Ardian confirme un incident de cybersécurité affectant plusieurs systèmes internes.",
+  "summary_paragraphs": [
+   "Ardian confirme un incident de cybersécurité ayant affecté plusieurs de ses systèmes internes.",
+   "Le vol des 581 Go de données revendiqués reste à confirmer."
+  ],
+  "version": 3
+ },
  "INC-05008F267F55": {
   "display_summary": "",
   "summary_paragraphs": [],
@@ -979,32 +987,23 @@
   "version": 3
  },
  "INC-0F4AE694DFD2": {
-  "display_summary": "Des données personnelles et financières d’utilisateurs de Linxo ont été dérobées.",
+  "display_summary": "Une intrusion chez Linxo a exposé des données financières de 400 000 utilisateurs potentiellement concernés.",
   "sensitive_data": {
    "types": [
     {
      "sources": [
-      "CYBERATTAQUE_ORG",
-      "FRENCHBREACHES"
-     ],
-     "specifics": [],
-     "status": "confirmed",
-     "value": "données bancaires"
-    },
-    {
-     "sources": [
-      "FRENCHBREACHES"
+      "CYBERATTAQUE_ORG"
      ],
      "specifics": [],
      "status": "unknown",
-     "value": "mots de passe"
+     "value": "données bancaires"
     }
    ],
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Un tiers non autorisé a accédé à des informations d’utilisateurs de Linxo et les a collectées lors d’une intrusion le 14 décembre 2026.",
-   "Les données concernées comprennent notamment les noms, adresses email, IBAN, soldes de comptes et transactions bancaires."
+   "Un tiers non autorisé a accédé à des informations d’utilisateurs de Linxo et les a collectées.",
+   "Les données dérobées comprennent notamment des IBAN, des soldes de comptes et des historiques de transactions bancaires."
   ],
   "version": 3
  },
@@ -1287,6 +1286,11 @@
  },
  "INC-1639F36B1DEB": {
   "display_summary": "Un pirate revendique le vol de quatre sauvegardes et d'échantillons de données de la Pharmacie des Congrès de Dijon concernant environ 23 000 personnes.",
+  "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-163D1D1D79BA": {
+  "display_summary": "Nuxe (via Yotpo)",
   "summary_paragraphs": [],
   "version": 3
  },
@@ -1816,6 +1820,27 @@
   ],
   "version": 3
  },
+ "INC-1F02D1DD2460": {
+  "display_summary": "Memory Hole revendique la publication de près de 39 000 fichiers internes de Thomas Brioche.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "claimed",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Le groupe Memory Hole revendique une cyberattaque contre Thomas Brioche et la publication de données internes.",
+   "L’inventaire diffusé recense 38 672 chemins de fichiers issus d’un répertoire technique."
+  ],
+  "version": 3
+ },
  "INC-1F5B15404E86": {
   "display_summary": "",
   "summary_paragraphs": [],
@@ -1916,6 +1941,14 @@
  "INC-213413E40675": {
   "display_summary": "SINEQUAE est visée par une revendication de vol de 65 Go de données judiciaires, financières et personnelles par le groupe LAMASHTU.",
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-216F8F2A6C42": {
+  "display_summary": "Des données personnelles de clients de TASSIMO ont été dérobées lors d’une intrusion chez son prestataire informatique.",
+  "summary_paragraphs": [
+   "Des données personnelles de clients de TASSIMO ont été dérobées lors d’une intrusion chez son prestataire informatique.",
+   "Les données potentiellement compromises comprennent les noms des clients, les adresses e-mail et les adresses IP."
+  ],
   "version": 3
  },
  "INC-218799D3E526": {
@@ -2022,6 +2055,14 @@
   },
   "summary_paragraphs": [
    "BonjourLaFuite signale une fuite de données concernant La halle du sommeil."
+  ],
+  "version": 3
+ },
+ "INC-246FF33C81FC": {
+  "display_summary": "Un pirate revendique la diffusion de données associées à plus de 176 000 profils de Jacquie et Michel.",
+  "summary_paragraphs": [
+   "Un pirate a diffusé deux bases de données qu’il présente comme appartenant à Jacquie et Michel et à sa plateforme de rencontres.",
+   "Les bases contiennent des données de profils, notamment des pseudonymes, des coordonnées GPS et des liens vers des photographies."
   ],
   "version": 3
  },
@@ -2765,6 +2806,14 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-3263F96D8340": {
+  "display_summary": "Des informations de réservation de clients de The Peninsula Hotels ont été compromises lors d’un incident chez un prestataire informatique.",
+  "summary_paragraphs": [
+   "Des informations liées aux réservations de clients ont été compromises lors d’un incident chez un prestataire informatique de The Peninsula Hotels.",
+   "Les informations compromises comprennent les noms des clients, les références de réservation et les dates de séjour."
+  ],
+  "version": 3
+ },
  "INC-328FE08A521F": {
   "display_summary": "Toys Shopping (via Arobases)",
   "summary_paragraphs": [],
@@ -2780,6 +2829,11 @@
  },
  "INC-32E392ADD672": {
   "display_summary": "Des noms, prénoms et adresses postales de patients de plusieurs laboratoires du groupe Inovie ont été exposés via un incident chez le prestataire Maileva.",
+  "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-33227ADF66C4": {
+  "display_summary": "Rip Curl (via Yotpo)",
   "summary_paragraphs": [],
   "version": 3
  },
@@ -3053,6 +3107,24 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-392D36D2CE72": {
+  "display_summary": "",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-3968EAFD86F6": {
   "display_summary": "Une sauvegarde SQL associée à Assu-Risk (Assupro) contenant potentiellement des données de 56 000 personnes a été identifiée.",
   "sensitive_data": {
@@ -3222,6 +3294,37 @@
   ],
   "version": 3
  },
+ "INC-3C074B112812": {
+  "display_summary": "Linxo confirme le vol de données personnelles et bancaires de ses utilisateurs.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "confirmed",
+     "value": "données bancaires"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-3C2ADC10119B": {
+  "display_summary": "",
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-3C57FBFF266A": {
   "display_summary": "Un pirate revendique la fuite de 4,5 millions d'enregistrements attribués à l'ADMR, incluant des données personnelles et médicales.",
   "sensitive_data": {
@@ -3308,6 +3411,14 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-3CDFBE044C4B": {
+  "display_summary": "Des données de clients de Coucou Suzette ont été dérobées lors d’un incident chez son prestataire Yotpo.",
+  "summary_paragraphs": [
+   "Un tiers non autorisé a accédé à un système de Yotpo et dérobé des données, dont certaines provenaient de la boutique en ligne de Coucou Suzette.",
+   "Les données dérobées peuvent inclure des noms, prénoms, coordonnées, informations sur les commandes et produits achetés."
+  ],
   "version": 3
  },
  "INC-3CF4220529D0": {
@@ -3574,6 +3685,11 @@
    "Un cybercriminel a annoncé la diffusion d'une base de données attribuée à Expert Canapé, contenant des extraits publiés pour appuyer la revendication.",
    "Les extraits montrent des données clients dont noms, e-mails, adresses, numéros, dates de naissance et mots de passe hachés."
   ],
+  "version": 3
+ },
+ "INC-43E90BC9C3FC": {
+  "display_summary": "Equip-Land (via Arobases)",
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-447AE4B3A871": {
@@ -4715,6 +4831,11 @@
   ],
   "version": 3
  },
+ "INC-59B80AB044F2": {
+  "display_summary": "",
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-59EA8B13053B": {
   "display_summary": "SAP a détecté des activités suspectes et des cybercriminels auraient copié et modifié du code source en utilisant des clés d'authentification volées.",
   "summary_paragraphs": [
@@ -5283,11 +5404,53 @@
   ],
   "version": 3
  },
+ "INC-657B108C2EA5": {
+  "display_summary": "Un tiers non autorisé a accédé à des données personnelles et bancaires de salariés et anciens salariés d’Akkodis en France.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "confirmed",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Un tiers non autorisé a accédé à des informations personnelles de salariés et anciens salariés d’Akkodis en France.",
+   "Les données affectées incluent les noms, prénoms, adresses postales et IBAN."
+  ],
+  "version": 3
+ },
  "INC-658EF8921962": {
   "display_summary": "Next One, leader français de l’affichage publicitaire indoor, a été victime d'une attaque par rançongiciel qui a chiffré sa base de données et ses sauvegardes.",
   "summary_paragraphs": [
    "Les pirates ont chiffré la base de données SQL Server de l'ERP WAVESOFT et les serveurs de sauvegarde, paralysant la gestion commerciale de Next One.",
    "Un serveur de secours a été mis en place en moins de 48 heures et la reprise normale a été retrouvée environ un mois après l'incident."
+  ],
+  "version": 3
+ },
+ "INC-663A946376E3": {
+  "display_summary": "Un pirate revendique la détention de données attribuées au Grand Orient de France, sans confirmation officielle.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "pièces d'identité"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Un cybercriminel revendique détenir des données attribuées au Grand Orient de France ; l’organisation n’a pas confirmé l’attaque.",
+   "Les données revendiquées comprendraient 29 631 fichiers et 629 869 adresses IP."
   ],
   "version": 3
  },
@@ -6944,6 +7107,11 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-819F0265BF5D": {
+  "display_summary": "",
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-81CF6EB04450": {
   "display_summary": "Grand Est Automobiles : plus de 2 500 fiches clients diffusées avec leurs plaques d’immatriculation et adresses",
   "summary_paragraphs": [
@@ -7343,6 +7511,14 @@
   "summary_paragraphs": [
    "Le collectif BlackHatSect0r affirme avoir pris le contrôle de serveurs, récupéré des bases de données et supprimé des fichiers.",
    "Les attaquants revendiquent le vol d'une base KATTY contenant jusqu'à plusieurs millions de lignes et des fichiers PDF."
+  ],
+  "version": 3
+ },
+ "INC-8783732D5986": {
+  "display_summary": "Des données issues de la boutique en ligne de Coucou Suzette ont été dérobées lors de l’incident chez son prestataire Yotpo.",
+  "summary_paragraphs": [
+   "Un tiers non autorisé a accédé à un système de Yotpo et dérobé des données, dont certaines provenaient de la boutique en ligne de Coucou Suzette.",
+   "Les données dérobées peuvent inclure les noms, coordonnées, informations sur les commandes et détails des produits achetés."
   ],
   "version": 3
  },
@@ -8087,6 +8263,11 @@
   ],
   "version": 3
  },
+ "INC-92C3237B3640": {
+  "display_summary": "Moreau Sport (via Arobases)",
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-93026E986785": {
   "display_summary": "Les données personnelles d'environ 825 000 utilisateurs de Location-Étudiant seraient proposées à la vente sur un forum cybercriminel.",
   "summary_paragraphs": [
@@ -8297,6 +8478,27 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-9ABF7CB3D649": {
+  "display_summary": "Primotexto confirme une intrusion et suspend ses services d’envoi de SMS.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Primotexto confirme une intrusion détectée dans sa plateforme informatique et suspend ses services d’envoi de SMS.",
+   "Des adresses e-mail, des mots de passe hachés et des clés API pourraient avoir été exposés."
+  ],
   "version": 3
  },
  "INC-9B095D65795F": {
@@ -8529,9 +8731,14 @@
  },
  "INC-A0A76EEC8EAA": {
   "display_summary": "Un pirate revendique la fuite de 6 804 enregistrements attribués à Solnet, potentiellement concernés environ 5 000 personnes.",
+  "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-A0B178C2283D": {
+  "display_summary": "WhiteArmor revendique une cyberattaque contre Ardian et diffuse des échantillons de données.",
   "summary_paragraphs": [
-   "Un pirate affirme vendre 6 804 enregistrements attribués à Solnet, représentant environ 665 Ko de données.",
-   "Les extraits publiés montreraient adresses e-mail, identifiants de comptes, adresses IP et historiques de connexion; le piratage reste à confirmer."
+   "WhiteArmor a revendiqué une cyberattaque contre Ardian et a déjà diffusé plusieurs échantillons de données.",
+   "Ardian n’a pas officiellement confirmé l’incident, selon l’article."
   ],
   "version": 3
  },
@@ -8628,6 +8835,37 @@
   ],
   "summary_paragraphs": [
    "Revendication KillNet contre un datacenter de STOR Solutions à La Réunion. La veille spécialisée la qualifie de non vérifiée ; aucune preuve indépendante d'une intrusion ou d'un impact n'est publique."
+  ],
+  "version": 3
+ },
+ "INC-A36FDFDF30C5": {
+  "display_summary": "Asnières-sur-Seine suspend temporairement son site internet après un incident de cybersécurité.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG",
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "reported",
+     "value": "mots de passe"
+    },
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG",
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "reported",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "La mairie a suspendu temporairement son site après avoir détecté un incident de cybersécurité le 15 décembre 2026.",
+   "La nature, l’origine et l’étendue éventuelle de l’incident n’ont pas été communiquées."
   ],
   "version": 3
  },
@@ -9142,6 +9380,28 @@
   ],
   "version": 3
  },
+ "INC-AA76A1B3F512": {
+  "display_summary": "Un tiers non autorisé pourrait avoir accédé à des données de vérification d’identité confiées à un prestataire de Booking.com.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG",
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "confirmed",
+     "value": "pièces d'identité"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Booking.com confirme un incident chez un prestataire de vérification d’identité, où un tiers non autorisé pourrait avoir accédé à des données personnelles.",
+   "Les notifications mentionnent des informations sur les pièces d’identité, des images et les résultats de la vérification d’identité."
+  ],
+  "version": 3
+ },
  "INC-AA7DB5B72ECC": {
   "display_summary": "BonjourLaFuite signale une fuite de données concernant Réussir Agra.",
   "summary_paragraphs": [
@@ -9241,6 +9501,14 @@
  "INC-AC0AE089503F": {
   "display_summary": "Frontières : les données personnelles de ses utilisateurs se retrouvent exposées",
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-AC137852E232": {
+  "display_summary": "Des données de clients de L’OR Espresso figurent parmi les informations téléchargées chez son prestataire Yotpo.",
+  "summary_paragraphs": [
+   "L’OR Espresso confirme une fuite de données personnelles liée à une attaque visant son prestataire Yotpo.",
+   "Les noms des clients, adresses e-mail et adresses IP sont signalés comme potentiellement exposés."
+  ],
   "version": 3
  },
  "INC-ACB3324A1F08": {
@@ -9454,6 +9722,11 @@
    "Les données de recrutement du groupe Ozitem ont pu être consultées après le piratage d'un prestataire.",
    "Des personnes ayant postulé auprès du groupe Ozitem sont concernées."
   ],
+  "version": 3
+ },
+ "INC-AF27D17B3909": {
+  "display_summary": "",
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-AF688847CDBC": {
@@ -9743,6 +10016,14 @@
   ],
   "version": 3
  },
+ "INC-B2C327567CC9": {
+  "display_summary": "Des données d’anciens clients de Simba Sleep ont été exposées lors d’un accès non autorisé aux données détenues par Yotpo.",
+  "summary_paragraphs": [
+   "Un tiers non autorisé a accédé à des informations de clients de Simba Sleep détenues par son prestataire Yotpo.",
+   "Les informations concernées comprennent des noms, des adresses email, des numéros de téléphone et certaines informations relatives aux achats."
+  ],
+  "version": 3
+ },
  "INC-B2FF769BC74A": {
   "display_summary": "APF France handicap (via @cteurs+)",
   "summary_paragraphs": [],
@@ -9793,6 +10074,11 @@
   "summary_paragraphs": [
    "Revenio confirme qu’un serveur de sa filiale française a été compromis et contenait notamment des demandes internes d’assistance informatique."
   ],
+  "version": 3
+ },
+ "INC-B43350C25750": {
+  "display_summary": "Mon Aspiration Centrale (via Arobases)",
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-B447ABA23653": {
@@ -10143,6 +10429,14 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-B986487DDD59": {
+  "display_summary": "Des informations de réservation de clients Van der Valk ont été exposées lors d’un accès non autorisé chez son prestataire ReviewPro.",
+  "summary_paragraphs": [
+   "Un accès non autorisé chez le prestataire informatique ReviewPro a compromis des informations de réservation de clients Van der Valk.",
+   "Les données potentiellement concernées comprennent les noms, prénoms, dates de séjour, établissements réservés et préférences linguistiques."
+  ],
+  "version": 3
+ },
  "INC-B9900D0AD17A": {
   "display_summary": "Sia Habitat confirme la compromission de données personnelles de locataires après la cyberattaque du prestataire Maileva.",
   "summary_paragraphs": [
@@ -10480,10 +10774,7 @@
  },
  "INC-BE6D801D42FD": {
   "display_summary": "L'INED apparaît sur le site de revendication du groupe de ransomware The Gentlemen, sans preuve visible de vol de données ni de chiffrement.",
-  "summary_paragraphs": [
-   "L'INED figure sur une plateforme utilisée par le groupe de ransomware The Gentlemen pour afficher ses victimes présumées.",
-   "Aucune preuve de vol de données ni de chiffrement des systèmes n'est visible dans la publication examinée."
-  ],
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-BEB27450B5FC": {
@@ -10846,6 +11137,11 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-C60ABE302A51": {
+  "display_summary": "",
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-C63850DBEE3B": {
   "display_summary": "Place des Salariés signale une violation de données le 16 septembre 2026 ayant permis la consultation et la copie de données personnelles.",
   "sensitive_data": {
@@ -11134,6 +11430,11 @@
   ],
   "version": 3
  },
+ "INC-CB0EC5C4BDE6": {
+  "display_summary": "Soie Royale (via Arobases)",
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-CB11202FCAB2": {
   "display_summary": "Une base non protégée contenant près de deux milliards d’identifiants, dont cookies et jetons de session, a été découverte et rendue accessible publiquement.",
   "sensitive_data": {
@@ -11334,6 +11635,30 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-CE743EB1E1C4": {
+  "display_summary": "Un accès non autorisé à des informations de collaborateurs d’Akkodis aurait été découvert chez un fournisseur.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES",
+      "BONJOURLAFUITE"
+     ],
+     "specifics": [
+      "IBAN"
+     ],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Akkodis aurait découvert un incident chez un fournisseur, avec un accès non autorisé à des informations de collaborateurs actuels et anciens.",
+   "Les informations signalées comprennent des noms, prénoms, adresses postales et coordonnées bancaires (IBAN)."
+  ],
   "version": 3
  },
  "INC-CE841B3FB829": {
@@ -11546,10 +11871,9 @@
   "version": 3
  },
  "INC-D2679F969C22": {
-  "display_summary": "Près de 800 000 enregistrements attribués à Autosur sont proposés à la vente, dont des échantillons contenant des fiches clients.",
+  "display_summary": "Cyberattaque contre Autosur : près de 800 000 fiches clients mises en vente",
   "summary_paragraphs": [
-   "ChimeraZ revendique une extraction de 248 Mo contenant 798 502 lignes réparties entre deux fichiers au format JSONL.",
-   "Cyberattaque.org a analysé deux échantillons de 1 000 fiches comprenant identités, numéros de téléphone et adresses email, liés à l'environnement 'ancier'."
+   "Le réseau AUTOSUR, spécialisé dans le contrôle technique automobile, est visé par une fuite de données revendiquée par ChimeraZ."
   ],
   "version": 3
  },
@@ -11592,6 +11916,11 @@
    "Un prestataire informatique a subi un accès non autorisé et des données de patients de l’Imagerie des 3 Rivières ont été dérobées.",
    "Les informations potentiellement concernées incluent noms, numéros de sécurité sociale, coordonnées et détails des examens médicaux."
   ],
+  "version": 3
+ },
+ "INC-D369EBB0A4C2": {
+  "display_summary": "",
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-D3D1543EEC42": {
@@ -12266,6 +12595,11 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-DD4C29A01335": {
+  "display_summary": "Transports publics lausannois (TL)",
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-DEDD0ED9EB9A": {
   "display_summary": "ZMLOOKUP revendique la fuite d'environ 150 000 profils clients de Cigusto contenant noms, e‑mails et données de fidélité.",
   "summary_paragraphs": [
@@ -12317,7 +12651,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Des fichiers attribués à madecofete.com divulguent des coordonnées, historiques de paiement, mots de passe hachés et codes d’accès d’immeubles."
+   "ChimeraZ revendique 45 156 enregistrements concernant environ 13 000 personnes, mais l’authenticité des fichiers n’est pas confirmée.",
+   "La publication fait état de données personnelles, de mots de passe hachés, de données de livraison et de références de paiement."
   ],
   "version": 3
  },
@@ -12603,6 +12938,14 @@
   "summary_paragraphs": [
    "Une base de données attribuée à ACTIL, diffusée par Syrv4x, contient 152 186 enregistrements et des données de santé détaillées.",
    "L'analyse montre 60 790 numéros de Sécurité sociale distincts et des informations médicales détaillées, notamment sur des appareillages auditifs."
+  ],
+  "version": 3
+ },
+ "INC-E717FF10B0D7": {
+  "display_summary": "Un internaute revendique la divulgation de données de 110 000 membres de Jacquie et Michel, sans confirmation indépendante.",
+  "summary_paragraphs": [
+   "Un internaute revendique la divulgation de données de 110 000 membres de Jacquie et Michel ; l’allégation n’a pas été vérifiée indépendamment.",
+   "Les éléments revendiqués comprennent des pseudonymes, des âges, des photographies de profils et des données de localisation."
   ],
   "version": 3
  },
@@ -13547,6 +13890,11 @@
   ],
   "version": 3
  },
+ "INC-FC742453213B": {
+  "display_summary": "",
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-FCB9F06DCBD1": {
   "display_summary": "La DGAC confirme une cyberattaque sur son site de paiement ayant entraîné la fuite de données personnelles et bancaires.",
   "sensitive_data": {
@@ -13694,6 +14042,14 @@
  "INC-FDEDD1384D70": {
   "display_summary": "",
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-FE0881010E66": {
+  "display_summary": "Une intrusion a exposé des données de clients de la boutique en ligne d’Omega.",
+  "summary_paragraphs": [
+   "Une intrusion a affecté la boutique en ligne d’Omega du 27 au 29 novembre 2026.",
+   "Les données exposées incluent les noms, coordonnées et montants d’achats en ligne de clients."
+  ],
   "version": 3
  },
  "INC-FE86CACC1DDC": {
