@@ -120,6 +120,30 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-01BA2564E655": {
+  "display_summary": "Les Jours confirme une cyberattaque ayant pu exposer des données de lecteurs.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES",
+      "BONJOURLAFUITE"
+     ],
+     "specifics": [
+      "Mot de passe chiffré (🤷)"
+     ],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Les Jours confirme avoir été victime d'une cyberattaque le 18 décembre 2026.",
+   "Des données de lecteurs, dont des mots de passe protégés, ont pu être consultées ou copiées."
+  ],
+  "version": 3
+ },
  "INC-01E2E391162C": {
   "display_summary": "Groupe IMRO (via Softway Medical)",
   "sensitive_data": {
@@ -374,6 +398,14 @@
   "summary_paragraphs": [
    "Ardian confirme un incident de cybersécurité ayant affecté plusieurs de ses systèmes internes.",
    "Le vol des 581 Go de données revendiqués reste à confirmer."
+  ],
+  "version": 3
+ },
+ "INC-04F5B7F39A32": {
+  "display_summary": "BonjourLaFuite signale une fuite de données concernant Rolex.",
+  "summary_paragraphs": [
+   "BonjourLaFuite signale une fuite de données concernant Rolex.",
+   "Les données indiquées comprennent : Nom, prénom ; Adresse postale ; Adresse email."
   ],
   "version": 3
  },
@@ -1080,6 +1112,24 @@
   ],
   "version": 3
  },
+ "INC-114E61A12640": {
+  "display_summary": "Wylson et Fuchsia Paris (via Arobases)",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "claimed",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-1155577395DE": {
   "display_summary": "BonjourLaFuite signale une fuite de données concernant Alpine.",
   "summary_paragraphs": [
@@ -1175,6 +1225,27 @@
   ],
   "version": 3
  },
+ "INC-12A9711C5CF4": {
+  "display_summary": "Une archive revendiquée comme provenant de Challenge Diffusion expose des données de comptes clients et des historiques commerciaux.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Chimera a diffusé une archive revendiquée comme provenant du site de Challenge Diffusion.",
+   "L’archive contient 78 102 adresses email distinctes et 60 883 numéros de téléphone distincts."
+  ],
+  "version": 3
+ },
  "INC-1319B6565D55": {
   "display_summary": "Les données personnelles de plus de 564 000 personnes liées à l'UFOLEP seraient proposées à la vente sur un forum cybercriminel.",
   "sensitive_data": {
@@ -1248,6 +1319,11 @@
   "summary_paragraphs": [
    "Deux instances Metabase de la DINUM, associées à ProConnect et Nuage-Public, ont été compromises."
   ],
+  "version": 3
+ },
+ "INC-14EB12EB195F": {
+  "display_summary": "",
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-14FECD1E56D5": {
@@ -1384,6 +1460,11 @@
   ],
   "version": 3
  },
+ "INC-176CEC82A81C": {
+  "display_summary": "",
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-1813A09BB2D4": {
   "display_summary": "Buffalo Grill : la cyberattaque chez Brevo pousse l’enseigne à alerter tous ses clients",
   "sensitive_data": {
@@ -1421,6 +1502,32 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-18920EE02A24": {
+  "display_summary": "Xpollens (Bitstack)",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "reported",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-1892ECD67AA5": {
+  "display_summary": "BonjourLaFuite signale une fuite de données concernant Leclerc.",
+  "summary_paragraphs": [
+   "BonjourLaFuite signale une fuite de données concernant Leclerc.",
+   "Les données indiquées comprennent : Nom, prénom ; Adresse postale ; Adresse email ; Numéro de téléphone ; Numéro de carte de fidélité."
+  ],
   "version": 3
  },
  "INC-18AE34BE063A": {
@@ -1534,10 +1641,7 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [
-   "Un pirate affirme avoir compromis l'intégralité de la base de données et divulgue des extraits pour appuyer sa revendication.",
-   "Il revendique 65 694 comptes, 65 613 adresses e-mail uniques et 128 701 messages privés en métadonnées."
-  ],
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-1994FB59EEA0": {
@@ -2004,6 +2108,35 @@
   ],
   "version": 3
  },
+ "INC-21D2A1690B1F": {
+  "display_summary": "Des cybercriminels revendiquent la diffusion d’une archive attribuée à JM Contactless, sans confirmation indépendante de l’ampleur de la fuite.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "claimed",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Un groupe de cybercriminels annonce la diffusion d’une archive de 3,4 Go attribuée à JM Contactless.",
+   "Les pirates revendiquent des données personnelles et financières, mais les chiffres avancés n’ont pas été vérifiés dans leur intégralité."
+  ],
+  "version": 3
+ },
  "INC-2234467AD7DB": {
   "display_summary": "COS Méditerranée : même les anciens bénéficiaires rattrapés par une cyberattaque",
   "sensitive_data": {
@@ -2034,6 +2167,11 @@
   "summary_paragraphs": [
    "Le pirate « ChimeraZ » affirme vendre une base liée au site Zohe.be avec 28 787 lignes et évoque environ 3 500 personnes concernées."
   ],
+  "version": 3
+ },
+ "INC-233C52AA0751": {
+  "display_summary": "Institut scientifique de service public (ISSeP)",
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-237F67F04F41": {
@@ -2813,8 +2951,8 @@
   "regional_watch": [
    {
     "acteur": "Inconnu",
-    "admission_reason": "Radio Free Dom rapporte le 17 décembre 2026 que la Communauté intercommunale Réunion Est (CIREST) informe ses habitants d’une intrusion malveillante détectée sur les serveurs d’un prestataire hébergeant le logiciel utilisé pour l’attribution des bacs à ordures ménagères. L’action cyber et le lien avec un service métier d’une collectivité réunionnaise identifiée sont donc explicitement documentés. Le jour exact de l’intrusion n’est pas publié au-delà de la mention « cette semaine » ; la date retenue est celle du signalement public.",
-    "impact_connu": "L’intrusion concerne les serveurs hébergeant le logiciel utilisé par la CIREST pour gérer l’attribution des bacs à ordures ménagères. Les données traitées comprennent notamment les noms, adresses postales et numéros de téléphone des habitants. Selon les premières constatations communiquées par le prestataire et relayées par la collectivité, aucune violation de données personnelles n’a été constatée. Aucune interruption de service, exfiltration ou ampleur technique n’est publiée.",
+    "admission_reason": "Le 17 décembre 2026, la CIREST publie sous sa signature qu’une intrusion malveillante a été détectée dans la semaine sur les serveurs de son prestataire chargé du logiciel d’attribution des bacs poubelles. Cette communication directe de la collectivité, relayée par Zinfos974, établit l’action cyber et son lien avec un service métier réunionnais identifié. Une référence publique de GESBAC identifie la CIREST comme utilisatrice de ce logiciel, mais aucune source consultée ne nomme explicitement GESBAC comme le prestataire touché dans l’incident communiqué le 17 décembre ; ce rapprochement n’est donc pas retenu comme une identification confirmée. Le jour exact de l’intrusion n’est pas publié au-delà de la mention « cette semaine » ; la date du record reste celle du signalement public.",
+    "impact_connu": "L’intrusion concerne les serveurs hébergeant le logiciel utilisé par la CIREST pour gérer l’attribution des bacs à ordures ménagères. Les données traitées comprennent notamment les noms, adresses postales et numéros de téléphone des habitants. Selon les premières constatations communiquées par le prestataire et relayées par la collectivité, aucune violation de données personnelles n’a été constatée. Les références publiques de GESBAC confirment que la CIREST utilise ce logiciel, sans établir que l’incident annoncé par la CIREST est celui rapporté séparément chez GESBAC. Aucune interruption de service, exfiltration ou ampleur technique n’est publiée pour le périmètre CIREST.",
     "localisation": "Territoire de la CIREST (Réunion Est)",
     "score": 100,
     "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
@@ -2822,11 +2960,29 @@
    }
   ],
   "summary_paragraphs": [
-   "Le 17 décembre 2026, la CIREST a informé les habitants d’une intrusion malveillante survenue dans la semaine chez le prestataire hébergeant son logiciel de gestion des bacs à ordures. Le périmètre réunionnais est direct et le lien avec le service métier de la collectivité est explicite, ce qui justifie l’admission en ACCEPTED comme incident tiers. Les premières vérifications n’ont pas mis en évidence de fuite de données personnelles ; le jour précis de l’intrusion, le prestataire, le vecteur et l’ampleur technique ne sont pas publics."
+   "Le 17 décembre 2026, la CIREST a directement informé les habitants d’une intrusion malveillante survenue dans la semaine chez le prestataire hébergeant son logiciel de gestion des bacs poubelles. Le périmètre réunionnais est direct et le lien avec le service métier de la collectivité est explicite. Une référence officielle de GESBAC documente que la CIREST utilise son logiciel, mais ni la CIREST ni les sources sur l’incident ne nomment le prestataire : l’identité de GESBAC n’est donc pas attribuée à cet incident. Les premières vérifications n’ont pas mis en évidence de violation des noms, adresses et numéros de téléphone traités ; le jour précis de l’intrusion, le vecteur et l’ampleur technique ne sont pas publics."
   ],
   "version": 3
  },
  "INC-3173BCCAEC20": {
+  "display_summary": "",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-31BA4CBC96BC": {
   "display_summary": "",
   "sensitive_data": {
    "types": [
@@ -2898,6 +3054,35 @@
   ],
   "version": 3
  },
+ "INC-324275A18798": {
+  "display_summary": "Des données liées aux installations de Kimai de plusieurs organisations suisses sont concernées par une fuite attribuée au piratage de JM Contactless.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données de santé"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Le piratage de JM Contactless est à l’origine d’une fuite concernant des données issues d’installations de Kimai de plusieurs organisations suisses.",
+   "L’analyse a identifié 446 adresses e-mail distinctes et plusieurs dizaines de milliers de relevés de travail, de janvier 2020 à juillet 2026."
+  ],
+  "version": 3
+ },
  "INC-3263F96D8340": {
   "display_summary": "Des informations de réservation de clients de The Peninsula Hotels ont été compromises lors d’un incident chez un prestataire informatique.",
   "summary_paragraphs": [
@@ -2922,6 +3107,27 @@
  "INC-32E392ADD672": {
   "display_summary": "Des noms, prénoms et adresses postales de patients de plusieurs laboratoires du groupe Inovie ont été exposés via un incident chez le prestataire Maileva.",
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-32E81ECB5EFF": {
+  "display_summary": "Un pirate revendique la diffusion d’une archive attribuée à Unis-Cité.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Un pirate a mis en ligne une archive attribuée à Unis-Cité, sans confirmation de l’origine exacte des fichiers.",
+   "L’auteur revendique 21 664 PDF ; un document témoin expose notamment des noms, des dates de présence et des coordonnées bancaires."
+  ],
   "version": 3
  },
  "INC-33227ADF66C4": {
@@ -3615,6 +3821,11 @@
   ],
   "version": 3
  },
+ "INC-409B4C8283B9": {
+  "display_summary": "Cycletyres (via Yotpo)",
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-409E26876A2B": {
   "display_summary": "FootballMinigames : un hacker revendique 22 074 utilisateurs en fuite",
   "sensitive_data": {
@@ -3727,7 +3938,7 @@
   "version": 3
  },
  "INC-42722EA8CD54": {
-  "display_summary": "Des accès non autorisés ont concerné les données du service de paiement de Paymium exploité par Powens.",
+  "display_summary": "Paymium (via Powens)",
   "sensitive_data": {
    "types": [
     {
@@ -3741,10 +3952,7 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [
-   "Des accès non autorisés ont visé en octobre 2026 les données du service de paiement de Paymium exploité par son prestataire Powens.",
-   "Les données potentiellement consultées incluent des identités, des informations de paiement et les IBAN bénéficiaires de Paymium."
-  ],
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-428941FDD31E": {
@@ -3763,6 +3971,11 @@
   "summary_paragraphs": [
    "À confirmer — perturbation réelle des services numériques et téléphoniques de la CSSM à Mayotte, attribuée dans sa communication à un incident de sécurité informatique détecté au niveau national. Le lien technique direct avec les vulnérabilités évoquées dans la presse n’est pas établi et aucune compromission locale n’est démontrée."
   ],
+  "version": 3
+ },
+ "INC-42E92C9BC6EC": {
+  "display_summary": "Lecyclo (via Yotpo)",
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-42EC20D224C2": {
@@ -4383,6 +4596,14 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-4DB092208DBD": {
+  "display_summary": "Une cyberattaque a fortement perturbé le site Internet du Journal du Dimanche.",
+  "summary_paragraphs": [
+   "Le Journal du Dimanche confirme avoir été victime d’une cyberattaque, qui a perturbé son site Internet et l’accès aux articles.",
+   "La rédaction indique que ses équipes techniques se sont mobilisées pour rétablir le site."
+  ],
+  "version": 3
+ },
  "INC-4E2FB6FCEC4B": {
   "display_summary": "Optic 2000 (via Essilor)",
   "summary_paragraphs": [],
@@ -4635,6 +4856,32 @@
   ],
   "version": 3
  },
+ "INC-537B6420437B": {
+  "display_summary": "Fédération des magistrats, des enseignants et du personnel de l'État du Valais (FMEP)",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "claimed",
+     "value": "mots de passe"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-543C15348C6D": {
   "display_summary": "",
   "regional_watch": [
@@ -4689,6 +4936,24 @@
   "summary_paragraphs": [
    "Un utilisateur nommé « Syrv4x » a publié le 2 octobre 2026 une base présentée comme provenant de FitnessBoutique et proposée à la vente."
   ],
+  "version": 3
+ },
+ "INC-5611ADC224D9": {
+  "display_summary": "",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-5615883899C8": {
@@ -5064,6 +5329,14 @@
   ],
   "version": 3
  },
+ "INC-5B3023ACB985": {
+  "display_summary": "Des données personnelles et fiscales d’adhérents et donateurs de TDAH France ont été diffusées sur un forum cybercriminel.",
+  "summary_paragraphs": [
+   "Des données personnelles et fiscales d’adhérents et donateurs de TDAH France ont été diffusées sur un forum cybercriminel.",
+   "Les revendications portent notamment sur deux bases de données et environ 60 000 documents PDF."
+  ],
+  "version": 3
+ },
  "INC-5B46AA1EFE08": {
   "display_summary": "Izilo confirme l’exposition de certaines données personnelles de ses usagers suite à une cyberattaque visant son prestataire Maileva.",
   "summary_paragraphs": [
@@ -5159,6 +5432,14 @@
   "summary_paragraphs": [
    "Des attaquants revendiquent détenir des données concernant jusqu’à 18 millions de personnes et 14 millions de plaques d’immatriculation liées à Auto-Planning.",
    "Une demande de rançon est évoquée par les revendiquants."
+  ],
+  "version": 3
+ },
+ "INC-5D3881C8C36E": {
+  "display_summary": "Un tiers non autorisé a temporairement accédé aux systèmes informatiques d’Unigift.",
+  "summary_paragraphs": [
+   "Un tiers non autorisé a temporairement accédé aux systèmes informatiques d’Unigift.",
+   "Les données potentiellement consultées comprennent des coordonnées et des informations relatives aux commandes ; l’étendue reste inconnue."
   ],
   "version": 3
  },
@@ -5540,6 +5821,24 @@
   ],
   "version": 3
  },
+ "INC-649CE91A374D": {
+  "display_summary": "SPF Finances (Belgique)",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-64DA2F389DA8": {
   "display_summary": "La Bonne App signale une violation de données personnelles liée à un incident chez l'un de ses sous-traitants détecté le 29 octobre 2026.",
   "summary_paragraphs": [
@@ -5560,6 +5859,19 @@
   "summary_paragraphs": [
    "BonjourLaFuite signale une fuite de données concernant Mistertemp Group.",
    "Les données indiquées comprennent : Nom, prénom ; Adresse email ; Numéro de téléphone ; Nationalité."
+  ],
+  "version": 3
+ },
+ "INC-651A40F084BE": {
+  "display_summary": "Le Creuset (via Yotpo)",
+  "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-657121D480C6": {
+  "display_summary": "BonjourLaFuite signale une fuite de données concernant Native Instruments.",
+  "summary_paragraphs": [
+   "BonjourLaFuite signale une fuite de données concernant Native Instruments.",
+   "Les données indiquées comprennent : Nom, prénom ; Adresse postale ; Adresse email ; Numéro de série de license."
   ],
   "version": 3
  },
@@ -6886,6 +7198,16 @@
   ],
   "version": 3
  },
+ "INC-79748BFD5BC5": {
+  "display_summary": "Passage du Désir : les achats intimes de ses clients exposés après une cyberattaque",
+  "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-79D7D1C7D1B0": {
+  "display_summary": "",
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-7A3DBAD8E723": {
   "display_summary": "Le laboratoire Novabio signale un incident sur son Système Qualité avec une possible fuite de données personnelles et médicales.",
   "sensitive_data": {
@@ -6909,6 +7231,11 @@
  },
  "INC-7AAA2E982784": {
   "display_summary": "Carrefour : des données clients exposées après la cyberattaque de son prestataire",
+  "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-7AF663D35E6B": {
+  "display_summary": "",
   "summary_paragraphs": [],
   "version": 3
  },
@@ -7069,6 +7396,14 @@
   ],
   "version": 3
  },
+ "INC-7C3CC2B09C09": {
+  "display_summary": "Un incident chez Xpollens a potentiellement exposé des données personnelles et bancaires de clients de Bitstack.",
+  "summary_paragraphs": [
+   "Un incident chez son prestataire Xpollens a potentiellement exposé des données personnelles et bancaires de clients de Bitstack.",
+   "Les données potentiellement exposées incluent les noms, coordonnées, dates de naissance, IBAN et soldes de comptes Xpollens."
+  ],
+  "version": 3
+ },
  "INC-7C4CE8753559": {
   "display_summary": "",
   "summary_paragraphs": [],
@@ -7112,6 +7447,37 @@
   "summary_paragraphs": [
    "Des groupes revendiquent avoir compromis le site piecesauto-online.fr et menacent de publier des données clients si une rançon n'est pas payée.",
    "Des captures d’écran montrent des extraits de base de données comprenant noms, adresses, emails, téléphones et un champ relatif aux mots de passe."
+  ],
+  "version": 3
+ },
+ "INC-7E16255A03EB": {
+  "display_summary": "Une archive diffusée par un cybercriminel contient des données de clients de NumeriPharm, dont des informations de santé.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG",
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "claimed",
+     "value": "données de santé"
+    },
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG",
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "reported",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Un cybercriminel a diffusé une archive contenant des données de clients de NumeriPharm.",
+   "Les données exposées comprennent notamment des informations de santé, des coordonnées et des historiques d’achat."
   ],
   "version": 3
  },
@@ -7500,6 +7866,14 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-861CE9B00510": {
+  "display_summary": "Des données de clients de Patagonia pourraient avoir été dérobées lors d’un incident chez son prestataire Yotpo.",
+  "summary_paragraphs": [
+   "Un tiers non autorisé a pénétré dans un système de Yotpo et téléchargé des données concernant potentiellement des clients de Patagonia.",
+   "Les données potentiellement concernées comprennent les noms, emails, pays de résidence, numéros de commande et détails des articles commandés."
+  ],
+  "version": 3
+ },
  "INC-86A0E3F1856E": {
   "display_summary": "Terranota : près de 43 000 personnes exposées via leurs dossiers immobiliers",
   "summary_paragraphs": [],
@@ -7742,6 +8116,14 @@
   ],
   "version": 3
  },
+ "INC-881D9FD00908": {
+  "display_summary": "Des données de candidats de Maison Thiriet ont potentiellement été compromises après un accès non autorisé au logiciel de recrutement de Flatchr.",
+  "summary_paragraphs": [
+   "Un tiers non autorisé a accédé à des fiches de candidats dans le logiciel de recrutement de Flatchr, prestataire de Maison Thiriet.",
+   "Les données concernées peuvent inclure les coordonnées, le parcours professionnel et des informations sur les candidatures."
+  ],
+  "version": 3
+ },
  "INC-888568CD87E5": {
   "display_summary": "YouVape victime d’une cyberattaque : les coordonnées de ses clients en fuite",
   "summary_paragraphs": [],
@@ -7860,6 +8242,14 @@
   },
   "summary_paragraphs": [
    "Un pirate affirme avoir publié des extraits de fichiers liés au site lempreintedubois.fr et revendique 622 Mo de données et des millions de lignes."
+  ],
+  "version": 3
+ },
+ "INC-8A5D62E380B4": {
+  "display_summary": "E.Leclerc confirme un accès non autorisé à une base contenant des données personnelles associées aux cartes de fidélité.",
+  "summary_paragraphs": [
+   "E.Leclerc indique qu’un accès non autorisé à une base de données de clients a été identifié le 18 décembre 2026.",
+   "Les données compromises comprennent notamment les identités, coordonnées, dates de naissance et numéros de cartes de fidélité."
   ],
   "version": 3
  },
@@ -8560,6 +8950,11 @@
   ],
   "version": 3
  },
+ "INC-949575CA5FD3": {
+  "display_summary": "Le Journal du Dimanche (JDD)",
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-9530031CAC81": {
   "display_summary": "Wanda Collection (via Arobases)",
   "sensitive_data": {
@@ -8645,6 +9040,24 @@
   ],
   "version": 3
  },
+ "INC-97A312CDBE73": {
+  "display_summary": "Grand Albigeois (via GESBAC)",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "reported",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-97FA50893EAD": {
   "display_summary": "BonjourLaFuite signale une fuite de données concernant Devesset.",
   "summary_paragraphs": [
@@ -8675,7 +9088,15 @@
   "version": 3
  },
  "INC-992315755B61": {
-  "display_summary": "",
+  "display_summary": "Le Rassemblement national confirme une cyberattaque ayant entraîné la divulgation de données personnelles d’adhérents.",
+  "summary_paragraphs": [
+   "Le Rassemblement national confirme une cyberattaque ayant divulgué des données personnelles de certains adhérents.",
+   "L’incident a touché un outil de gestion des adhésions et ne concerne pas l’intégralité du fichier d’adhérents."
+  ],
+  "version": 3
+ },
+ "INC-9926C7F68267": {
+  "display_summary": "Les Sables d'Olonne Agglomération (via GESBAC)",
   "summary_paragraphs": [],
   "version": 3
  },
@@ -8790,6 +9211,32 @@
   ],
   "version": 3
  },
+ "INC-9BD2596375E6": {
+  "display_summary": "",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-9C168C6CAA9A": {
   "display_summary": "BonjourLaFuite signale une fuite de données concernant Direction générale de la cohésion sociale.",
   "summary_paragraphs": [
@@ -8869,6 +9316,14 @@
  "INC-9DAFF99A5D75": {
   "display_summary": "",
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-9DB78C14F451": {
+  "display_summary": "BonjourLaFuite signale une fuite de données concernant Cycle Tyres.",
+  "summary_paragraphs": [
+   "BonjourLaFuite signale une fuite de données concernant Cycle Tyres.",
+   "Les données indiquées comprennent : Adresse email ; Ville ; Référence client ; Détails des commandes."
+  ],
   "version": 3
  },
  "INC-9DB850186703": {
@@ -9099,6 +9554,28 @@
   "summary_paragraphs": [
    "La mairie a suspendu temporairement son site après avoir détecté un incident de cybersécurité le 15 décembre 2026.",
    "La nature, l’origine et l’étendue éventuelle de l’incident n’ont pas été communiquées."
+  ],
+  "version": 3
+ },
+ "INC-A383CB5B9D3A": {
+  "display_summary": "Une fuite de données concernant le tunnel du Grand-Saint-Bernard a été revendiquée par le groupe Ven0m.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG",
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Le tunnel du Grand-Saint-Bernard est concerné par une fuite de données revendiquée par le groupe Ven0m.",
+   "L’article indique que l’origine serait la compromission d’un prestataire, selon Ven0m ; le lien n’a pas été confirmé."
   ],
   "version": 3
  },
@@ -9877,6 +10354,14 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-AE30F754FD68": {
+  "display_summary": "Une cyberattaque contre Nurtik a entraîné la copie de fichiers de contacts de l’office de tourisme de Fouesnant-les Glénan.",
+  "summary_paragraphs": [
+   "L’office de tourisme de Fouesnant-les Glénan confirme une fuite de données après une cyberattaque chez son prestataire informatique.",
+   "Les informations potentiellement compromises comprennent les noms, coordonnées, villes et pays de résidence, ainsi que les noms de sociétés."
+  ],
+  "version": 3
+ },
  "INC-AE4B3CED8F6F": {
   "display_summary": "",
   "summary_paragraphs": [
@@ -10286,6 +10771,27 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-B39A7863C93C": {
+  "display_summary": "Des données de la FMEP et de la commune de Liddes sont concernées par des revendications de fuite liées à l’attaque de JM Contactless.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "reported",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Une archive attribuée à la FMEP, contenant notamment des données de ses membres et le code source de son application, a été diffusée par Ven0m.",
+   "Ven0m revendique aussi une fuite de données de la commune de Liddes, mais son périmètre reste à confirmer."
+  ],
+  "version": 3
+ },
  "INC-B3B6AF621359": {
   "display_summary": "Le collectif BlackHatSect0r revendique l'exfiltration de 84 340 comptes et milliers de documents chez Mégalis Bretagne.",
   "sensitive_data": {
@@ -10552,6 +11058,24 @@
   "summary_paragraphs": [
    "Injecteur affirme détenir l’intégralité d’une base de données d’environ 110 000 personnes et des ordonnances, documents d’assurance et accès informatiques."
   ],
+  "version": 3
+ },
+ "INC-B78E11C4FAB9": {
+  "display_summary": "Bijouterie Salam (via Arobases)",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-B7A187FB027A": {
@@ -10942,6 +11466,14 @@
   "summary_paragraphs": [
    "ChimeraZ revendique une nouvelle base liée à l'Agence de services et de paiement contenant 31 028 lignes et 29 611 personnes.",
    "FrenchBreaches précise que ces chiffres proviennent de la revendication et n'ont pas été vérifiés dans leur intégralité."
+  ],
+  "version": 3
+ },
+ "INC-BC0B81DE66FA": {
+  "display_summary": "L’Université de Bâle confirme le vol d’environ 54 000 enregistrements personnels.",
+  "summary_paragraphs": [
+   "L’Université de Bâle confirme le vol d’environ 54 000 enregistrements personnels.",
+   "L’incident concerne exclusivement son portail de recherche Universe, dont l’accès a été immédiatement bloqué."
   ],
   "version": 3
  },
@@ -11611,6 +12143,14 @@
   ],
   "version": 3
  },
+ "INC-C9463F5B63A8": {
+  "display_summary": "Des données de clients de la boutique en ligne Birkenstock ont été dérobées lors d’une cyberattaque visant un prestataire externe.",
+  "summary_paragraphs": [
+   "Un tiers non autorisé a téléchargé des données de clients de la boutique en ligne Birkenstock depuis les systèmes d’un prestataire.",
+   "Les données dérobées comprennent les noms, adresses email, dates et numéros de commande, ainsi que les noms des produits achetés."
+  ],
+  "version": 3
+ },
  "INC-C9555CC45431": {
   "display_summary": "MonSiteAssuré (Entoria)",
   "sensitive_data": {
@@ -11829,6 +12369,13 @@
   "summary_paragraphs": [
    "Réassurez-moi indique que des données ont été extraites le 13 septembre 2026.",
    "L’accès non autorisé a visé un outil utilisé par Réassurez-moi, puis l’entreprise affirme avoir interrompu cet accès et sécurisé ses systèmes."
+  ],
+  "version": 3
+ },
+ "INC-CCD0EF5A4454": {
+  "display_summary": "Rolex confirme l’extraction de données personnelles de clients après une intrusion dans ses systèmes informatiques.",
+  "summary_paragraphs": [
+   "Un individu non autorisé a accédé aux systèmes informatiques de Rolex et en a extrait des données personnelles de clients."
   ],
   "version": 3
  },
@@ -12092,6 +12639,11 @@
   "version": 3
  },
  "INC-CFD41FB9FF44": {
+  "display_summary": "",
+  "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-D00ECBEE56C6": {
   "display_summary": "",
   "summary_paragraphs": [],
   "version": 3
@@ -12862,7 +13414,7 @@
   "version": 3
  },
  "INC-DCD15D2C8EC1": {
-  "display_summary": "Delcampe confirme le téléchargement non autorisé de fichiers contenant des données personnelles de certains utilisateurs les 5-6 novembre 2026.",
+  "display_summary": "Delcampe : les adresses et les achats de collectionneurs dérobés lors d’une cyberattaque",
   "sensitive_data": {
    "types": [
     {
@@ -12885,7 +13437,7 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Des fichiers contenant des noms, adresses postales et détails d'achats ont été téléchargés sans autorisation."
+   "Des fichiers contenant des données personnelles ont été téléchargés sans autorisation dans la nuit du 5 au 6 novembre 2026."
   ],
   "version": 3
  },
@@ -13066,6 +13618,14 @@
   ],
   "version": 3
  },
+ "INC-E0C32AB84953": {
+  "display_summary": "Des données personnelles de clients de La Clusaz ont été exposées lors d’une cyberattaque visant son prestataire informatique.",
+  "summary_paragraphs": [
+   "Les données de clients de La Clusaz ont été exposées après une cyberattaque chez son prestataire informatique.",
+   "Les données potentiellement consultées et copiées incluent les coordonnées, les historiques de commandes et les numéros de forfaits."
+  ],
+  "version": 3
+ },
  "INC-E0EEEF2A5AA2": {
   "display_summary": "OpenCode piraté : les clés API OpenAI, Anthropic et Google exposées",
   "summary_paragraphs": [],
@@ -13073,6 +13633,32 @@
  },
  "INC-E121703F85E9": {
   "display_summary": "",
+  "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-E1294521FDEC": {
+  "display_summary": "",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "confirmed",
+     "value": "données bancaires"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
   "summary_paragraphs": [],
   "version": 3
  },
@@ -13145,8 +13731,21 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-E31D88CCE73C": {
+  "display_summary": "Qilin revendique une cyberattaque contre l’Office public de l'habitat d'Aubervilliers, sans confirmation officielle.",
+  "summary_paragraphs": [
+   "Qilin a revendiqué une cyberattaque contre l’Office public de l'habitat d'Aubervilliers ; l’incident n’est pas confirmé officiellement.",
+   "Le volume et la nature des informations éventuellement dérobées n’ont pas pu être établis."
+  ],
+  "version": 3
+ },
  "INC-E3AE583C7002": {
   "display_summary": "Double Counter (Discord)",
+  "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-E3C96AB85D08": {
+  "display_summary": "",
   "summary_paragraphs": [],
   "version": 3
  },
@@ -13209,6 +13808,14 @@
   ],
   "version": 3
  },
+ "INC-E63F6D072473": {
+  "display_summary": "BonjourLaFuite signale une fuite de données concernant Le Cyclo.",
+  "summary_paragraphs": [
+   "BonjourLaFuite signale une fuite de données concernant Le Cyclo.",
+   "Les données indiquées comprennent : Adresse email ; Numéro de téléphone ; Référence client ; Détails des commandes."
+  ],
+  "version": 3
+ },
  "INC-E67015756A95": {
   "display_summary": "Une fuite de 971 420 enregistrements est revendiquée contre l'AFPA, contenant des données personnelles vendues par un acteur se nommant xMetah.",
   "summary_paragraphs": [
@@ -13258,6 +13865,14 @@
  "INC-E717FF10B0D7": {
   "display_summary": "Jacquie et Michel (Rencontres Coquines)",
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-E749F13BDD6F": {
+  "display_summary": "Eurostar signale un accès non autorisé à une application informatique fournie par un prestataire.",
+  "summary_paragraphs": [
+   "Eurostar a détecté une activité non autorisée sur une application fournie par un prestataire informatique.",
+   "Des données personnelles et des informations de voyage pourraient avoir été compromises ; l’exfiltration reste à établir."
+  ],
   "version": 3
  },
  "INC-E7EECFC58978": {

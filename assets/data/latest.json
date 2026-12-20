@@ -1,6 +1,1279 @@
 [
  {
   "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-20",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-E749F13BDD6F",
+  "location": "France métropolitaine",
+  "org": "Eurostar",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Transport / Logistique",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Transport",
+   "evidence_url": "https://frenchbreaches.com/alertes/eurostar-mxvu0jwi0nmwai30",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/eurostar-mxvu0jwi0nmwai30"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Eurostar signale un accès non autorisé à une application informatique fournie par un prestataire.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-20",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-BC0B81DE66FA",
+  "location": "France métropolitaine",
+  "org": "Université de Bâle",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Éducation / Formation",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Université de Bâle",
+   "evidence_url": "https://frenchbreaches.com/alertes/universit-de-b-le-universit-t-basel-mxv0y3l8glfnbvrkbou",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/universit-de-b-le-universit-t-basel-mxv0y3l8glfnbvrkbou"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "L’Université de Bâle confirme le vol d’environ 54 000 enregistrements personnels.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-20",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-881D9FD00908",
+  "location": "Inconnu",
+  "org": "Maison Thiriet",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/maison-thiriet-des-donnees-rh-exposees-apres-une-cyberattaque/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Des données de candidats de Maison Thiriet ont potentiellement été compromises après un accès non autorisé au logiciel de recrutement de Flatchr.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-20",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-5D3881C8C36E",
+  "location": "France métropolitaine",
+  "org": "Unigift",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/unigift-mxv0zft4hkdr508h4kc",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/unigift-mxv0zft4hkdr508h4kc"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Un tiers non autorisé a temporairement accédé aux systèmes informatiques d’Unigift.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-20",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-32E81ECB5EFF",
+  "location": "Inconnu",
+  "org": "Unis-Cité",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Association / Syndicat",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Fondée en 1994, Unis-Cité est une association française spécialisée dans l’accompagnement des jeunes en Service Civique.",
+   "evidence_url": "https://www.cyberattaque.org/unis-cite-un-hacker-diffuse-plus-de-21-000-documents-confidentiels/",
+   "reason": "SEMANTIC_ACTIVITY_MATCH",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/unis-cite-un-hacker-diffuse-plus-de-21-000-documents-confidentiels/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Un pirate revendique la diffusion d’une archive attribuée à Unis-Cité.",
+  "threat": "Phishing / fraude",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-20",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-21D2A1690B1F",
+  "location": "France métropolitaine",
+  "org": "JM Contactless",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Technologie",
+   "evidence_url": "https://frenchbreaches.com/alertes/jm-contactless-mxv8dig6yhf9q9do59k",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/jm-contactless-mxv8dig6yhf9q9do59k"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des cybercriminels revendiquent la diffusion d’une archive attribuée à JM Contactless, sans confirmation indépendante de l’ampleur de la fuite.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-E63F6D072473",
+  "location": "France métropolitaine",
+  "org": "Le Cyclo",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/le-cyclo.png"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE"
+  ],
+  "summary": "BonjourLaFuite signale une fuite de données concernant Le Cyclo.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-E31D88CCE73C",
+  "location": "France métropolitaine",
+  "org": "Office Public de l'Habitat d'Aubervilliers",
+  "organisation_links": [
+   "https://www.oph-aubervilliers.fr"
+  ],
+  "personal_data_exposed": false,
+  "sector": "Construction / BTP",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "L'Office public de l'habitat d'Aubervilliers assure la gestion de logements sociaux et accompagne les locataires dans leurs démarches administratives. [étiquette source écartée : public]",
+   "evidence_url": "https://frenchbreaches.com/alertes/office-public-de-l-habitat-d-aubervilliers-mxv8ajkmu75rrk6a5m9",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/office-public-de-l-habitat-d-aubervilliers-mxv8ajkmu75rrk6a5m9"
+   },
+   {
+    "label": "ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion",
+    "source": "RANSOMWARE_LIVE",
+    "url": "http://ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion/site/blog?uuid=165bf9cd-449e-4b34-9b81-6987ed41373d"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES",
+   "RANSOMWARE_LIVE"
+  ],
+  "summary": "Qilin revendique une cyberattaque contre l’Office public de l'habitat d'Aubervilliers, sans confirmation officielle.",
+  "threat": "Ransomware",
+  "threat_status": {
+   "status": "claimed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-E1294521FDEC",
+  "location": "France métropolitaine",
+  "org": "Solidaris Brabant",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Administration / Collectivité",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Solidaris Brabant est une importante mutualité belge active dans la région de Bruxelles-Capitale et dans le Brabant flamand. [étiquette source écartée : Santé]",
+   "evidence_url": "https://frenchbreaches.com/alertes/solidaris-brabant-mxuffqouxgyjsb2unm",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/solidaris-brabant-mxuffqouxgyjsb2unm"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-D00ECBEE56C6",
+  "location": "France métropolitaine",
+  "org": "Equipièce",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/equipi-ce-mxtwt2d5ngsrtfgl7v",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/equipi-ce-mxtwt2d5ngsrtfgl7v"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-CCD0EF5A4454",
+  "location": "France métropolitaine",
+  "org": "Omega",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/rolex-mxuee6owgxjj0jyro1v",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/rolex-mxuee6owgxjj0jyro1v"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Rolex confirme l’extraction de données personnelles de clients après une intrusion dans ses systèmes informatiques.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-C9463F5B63A8",
+  "location": "France métropolitaine",
+  "org": "Birkenstock",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/birkenstock.png"
+   },
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/birkenstock-les-donnees-personnelles-et-les-commandes-de-ses-clients-derobees-lors-dune-cyberattaque/"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Des données de clients de la boutique en ligne Birkenstock ont été dérobées lors d’une cyberattaque visant un prestataire externe.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-B78E11C4FAB9",
+  "location": "France métropolitaine",
+  "org": "Bijouterie Salam",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "La Bijouterie Salam, spécialisée dans la vente de bijoux en or, en argent et en pierres précieuses, est concernée par une nouvelle revendication de fuite de données ce samedi 19 décembre 2026.",
+   "evidence_url": "https://frenchbreaches.com/alertes/bijouterie-salam-via-arobases-mxuj2f125stfb38qa88",
+   "reason": "SEMANTIC_ACTIVITY_MATCH",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/bijouterie-salam-via-arobases-mxuj2f125stfb38qa88"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Bijouterie Salam (via Arobases)",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-B39A7863C93C",
+  "location": "Inconnu",
+  "org": "Valais",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Association / Syndicat",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "La FMEP représente les intérêts professionnels, économiques et sociaux des magistrats, des enseignants et du personnel de l’État du Valais, en Suisse.",
+   "evidence_url": "https://www.cyberattaque.org/valais-les-donnees-des-employes-de-letat-en-fuite-apres-une-cyberattaque/",
+   "reason": "SEMANTIC_ACTIVITY_MATCH",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/valais-les-donnees-des-employes-de-letat-en-fuite-apres-une-cyberattaque/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Des données de la FMEP et de la commune de Liddes sont concernées par des revendications de fuite liées à l’attaque de JM Contactless.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-AE30F754FD68",
+  "location": "France métropolitaine",
+  "org": "Office de tourisme de Fouesnant-les Glénan",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Hébergement / Tourisme / Restauration",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Office de tourisme de Fouesnant-les Glénan",
+   "evidence_url": "https://frenchbreaches.com/alertes/office-de-tourisme-de-fouesnant-les-gl-nan-via-nurtik-mxuy3uvcj4tsvxtrtio",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/office-de-tourisme-de-fouesnant-les-gl-nan-via-nurtik-mxuy3uvcj4tsvxtrtio"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Une cyberattaque contre Nurtik a entraîné la copie de fichiers de contacts de l’office de tourisme de Fouesnant-les Glénan.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-A383CB5B9D3A",
+  "location": "France métropolitaine",
+  "org": "Tunnel du Grand-Saint-Bernard",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Administration / Collectivité",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "public",
+   "evidence_url": "https://frenchbreaches.com/alertes/tunnel-du-grand-saint-bernard-tgsb-sisex-mxuyhyh6sdzerzsydk",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/tunnel-du-grand-saint-bernard-les-donnees-sensibles-de-la-salle-de-commande-exposees-apres-une-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/tunnel-du-grand-saint-bernard-tgsb-sisex-mxuyhyh6sdzerzsydk"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Une fuite de données concernant le tunnel du Grand-Saint-Bernard a été revendiquée par le groupe Ven0m.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-9DB78C14F451",
+  "location": "France métropolitaine",
+  "org": "Cycle Tyres",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/cycle-tyres.png"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE"
+  ],
+  "summary": "BonjourLaFuite signale une fuite de données concernant Cycle Tyres.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-9BD2596375E6",
+  "location": "France métropolitaine",
+  "org": "C-Négoce",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "C-Négoce est une entreprise familiale française spécialisée dans la vente de pierres naturelles et de matériaux destinés à l'aménagement intérieur et extérieur, auprès des particuliers et des professionnels.",
+   "evidence_url": "https://frenchbreaches.com/alertes/c-n-goce-mxucx9ulxz116a9qqf",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/c-n-goce-mxucx9ulxz116a9qqf"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-97A312CDBE73",
+  "location": "France métropolitaine",
+  "org": "Grand Albigeois",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Administration / Collectivité",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "public",
+   "evidence_url": "https://frenchbreaches.com/alertes/grand-albigeois-via-gesbac-mxtsv0txh52u20mzvag",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/grand-albigeois-via-gesbac-mxtsv0txh52u20mzvag"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Grand Albigeois (via GESBAC)",
+  "threat": "Inconnu",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-949575CA5FD3",
+  "location": "France métropolitaine",
+  "org": "Le Journal du Dimanche",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/le-journal-du-dimanche-jdd-mxuxw75e2esrmv9y3g5"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Le Journal du Dimanche (JDD)",
+  "threat": "Inconnu",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-8A5D62E380B4",
+  "location": "France métropolitaine",
+  "org": "E.Leclerc",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/e-leclerc-mxuc76npl6lxrx7i2jp",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/e-leclerc-les-cartes-de-fidelite-au-coeur-dune-nouvelle-fuite-de-donnees/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/e-leclerc-mxuc76npl6lxrx7i2jp"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "E.Leclerc confirme un accès non autorisé à une base contenant des données personnelles associées aux cartes de fidélité.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-861CE9B00510",
+  "location": "France métropolitaine",
+  "org": "Patagonia",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/patagonia.png"
+   },
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/patagonia-les-achats-de-ses-clients-entre-les-mains-de-hackers/"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Des données de clients de Patagonia pourraient avoir été dérobées lors d’un incident chez son prestataire Yotpo.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-7E16255A03EB",
+  "location": "France métropolitaine",
+  "org": "NumeriPharm",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "evidence": "Administration / Collectivité | Santé",
+   "reason": "SOURCE_SECTOR_CONFLICT",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/numeripharm-les-traitements-et-antecedents-medicaux-de-ses-clients-en-fuite/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/numeripharm-mxud2ssbio5bor4k79"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Une archive diffusée par un cybercriminel contient des données de clients de NumeriPharm, dont des informations de santé.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-79D7D1C7D1B0",
+  "location": "France métropolitaine",
+  "org": "bpost",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Administration / Collectivité",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "public",
+   "evidence_url": "https://frenchbreaches.com/alertes/bpost-mxusjj5x3t2ohv4dnme",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/bpost-mxusjj5x3t2ohv4dnme"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Inconnu",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-651A40F084BE",
+  "location": "France métropolitaine",
+  "org": "Le Creuset",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/le-creuset-via-yotpo-mxtss6rlybdo846l0g",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/le-creuset-via-yotpo-mxtss6rlybdo846l0g"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Le Creuset (via Yotpo)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-5611ADC224D9",
+  "location": "France métropolitaine",
+  "org": "Zoomalia",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/zoomalia-mxtpregho7pz3w7ihyg",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/zoomalia-mxtpregho7pz3w7ihyg"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-537B6420437B",
+  "location": "France métropolitaine",
+  "org": "Fédération des magistrats, des enseignants et du personnel de l'État du Valais",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Administration / Collectivité",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "public",
+   "evidence_url": "https://frenchbreaches.com/alertes/f-d-ration-des-magistrats-des-enseignants-et-du-personnel-de-l-tat-du-valais-fmep-mxuyp6adbr3r46eou3u",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/f-d-ration-des-magistrats-des-enseignants-et-du-personnel-de-l-tat-du-valais-fmep-mxuyp6adbr3r46eou3u"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Fédération des magistrats, des enseignants et du personnel de l'État du Valais (FMEP)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-4DB092208DBD",
+  "location": "Inconnu",
+  "org": "Journal du Dimanche",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/le-journal-du-dimanche-confirme-avoir-ete-victime-dune-cyberattaque/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Une cyberattaque a fortement perturbé le site Internet du Journal du Dimanche.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-42E92C9BC6EC",
+  "location": "France métropolitaine",
+  "org": "Lecyclo",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/lecyclo-via-yotpo-mxtmf66ght9mnydtyec",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/lecyclo-via-yotpo-mxtmf66ght9mnydtyec"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Lecyclo (via Yotpo)",
+  "threat": "Inconnu",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-409B4C8283B9",
+  "location": "France métropolitaine",
+  "org": "Cycletyres",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/cycletyres-via-yotpo-mxtmlxk4sq1zl4lod8j",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/cycletyres-via-yotpo-mxtmlxk4sq1zl4lod8j"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Cycletyres (via Yotpo)",
+  "threat": "Inconnu",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-324275A18798",
+  "location": "France métropolitaine",
+  "org": "Kimai Valais",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Administration / Collectivité",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "public",
+   "evidence_url": "https://frenchbreaches.com/alertes/kimai-valais-jm-contactless-mxuyw7aa1un3lguxk7",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/kimai-valais-jm-contactless-mxuyw7aa1un3lguxk7"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des données liées aux installations de Kimai de plusieurs organisations suisses sont concernées par une fuite attribuée au piratage de JM Contactless.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-31BA4CBC96BC",
+  "location": "France métropolitaine",
+  "org": "Rasoir Expert",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Rasoir Expert est une boutique en ligne française spécialisée dans la commercialisation de produits de rasage, d'accessoires pour la barbe et de produits de soins pour hommes et femmes.",
+   "evidence_url": "https://frenchbreaches.com/alertes/rasoir-expert-mxucrpl1abtfusq7aoc",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/rasoir-expert-mxucrpl1abtfusq7aoc"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-1892ECD67AA5",
+  "location": "France métropolitaine",
+  "org": "Leclerc",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/leclerc.png"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE"
+  ],
+  "summary": "BonjourLaFuite signale une fuite de données concernant Leclerc.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-176CEC82A81C",
+  "location": "France métropolitaine",
+  "org": "Mairie de Thiverval-Grignon",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Administration / Collectivité",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Mairie de Thiverval-Grignon",
+   "evidence_url": "https://frenchbreaches.com/alertes/mairie-de-thiverval-grignon-mxude2oodhve9xrft5l",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/mairie-de-thiverval-grignon-mxude2oodhve9xrft5l"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-12A9711C5CF4",
+  "location": "France métropolitaine",
+  "org": "Challenge Diffusion",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/challenge-diffusion-via-arobases-mxujbn596t0znbil2we",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/challenge-diffusion-plus-de-78-000-adresses-email-en-fuite-apres-une-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/challenge-diffusion-via-arobases-mxujbn596t0znbil2we"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Une archive revendiquée comme provenant de Challenge Diffusion expose des données de comptes clients et des historiques commerciaux.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-114E61A12640",
+  "location": "France métropolitaine",
+  "org": "Wylson et Fuchsia Paris",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/wylson-et-fuchsia-paris-via-arobases-mxujm7l8wugags9jnu",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/wylson-et-fuchsia-paris-via-arobases-mxujm7l8wugags9jnu"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Wylson et Fuchsia Paris (via Arobases)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-04F5B7F39A32",
+  "location": "France métropolitaine",
+  "org": "Rolex",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "welovewatches.fr",
+    "source": "BONJOURLAFUITE",
+    "url": "https://www.welovewatches.fr/rolex-france-alerte-ses-contacts-apres-un-vol-de-donnees-personnelles.html"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE"
+  ],
+  "summary": "BonjourLaFuite signale une fuite de données concernant Rolex.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-18",
   "high_sensitivity_data_exposed": false,
@@ -28,6 +1301,40 @@
    "FRENCHBREACHES"
   ],
   "summary": "Des pirates revendiquent une cyberattaque contre le lycée Jean Moulin de Béziers et la divulgation de documents et d’identifiants.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-18",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-E3C96AB85D08",
+  "location": "France métropolitaine",
+  "org": "Transa",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/transa-mxufe0f7hll5ueevn1h",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/transa-mxufe0f7hll5ueevn1h"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -267,6 +1574,71 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-18",
   "high_sensitivity_data_exposed": false,
+  "id": "INC-9926C7F68267",
+  "location": "France métropolitaine",
+  "org": "Les Sables d'Olonne Agglomération",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Administration / Collectivité",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "public",
+   "evidence_url": "https://frenchbreaches.com/alertes/les-sables-d-olonne-agglom-ration-via-gesbac-mxtlc2uqiwbdgz44li",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/les-sables-d-olonne-agglom-ration-via-gesbac-mxtlc2uqiwbdgz44li"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Les Sables d'Olonne Agglomération (via GESBAC)",
+  "threat": "Inconnu",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-18",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-7C3CC2B09C09",
+  "location": "Inconnu",
+  "org": "Bitstack",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/bitstack-les-iban-et-soldes-de-comptes-de-ses-clients-menaces-apres-un-incident-chez-xpollens/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Un incident chez Xpollens a potentiellement exposé des données personnelles et bancaires de clients de Bitstack.",
+  "threat": "Incident tiers",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-18",
+  "high_sensitivity_data_exposed": false,
   "id": "INC-7B60793A4F7E",
   "location": "France métropolitaine",
   "org": "Rotorgeeks",
@@ -294,6 +1666,52 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-18",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-79748BFD5BC5",
+  "location": "France métropolitaine",
+  "org": "Passage du désir",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/passage-du-d-sir-via-yotpo-mxt3sv36t5iehn9n",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/passage-desir.jpg"
+   },
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/passage-du-desir-les-achats-intimes-de-ses-clients-exposes-apres-une-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/passage-du-d-sir-via-yotpo-mxt3sv36t5iehn9n"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Passage du Désir : les achats intimes de ses clients exposés après une cyberattaque",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
   }
  },
  {
@@ -369,6 +1787,71 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-18",
   "high_sensitivity_data_exposed": false,
+  "id": "INC-657121D480C6",
+  "location": "France métropolitaine",
+  "org": "Native Instruments",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/native-instruments.png"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE"
+  ],
+  "summary": "BonjourLaFuite signale une fuite de données concernant Native Instruments.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-18",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-649CE91A374D",
+  "location": "France métropolitaine",
+  "org": "SPF Finances",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Administration / Collectivité",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "public",
+   "evidence_url": "https://frenchbreaches.com/alertes/spf-finances-belgique-mxtc8fk7j2wpx9dy",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/spf-finances-belgique-mxtc8fk7j2wpx9dy"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "SPF Finances (Belgique)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-18",
+  "high_sensitivity_data_exposed": false,
   "id": "INC-62F2B2DC8741",
   "location": "France métropolitaine",
   "org": "ICP-Texinfine",
@@ -393,6 +1876,49 @@
    "FRENCHBREACHES"
   ],
   "summary": "Un pirate affirme avoir divulgué plus de 2,1 millions d’enregistrements liés à ICP-Texinfine.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-18",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-5B3023ACB985",
+  "location": "France métropolitaine",
+  "org": "TDAH France",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Santé",
+  "sector_status": {
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Administration / Collectivité"
+   ],
+   "evidence": "Créée en 2002 et reconnue d’utilité publique depuis 2019, HyperSupers TDAH France est une association française qui accompagne les enfants, les adultes et les familles concernés par le trouble du déficit de l’attention avec ou sans hyperactivité (TDAH).",
+   "evidence_url": "https://www.cyberattaque.org/tdah-france-plus-de-100-000-enregistrements-et-des-milliers-de-recus-fiscaux-en-fuite/",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/tdah-france-plus-de-100-000-enregistrements-et-des-milliers-de-recus-fiscaux-en-fuite/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/tdah-france-mxt7whp2ipfpbrx41kh"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des données personnelles et fiscales d’adhérents et donateurs de TDAH France ont été diffusées sur un forum cybercriminel.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "reported"
@@ -460,7 +1986,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Des accès non autorisés ont concerné les données du service de paiement de Paymium exploité par Powens.",
+  "summary": "Paymium (via Powens)",
   "threat": "Inconnu",
   "threat_status": {
    "status": "unknown"
@@ -569,11 +2095,47 @@
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-18",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-18920EE02A24",
+  "location": "France métropolitaine",
+  "org": "Xpollens",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Finance / Assurance",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Finance",
+   "evidence_url": "https://frenchbreaches.com/alertes/xpollens-bitstack-mxt9gazik090a77vm3q",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/xpollens-bitstack-mxt9gazik090a77vm3q"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Xpollens (Bitstack)",
+  "threat": "Inconnu",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-18",
   "high_sensitivity_data_exposed": false,
   "id": "INC-15A23C6D4C5B",
   "location": "France métropolitaine",
   "org": "Lpo Jean Moulin Beziers",
-  "organisation_links": [],
+  "organisation_links": [
+   "https://jean-moulin-beziers.mon-ent-occitanie.fr"
+  ],
   "personal_data_exposed": false,
   "sector": "Éducation / Formation",
   "sector_status": {
@@ -631,6 +2193,46 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-18",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-01BA2564E655",
+  "location": "France métropolitaine",
+  "org": "Les Jours",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Culture / Médias / Loisirs",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Fondé en 2016, Les Jours est un média indépendant français proposant des enquêtes et des reportages sous la forme de séries journalistiques accessibles par abonnement.",
+   "evidence_url": "https://frenchbreaches.com/alertes/les-jours-mxv87o4uocug1k663a",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/les-jours.png"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/les-jours-mxv87o4uocug1k663a"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Les Jours confirme une cyberattaque ayant pu exposer des données de lecteurs.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
   }
  },
  {
@@ -1688,7 +3290,7 @@
  },
  {
   "admission": "ACCEPTED",
-  "admission_reason": "Radio Free Dom rapporte le 17 décembre 2026 que la Communauté intercommunale Réunion Est (CIREST) informe ses habitants d’une intrusion malveillante détectée sur les serveurs d’un prestataire hébergeant le logiciel utilisé pour l’attribution des bacs à ordures ménagères. L’action cyber et le lien avec un service métier d’une collectivité réunionnaise identifiée sont donc explicitement documentés. Le jour exact de l’intrusion n’est pas publié au-delà de la mention « cette semaine » ; la date retenue est celle du signalement public.",
+  "admission_reason": "Le 17 décembre 2026, la CIREST publie sous sa signature qu’une intrusion malveillante a été détectée dans la semaine sur les serveurs de son prestataire chargé du logiciel d’attribution des bacs poubelles. Cette communication directe de la collectivité, relayée par Zinfos974, établit l’action cyber et son lien avec un service métier réunionnais identifié. Une référence publique de GESBAC identifie la CIREST comme utilisatrice de ce logiciel, mais aucune source consultée ne nomme explicitement GESBAC comme le prestataire touché dans l’incident communiqué le 17 décembre ; ce rapprochement n’est donc pas retenu comme une identification confirmée. Le jour exact de l’intrusion n’est pas publié au-delà de la mention « cette semaine » ; la date du record reste celle du signalement public.",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-17",
   "high_sensitivity_data_exposed": false,
@@ -1710,6 +3312,16 @@
     "label": "freedom.fr",
     "source": "VEILLE_LLM",
     "url": "https://freedom.fr/cirest-une-intrusion-informatique-detectee-chez-un-prestataire/"
+   },
+   {
+    "label": "zinfos974.com",
+    "source": "VEILLE_LLM",
+    "url": "https://www.zinfos974.com/bacs-poubelles-intrusion-informatique-chez-un-prestataire-de-la-cirest/"
+   },
+   {
+    "label": "gesbac.fr",
+    "source": "VEILLE_LLM",
+    "url": "https://www.gesbac.fr/quelques-references.html"
    }
   ],
   "sources": [
@@ -2825,6 +4437,40 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-16",
   "high_sensitivity_data_exposed": false,
+  "id": "INC-14EB12EB195F",
+  "location": "France métropolitaine",
+  "org": "CONSUEL",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Le CONSUEL est un organisme français reconnu d'utilité publique chargé de vérifier la conformité des installations électriques, notamment dans le cadre de leur raccordement au réseau de distribution.",
+   "evidence_url": "https://frenchbreaches.com/alertes/consuel-mxuslp49xffi47mmuf",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/consuel-mxuslp49xffi47mmuf"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-16",
+  "high_sensitivity_data_exposed": false,
   "id": "INC-0B7F33BCC0EE",
   "location": "France métropolitaine",
   "org": "Stade Rennais",
@@ -3340,6 +4986,40 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-15",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-233C52AA0751",
+  "location": "France métropolitaine",
+  "org": "Institut scientifique de service public",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Administration / Collectivité",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "public",
+   "evidence_url": "https://frenchbreaches.com/alertes/institut-scientifique-de-service-public-issep-mxuiedhyc01jzgoka4q",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/institut-scientifique-de-service-public-issep-mxuiedhyc01jzgoka4q"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Institut scientifique de service public (ISSeP)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
   }
  },
  {
@@ -4931,6 +6611,40 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-11",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-7AF663D35E6B",
+  "location": "France métropolitaine",
+  "org": "Nalo",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Finance / Assurance",
+  "sector_status": {
+   "confidence": 0.9,
+   "evidence": "Contrats d’assurance-vie et plateforme d’épargne",
+   "evidence_url": "https://frenchbreaches.com/alertes/nalo-mxkg5g2wu7ydv1e4d2j",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/nalo-mxtb6avrstm4akwfezm"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
   }
  },
  {
@@ -9224,6 +10938,49 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-02",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-E0C32AB84953",
+  "location": "France métropolitaine",
+  "org": "La Clusaz",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Sport",
+  "sector_status": {
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Commerce / Distribution"
+   ],
+   "evidence": "Située au cœur du massif des Aravis, La Clusaz est l’une des stations emblématiques des Alpes françaises, avec 125 kilomètres de pistes répartis sur cinq massifs.",
+   "evidence_url": "https://www.cyberattaque.org/la-clusaz-les-donnees-des-skieurs-exposees-apres-une-cyberattaque/",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/la-clusaz-les-donnees-des-skieurs-exposees-apres-une-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/la-clusaz-via-e-liberty-mxuxms46anafbd94ejs"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des données personnelles de clients de La Clusaz ont été exposées lors d’une cyberattaque visant son prestataire informatique.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
   }
  },
  {
@@ -14485,328 +16242,6 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-11-20",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-92AB96FF60E2",
-  "location": "France métropolitaine",
-  "org": "Alla France",
-  "organisation_links": [
-   "https://allafrance.com"
-  ],
-  "personal_data_exposed": false,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "everestndkvzcibcje2cqxhre2hmmybl3rn2gwzwsblz7gx6uryn5rad.onion",
-    "source": "RANSOMWARE_LIVE",
-    "url": "http://everestndkvzcibcje2cqxhre2hmmybl3rn2gwzwsblz7gx6uryn5rad.onion/news/alla-france"
-   }
-  ],
-  "sources": [
-   "RANSOMWARE_LIVE"
-  ],
-  "summary": "",
-  "threat": "Ransomware",
-  "threat_status": {
-   "status": "claimed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-11-20",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-90BFE045863E",
-  "location": "France métropolitaine",
-  "org": "Dedoles",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.9,
-   "evidence": "Marque spécialisée dans la vente de chaussettes, de vêtements et d’accessoires",
-   "evidence_url": "https://www.cyberattaque.org/cyberattaque-chez-dedoles-pres-de-cinq-ans-de-donnees-clients-derobees/",
-   "reason": "REFERENCE_EXACT",
-   "status": "referenced"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/cyberattaque-chez-dedoles-pres-de-cinq-ans-de-donnees-clients-derobees/"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/dedoles-via-ui42-mxiuf6crrlcygiopumi"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG",
-   "FRENCHBREACHES"
-  ],
-  "summary": "Dedoles signale une fuite de près de cinq ans de données clients suite à une intrusion chez son ancien prestataire informatique.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-11-20",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-7034161374E4",
-  "location": "Inconnu",
-  "org": "Banque Delubac",
-  "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/banque-delubac-des-pirates-echouent-a-voler-de-largent-mais-derobent-des-donnees-clients/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Banque Delubac : des pirates échouent à voler de l’argent, mais dérobent des données clients",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-11-20",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-1B5A941300C6",
-  "location": "Inconnu",
-  "org": "Maileva",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Services aux entreprises",
-  "sector_status": {
-   "confidence": 0.9,
-   "evidence": "Prestataire d’envoi de documents pour le compte d’entreprises",
-   "evidence_url": "https://www.lapostegroupe.com/fr/actualite/cyberattaque-de-maileva-ce-quil-faut-savoir",
-   "reason": "REFERENCE_EXACT",
-   "status": "referenced"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/maileva-les-revelations-exclusives-du-hacker-presume-de-la-poste/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Maileva : les révélations exclusives du hacker présumé de La Poste",
-  "threat": "Ransomware",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-11-20",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-02F4A8DC2225",
-  "location": "France métropolitaine",
-  "org": "Seazon",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Hébergement / Tourisme / Restauration",
-  "sector_status": {
-   "confidence": 0.8,
-   "discarded_source_labels": [
-    "Commerce / Distribution"
-   ],
-   "evidence": "Seazon, le service français de livraison de repas appartenant à FoodChéri, confirme avoir été victime d’une cyberattaque ayant entraîné le vol de données personnelles de ses clients.",
-   "evidence_url": "https://www.cyberattaque.org/seazon-victime-dune-cyberattaque-les-donnees-personnelles-et-mots-de-passe-des-clients-de-foodcheri-exposes/",
-   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "BonjourLaFuite",
-    "source": "BONJOURLAFUITE",
-    "url": "https://bonjourlafuite.eu.org/img/seazon.png"
-   },
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/seazon-victime-dune-cyberattaque-les-donnees-personnelles-et-mots-de-passe-des-clients-de-foodcheri-exposes/"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/seazon-mwpcomhzc6ka3vashji"
-   }
-  ],
-  "sources": [
-   "BONJOURLAFUITE",
-   "CYBERATTAQUE_ORG",
-   "FRENCHBREACHES"
-  ],
-  "summary": "Seazon confirme une cyberattaque ayant entraîné l'extraction de données personnelles et de mots de passe hachés de ses clients.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-11-19",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-FE86CACC1DDC",
-  "location": "France métropolitaine",
-  "org": "Piz'wich Data Breach",
-  "organisation_links": [
-   "https://pizwich.com"
-  ],
-  "personal_data_exposed": false,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "yhgphvfgaecacgtlbn67u7yfhafe6evnj4gs4s2oyb3hzjnlhq45azqd.onion",
-    "source": "RANSOMWARE_LIVE",
-    "url": "http://yhgphvfgaecacgtlbn67u7yfhafe6evnj4gs4s2oyb3hzjnlhq45azqd.onion/blog/view/1795086268412852961_PG9grdpq"
-   }
-  ],
-  "sources": [
-   "RANSOMWARE_LIVE"
-  ],
-  "summary": "",
-  "threat": "Ransomware",
-  "threat_status": {
-   "status": "claimed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-11-19",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-C26BA353F22F",
-  "location": "France métropolitaine",
-  "org": "AlloBébé",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.9,
-   "evidence": "Boutique en ligne spécialisée dans les articles de puériculture",
-   "evidence_url": "https://www.allobebe.fr/",
-   "reason": "REFERENCE_EXACT",
-   "status": "referenced"
-  },
-  "source_links": [
-   {
-    "label": "BonjourLaFuite",
-    "source": "BONJOURLAFUITE",
-    "url": "https://bonjourlafuite.eu.org/img/allobebe.jpeg"
-   }
-  ],
-  "sources": [
-   "BONJOURLAFUITE"
-  ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant AlloBébé.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-11-19",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-8168A79DB6EB",
-  "location": "France métropolitaine",
-  "org": "Rahma TV",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Culture / Médias / Loisirs",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Rahma TV est une plateforme francophone de contenus vidéo et d'enseignements religieux consacrés au Coran. [étiquette source écartée : Commerce]",
-   "evidence_url": "https://frenchbreaches.com/alertes/rahma-tv-mwmsirnsl6pcm9dbybs",
-   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/rahma-tv-mwmsirnsl6pcm9dbybs"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Rahma TV fait l'objet d'une revendication de fuite de données concernant 691 utilisateurs, incluant adresses e-mail et numéros de téléphone.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-11-19",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-3EA97975134D",
-  "location": "Inconnu",
-  "org": "Godot & Fils",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Fondée en 1933, Godot & Fils est une enseigne française spécialisée dans le négoce de métaux précieux, la numismatique et le change de devises.",
-   "evidence_url": "https://www.cyberattaque.org/godot-fils-apres-une-cyberattaque-des-clients-depouilles-de-centaines-de-milliers-deuros-en-or/",
-   "reason": "ACTIVITY_RULE",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/godot-fils-apres-une-cyberattaque-des-clients-depouilles-de-centaines-de-milliers-deuros-en-or/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Godot & Fils : après une cyberattaque, des clients dépouillés de centaines de milliers d’euros en or",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "reported"
   }
  }
 ]
