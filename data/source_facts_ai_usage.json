@@ -1,121 +1,130 @@
 {
   "abstained_field_cache_hits": 0,
-  "accepted_field_cache_hits": 41,
-  "accepted_field_rate": 0.7434,
+  "accepted_field_cache_hits": 15,
+  "accepted_field_rate": 0.6104,
   "activity_pairs": {
     "accepted": {
-      "from_cache": 2,
-      "from_call": 6,
-      "total": 8
+      "from_cache": 3,
+      "from_call": 2,
+      "total": 5
     },
     "deferred": {
       "from_cache": 0,
       "from_call": 0,
-      "total": 3
+      "total": 2
     },
     "rejected": {
       "from_cache": 0,
-      "from_call": 12,
-      "total": 12
+      "from_call": 7,
+      "total": 7
     },
-    "requested": 23
+    "rejected_exhausted": {
+      "from_cache": 0,
+      "from_call": 1,
+      "total": 1
+    },
+    "requested": 15
   },
-  "average_duration_seconds": 2.701,
+  "average_duration_seconds": 2.75,
   "cache_format": "source-facts-ai-field-cache-v1",
-  "cache_hits": 8,
-  "calls_attempted": 30,
-  "calls_budget_blocked": 38,
+  "cache_hits": 0,
+  "calls_attempted": 26,
+  "calls_budget_blocked": 11,
   "calls_failed": 0,
-  "calls_success": 30,
-  "cost_per_accepted_field_usd": 0.00013627,
+  "calls_success": 26,
+  "cost_per_accepted_field_usd": 0.00021011,
   "disabled_reason": "",
   "effective_model": "gpt-6-luna",
   "enabled": true,
   "error_reasons": {},
-  "estimated_cost_usd": 0.011447,
-  "evidence_failures": 7,
-  "field_cache_hits": 41,
+  "estimated_cost_usd": 0.009875,
+  "evidence_failures": 11,
+  "field_cache_hits": 15,
   "field_outcomes": {
-    "accepted": 84,
-    "miss": 7,
-    "rejected": 22
+    "abstained": 3,
+    "accepted": 47,
+    "miss": 11,
+    "rejected": 14,
+    "rejected_exhausted": 2
   },
   "field_outcomes_by_name": {
     "activity_description": {
-      "accepted": 8,
-      "rejected": 10
+      "accepted": 2,
+      "rejected": 7,
+      "rejected_exhausted": 1
     },
     "activity_sector_match": {
-      "accepted": 6,
-      "rejected": 12
+      "accepted": 2,
+      "rejected": 7,
+      "rejected_exhausted": 1
     },
     "incident_summary": {
-      "accepted": 25,
-      "miss": 1
+      "accepted": 17
     },
     "summary": {
-      "accepted": 25,
+      "accepted": 19,
       "miss": 1
     },
     "threat_candidate": {
-      "accepted": 20,
-      "miss": 5
+      "abstained": 3,
+      "accepted": 7,
+      "miss": 10
     }
   },
   "fields_invalidated": 0,
   "fields_requested": {
-    "activity_description": 18,
-    "activity_sector_match": 18,
-    "incident_summary": 26,
-    "summary": 26,
-    "threat_candidate": 25
+    "activity_description": 10,
+    "activity_sector_match": 10,
+    "incident_summary": 17,
+    "summary": 20,
+    "threat_candidate": 20
   },
   "fields_requested_new": {
-    "activity_description": 18,
-    "activity_sector_match": 18,
-    "incident_summary": 26,
-    "summary": 26,
-    "threat_candidate": 25
+    "activity_description": 10,
+    "activity_sector_match": 10,
+    "incident_summary": 17,
+    "summary": 20,
+    "threat_candidate": 20
   },
-  "final_acceptance_rate": 0.7434,
-  "final_accepted": 84,
-  "healthy_abstentions": 0,
+  "final_acceptance_rate": 0.6104,
+  "final_accepted": 47,
+  "healthy_abstentions": 3,
   "http_429": 0,
   "http_5xx": 0,
-  "initial_acceptance_rate": 0.6814,
-  "initial_accepted": 77,
-  "input_tokens": 78023,
-  "items_eligible": 76,
-  "items_fully_cached": 8,
-  "items_partially_cached": 7,
+  "initial_acceptance_rate": 0.5584,
+  "initial_accepted": 43,
+  "input_tokens": 72437,
+  "items_eligible": 37,
+  "items_fully_cached": 0,
+  "items_partially_cached": 4,
   "items_skipped_no_missing_fields": 0,
-  "items_would_call": 68,
+  "items_would_call": 37,
   "legacy_field_cache_hits": 0,
   "legacy_null_migrations": 0,
   "legacy_null_skips": 0,
-  "max_duration_seconds": 5.183,
+  "max_duration_seconds": 6.51,
   "model": "gpt-6-luna",
-  "output_tokens": 10471,
-  "p50_duration_seconds": 2.648,
-  "p95_duration_seconds": 4.959,
+  "output_tokens": 6739,
+  "p50_duration_seconds": 2.187,
+  "p95_duration_seconds": 4.403,
   "prompt_version": "2026-09-11.source-facts.20",
   "rejected_field_cache_hits": 0,
-  "repair_attempted": 16,
-  "repair_cost_usd": 0.00101362,
-  "repair_deterministic_success": 7,
-  "repair_eligible": 16,
-  "repair_failed": 9,
+  "repair_attempted": 17,
+  "repair_cost_usd": 0.00099645,
+  "repair_deterministic_success": 4,
+  "repair_eligible": 17,
+  "repair_failed": 13,
   "repair_llm_calls": 4,
   "repair_llm_success": 0,
   "requested_model": "gpt-6-luna",
   "retries": 0,
-  "run_id": "RUN-20261220T165610",
+  "run_id": "RUN-20261221T202250",
   "schema_version": "11",
-  "semantic_first_misses": 23,
-  "semantic_new_abstentions": 6,
+  "semantic_first_misses": 15,
+  "semantic_new_abstentions": 13,
   "semantic_recovered_on_retry": 0,
-  "semantic_retries": 0,
+  "semantic_retries": 5,
   "timeouts": 0,
-  "total_duration_seconds": 81.029,
-  "unsafe_proposals_rejected": 22
+  "total_duration_seconds": 71.497,
+  "unsafe_proposals_rejected": 14
 }
