@@ -5,20 +5,20 @@
       "Mayotte"
     ],
     "year": 2026,
-    "generated_at": "2026-12-24T09:20:19+04:00",
+    "generated_at": "2026-12-25T08:42:38+04:00",
     "record_count": 26,
     "accepted_count": 14,
     "candidate_count": 12,
     "schema": "cyberwatch-veille-v2",
     "watch_result": {
-      "new_incidents": 1,
+      "new_incidents": 0,
       "enriched_incidents": 1,
       "corrected_incidents": 0,
-      "note": "Veille du 24 décembre 2026 : intrusion chez Isautier ajoutée en ACCEPTED ; annonce du dépôt de plainte ajoutée au dossier E.Leclerc ; aucune correction. Les dates existantes et les autres dossiers, dont Jean Joly, sont conservés."
+      "note": "Veille du 25 décembre 2026 : aucun nouveau dossier ni correction. Le dossier Isautier est enrichi par la déclaration de la direction relayée le 24 décembre, confirmant une copie non autorisée et précisant la continuité de la production et la reprise des services internes. Les 25 autres dossiers sont inchangés."
     },
     "coverage": {
-      "method": "Veille du 24 décembre 2026 sur les publications publiques indexées à La Réunion et à Mayotte, priorité aux deux dernières semaines. Nouveaux signaux recherchés séparément des suivis, avec recherches ciblées sur les communiqués des victimes et autorités, puis la presse locale et les sources spécialisées. Documents examinés : LINFO.re et Zinfos974 pour Isautier et son site institutionnel pour l’activité ; Journal de Mayotte et L’Info Kwezi pour Mayotte ; communiqué CCIJP et résultats de RSF et FrenchBreaches pour le signal national. Suivis examinés notamment dans les publications CIREST/Zinfos974 et Free Dom, la FAQ et les articles E.Leclerc, dont Le Parisien, les résultats La Poste Groupe pour Maileva et la communication CSSM reprise par le Journal de Mayotte.",
-      "limitations": "La veille publique indexée n’est pas exhaustive. Isautier : aucun communiqué sur l’incident trouvé auprès du groupe ou des autorités ; Zinfos974 cite LINFO.re pour les détails techniques. Ni la nature des données téléchargées ni un chiffrement ne sont établis. La plainte E.Leclerc est annoncée à l’échelle de l’enseigne ; aucun décompte réunionnais n’est publié. La CCIJP confirme un vol de données, sans périmètre réunionnais ou mahorais établi dans les sources examinées. Aucun nouveau dossier admissible trouvé à Mayotte ; la publication CSSM du 22 octobre confirme l’indisponibilité locale déjà recensée, pas une compromission locale. Le lien entre GESBAC et l’incident déclaré par la CIREST reste non confirmé.",
+      "method": "Veille du 25 décembre 2026 sur La Réunion et Mayotte, priorité aux publications des deux dernières semaines. Nouveaux signaux examinés séparément des suivis : recherches ciblées dans les communications des autorités et des organisations, puis la presse locale et les sources cyber. Pour les nouveaux signaux, examen du communiqué du ministère de l’Intérieur sur HESPERIS, de l’article de Zinfos974 sur le télépaiement des contraventions et des résultats de la presse mahoraise (Journal de Mayotte, L’Info Kwezi). Pour les suivis, lecture des déclarations d’Isautier relayées par Imaz Press et Zinfos974 et recoupement avec les résultats de LINFO.re, FrenchBreaches et Fuites Infos ; vérifications ciblées également sur CIREST/GESBAC, E.Leclerc, Maileva, CSSM, BRED et SOS Oxygène.",
+      "limitations": "La recherche publique indexée n’est pas exhaustive. Aucun nouveau dossier admissible repéré sur les deux territoires. À propos d’Isautier, le groupe confirme la copie non autorisée, mais ne précise pas la nature, l’étendue ni le volume des données copiées ; aucun chiffrement ni diffusion publique ne sont établis. La suspension conservatoire du paiement des contraventions et les connexions suspectes visant HESPERIS ne documentent pas de données ou de systèmes réunionnais ou mahorais touchés. Pas de nouveau périmètre local établi pour E.Leclerc ou Maileva ; le rapprochement entre l’incident CIREST et GESBAC reste non confirmé.",
       "excluded_candidates": [
         {
           "organisation": "SFR — cyberattaque nationale de juillet 2026",
@@ -75,6 +75,14 @@
         {
           "organisation": "CCIJP — cyberattaque confirmée en décembre 2026",
           "reason": "Le communiqué de la Commission confirme le vol de données, mais les sources examinées ne documentent pas de données ou de systèmes de La Réunion ou de Mayotte dans le périmètre touché. https://ccijp.fr/la-commission-de-la-carte-de-presse-victime-dune-cyberattaque-ayant-entraine-le-vol-de-donnees-personnelles/"
+        },
+        {
+          "organisation": "ANTAI / amendes.gouv.fr — suspension conservatoire de décembre 2026",
+          "reason": "Zinfos974 rapporte le 25 décembre une suspension du télépaiement après une revendication. L’origine des données n’est pas établie dans les sources examinées, qui ne documentent aucun périmètre réunionnais ou mahorais touché. https://www.zinfos974.com/cyberattaque-presumee-le-paiement-en-ligne-des-contraventions-suspendu/"
+        },
+        {
+          "organisation": "Ministère de l’Intérieur / HESPERIS — signal du 24 décembre 2026",
+          "reason": "Le communiqué ministériel du 24 décembre confirme la détection de connexions suspectes et l’ouverture d’investigations, sans identifier de données ou de systèmes réunionnais ou mahorais touchés. https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion"
         }
       ],
       "unresolved_social_signals": [
@@ -612,22 +620,24 @@
       "date": "2026-12-18",
       "organisation": "Groupe Isautier",
       "admission": "ACCEPTED",
-      "admission_reason": "LINFO.re documente le 23 décembre une intrusion le 18 décembre dans le système informatique du groupe Isautier, entreprise identifiée et basée à Saint-Pierre de La Réunion. Zinfos974 relaie le dossier, notamment le dépôt d’une plainte et la saisine de l’OFAC. La qualification Intrusion est retenue ; le message de rançongiciel rapporté ne suffit pas à établir un chiffrement.",
+      "admission_reason": "LINFO.re a documenté le 23 décembre l’intrusion du 18 décembre chez le groupe Isautier, basé à Saint-Pierre. Le 24 décembre, la direction confirme la cyberattaque et la copie non autorisée de données dans une déclaration relayée par Imaz Press et Zinfos974. La qualification Intrusion est maintenue : le message de rançongiciel rapporté ne suffit pas à établir un chiffrement.",
       "territoire": "La Réunion",
       "localisation": "Saint-Pierre (implantation du groupe)",
       "secteur": "Industrie / Manufacture",
       "type_menace": "Intrusion",
       "acteur": "Inconnu",
-      "statut": "Intrusion documentée par la presse locale ; plainte et saisine de l’Office anti-cybercriminalité rapportées",
-      "score_cyberattaque": 90,
-      "impact_connu": "LINFO.re rapporte le téléchargement de plusieurs gigaoctets lors de l’intrusion. La nature des fichiers n’est pas précisée. Aucun chiffrement, aucune diffusion publique des fichiers ni aucune interruption d’activité ne sont établis par les sources consultées.",
+      "statut": "Cyberattaque et copie non autorisée de données confirmées par le groupe ; investigations en cours, autorités informées",
+      "score_cyberattaque": 100,
+      "impact_connu": "Le groupe confirme la copie non autorisée de certaines données, dont la nature et l’étendue restent à déterminer. LINFO.re avait rapporté le téléchargement de plusieurs gigaoctets ; ce volume n’est pas confirmé par le groupe. La production a été maintenue, les services internes ont repris le 21 décembre et aucun impact commercial significatif n’avait été constaté au 24 décembre. Le groupe indique avoir engagé l’information des personnes susceptibles d’être concernées. Aucun chiffrement ni diffusion publique des fichiers n’est établi.",
       "sources": [
         "https://www.linfo.re/la-reunion/faits-divers/saint-pierre-le-groupe-isautier-victime-d-une-cyberattaque",
         "https://www.zinfos974.com/cyberattaque-chez-isautier-plusieurs-gigaoctets-de-donnees-derobes-une-enquete-ouverte/",
-        "https://www.isautier.com/campagne-de-distillation-rhum-isautier/"
+        "https://www.isautier.com/campagne-de-distillation-rhum-isautier/",
+        "https://imazpress.com/toute-l-actu/groupe-isautier",
+        "https://www.zinfos974.com/le-groupe-isautier-victime-dune-cyberattaque-des-donnees-copiees/"
       ],
-      "synthese": "Le 23 décembre 2026, LINFO.re rapporte que le groupe Isautier a subi une intrusion le 18 décembre. D’après le média, un compte interne a été usurpé et plusieurs gigaoctets de données ont été téléchargés ; la nature de ces données reste inconnue. Zinfos974 reprend ces éléments. Une plainte auprès de la gendarmerie et la saisine de l’OFAC à La Réunion sont rapportées. Un message associé à un rançongiciel aurait été reçu, mais aucun chiffrement n’est établi.",
-      "evolution": "nouveau"
+      "synthese": "Le groupe Isautier confirme, dans une déclaration relayée le 24 décembre 2026, que la cyberattaque du 18 décembre a touché une partie de son système d’information et que des données ont été copiées sans autorisation. La production a été maintenue et les services internes ont repris le 21 décembre. Les autorités ont été informées et le groupe a engagé l’information des personnes potentiellement concernées. La nature et l’étendue des données restent à préciser. LINFO.re avait rapporté la saisine de l’OFAC après le dépôt d’une plainte auprès de la gendarmerie, ainsi qu’un message associé à un rançongiciel, sans preuve de chiffrement.",
+      "evolution": "enrichi"
     }
   ]
 }
