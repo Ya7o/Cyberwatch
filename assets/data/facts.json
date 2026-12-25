@@ -193,6 +193,27 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-025326981C1C": {
+  "display_summary": "My Little Box détecte un accès non autorisé à ses systèmes informatiques.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "My Little Box aurait détecté un accès non autorisé à ses systèmes informatiques le 23 décembre 2026.",
+   "Des adresses e-mail et des mots de passe sous forme protégée seraient concernés ; le nombre de comptes reste inconnu."
+  ],
+  "version": 3
+ },
  "INC-026EAF294728": {
   "display_summary": "Le CHU de Reims signale une exposition de données de patients liée à la cyberattaque de l'éditeur Softway Medical.",
   "summary_paragraphs": [],
@@ -206,26 +227,24 @@
   "version": 3
  },
  "INC-02AB88FDE67A": {
-  "display_summary": "BonjourLaFuite signale une fuite de données concernant Heymondo.",
+  "display_summary": "",
   "sensitive_data": {
    "types": [
     {
      "sources": [
+      "FRENCHBREACHES",
       "BONJOURLAFUITE"
      ],
      "specifics": [
       "Numéro de pièce d’identité"
      ],
-     "status": "unknown",
+     "status": "confirmed",
      "value": "pièces d'identité"
     }
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [
-   "BonjourLaFuite signale une fuite de données concernant Heymondo.",
-   "Les données indiquées comprennent : Nom, prénom ; Adresse email ; Numéro de pièce d’identité."
-  ],
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-02B6D96E8D86": {
@@ -463,6 +482,14 @@
  "INC-064521C052AC": {
   "display_summary": "60 Millions de consommateurs (via OPPER)",
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-066E7641301B": {
+  "display_summary": "Des données personnelles d’automobilistes lyonnais ont été compromises lors d’une cyberattaque chez le prestataire du stationnement résidentiel.",
+  "summary_paragraphs": [
+   "La Ville de Lyon confirme avoir été touchée par une intrusion informatique chez son prestataire chargé du stationnement résidentiel.",
+   "Les données bancaires et financières ne sont pas concernées, et aucune diffusion ou utilisation frauduleuse n’est confirmée."
+  ],
   "version": 3
  },
  "INC-068CAEB32D8C": {
@@ -857,10 +884,7 @@
  },
  "INC-0B70E3180DA5": {
   "display_summary": "Experience CRM confirme une fuite de données sur l’un de ses serveurs.",
-  "summary_paragraphs": [
-   "Experience CRM confirme avoir été victime d’une fuite de données sur l’un de ses serveurs.",
-   "Selon une source, des clients reçoivent sur WhatsApp des demandes de paiement frauduleuses contenant des informations réelles sur leurs réservations."
-  ],
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-0B7F33BCC0EE": {
@@ -1609,6 +1633,14 @@
   ],
   "version": 3
  },
+ "INC-173F276A6991": {
+  "display_summary": "DiviaMobilités confirme le vol de données personnelles de ses usagers liées au stationnement.",
+  "summary_paragraphs": [
+   "Un prestataire informatique a subi une cyberattaque les 20 et 21 décembre 2026, touchant les informations des clients du stationnement en voirie.",
+   "Les données dérobées comprennent les coordonnées et les plaques d'immatriculation des comptes professionnels ; le nombre de personnes concernées est inconnu."
+  ],
+  "version": 3
+ },
  "INC-176CEC82A81C": {
   "display_summary": "",
   "summary_paragraphs": [],
@@ -1651,6 +1683,14 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-1844EA26F2E3": {
+  "display_summary": "Des données personnelles de clients de l’aéroport de Nice ont été exposées chez son prestataire Isoskèle.",
+  "summary_paragraphs": [
+   "Une cyberattaque visant Isoskèle a exposé des données personnelles de certains clients de l’aéroport de Nice.",
+   "Les données exposées comprennent des identités, dates de naissance, coordonnées et références clients ; les données bancaires ne sont pas concernées."
+  ],
   "version": 3
  },
  "INC-18920EE02A24": {
@@ -4179,6 +4219,14 @@
   ],
   "version": 3
  },
+ "INC-3EB81995BCF1": {
+  "display_summary": "Les données de clients des Contamines-Montjoie pourraient avoir été consultées ou copiées lors d’une cyberattaque contre e-Liberty.",
+  "summary_paragraphs": [
+   "Les données de clients des Contamines-Montjoie pourraient avoir été dérobées lors d’un incident chez son prestataire e-Liberty.",
+   "Les données potentiellement concernées incluent les coordonnées des clients et leurs historiques de commandes ; les coordonnées bancaires ne le sont pas."
+  ],
+  "version": 3
+ },
  "INC-3EC4330A4E87": {
   "display_summary": "",
   "sensitive_data": {
@@ -4605,6 +4653,27 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-457A99FBF820": {
+  "display_summary": "SUEZ suspend des portails de services d’eau après une cyberattaque, sans exfiltration de données confirmée.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "pièces d'identité"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "SUEZ confirme une cyberattaque ayant entraîné la suspension de nombreux services numériques en France.",
+   "Au moins 24 portails étaient suspendus ; aucune exfiltration de données n'a été confirmée."
+  ],
+  "version": 3
+ },
  "INC-457E44B6C287": {
   "display_summary": "Kubii : un pirate accède aux données clients du spécialiste français du Raspberry Pi",
   "sensitive_data": {
@@ -4875,6 +4944,14 @@
   ],
   "version": 3
  },
+ "INC-4B678427FED2": {
+  "display_summary": "La page de paiement de FlexiSpot a été compromise et du code malveillant a été supprimé.",
+  "summary_paragraphs": [
+   "FlexiSpot a détecté une modification non autorisée de la configuration de sa page de paiement en ligne française.",
+   "Des tiers non autorisés auraient pu accéder aux informations personnelles et aux données complètes des cartes bancaires des acheteurs."
+  ],
+  "version": 3
+ },
  "INC-4B90FDB3D935": {
   "display_summary": "Clickoutil signale une intrusion ayant permis l'accès à une sauvegarde contenant des données personnelles et des informations de commandes.",
   "summary_paragraphs": [
@@ -4912,6 +4989,14 @@
   },
   "summary_paragraphs": [
    "Un pirate affirme avoir publié une annonce proposant à la vente une base de données présentée comme provenant du site subtil-diamant.com."
+  ],
+  "version": 3
+ },
+ "INC-4C48A2B305E4": {
+  "display_summary": "Isautier confirme la copie non autorisée de certaines données lors d’une cyberattaque.",
+  "summary_paragraphs": [
+   "Le groupe Isautier confirme avoir été victime d’une cyberattaque le 18 décembre 2026.",
+   "La nature des informations dérobées n’a pas encore été communiquée."
   ],
   "version": 3
  },
@@ -4989,6 +5074,11 @@
    "Le Conservatoire des Pays de la Loire a subi une intrusion dans une messagerie, susceptible d’avoir compromis des informations personnelles.",
    "Les investigations doivent déterminer si les données ont effectivement été dérobées ; le nombre de personnes touchées n’est pas communiqué."
   ],
+  "version": 3
+ },
+ "INC-4D7E34721255": {
+  "display_summary": "",
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-4D8969D804BE": {
@@ -5308,6 +5398,32 @@
   ],
   "version": 3
  },
+ "INC-529216D66257": {
+  "display_summary": "",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-5311F25BE34D": {
+  "display_summary": "TotalEnergies Belgique suspend son espace client après un accès non autorisé.",
+  "summary_paragraphs": [
+   "TotalEnergies Belgique a découvert un accès non autorisé à son espace client et l’a suspendu pour contenir l’incident.",
+   "L’entreprise indique que des données de clients pourraient avoir été compromises, mais une exfiltration reste à confirmer."
+  ],
+  "version": 3
+ },
  "INC-532728CD331E": {
   "display_summary": "Fournishop : 45 314 fiches clients et 40 982 mots de passe protégés par MD5 diffusés après une divulgation de données.",
   "sensitive_data": {
@@ -5477,6 +5593,24 @@
    "Le site internet de la mairie de Touget a été compromis et sa page d’accueil remplacée par un message politique visant Emmanuel Macron.",
    "La page porte également la signature « Hacked by GaSsPeR » et la capture consultée montre un defacement signé par un acteur utilisant le pseudonyme « GaSsPeR »."
   ],
+  "version": 3
+ },
+ "INC-5626B41E96B9": {
+  "display_summary": "",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-564DFD5234E5": {
@@ -6265,6 +6399,24 @@
   ],
   "version": 3
  },
+ "INC-607277883294": {
+  "display_summary": "",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-60A1CDA61EA7": {
   "display_summary": "La ville de Versailles (via Extenso)",
   "sensitive_data": {
@@ -7048,6 +7200,27 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-6B94062AB101": {
+  "display_summary": "L’incident chez le prestataire du stationnement résidentiel a perturbé temporairement le service de la Ville de Lyon.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "La Ville de Lyon signale une cyberattaque visant son prestataire informatique de stationnement résidentiel.",
+   "Des données d’identité, coordonnées, localisation et informations socio-économiques sont concernées."
+  ],
+  "version": 3
+ },
  "INC-6B9B8DCE2D22": {
   "display_summary": "PayPal a informé certains clients d’un incident de sécurité impliquant des données personnelles chez un prestataire tiers.",
   "summary_paragraphs": [
@@ -7216,6 +7389,14 @@
   "summary_paragraphs": [
    "Des pirates ont remplacé le formulaire de paiement entre le 26 et le 27 novembre pour intercepter des cartes bancaires avant leur transmission à Stripe.",
    "Les attaquants ont aussi accédé à des données personnelles: identités, dates de naissance, adresses, téléphones et historiques de commandes."
+  ],
+  "version": 3
+ },
+ "INC-6E33B80AD008": {
+  "display_summary": "Un hacker affirme détenir des données de consommateurs et de commandes liées à Clickeat.",
+  "summary_paragraphs": [
+   "Chimera affirme détenir des fichiers CSV provenant de l’environnement informatique de Clickeat.",
+   "L’analyse d’échantillons a trouvé des données de consommateurs et de commandes récentes, mais l’origine et les circonstances de l’extraction restent inconnues."
   ],
   "version": 3
  },
@@ -9149,6 +9330,11 @@
   ],
   "version": 3
  },
+ "INC-896EACA0D015": {
+  "display_summary": "Un hacker affirme détenir et proposer à la vente une base de données associée au site marchand maty.com.",
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-89D32A922F66": {
   "display_summary": "Santé au Travail en Cornouaille (via Maileva)",
   "summary_paragraphs": [
@@ -9288,6 +9474,14 @@
   "summary_paragraphs": [
    "Le PSG indique qu’un incident de cybersécurité a touché ses applications mobiles de billetterie.",
    "Les données potentiellement exposées incluent les noms, coordonnées, genre et dates de naissance des abonnés."
+  ],
+  "version": 3
+ },
+ "INC-8BFD3186C40C": {
+  "display_summary": "Vexy revendique détenir 5,66 Gio de données attribuées à Regard Caméra.",
+  "summary_paragraphs": [
+   "Le groupe Vexy a ajouté Regard Caméra à sa liste de victimes présumées et revendique une cyberattaque.",
+   "Vexy affirme détenir 5,66 Gio de données attribuées à l'association ; cette revendication n'a pas été vérifiée indépendamment."
   ],
   "version": 3
  },
@@ -9756,6 +9950,14 @@
  "INC-911E74AADDEB": {
   "display_summary": "Greffe du Tribunal de Paris : des adresses privées et données familiales de juges en fuite",
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-9125EF1F740C": {
+  "display_summary": "Un incident chez le prestataire Basware a potentiellement exposé des données liées aux partenaires de Bemove.",
+  "summary_paragraphs": [
+   "Bemove indique avoir été impactée par une cyberattaque chez son prestataire Basware.",
+   "Des données professionnelles, de facturation, de commandes et des coordonnées bancaires étaient potentiellement accessibles."
+  ],
   "version": 3
  },
  "INC-9132D5C112DC": {
@@ -10369,6 +10571,27 @@
   ],
   "version": 3
  },
+ "INC-9D551E471B55": {
+  "display_summary": "My Little Box suspend son site après une intrusion dans ses systèmes.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "My Little Box a découvert qu’une personne non autorisée avait accédé à ses systèmes informatiques.",
+   "Les adresses e-mail et mots de passe des clientes sont concernés ; le nombre de comptes compromis reste inconnu."
+  ],
+  "version": 3
+ },
  "INC-9D94800B90F1": {
   "display_summary": "Transporteur.com : 1 201 clients exposés sur le darkweb après une cyberattaque",
   "summary_paragraphs": [],
@@ -10883,7 +11106,7 @@
   "version": 3
  },
  "INC-A71C37DD1AE4": {
-  "display_summary": "Oxatis confirme une intrusion et le vol d'une partie de sa base de données affectant des boutiques hébergées sur sa plateforme.",
+  "display_summary": "Oxatis : le leader européen du e-commerce victime d’une cyberattaque",
   "sensitive_data": {
    "types": [
     {
@@ -10899,7 +11122,7 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Oxatis a subi une intrusion ayant entraîné le vol d'une partie de sa base de données, dont des données de boutiques hébergées."
+   "Oxatis reconnaît qu'un tiers non autorisé a copié une partie de sa base de données contenant des données personnelles, des mots de passe et des clés d'accès."
   ],
   "version": 3
  },
@@ -12363,6 +12586,14 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-B7D6E7C6B3D3": {
+  "display_summary": "Des données personnelles d’automobilistes dijonnais ont été extraites du service de stationnement en voirie.",
+  "summary_paragraphs": [
+   "Un prestataire informatique de Keolis Dijon Multimodalité a été victime d’une cyberattaque, entraînant le vol de données d’automobilistes dijonnais.",
+   "Les données dérobées comprennent noms, prénoms, adresses, téléphones et, pour les comptes professionnels, plaques d’immatriculation."
+  ],
+  "version": 3
+ },
  "INC-B7F0248C35F0": {
   "display_summary": "Le Parti communiste français victime d’une cyberattaque : près de 190 000 personnes exposées",
   "sensitive_data": {
@@ -12764,6 +12995,35 @@
   "summary_paragraphs": [
    "Un pirate revendique une base liée à Group-Activa.com avec 18 765 lignes; FrenchBreaches a analysé 18 764 enregistrements.",
    "FrenchBreaches estime qu'environ 10 758 personnes distinctes sont identifiables après déduplication des 18 764 enregistrements analysés."
+  ],
+  "version": 3
+ },
+ "INC-BB5A5BD2C7B9": {
+  "display_summary": "Un hacker affirme avoir diffusé plus de 2,7 millions de contraventions liées au site amendes.gouv.fr.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    },
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Angel_Batista affirme avoir dérobé et diffusé plus de 2,7 millions de contraventions liées au paiement en ligne des amendes.",
+   "La fuite revendiquée comprend des informations partielles sur les cartes bancaires dans environ 1,1 million de dossiers."
   ],
   "version": 3
  },
@@ -13733,10 +13993,8 @@
   "version": 3
  },
  "INC-CC2CEBC73078": {
-  "display_summary": "",
-  "summary_paragraphs": [
-   "Hotelnet, prestataire de solutions de réservation hôtelière, a été victime d'une cyberattaque le 25 novembre 2026."
-  ],
+  "display_summary": "Hotelnet, prestataire de solutions de réservation hôtelière, a été victime d’une cyberattaque.",
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-CC9731B28C94": {
@@ -14321,10 +14579,9 @@
   "version": 3
  },
  "INC-D5BCCB313089": {
-  "display_summary": "Yazio signale une intrusion mi-novembre 2026 ayant exposé des données de profil utilisateur, dont poids, taille et objectifs alimentaires.",
+  "display_summary": "Yazio : une cyberattaque expose le poids et les objectifs alimentaires de ses utilisateurs",
   "summary_paragraphs": [
-   "Un pirate a accédé à un environnement d’analyse interne à la mi-novembre 2026 via des identifiants techniques compromis.",
-   "Les données affectées comprennent adresses email, dates de naissance, poids, taille, objectifs alimentaires et informations liées à l’activité physique."
+   "Yazio indique qu'un tiers non autorisé a accédé à certaines données utilisateurs en exploitant des identifiants techniques compromis à la mi-novembre 2026."
   ],
   "version": 3
  },
@@ -14677,10 +14934,10 @@
   "version": 3
  },
  "INC-DB2A23FC2F3A": {
-  "display_summary": "Une archive attribuée à Amendes.gouv.fr contient plus de 2,7 millions de références d’amendes.",
+  "display_summary": "Une archive attribuée à Amendes.gouv.fr contient plus de 2,7 millions de références d’amendes distinctes.",
   "summary_paragraphs": [
-   "Un pirate revendique le vol de données attribuées à Amendes.gouv.fr ; la cyberattaque n’a pas été confirmée par les autorités.",
-   "L’analyse de l’archive recense plus de 2,7 millions de numéros d’amende distincts et des informations bancaires partielles."
+   "Un pirate revendique le vol de données attribuées à Amendes.gouv.fr ; l’origine de l’extraction reste à établir.",
+   "L’analyse de l’archive diffusée recense plus de 2,7 millions de numéros d’amende et des informations bancaires partielles."
   ],
   "version": 3
  },
@@ -15046,6 +15303,27 @@
   ],
   "version": 3
  },
+ "INC-DF99A289C4A2": {
+  "display_summary": "Bemove est concernée par l’incident de cybersécurité visant son prestataire Basware.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Bemove serait concernée par l’incident de cybersécurité visant son prestataire de traitement des factures fournisseurs, Basware.",
+   "Des coordonnées professionnelles, des données de facturation, des informations sur les commandes et des coordonnées bancaires pourraient être concernées."
+  ],
+  "version": 3
+ },
  "INC-DFBEB9D7610E": {
   "display_summary": "",
   "summary_paragraphs": [],
@@ -15158,16 +15436,16 @@
   "regional_watch": [
    {
     "acteur": "Inconnu",
-    "admission_reason": "LINFO.re documente le 23 décembre une intrusion le 18 décembre dans le système informatique du groupe Isautier, entreprise identifiée et basée à Saint-Pierre de La Réunion. Zinfos974 relaie le dossier, notamment le dépôt d’une plainte et la saisine de l’OFAC. La qualification Intrusion est retenue ; le message de rançongiciel rapporté ne suffit pas à établir un chiffrement.",
-    "impact_connu": "LINFO.re rapporte le téléchargement de plusieurs gigaoctets lors de l’intrusion. La nature des fichiers n’est pas précisée. Aucun chiffrement, aucune diffusion publique des fichiers ni aucune interruption d’activité ne sont établis par les sources consultées.",
+    "admission_reason": "LINFO.re a documenté le 23 décembre l’intrusion du 18 décembre chez le groupe Isautier, basé à Saint-Pierre. Le 24 décembre, la direction confirme la cyberattaque et la copie non autorisée de données dans une déclaration relayée par Imaz Press et Zinfos974. La qualification Intrusion est maintenue : le message de rançongiciel rapporté ne suffit pas à établir un chiffrement.",
+    "impact_connu": "Le groupe confirme la copie non autorisée de certaines données, dont la nature et l’étendue restent à déterminer. LINFO.re avait rapporté le téléchargement de plusieurs gigaoctets ; ce volume n’est pas confirmé par le groupe. La production a été maintenue, les services internes ont repris le 21 décembre et aucun impact commercial significatif n’avait été constaté au 24 décembre. Le groupe indique avoir engagé l’information des personnes susceptibles d’être concernées. Aucun chiffrement ni diffusion publique des fichiers n’est établi.",
     "localisation": "Saint-Pierre (implantation du groupe)",
-    "score": 90,
+    "score": 100,
     "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
-    "statut": "Intrusion documentée par la presse locale ; plainte et saisine de l’Office anti-cybercriminalité rapportées"
+    "statut": "Cyberattaque et copie non autorisée de données confirmées par le groupe ; investigations en cours, autorités informées"
    }
   ],
   "summary_paragraphs": [
-   "Le 23 décembre 2026, LINFO.re rapporte que le groupe Isautier a subi une intrusion le 18 décembre. D’après le média, un compte interne a été usurpé et plusieurs gigaoctets de données ont été téléchargés ; la nature de ces données reste inconnue. Zinfos974 reprend ces éléments. Une plainte auprès de la gendarmerie et la saisine de l’OFAC à La Réunion sont rapportées. Un message associé à un rançongiciel aurait été reçu, mais aucun chiffrement n’est établi."
+   "Le groupe Isautier confirme, dans une déclaration relayée le 24 décembre 2026, que la cyberattaque du 18 décembre a touché une partie de son système d’information et que des données ont été copiées sans autorisation. La production a été maintenue et les services internes ont repris le 21 décembre. Les autorités ont été informées et le groupe a engagé l’information des personnes potentiellement concernées. La nature et l’étendue des données restent à préciser. LINFO.re avait rapporté la saisine de l’OFAC après le dépôt d’une plainte auprès de la gendarmerie, ainsi qu’un message associé à un rançongiciel, sans preuve de chiffrement."
   ],
   "version": 3
  },
@@ -15774,23 +16052,24 @@
   "version": 3
  },
  "INC-ECFCA2BAF1E5": {
-  "display_summary": "Un individu non autorisé aurait accédé à une partie des systèmes informatiques de Spendesk.",
+  "display_summary": "Spendesk confirme l’exposition de données financières et personnelles de clients après une intrusion dans un outil de statistiques.",
   "sensitive_data": {
    "types": [
     {
      "sources": [
+      "CYBERATTAQUE_ORG",
       "FRENCHBREACHES"
      ],
      "specifics": [],
-     "status": "unknown",
+     "status": "confirmed",
      "value": "données bancaires"
     }
    ],
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Un individu non autorisé aurait accédé à une partie des systèmes informatiques de Spendesk le 13 décembre 2026.",
-   "Des données personnelles, professionnelles et financières auraient potentiellement été consultées, dont des IBAN et des soldes de comptes."
+   "Un tiers non autorisé a accédé à un outil de Spendesk et consulté des données de clients.",
+   "Les données consultées incluent des noms, adresses email, IBAN, soldes de comptes et statistiques agrégées de dépenses."
   ],
   "version": 3
  },
@@ -16097,6 +16376,24 @@
   "summary_paragraphs": [
    "Un pirate affirme avoir publié des données présentées comme provenant de Cours Thalès, revendiquant environ 40 000 enregistrements."
   ],
+  "version": 3
+ },
+ "INC-F1AB2EC8F17D": {
+  "display_summary": "",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-F1C1D08E6D54": {
@@ -16604,10 +16901,10 @@
   "version": 3
  },
  "INC-FCD7029D1240": {
-  "display_summary": "La Boîte à Pizza voit une archive revendiquée par Chimera contenant 21 707 enregistrements clients diffusée le 5 décembre 2026.",
+  "display_summary": "La Boîte à Pizza : 21 000 commandes diffusées par un hacker",
   "summary_paragraphs": [
-   "Chimera revendique la diffusion d'une archive contenant des enregistrements clients attribués à La Boîte à Pizza, datée du 5 décembre 2026.",
-   "Cyberattaque.org a analysé les fichiers et identifie 21 707 enregistrements, 21 703 adresses email distinctes et des données pour 27 restaurants."
+   "Un cybercriminel a revendiqué la publication d'une base de données du site laboiteapizza.com contenant 21 709 enregistrements.",
+   "Le fichier revendiqué ferait 3 Mo et contiendrait notamment adresses e-mail et numéros de téléphone pour des milliers de clients."
   ],
   "version": 3
  },
