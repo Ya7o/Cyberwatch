@@ -183,40 +183,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-25",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-173F276A6991",
-  "location": "France métropolitaine",
-  "org": "DiviaMobilités",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Transport / Logistique",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Transport",
-   "evidence_url": "https://frenchbreaches.com/alertes/diviamobilites-dijon-cyberattaque-fuite-donnees-stationnement-my2a6r7u7opztfx2sw6",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/diviamobilites-dijon-cyberattaque-fuite-donnees-stationnement-my2a6r7u7opztfx2sw6"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "DiviaMobilités confirme le vol de données personnelles de ses usagers liées au stationnement.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-25",
   "high_sensitivity_data_exposed": false,
@@ -1245,37 +1211,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-23",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-B11DB75350A4",
-  "location": "Inconnu",
-  "org": "Une filiale de Flowbird",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/extenso-filiale-flowbird-piratee-les-automobilistes-de-plusieurs-villes-touches/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Un accès non autorisé chez Extenso a exposé des données personnelles d’usagers du stationnement résidentiel.",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-23",
   "high_sensitivity_data_exposed": true,
@@ -1294,18 +1229,24 @@
   },
   "source_links": [
    {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/extenso-filiale-flowbird-piratee-les-automobilistes-de-plusieurs-villes-touches/"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/extenso-flowbird-piratage-stationnement-fuite-donnees-automobilistes-villes-france-my0g8v4hgliiobuz1ka"
    }
   ],
   "sources": [
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Extenso Partner (filiale de Flowbird)",
-  "threat": "Fuite de données",
+  "summary": "Un accès non autorisé chez Extenso a exposé des données personnelles d’usagers du stationnement résidentiel.",
+  "threat": "Intrusion",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -2471,37 +2412,6 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-22",
   "high_sensitivity_data_exposed": true,
-  "id": "INC-793FD25AB7FD",
-  "location": "Inconnu",
-  "org": "Télépéage",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/telepeage-une-cyberattaque-cible-les-donnees-bancaires-des-clients-de-fulli/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Une cyberattaque a visé une base contenant les informations personnelles et coordonnées bancaires de clients de Fulli.",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-22",
-  "high_sensitivity_data_exposed": true,
   "id": "INC-5CC769806C2F",
   "location": "France métropolitaine",
   "org": "Signpost",
@@ -2754,14 +2664,14 @@
   "high_sensitivity_data_exposed": false,
   "id": "INC-0CEC91D287D8",
   "location": "Inconnu",
-  "org": "WordPress",
+  "org": "Polylang",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Numérique / Technologie",
   "sector_status": {
    "confidence": 0.9,
-   "evidence": "Système de gestion de contenu open source",
-   "evidence_url": "https://fr.wikipedia.org/wiki/WordPress",
+   "evidence": "Extension de traduction pour les sites WordPress",
+   "evidence_url": "https://www.cyberattaque.org/wordpress-polylang-leader-des-extensions-multilingues-victime-dune-cyberattaque/",
    "reason": "REFERENCE_EXACT",
    "status": "referenced"
   },
@@ -2880,6 +2790,11 @@
     "url": "https://bonjourlafuite.eu.org/img/fulli.png"
    },
    {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/telepeage-une-cyberattaque-cible-les-donnees-bancaires-des-clients-de-fulli/"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/fulli-cyberattaque-piratage-telepeage-donnees-bancaires-mobilis-mxxl94b4xx40qnhhjwe"
@@ -2887,9 +2802,10 @@
   ],
   "sources": [
    "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Fulli (via Mobilis)",
+  "summary": "Une cyberattaque a visé une base contenant les informations personnelles et coordonnées bancaires de clients de Fulli.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -3097,37 +3013,6 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-21",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-B7D6E7C6B3D3",
-  "location": "Inconnu",
-  "org": "Dijon",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/dijon-diviamobilites-confirme-le-vol-de-donnees-personnelles-des-automobilistes/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Des données personnelles d’automobilistes dijonnais ont été extraites du service de stationnement en voirie.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
   }
  },
  {
@@ -3709,6 +3594,46 @@
    "BONJOURLAFUITE"
   ],
   "summary": "BonjourLaFuite signale une fuite de données concernant Institut Supérieur de Formation de l’Enseignement catholique.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-21",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-173F276A6991",
+  "location": "France métropolitaine",
+  "org": "DiviaMobilités",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Transport / Logistique",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Transport",
+   "evidence_url": "https://frenchbreaches.com/alertes/diviamobilites-dijon-cyberattaque-fuite-donnees-stationnement-my2a6r7u7opztfx2sw6",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/dijon-diviamobilites-confirme-le-vol-de-donnees-personnelles-des-automobilistes/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/diviamobilites-dijon-cyberattaque-fuite-donnees-stationnement-my2a6r7u7opztfx2sw6"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des données personnelles d’automobilistes dijonnais ont été extraites du service de stationnement en voirie.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"

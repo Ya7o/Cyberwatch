@@ -78,40 +78,6 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-25",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-173F276A6991",
-  "location": "France métropolitaine",
-  "org": "DiviaMobilités",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Transport / Logistique",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Transport",
-   "evidence_url": "https://frenchbreaches.com/alertes/diviamobilites-dijon-cyberattaque-fuite-donnees-stationnement-my2a6r7u7opztfx2sw6",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/diviamobilites-dijon-cyberattaque-fuite-donnees-stationnement-my2a6r7u7opztfx2sw6"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "DiviaMobilités confirme le vol de données personnelles de ses usagers liées au stationnement.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-25",
-  "high_sensitivity_data_exposed": false,
   "id": "INC-4B678427FED2",
   "location": "France métropolitaine",
   "org": "FlexiSpot",
@@ -1290,18 +1256,24 @@
   },
   "source_links": [
    {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/extenso-filiale-flowbird-piratee-les-automobilistes-de-plusieurs-villes-touches/"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/extenso-flowbird-piratage-stationnement-fuite-donnees-automobilistes-villes-france-my0g8v4hgliiobuz1ka"
    }
   ],
   "sources": [
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Extenso Partner (filiale de Flowbird)",
-  "threat": "Fuite de données",
+  "summary": "Un accès non autorisé chez Extenso a exposé des données personnelles d’usagers du stationnement résidentiel.",
+  "threat": "Intrusion",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -1857,37 +1829,6 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-23",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-B11DB75350A4",
-  "location": "Inconnu",
-  "org": "Une filiale de Flowbird",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/extenso-filiale-flowbird-piratee-les-automobilistes-de-plusieurs-villes-touches/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Un accès non autorisé chez Extenso a exposé des données personnelles d’usagers du stationnement résidentiel.",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
   }
  },
  {
@@ -2644,6 +2585,40 @@
  },
  {
   "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-22",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-0CEC91D287D8",
+  "location": "Inconnu",
+  "org": "Polylang",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.9,
+   "evidence": "Extension de traduction pour les sites WordPress",
+   "evidence_url": "https://www.cyberattaque.org/wordpress-polylang-leader-des-extensions-multilingues-victime-dune-cyberattaque/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/wordpress-polylang-leader-des-extensions-multilingues-victime-dune-cyberattaque/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Polylang confirme une intrusion dans ses systèmes informatiques.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-22",
   "high_sensitivity_data_exposed": true,
@@ -2793,71 +2768,6 @@
  {
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
-  "date": "2026-12-22",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-793FD25AB7FD",
-  "location": "Inconnu",
-  "org": "Télépéage",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/telepeage-une-cyberattaque-cible-les-donnees-bancaires-des-clients-de-fulli/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Une cyberattaque a visé une base contenant les informations personnelles et coordonnées bancaires de clients de Fulli.",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-12-22",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-0CEC91D287D8",
-  "location": "Inconnu",
-  "org": "WordPress",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Numérique / Technologie",
-  "sector_status": {
-   "confidence": 0.9,
-   "evidence": "Système de gestion de contenu open source",
-   "evidence_url": "https://fr.wikipedia.org/wiki/WordPress",
-   "reason": "REFERENCE_EXACT",
-   "status": "referenced"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/wordpress-polylang-leader-des-extensions-multilingues-victime-dune-cyberattaque/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Polylang confirme une intrusion dans ses systèmes informatiques.",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
   "date": "2026-12-21",
   "high_sensitivity_data_exposed": false,
   "id": "INC-C806CE9B0F1A",
@@ -2996,25 +2906,34 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-21",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-B7D6E7C6B3D3",
-  "location": "Inconnu",
-  "org": "Dijon",
+  "id": "INC-173F276A6991",
+  "location": "France métropolitaine",
+  "org": "DiviaMobilités",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Transport / Logistique",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "Transport",
+   "evidence_url": "https://frenchbreaches.com/alertes/diviamobilites-dijon-cyberattaque-fuite-donnees-stationnement-my2a6r7u7opztfx2sw6",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/dijon-diviamobilites-confirme-le-vol-de-donnees-personnelles-des-automobilistes/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/diviamobilites-dijon-cyberattaque-fuite-donnees-stationnement-my2a6r7u7opztfx2sw6"
    }
   ],
   "sources": [
-   "CYBERATTAQUE_ORG"
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
   ],
   "summary": "Des données personnelles d’automobilistes dijonnais ont été extraites du service de stationnement en voirie.",
   "threat": "Fuite de données",
@@ -3161,6 +3080,11 @@
     "url": "https://bonjourlafuite.eu.org/img/fulli.png"
    },
    {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/telepeage-une-cyberattaque-cible-les-donnees-bancaires-des-clients-de-fulli/"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/fulli-cyberattaque-piratage-telepeage-donnees-bancaires-mobilis-mxxl94b4xx40qnhhjwe"
@@ -3168,9 +3092,10 @@
   ],
   "sources": [
    "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Fulli (via Mobilis)",
+  "summary": "Une cyberattaque a visé une base contenant les informations personnelles et coordonnées bancaires de clients de Fulli.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -30466,68 +30391,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-10-17",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-6A08B61426FE",
-  "location": "Inconnu",
-  "org": "Franc-maçonnerie",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/franc-maconnerie-987-comptes-de-la-grande-loge-feminine-de-france-diffuses-dont-des-acces-administrateurs/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Franc-maçonnerie : 987 comptes de la Grande Loge Féminine de France diffusés",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-10-17",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-C4B84AC40DA1",
-  "location": "Inconnu",
-  "org": "Franc-maçonnerie",
-  "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/franc-maconnerie-3-400-documents-de-la-grande-loge-traditionnelle-de-france-diffuses-par-un-hacker/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Franc-maçonnerie : 3 400 documents de la Grande Loge Traditionnelle de France diffusés par un hacker",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-10-17",
   "high_sensitivity_data_exposed": false,
@@ -30562,10 +30425,10 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
+  "credentials_or_secrets_exposed": true,
   "date": "2026-10-17",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-E2A2DB7AEBC5",
+  "id": "INC-6A08B61426FE",
   "location": "France métropolitaine",
   "org": "Grande Loge Féminine de France",
   "organisation_links": [],
@@ -30580,18 +30443,24 @@
   },
   "source_links": [
    {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/franc-maconnerie-987-comptes-de-la-grande-loge-feminine-de-france-diffuses-dont-des-acces-administrateurs/"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/grande-loge-f-minine-de-france-mvcsgxuprbgh4t08t49"
    }
   ],
   "sources": [
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Un pirate revendique la divulgation d'une base liée au site de la Grande Loge Féminine de France, potentiellement 987 personnes exposées.",
+  "summary": "Franc-maçonnerie : 987 comptes de la Grande Loge Féminine de France diffusés",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "reported"
   }
  },
  {
@@ -30614,15 +30483,21 @@
   },
   "source_links": [
    {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/franc-maconnerie-3-400-documents-de-la-grande-loge-traditionnelle-de-france-diffuses-par-un-hacker/"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/grande-loge-traditionnelle-de-france-gltf-mvboimp4km30ucqk1nr"
    }
   ],
   "sources": [
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Grande Loge Traditionnelle de France (GLTF)",
+  "summary": "Franc-maçonnerie : 3 400 documents de la Grande Loge Traditionnelle de France diffusés par un hacker",
   "threat": "Inconnu",
   "threat_status": {
    "status": "unknown"
@@ -31091,37 +30966,6 @@
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-10-16",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-F45C849F1F86",
-  "location": "Inconnu",
-  "org": "Le Havre",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/le-havre-une-cyberattaque-paralyse-les-terminaux-de-normandie/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Le Havre : une cyberattaque paralyse les Terminaux de Normandie",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-10-16",
   "high_sensitivity_data_exposed": true,
   "id": "INC-FCF965AF5FEC",
   "location": "France métropolitaine",
@@ -31153,6 +30997,40 @@
    "FRENCHBREACHES"
   ],
   "summary": "Ouest-France : une cyberattaque touche les formulaires d’abonnement de l’offre jeunes",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-10-16",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-F45C849F1F86",
+  "location": "Inconnu",
+  "org": "Terminaux de Normandie",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Transport / Logistique",
+  "sector_status": {
+   "confidence": 0.9,
+   "evidence": "Opérateur de manutention portuaire au Havre",
+   "evidence_url": "https://www.cyberattaque.org/le-havre-une-cyberattaque-paralyse-les-terminaux-de-normandie/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/le-havre-une-cyberattaque-paralyse-les-terminaux-de-normandie/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Le Havre : une cyberattaque paralyse les Terminaux de Normandie",
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
@@ -36886,15 +36764,20 @@
   "org": "Groupe KEL",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/groupe-kel-orisha-mukzqxqoj9x80n11kl",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Éditeur de logiciels de gestion immobilière",
+   "evidence_url": "https://www.cyberattaque.org/orisha-groupe-kel-13-million-de-personnes-et-143-000-iban-revendiques-apres-une-cyberattaque/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/orisha-groupe-kel-13-million-de-personnes-et-143-000-iban-revendiques-apres-une-cyberattaque/"
+   },
    {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
@@ -36902,9 +36785,10 @@
    }
   ],
   "sources": [
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Revendication de fuite chez KEL/Orisha: ~1,3 million de personnes et ~200 000 documents proposés à la vente par un pirate.",
+  "summary": "ChimeraZ revendique l'exfiltration de données de KEL/Orisha, soit environ 1,3 million de personnes et 142 913 IBAN.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -37019,40 +36903,6 @@
    "FRENCHBREACHES"
   ],
   "summary": "Laboratoire LCS : les données de 30 000 porteurs de lentilles en fuite",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-09-29",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-87031C7549CF",
-  "location": "Inconnu",
-  "org": "Orisha",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Numérique / Technologie",
-  "sector_status": {
-   "confidence": 0.9,
-   "evidence": "Éditeur de logiciels de gestion immobilière (KEL, Orisha Real Estate)",
-   "evidence_url": "https://www.cyberattaque.org/orisha-groupe-kel-13-million-de-personnes-et-143-000-iban-revendiques-apres-une-cyberattaque/",
-   "reason": "REFERENCE_EXACT",
-   "status": "referenced"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/orisha-groupe-kel-13-million-de-personnes-et-143-000-iban-revendiques-apres-une-cyberattaque/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "ChimeraZ revendique l'exfiltration de données de KEL/Orisha, soit environ 1,3 million de personnes et 142 913 IBAN.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
