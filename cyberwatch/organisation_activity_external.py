@@ -22,7 +22,7 @@ from __future__ import annotations
 
 import hashlib
 import logging
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 
 from . import config, url_safety
 from . import organisation_activity as contract
@@ -422,8 +422,20 @@ class ExternalActivityEngine:
 
     def _verify_article(self, item: Item, key: str, candidate: ActivityCandidate,
                         body: str) -> tuple[VerifiedActivityEvidence | None, str]:
-        """Encyclopédie : titre exact, aucun homonyme, métier dans l'introduction."""
-        article, refusal = page.encyclopedia_article(item.Organisation_Raw, key, candidate.url, body)
+        """Encyclopédie : article de la victime, métier dans l'introduction.
+
+        Une page d'homonymie est suivie une seule fois, et seulement si elle ne
+        cite qu'une organisation : « Telegram » mène à « Telegram (application) ».
+        """
+        name = item.Organisation_Raw
+        follow = page.organisation_among_homonyms(name, key, body)
+        if follow:
+            candidate = replace(candidate, url=follow)
+            response, refusal = self._fetch(candidate)
+            if response is None:
+                return None, refusal
+            body = response.text
+        article, refusal = page.encyclopedia_article(name, key, candidate.url, body, among_homonyms=bool(follow))
         if article is None:
             return None, refusal
         found = self._page_evidence(item, key, candidate, article, article.descriptions[0], body)

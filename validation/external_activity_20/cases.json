@@ -1,6 +1,6 @@
 {
  "description": "Corpus d'activation du niveau 2 : incidents dont le secteur doit être justifié par une preuve téléchargée, ou refusé. L'évaluation ne fait aucun appel réseau ; le client HTTP, le résolveur DNS et les appels de modèle sont injectés.",
- "version": "2026-12-26.external-activity.2",
+ "version": "2026-12-26.external-activity.3",
  "cases": [
   {
    "case_id": "01-nom-simple-site-officiel",
@@ -835,6 +835,97 @@
     ]
    },
    "fixtures": {}
+  },
+  {
+   "case_id": "27-encyclopedie-page-d-homonymie-suivie",
+   "kind": "encyclopedia",
+   "tests": "la page d’homonymie ne cite qu’une organisation, de notoriété mondiale",
+   "organisation_raw": "Courriélo",
+   "expected": {
+    "sector": "Commerce / Distribution",
+    "sector_reason": "ACTIVITY_RULE",
+    "external_status": "EXTERNAL_ACTIVITY_VERIFIED",
+    "max_requests": 2,
+    "max_llm_calls": 0
+   },
+   "env": {
+    "EXTERNAL_ACTIVITY_SOURCES": "encyclopedia"
+   },
+   "dns": {
+    "fr.wikipedia.org": [
+     "93.184.216.34"
+    ]
+   },
+   "fixtures": {
+    "https://fr.wikipedia.org/wiki/Courri%C3%A9lo": {
+     "status_code": 200,
+     "content_type": "text/html; charset=utf-8",
+     "body_file": "fixtures/27-courrielo.html"
+    },
+    "https://fr.wikipedia.org/wiki/Courri%C3%A9lo_%28application%29": {
+     "status_code": 200,
+     "content_type": "text/html; charset=utf-8",
+     "body_file": "fixtures/27-courrielo-application.html"
+    }
+   }
+  },
+  {
+   "case_id": "28-encyclopedie-nom-d-usage-redirige",
+   "kind": "encyclopedia",
+   "tests": "redirection du nom d’usage vers le nom complet, bandeau de paronymie et métier en deuxième phrase",
+   "organisation_raw": "Intérimia",
+   "expected": {
+    "sector": "Commerce / Distribution",
+    "sector_reason": "SEMANTIC_ACTIVITY_MATCH",
+    "external_status": "EXTERNAL_ACTIVITY_VERIFIED",
+    "max_requests": 1,
+    "max_llm_calls": 1
+   },
+   "env": {
+    "EXTERNAL_ACTIVITY_SOURCES": "encyclopedia"
+   },
+   "dns": {
+    "fr.wikipedia.org": [
+     "93.184.216.34"
+    ]
+   },
+   "fixtures": {
+    "https://fr.wikipedia.org/wiki/Int%C3%A9rimia": {
+     "status_code": 200,
+     "content_type": "text/html; charset=utf-8",
+     "body_file": "fixtures/28-interimia.html"
+    }
+   },
+   "taxonomy": {
+    "sector": "Commerce / Distribution"
+   }
+  },
+  {
+   "case_id": "29-encyclopedie-commune",
+   "kind": "encyclopedia",
+   "tests": "l’article décrit la commune, pas la victime qui en porte le nom",
+   "organisation_raw": "Port-Valmy",
+   "expected": {
+    "sector": "Inconnu",
+    "external_status": "EXTERNAL_ACTIVITY_NOT_DESCRIBED",
+    "max_requests": 1,
+    "max_llm_calls": 0
+   },
+   "env": {
+    "EXTERNAL_ACTIVITY_SOURCES": "encyclopedia"
+   },
+   "dns": {
+    "fr.wikipedia.org": [
+     "93.184.216.34"
+    ]
+   },
+   "fixtures": {
+    "https://fr.wikipedia.org/wiki/Port-Valmy": {
+     "status_code": 200,
+     "content_type": "text/html; charset=utf-8",
+     "body_file": "fixtures/29-port-valmy.html"
+    }
+   }
   }
  ]
 }

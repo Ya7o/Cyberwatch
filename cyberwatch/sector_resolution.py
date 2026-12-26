@@ -5,14 +5,14 @@ import json
 from collections import Counter
 from dataclasses import dataclass
 
-from . import communes, config, sector_activity
+from . import communes, config, sector_activity, sector_memory
 from . import sector as sector_policy
 from .collectors.base import RawEntry
 from .model import Incident, Item
 from .normalize import organisation_key, searchable
 
 SECTOR_UNKNOWN_TARGET_PCT = 10.0  # Alerte, jamais un secteur par défaut.
-POLICY_VERSION = "2026-12-26.sector.12"
+POLICY_VERSION = "2026-12-26.sector.13"
 
 
 @dataclass(frozen=True)
@@ -218,7 +218,9 @@ def resolve_item(
 def resolve_items(
     items: list[Item], source_facts: list[dict], reference: dict,
     *, run_id: str = "", as_of: str = "", previous_rows: list[dict] | None = None,
+    components: list[list[Item]] | None = None,
 ) -> list[dict]:
+    """Une décision par fiche ; ``components`` regroupe les fiches d'un même incident."""
     facts = {str(row.get("Item_ID") or ""): row for row in source_facts}
     previous = {str(row.get("Item_ID") or ""): row for row in previous_rows or []}
     municipal = communes.clustered(items)
@@ -243,7 +245,25 @@ def resolve_items(
             "Evidence": decision.evidence, "Evidence_URL": decision.evidence_url,
             "Source_Label_Sector": decision.label_sector, "Policy_Version": POLICY_VERSION,
         })
+    _recall(items, rows, facts, components)
     return sorted(rows, key=lambda row: (row["Organisation_Key"], row["Item_ID"]))
+
+
+def _recall(items: list[Item], rows: list[dict], facts: dict[str, dict],
+            components: list[list[Item]] | None) -> None:
+    """Complète les fiches sans réponse par ce que le corpus sait déjà d'elles."""
+    by_id = {row["Item_ID"]: row for row in rows}
+    recalled = sector_memory.recall(items, by_id, facts, component_sector_rows, components)
+    for item in items:
+        found = recalled.get(item.Item_ID)
+        if found is None:
+            continue
+        item.Sector = found.sector
+        item._sector_decision = SectorDecision(
+            found.sector, "inferred", found.reason, found.confidence, found.evidence, found.evidence_url)
+        by_id[item.Item_ID].update(
+            Resolved_Sector=found.sector, Status="inferred", Reason=found.reason,
+            Confidence=f"{found.confidence:.2f}", Evidence=found.evidence, Evidence_URL=found.evidence_url)
 
 
 def component_sector(items: list[Item]) -> str:
@@ -267,6 +287,9 @@ def component_sector_rows(rows: list[dict]) -> str:
     if any("CONFLICT" in str(row.get("Reason", "")) for row in rows):
         return config.SECTOR_UNKNOWN
     known = [row for row in rows if _valid(str(row.get("Resolved_Sector") or ""))]
+    # Un secteur repris d'un autre incident ne départage rien : il ne sert que
+    # si aucune fiche de l'incident n'a le sien.
+    known = [row for row in known if row.get("Reason") not in sector_memory.REASONS] or known
     sectors = {row["Resolved_Sector"] for row in known}
     if len(sectors) > 1:
         # Une identité institutionnelle explicite (« École supérieure… »)
@@ -334,7 +357,7 @@ def unknown_rate(items: list[Item]) -> float:
 
 # Une valeur héritée sans preuve n'est pas une qualification achevée.
 ARTICLE_REASONS = frozenset({"ARTICLE_ROLE", "EXPANDED_NAME_RULE", "SOURCE_RUBRIC_CONTEXT", "COMMUNE_CLUSTER"})
-CONTEXT_REASONS = ARTICLE_REASONS | frozenset({
+CONTEXT_REASONS = ARTICLE_REASONS | sector_memory.REASONS | frozenset({
     "SPORTS_LEAGUE", "MUNICIPAL_VICTIM", "BATTERY_MANUFACTURER",
     "HOLIDAY_BOOKINGS", "PRECIOUS_METALS_RETAIL",
 })

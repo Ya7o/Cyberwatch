@@ -141,6 +141,94 @@ def test_un_article_incertain_est_refuse(title, lead, notice, expected):
     assert encyclopedia("Chronélis", article(title, lead, notice)) == (None, expected)
 
 
+def languages(count):
+    return "".join(f'<li class="interlanguage-link interwiki-l{i:02d}"><a hreflang="l{i:02d}" title="X">L</a></li>'
+                   for i in range(count))
+
+
+def hatnote(text, *titles):
+    links = "".join(f'<a href="/wiki/x" title="{title}">{title}</a>' for title in titles)
+    return f'<div class="bandeau-container homonymie hatnote"><div><p>{text} {links}</p></div></div>'
+
+
+WATCHES = "Chronélis est une entreprise suisse spécialisée dans la vente de montres."
+HOMONYMS = hatnote("Pour les articles homonymes, voir", "Chronélis (homonymie)")
+
+
+def test_une_marque_mondiale_est_le_sens_premier_de_son_nom():
+    """« Apple » (157 langues) signale un label ; « Orisha » ou un nom local n'a pas cette notoriété."""
+    least = config.EXTERNAL_ACTIVITY_NOTORIETY_LANGUAGES
+    found, refusal = encyclopedia("Chronélis", article("Chronélis", WATCHES, HOMONYMS + languages(least)))
+    assert not refusal and found.descriptions == ("une entreprise suisse spécialisée dans la vente de montres",)
+    assert encyclopedia("Chronélis", article("Chronélis", WATCHES, HOMONYMS + languages(least - 1))) == (
+        None, oa.EXTERNAL_IDENTITY_AMBIGUOUS_PAGE)
+
+
+@pytest.mark.parametrize("notice", [
+    hatnote("Cet article possède un paronyme, voir", "CHRONELIX"),
+    hatnote("Ne doit pas être confondu avec", "World Press"),
+])
+def test_un_nom_voisin_n_est_pas_un_homonyme(notice):
+    assert encyclopedia("Chronélis", article("Chronélis", WATCHES, notice))[1] == ""
+
+
+def redirected(name, title, lead):
+    return article(title, lead) + f'<script>RLCONF={{"wgRedirectedFrom":"{name}"}};</script>'
+
+
+def test_une_redirection_vers_le_nom_complet_designe_la_victime():
+    lead = "The Chronélis Group est une multinationale suisse. Elle est spécialisée dans la vente de montres."
+    found, refusal = encyclopedia("Chronélis", redirected("Chronélis", "The Chronélis Group", lead))
+    assert not refusal and found.name == "Chronélis"
+    assert found.descriptions == ("une multinationale suisse. Elle est spécialisée dans la vente de montres",)
+
+
+@pytest.mark.parametrize("name,title", [
+    # « MGEL » mène à l'ensemble des mutuelles étudiantes : le sujet est plus large.
+    ("Chronélis", "Horlogerie suisse"), ("Chronélis", "Chronélis et associés"), ("Autre nom", "The Chronélis Group")])
+def test_une_redirection_vers_un_autre_sujet_est_refusee(name, title):
+    lead = f"{title} est une entreprise spécialisée dans la vente de montres."
+    assert encyclopedia("Chronélis", redirected(name, title, lead)) == (None, oa.EXTERNAL_IDENTITY_UNVERIFIED)
+
+
+@pytest.mark.parametrize("lead", [
+    "Chronélis, stylisé CHRONÉLIS, est une entreprise suisse spécialisée dans la vente de montres.",
+    "Chronélis Inc. [kʁɔnelis] (litt. « temps ») (anciennement Chronélis Watch, Inc.) est une entreprise suisse"
+    " spécialisée dans la vente de montres.",
+])
+def test_une_graphie_ou_une_prononciation_intercalee(lead):
+    assert encyclopedia("Chronélis", article("Chronélis", lead))[0].descriptions == (
+        "une entreprise suisse spécialisée dans la vente de montres",)
+
+
+@pytest.mark.parametrize("lead", [
+    "Chronélis est une commune française, préfecture du département de la Manche.",
+    "Chronélis est une ancienne ville du nord de la France connue pour ses services portuaires."])
+def test_une_ville_ne_dit_rien_de_la_victime_qui_en_porte_le_nom(lead):
+    page_text = article("Chronélis", lead, languages(118))
+    assert encyclopedia("Chronélis", page_text) == (None, oa.EXTERNAL_ACTIVITY_NOT_DESCRIBED)
+
+
+def disambiguation(*titles):
+    return article("Chronélis", "", hatnote("Cette page d’homonymie répertorie les sujets partageant un même nom.")
+                   + "".join(f'<li><a href="/wiki/x" title="{title}">{title}</a></li>' for title in titles))
+
+
+@pytest.mark.parametrize("titles,expected", [
+    (("Chronélis (application)", "Chronélis (film)"), "https://fr.wikipedia.org/wiki/Chron%C3%A9lis_%28application%29"),
+    (("Chronélis (entreprise)", "Chronélis (association)"), ""), (("Chronélis (film)",), ""),
+    (("Autre (entreprise)",), ""), ((), "")])
+def test_une_page_d_homonymie_ne_mene_qu_a_une_seule_organisation(titles, expected):
+    text = disambiguation(*titles)
+    assert page.organisation_among_homonyms("Chronélis", organisation_key("Chronélis"), text) == expected
+    assert encyclopedia("Chronélis", text) == (None, oa.EXTERNAL_IDENTITY_AMBIGUOUS_PAGE)
+
+
+def test_un_article_ordinaire_n_est_pas_une_page_d_homonymie():
+    text = article("Chronélis", WATCHES, HOMONYMS + '<a href="/wiki/x" title="Chronélis (application)">appli</a>')
+    assert page.organisation_among_homonyms("Chronélis", organisation_key("Chronélis"), text) == ""
+
+
 def test_l_adresse_de_l_article_est_exacte_et_jamais_une_recherche():
     assert page.encyclopedia_url("native instruments") == "https://fr.wikipedia.org/wiki/Native_instruments"
     assert page.encyclopedia_url("Company #155") == ""
