@@ -119,7 +119,7 @@ def unresolved_items(components: list[list[Item]], facts: list[dict], reference:
                      previous: list[dict]) -> set[str]:
     """Observations des incidents que les règles courantes laissent sans secteur."""
     items = [item for group in components for item in group]
-    sector_resolution.resolve_items(items, facts, reference, previous_rows=previous)
+    sector_resolution.resolve_items(items, facts, reference, previous_rows=previous, components=components)
     return {item.Item_ID for group in components
             if sector_resolution.component_sector(group) == "Inconnu" for item in group}
 
@@ -152,7 +152,8 @@ def repair_snapshot(items: list[Item], incidents: list, facts: list[dict], cache
     members = incident_members(items, incidents)
     before = {incident.Incident_ID: incident.to_row() for incident in incidents}
     changed_facts = repair_activity_facts(items, facts, cache)
-    decisions = sector_resolution.resolve_items(items, facts, reference, previous_rows=previous)
+    decisions = sector_resolution.resolve_items(items, facts, reference, previous_rows=previous,
+                                                components=list(members.values()))
     for incident in incidents:
         incident.Secteur = sector_resolution.component_sector(members[incident.Incident_ID])
         for key, value in incident.to_row().items():

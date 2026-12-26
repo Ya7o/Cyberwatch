@@ -73,6 +73,7 @@ def test_nom_de_marque_seul_reste_inconnu(name):
 
 @pytest.mark.parametrize(("name", "sector"), [
     ("CHU de Bordeaux", config.SECTOR_HEALTH),
+    ("Association Médico-Sociale Anne Morgan", config.SECTOR_HEALTH),
     ("Pharmacie des Congrès à Dijon", config.SECTOR_HEALTH),
     ("Communauté de communes Entre Bièvre et Rhône", config.SECTOR_ADMIN),
 ])

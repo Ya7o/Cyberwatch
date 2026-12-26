@@ -612,12 +612,13 @@ MAX_SECONDS_PER_RUN = 45 * 60
 # Plafonds volontairement petits : le niveau 2 lit une page « à propos » par
 # organisation, pas un site. Il possède son propre budget et ne peut donc
 # jamais consommer celui de la collecte, dont dépend la couverture des sources.
-# Cinq organisations par run ne suffisaient pas à résorber une file de 115.
+# Le plafond doit couvrir toute la file en un run : à quinze par jour, « Rolex »
+# attendait plusieurs jours derrière des fiches sans réponse possible.
 
-EXTERNAL_ACTIVITY_MAX_ORGS_PER_RUN = 15
+EXTERNAL_ACTIVITY_MAX_ORGS_PER_RUN = 60
 EXTERNAL_ACTIVITY_MAX_CANDIDATES_PER_ORG = 3
-EXTERNAL_ACTIVITY_MAX_REQUESTS = 30
-EXTERNAL_ACTIVITY_MAX_SECONDS = 150
+EXTERNAL_ACTIVITY_MAX_REQUESTS = 120
+EXTERNAL_ACTIVITY_MAX_SECONDS = 300
 EXTERNAL_ACTIVITY_TIMEOUT_SECONDS = 10
 #: 1 MiB : une page éditoriale tient très largement dedans, un binaire non.
 EXTERNAL_ACTIVITY_MAX_CONTENT_BYTES = 1024 * 1024
@@ -627,9 +628,9 @@ EXTERNAL_ACTIVITY_MAX_CONTENT_BYTES = 1024 * 1024
 EXTERNAL_ACTIVITY_TTL_DAYS = 180
 EXTERNAL_ACTIVITY_REJECTED_TTL_DAYS = 30
 EXTERNAL_ACTIVITY_UNRESOLVED_TTL_DAYS = 14
-#: Un refus antérieur a été prononcé par un lecteur qui ignorait la description
-#: des pages : il ne dit rien de ce que la version actuelle y trouverait.
-EXTERNAL_ACTIVITY_REFUSALS_SINCE = "2026-12-26"
+#: Un refus antérieur a été prononcé par un lecteur moins complet (description des
+#: pages, homonymes d'une marque mondiale) : il ne vaut pas pour la version actuelle.
+EXTERNAL_ACTIVITY_REFUSALS_SINCE = "2026-12-27"
 #: Registre public français, sans clé d'API. L'hôte est épinglé par la policy
 #: indépendamment de cette valeur : la changer ne permet pas d'atteindre un
 #: autre service.
@@ -637,6 +638,10 @@ EXTERNAL_ACTIVITY_REGISTRY_URL = "https://recherche-entreprises.api.gouv.fr/sear
 EXTERNAL_ACTIVITY_REGISTRY_HOST = "recherche-entreprises.api.gouv.fr"
 #: Encyclopédie lue à l'adresse exacte du nom, jamais par son moteur de recherche.
 EXTERNAL_ACTIVITY_ENCYCLOPEDIA_HOST = "fr.wikipedia.org"
+#: Nombre de langues à partir duquel un article est le sens premier d'un nom que
+#: d'autres sujets portent aussi. Mesuré : Apple 157, Telegram 106, Rolex 63,
+#: Adecco 29, Native Instruments 16.
+EXTERNAL_ACTIVITY_NOTORIETY_LANGUAGES = 40
 
 # --------------------------------------------------------------------------
 # Couches de sourcing (§2)

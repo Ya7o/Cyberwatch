@@ -16,7 +16,7 @@ from . import (
     threat_reservation,
     watchlists,
 )
-from .dedup import build_incidents_with_registry
+from .dedup import build_incidents_with_registry, group_components, incident_decision_map
 from .identity import sort_items
 from .model import Incident, Item
 from .normalize import classify_location, classify_threat, organisation_key, searchable
@@ -303,6 +303,7 @@ def finalize_snapshot(
         ordered, source_facts_rows if source_facts_rows is not None else store.load_source_facts(),
         reference, run_id=run_id, as_of=as_of,
         previous_rows=previous_sector_rows if previous_sector_rows is not None else store.load_sector_resolution(),
+        components=group_components(ordered, incident_decision_map(store.load_incident_dedup_registry())),
     )
     enrich_items(ordered, reference, include_sector=False)
     location_resolution.apply_fine_locations(ordered, source_facts_rows)

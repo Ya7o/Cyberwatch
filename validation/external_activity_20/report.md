@@ -1,6 +1,6 @@
 # Benchmark d'activation — activité externe (niveau 2)
 
-Version du corpus : `2026-12-26.external-activity.2` — 26 incidents, évalués hors ligne.
+Version du corpus : `2026-12-26.external-activity.3` — 29 incidents, évalués hors ligne.
 
 **Verdict : PASS**
 
@@ -8,18 +8,18 @@ Version du corpus : `2026-12-26.external-activity.2` — 26 incidents, évalués
 
 | Porte | Résultat | Détail |
 | --- | --- | --- |
-| `cas_executes` | réussie | 26/26 |
+| `cas_executes` | réussie | 29/29 |
 | `zero_faux_positif` | réussie | [] |
 | `zero_erreur_identite` | réussie | [] |
 | `zero_secteur_sans_activite_prouvee` | réussie | [] |
-| `decisions_correctes` | réussie | 26/26 |
-| `rappel_sur_cas_repondables` | réussie | 12/12 |
+| `decisions_correctes` | réussie | 29/29 |
+| `rappel_sur_cas_repondables` | réussie | 14/14 |
 | `idempotence` | réussie | [] |
 | `budget_par_cas` | réussie | [] |
-| `budget_llm_total` | réussie | 7 |
-| `budget_reseau_total` | réussie | 26 |
+| `budget_llm_total` | réussie | 8 |
+| `budget_reseau_total` | réussie | 30 |
 
-Total : 26/26 décisions correctes, 14 abstentions, 26 requêtes HTTP, 7 appels de modèle.
+Total : 29/29 décisions correctes, 15 abstentions, 30 requêtes HTTP, 8 appels de modèle.
 
 ## Détail par incident
 
@@ -51,3 +51,6 @@ Total : 26/26 décisions correctes, 14 abstentions, 26 requêtes HTTP, 7 appels 
 | `24-encyclopedie-titre-exact` | fiche réduite à une marque, article au titre exact et sans homonyme | Commerce / Distribution | Commerce / Distribution | `EXTERNAL_ACTIVITY_VERIFIED` | 1 | 0 | oui |
 | `25-encyclopedie-homonyme` | l’article signale un homonyme : le nom seul ne prouve plus rien | Inconnu | Inconnu | `EXTERNAL_IDENTITY_AMBIGUOUS_PAGE` | 1 | 0 | oui |
 | `26-registre-sans-commune` | aucune corroboration possible : la requête n’est pas émise | Inconnu | Inconnu | `EXTERNAL_NO_CANDIDATE` | 0 | 0 | oui |
+| `27-encyclopedie-page-d-homonymie-suivie` | la page d’homonymie ne cite qu’une organisation, de notoriété mondiale | Commerce / Distribution | Commerce / Distribution | `EXTERNAL_ACTIVITY_VERIFIED` | 2 | 0 | oui |
+| `28-encyclopedie-nom-d-usage-redirige` | redirection du nom d’usage vers le nom complet, bandeau de paronymie et métier en deuxième phrase | Commerce / Distribution | Commerce / Distribution | `EXTERNAL_ACTIVITY_VERIFIED` | 1 | 1 | oui |
+| `29-encyclopedie-commune` | l’article décrit la commune, pas la victime qui en porte le nom | Inconnu | Inconnu | `EXTERNAL_ACTIVITY_NOT_DESCRIBED` | 1 | 0 | oui |

@@ -240,7 +240,7 @@ def _safe_institutional_name_sector(organisation: str) -> str:
         "centre imagerie medicale ", "clinique ", "hopital ", "hospices civils ",
         "federation hospitaliere ", "pharmacie de ", "pharmacie du ", "pharmacie des ",
         "grande pharmacie ",
-    )):
+    )) or re.search(r"\bmedico sociale?s?\b|\bmedico sociaux\b", blob):
         return config.SECTOR_HEALTH
 
     if blob == "service public":

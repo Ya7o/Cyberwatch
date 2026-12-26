@@ -482,7 +482,7 @@
   "version": 3
  },
  "INC-06066B2EEF57": {
-  "display_summary": "Grande Loge Traditionnelle de France (GLTF)",
+  "display_summary": "Franc-maçonnerie : 3 400 documents de la Grande Loge Traditionnelle de France diffusés par un hacker",
   "summary_paragraphs": [],
   "version": 3
  },
@@ -1636,10 +1636,10 @@
   "version": 3
  },
  "INC-173F276A6991": {
-  "display_summary": "DiviaMobilités confirme le vol de données personnelles de ses usagers liées au stationnement.",
+  "display_summary": "Des données personnelles d’automobilistes dijonnais ont été extraites du service de stationnement en voirie.",
   "summary_paragraphs": [
-   "Un prestataire informatique a subi une cyberattaque les 20 et 21 décembre 2026, touchant les informations des clients du stationnement en voirie.",
-   "Les données dérobées comprennent les coordonnées et les plaques d'immatriculation des comptes professionnels ; le nombre de personnes concernées est inconnu."
+   "Un prestataire informatique de Keolis Dijon Multimodalité a été victime d’une cyberattaque, entraînant le vol de données d’automobilistes dijonnais.",
+   "Les données dérobées comprennent noms, prénoms, adresses, téléphones et, pour les comptes professionnels, plaques d’immatriculation."
   ],
   "version": 3
  },
@@ -2234,11 +2234,12 @@
   "version": 3
  },
  "INC-20CE598D53A6": {
-  "display_summary": "Revendication de fuite chez KEL/Orisha: ~1,3 million de personnes et ~200 000 documents proposés à la vente par un pirate.",
+  "display_summary": "ChimeraZ revendique l'exfiltration de données de KEL/Orisha, soit environ 1,3 million de personnes et 142 913 IBAN.",
   "sensitive_data": {
    "types": [
     {
      "sources": [
+      "CYBERATTAQUE_ORG",
       "FRENCHBREACHES"
      ],
      "specifics": [],
@@ -2247,25 +2248,28 @@
     },
     {
      "sources": [
+      "CYBERATTAQUE_ORG",
       "FRENCHBREACHES"
      ],
      "specifics": [],
-     "status": "unknown",
+     "status": "reported",
      "value": "mots de passe"
     },
     {
      "sources": [
+      "CYBERATTAQUE_ORG",
       "FRENCHBREACHES"
      ],
      "specifics": [],
-     "status": "unknown",
+     "status": "reported",
      "value": "pièces d'identité"
     }
    ],
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Un pirate nommé « ChimeraZ » affirme avoir compromis KEL et propose à la vente des données d'environ 1,3 million de personnes et près de 200 000 documents."
+   "Le hacker ChimeraZ affirme avoir compromis une large partie de l'infrastructure de KEL et récupéré les données d’environ 1,3 million de personnes.",
+   "ChimeraZ revendique aussi 142 913 IBAN et environ 200 000 PDF représentant 110 Go compressés."
   ],
   "version": 3
  },
@@ -7079,7 +7083,10 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Le pirate ChimeraZ affirme avoir divulgué une base de données liée au site glff.org, touchant 987 personnes selon sa revendication.",
+   "Les fichiers présentés comprendraient 964 enregistrements d'utilisateurs et 23 d'administrateurs contenant noms, e‑mails et identifiants."
+  ],
   "version": 3
  },
  "INC-6A6C77858168": {
@@ -8050,27 +8057,6 @@
   ],
   "version": 3
  },
- "INC-793FD25AB7FD": {
-  "display_summary": "Une cyberattaque a visé une base contenant les informations personnelles et coordonnées bancaires de clients de Fulli.",
-  "sensitive_data": {
-   "types": [
-    {
-     "sources": [
-      "CYBERATTAQUE_ORG"
-     ],
-     "specifics": [],
-     "status": "reported",
-     "value": "données bancaires"
-    }
-   ],
-   "vulnerable_people": false
-  },
-  "summary_paragraphs": [
-   "Une cyberattaque a visé une base de données de Fulli contenant les informations personnelles et coordonnées bancaires de ses clients.",
-   "Fulli indique que l’attaquant a été stoppé avant de pouvoir exploiter les informations ; aucune exfiltration n’est confirmée."
-  ],
-  "version": 3
- },
  "INC-7957FB7116F1": {
   "display_summary": "Impact informatique confirmé, mais information insuffisante pour rattacher l’incident à une menace cyber canonique.",
   "regional_watch": [
@@ -8983,43 +8969,6 @@
   "summary_paragraphs": [
    "BonjourLaFuite signale une fuite de données concernant SNIPES.",
    "Les données indiquées comprennent : Nom, prénom ; Adresse postale ; Adresse email ; Numéro de téléphone ; Factures ; Mode de paiement."
-  ],
-  "version": 3
- },
- "INC-87031C7549CF": {
-  "display_summary": "ChimeraZ revendique l'exfiltration de données de KEL/Orisha, soit environ 1,3 million de personnes et 142 913 IBAN.",
-  "sensitive_data": {
-   "types": [
-    {
-     "sources": [
-      "CYBERATTAQUE_ORG"
-     ],
-     "specifics": [],
-     "status": "claimed",
-     "value": "données bancaires"
-    },
-    {
-     "sources": [
-      "CYBERATTAQUE_ORG"
-     ],
-     "specifics": [],
-     "status": "reported",
-     "value": "mots de passe"
-    },
-    {
-     "sources": [
-      "CYBERATTAQUE_ORG"
-     ],
-     "specifics": [],
-     "status": "reported",
-     "value": "pièces d'identité"
-    }
-   ],
-   "vulnerable_people": false
-  },
-  "summary_paragraphs": [
-   "Le hacker ChimeraZ affirme avoir compromis une large partie de l'infrastructure de KEL et récupéré les données d’environ 1,3 million de personnes.",
-   "ChimeraZ revendique aussi 142 913 IBAN et environ 200 000 PDF représentant 110 Go compressés."
   ],
   "version": 3
  },
@@ -10187,7 +10136,7 @@
   "version": 3
  },
  "INC-9B30018FED92": {
-  "display_summary": "Extenso Partner (filiale de Flowbird)",
+  "display_summary": "Un accès non autorisé chez Extenso a exposé des données personnelles d’usagers du stationnement résidentiel.",
   "sensitive_data": {
    "types": [
     {
@@ -10209,7 +10158,10 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Un accès non autorisé aux données personnelles d’usagers a eu lieu chez le prestataire Extenso de la Ville de Versailles.",
+   "Les données exposées pour les usagers concernés comprennent leurs noms, adresses, coordonnées et secteurs de stationnement résidentiel."
+  ],
   "version": 3
  },
  "INC-9B7B6F1DF9AE": {
@@ -11701,14 +11653,6 @@
   "summary_paragraphs": [],
   "version": 3
  },
- "INC-B11DB75350A4": {
-  "display_summary": "Un accès non autorisé chez Extenso a exposé des données personnelles d’usagers du stationnement résidentiel.",
-  "summary_paragraphs": [
-   "Un accès non autorisé aux données personnelles d’usagers a eu lieu chez le prestataire Extenso de la Ville de Versailles.",
-   "Les données exposées pour les usagers concernés comprennent leurs noms, adresses, coordonnées et secteurs de stationnement résidentiel."
-  ],
-  "version": 3
- },
  "INC-B120E1628087": {
   "display_summary": "Emperador revendique le vol de données appartenant à Gucci et au groupe Prada.",
   "sensitive_data": {
@@ -12195,14 +12139,6 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [],
-  "version": 3
- },
- "INC-B7D6E7C6B3D3": {
-  "display_summary": "Des données personnelles d’automobilistes dijonnais ont été extraites du service de stationnement en voirie.",
-  "summary_paragraphs": [
-   "Un prestataire informatique de Keolis Dijon Multimodalité a été victime d’une cyberattaque, entraînant le vol de données d’automobilistes dijonnais.",
-   "Les données dérobées comprennent noms, prénoms, adresses, téléphones et, pour les comptes professionnels, plaques d’immatriculation."
-  ],
   "version": 3
  },
  "INC-B7F0248C35F0": {
@@ -12925,11 +12861,6 @@
  },
  "INC-C4A651F59644": {
   "display_summary": "Le groupe de ransomware Vexy revendique avoir récupéré 35 Go de données attribuées à Proxitel.",
-  "summary_paragraphs": [],
-  "version": 3
- },
- "INC-C4B84AC40DA1": {
-  "display_summary": "Franc-maçonnerie : 3 400 documents de la Grande Loge Traditionnelle de France diffusés par un hacker",
   "summary_paragraphs": [],
   "version": 3
  },
@@ -14891,14 +14822,6 @@
   ],
   "version": 3
  },
- "INC-E2A2DB7AEBC5": {
-  "display_summary": "Un pirate revendique la divulgation d'une base liée au site de la Grande Loge Féminine de France, potentiellement 987 personnes exposées.",
-  "summary_paragraphs": [
-   "Le pirate ChimeraZ affirme avoir divulgué une base de données liée au site glff.org, touchant 987 personnes selon sa revendication.",
-   "Les fichiers présentés comprendraient 964 enregistrements d'utilisateurs et 23 d'administrateurs contenant noms, e‑mails et identifiants."
-  ],
-  "version": 3
- },
  "INC-E2A97D3DEBFA": {
   "display_summary": "Institut Sourdille Atlantique : les patients exposés après la cyberattaque d’Alaxione",
   "sensitive_data": {
@@ -15708,11 +15631,12 @@
   "version": 3
  },
  "INC-F15D922A5A0C": {
-  "display_summary": "Fulli (via Mobilis)",
+  "display_summary": "Une cyberattaque a visé une base contenant les informations personnelles et coordonnées bancaires de clients de Fulli.",
   "sensitive_data": {
    "types": [
     {
      "sources": [
+      "CYBERATTAQUE_ORG",
       "FRENCHBREACHES",
       "BONJOURLAFUITE"
      ],
@@ -15725,7 +15649,10 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Une cyberattaque a visé une base de données de Fulli contenant les informations personnelles et coordonnées bancaires de ses clients.",
+   "Fulli indique que l’attaquant a été stoppé avant de pouvoir exploiter les informations ; aucune exfiltration n’est confirmée."
+  ],
   "version": 3
  },
  "INC-F19CA8144B3E": {

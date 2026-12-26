@@ -183,40 +183,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-25",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-173F276A6991",
-  "location": "France métropolitaine",
-  "org": "DiviaMobilités",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Transport / Logistique",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Transport",
-   "evidence_url": "https://frenchbreaches.com/alertes/diviamobilites-dijon-cyberattaque-fuite-donnees-stationnement-my2a6r7u7opztfx2sw6",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/diviamobilites-dijon-cyberattaque-fuite-donnees-stationnement-my2a6r7u7opztfx2sw6"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "DiviaMobilités confirme le vol de données personnelles de ses usagers liées au stationnement.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-25",
   "high_sensitivity_data_exposed": false,
@@ -1245,37 +1211,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-23",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-B11DB75350A4",
-  "location": "Inconnu",
-  "org": "Une filiale de Flowbird",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/extenso-filiale-flowbird-piratee-les-automobilistes-de-plusieurs-villes-touches/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Un accès non autorisé chez Extenso a exposé des données personnelles d’usagers du stationnement résidentiel.",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-23",
   "high_sensitivity_data_exposed": true,
@@ -1294,18 +1229,24 @@
   },
   "source_links": [
    {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/extenso-filiale-flowbird-piratee-les-automobilistes-de-plusieurs-villes-touches/"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/extenso-flowbird-piratage-stationnement-fuite-donnees-automobilistes-villes-france-my0g8v4hgliiobuz1ka"
    }
   ],
   "sources": [
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Extenso Partner (filiale de Flowbird)",
-  "threat": "Fuite de données",
+  "summary": "Un accès non autorisé chez Extenso a exposé des données personnelles d’usagers du stationnement résidentiel.",
+  "threat": "Intrusion",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -1469,10 +1410,13 @@
   "org": "Infflux",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Édition et intégration de logiciels de gestion logistique",
+   "evidence_url": "https://www.cyberattaque.org/cyberattaque-infflux-bext-ws-ransomware/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -1540,13 +1484,13 @@
   "org": "Adecco Group AG",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Services aux entreprises",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/adecco-group-piratage-cyberattaque-ransomware-fuite-donnees-france-belgique-my05oszw4ls1so96rh",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Recrutement, ressources humaines et intérim",
+   "evidence_url": "https://fr.wikipedia.org/wiki/Adecco",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -2144,10 +2088,13 @@
   "org": "IKEA Suisse",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "IKEA France : Fondé en Suède en 1943, IKEA est l’un des plus grands distributeurs de meubles et d’équipements pour la maison au monde.",
+   "evidence_url": "https://www.cyberattaque.org/ikea-une-cyberattaque-mondiale-menace-les-donnees-de-ses-clients/",
+   "reason": "SAME_BRAND_OTHER_COUNTRY",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -2465,37 +2412,6 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-22",
   "high_sensitivity_data_exposed": true,
-  "id": "INC-793FD25AB7FD",
-  "location": "Inconnu",
-  "org": "Télépéage",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/telepeage-une-cyberattaque-cible-les-donnees-bancaires-des-clients-de-fulli/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Une cyberattaque a visé une base contenant les informations personnelles et coordonnées bancaires de clients de Fulli.",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-22",
-  "high_sensitivity_data_exposed": true,
   "id": "INC-5CC769806C2F",
   "location": "France métropolitaine",
   "org": "Signpost",
@@ -2748,13 +2664,16 @@
   "high_sensitivity_data_exposed": false,
   "id": "INC-0CEC91D287D8",
   "location": "Inconnu",
-  "org": "WordPress",
+  "org": "Polylang",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Extension de traduction pour les sites WordPress",
+   "evidence_url": "https://www.cyberattaque.org/wordpress-polylang-leader-des-extensions-multilingues-victime-dune-cyberattaque/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -2871,6 +2790,11 @@
     "url": "https://bonjourlafuite.eu.org/img/fulli.png"
    },
    {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/telepeage-une-cyberattaque-cible-les-donnees-bancaires-des-clients-de-fulli/"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/fulli-cyberattaque-piratage-telepeage-donnees-bancaires-mobilis-mxxl94b4xx40qnhhjwe"
@@ -2878,9 +2802,10 @@
   ],
   "sources": [
    "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Fulli (via Mobilis)",
+  "summary": "Une cyberattaque a visé une base contenant les informations personnelles et coordonnées bancaires de clients de Fulli.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -2930,10 +2855,13 @@
   "org": "TRMNL",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Écran connecté à encre électronique et sa plateforme",
+   "evidence_url": "https://boingboing.net/2026/07/07/trmnl-hackable-e-ink-dashboard-to-put-anywhere.html",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -2995,10 +2923,13 @@
   "org": "Apple",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Électronique grand public, ordinateurs personnels et logiciels",
+   "evidence_url": "https://fr.wikipedia.org/wiki/Apple",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -3082,37 +3013,6 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-21",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-B7D6E7C6B3D3",
-  "location": "Inconnu",
-  "org": "Dijon",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/dijon-diviamobilites-confirme-le-vol-de-donnees-personnelles-des-automobilistes/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Des données personnelles d’automobilistes dijonnais ont été extraites du service de stationnement en voirie.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
   }
  },
  {
@@ -3704,6 +3604,46 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-21",
   "high_sensitivity_data_exposed": false,
+  "id": "INC-173F276A6991",
+  "location": "France métropolitaine",
+  "org": "DiviaMobilités",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Transport / Logistique",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Transport",
+   "evidence_url": "https://frenchbreaches.com/alertes/diviamobilites-dijon-cyberattaque-fuite-donnees-stationnement-my2a6r7u7opztfx2sw6",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/dijon-diviamobilites-confirme-le-vol-de-donnees-personnelles-des-automobilistes/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/diviamobilites-dijon-cyberattaque-fuite-donnees-stationnement-my2a6r7u7opztfx2sw6"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des données personnelles d’automobilistes dijonnais ont été extraites du service de stationnement en voirie.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-21",
+  "high_sensitivity_data_exposed": false,
   "id": "INC-15EEC809696C",
   "location": "France métropolitaine",
   "org": "Fnac Darty",
@@ -3817,10 +3757,13 @@
   "org": "Itch.io",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Plateforme d’hébergement et de vente de jeux vidéo indépendants",
+   "evidence_url": "https://fr.wikipedia.org/wiki/Itch.io",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -5301,10 +5244,13 @@
   "org": "Rolex",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Industrie / Manufacture",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Manufacture suisse de montres de luxe",
+   "evidence_url": "https://fr.wikipedia.org/wiki/Rolex",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -5935,10 +5881,13 @@
   "org": "Native Instruments",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Instruments de musique électroniques, en grande partie des logiciels",
+   "evidence_url": "https://fr.wikipedia.org/wiki/Native_Instruments",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -6209,10 +6158,13 @@
   "org": "Heelys",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Marque de baskets à roulettes",
+   "evidence_url": "https://fr.wikipedia.org/wiki/Heelys",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -6704,10 +6656,13 @@
   "org": "Jacquie et Michel",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "Jacquie et Michel : Jacquie et Michel est une marque historique française spécialisée dans les contenus pornographiques en ligne, dont la notoriété dépasse largement les frontières françaises.",
+   "evidence_url": "https://frenchbreaches.com/alertes/jacquie-et-michel-mxrd6m9aygzrr3w68dr",
+   "reason": "SAME_ORGANISATION",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -7230,10 +7185,13 @@
   "org": "Adecco",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Services aux entreprises",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Recrutement, ressources humaines et intérim",
+   "evidence_url": "https://fr.wikipedia.org/wiki/Adecco",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -7480,10 +7438,13 @@
   "org": "Assurimo",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Finance / Assurance",
   "sector_status": {
-   "reason": "BLF_ACTIVITY_CONFLICT",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "Assurimo : Assurimo, spécialiste français de l’assurance immobilière appartenant au groupe Odealim, fait l’objet d’une importante fuite de données revendiquée. [étiquette source écartée : Commerce]",
+   "evidence_url": "https://frenchbreaches.com/alertes/assurimo-muzecqutadu64t3lt3",
+   "reason": "SAME_ORGANISATION",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -8339,13 +8300,13 @@
   "org": "Adecco Belgique",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Services aux entreprises",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/adecco-belgique-mxqljh9wy4lifpkw6l",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Recrutement, ressources humaines et intérim",
+   "evidence_url": "https://fr.wikipedia.org/wiki/Adecco",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -8871,10 +8832,13 @@
   "org": "Gucci et Prada",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Maisons de mode et de luxe, données de clients et de boutiques",
+   "evidence_url": "https://www.cyberattaque.org/gucci-et-prada-vises-par-une-cyberattaque-les-pirates-reclament-pres-dun-million-de-dollars/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -12056,10 +12020,13 @@
   "org": "Bonjour la fuite",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Site qui recense les fuites de données en France",
+   "evidence_url": "https://iphonesoft.fr/2026/03/22/bonjourlafuite-org-presentation",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -13947,10 +13914,13 @@
   "org": "GeoNat’ÎdF",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Administration / Collectivité",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Plateforme régionale publique de l’inventaire du patrimoine naturel, portée par l’ARB Île-de-France",
+   "evidence_url": "https://www.cyberattaque.org/geonatidf-les-donnees-de-3-400-utilisateurs-de-la-plateforme-biodiversite-francilienne-pirate/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [],
   "sources": [
@@ -14152,10 +14122,13 @@
   "org": "PortaleCo",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "Portaleco : Portaleco commercialise des  portails motorisés, pergolas et clôtures en aluminium  fabriqués en France, principalement à destination des particuliers.",
+   "evidence_url": "https://www.cyberattaque.org/portaleco-plus-de-100-000-fiches-avec-noms-et-adresses-en-fuite/",
+   "reason": "SAME_ORGANISATION",
+   "status": "inferred"
   },
   "source_links": [],
   "sources": [
@@ -14179,10 +14152,13 @@
    "https://vd2e.fr"
   ],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Énergie / Utilities",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "VD2E : VD2E intervient dans la gestion administrative de projets liés aux  énergies renouvelables et à la rénovation énergétique .",
+   "evidence_url": "https://www.cyberattaque.org/vd2e-86-000-fiches-clients-de-la-renovation-energetique-mises-en-vente-sur-le-darkweb/",
+   "reason": "SAME_ORGANISATION",
+   "status": "inferred"
   },
   "source_links": [],
   "sources": [
@@ -14409,10 +14385,13 @@
   "org": "La Rez",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Hébergement / Tourisme / Restauration",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "La Rez : La Rez est une résidence étudiante située à Vandœuvre-lès-Nancy, en Meurthe-et-Moselle, à proximité des grandes écoles d’ingénieurs de Lorraine INP.",
+   "evidence_url": "https://www.cyberattaque.org/cyberattaque-la-rez-des-milliers-de-dossiers-de-locataires-diffuses-avec-des-iban/",
+   "reason": "SAME_ORGANISATION",
+   "status": "inferred"
   },
   "source_links": [],
   "sources": [
@@ -16652,10 +16631,13 @@
   "org": "Courir, Adidas, H&M, Primark, Aldi",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Enseignes de sneakers, de prêt-à-porter et de distribution",
+   "evidence_url": "https://www.cyberattaque.org/courir-adidas-hm-primark-aldi-les-cartes-cadeaux-perturbees-en-pleine-vague-de-cyberattaques/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -17059,10 +17041,13 @@
   "org": "Telegram",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Application et service de messagerie instantanée",
+   "evidence_url": "https://fr.wikipedia.org/wiki/Telegram_(application)",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -17158,10 +17143,13 @@
   "org": "Have I Been Pwned",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Service en ligne de recensement des fuites de données",
+   "evidence_url": "https://www.cyberattaque.org/have-i-been-pwned-alerte-ses-clients-sur-un-risque-de-vol-didentifiants/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -17405,16 +17393,13 @@
   "org": "Infflux",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Transport / Logistique",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "confidence": 0.8,
-   "discarded_source_labels": [
-    "Numérique / Technologie"
-   ],
-   "evidence": "Fondée en 1995 et installée à Vincennes, dans le Val-de-Marne, Infflux est une entreprise française spécialisée dans l’édition et l’intégration de logiciels destinés à la gestion opérationnelle des chaînes logistiques.",
+   "confidence": 0.9,
+   "evidence": "Édition et intégration de logiciels de gestion logistique",
    "evidence_url": "https://www.cyberattaque.org/cyberattaque-infflux-bext-ws-ransomware/",
-   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
-   "status": "inferred"
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {

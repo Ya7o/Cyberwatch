@@ -41,9 +41,9 @@ from cyberwatch.http import Budget, FetchResult  # noqa: E402
 from cyberwatch.model import Item  # noqa: E402
 
 #: Chaque cas décrit un incident dont le secteur doit être justifié ou refusé.
-BENCHMARK_VERSION = "2026-12-26.external-activity.2"
+BENCHMARK_VERSION = "2026-12-26.external-activity.3"
 #: Un corpus amputé ne vaut pas activation. Le dossier garde son nom d'origine.
-MIN_CASES = 26
+MIN_CASES = 29
 
 
 class BenchmarkClient:

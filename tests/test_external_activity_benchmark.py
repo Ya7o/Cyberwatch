@@ -56,7 +56,9 @@ def test_le_corpus_couvre_toutes_les_familles_exigees():
                    "mappee-par-le-mapper", "reellement-ambigue", "piege-prestataire",
                    "piege-filiale", "conflit-de-preuve", "cible-interdite",
                    "reutilisation-du-cache", "registre", "site-officiel-description",
-                   "encyclopedie-titre-exact", "encyclopedie-homonyme", "registre-sans-commune"):
+                   "encyclopedie-titre-exact", "encyclopedie-homonyme", "registre-sans-commune",
+                   "encyclopedie-page-d-homonymie-suivie", "encyclopedie-nom-d-usage-redirige",
+                   "encyclopedie-commune"):
         assert marker in identifiers, marker
     kinds = {case["kind"] for case in payload["cases"]}
     assert {"prose", "registry", "safety", "cache"} <= kinds
