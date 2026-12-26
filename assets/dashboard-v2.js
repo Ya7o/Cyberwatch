@@ -45,6 +45,7 @@
   const state = {
     view: "veille", scope: "all", analysisScope: "all", analysisPeriod: "90",
     latest: [], incidents: [], incidentsLoaded: false, facts: null, status: null,
+    panorama: { year: "", territory: "focus", format: "mur", theme: "blanc", candidates: false },
     filters: emptyFilters(), sort: "date-desc", page: 1, veillePage: 1, incidentId: "", diagnostic: false,
     loadErrors: new Set(),
   };
@@ -90,7 +91,7 @@
 
   function readUrl() {
     const params = new URLSearchParams(location.search);
-    state.view = ["veille", "recherche", "analyse"].includes(params.get("vue")) ? params.get("vue") : "veille";
+    state.view = ["veille", "recherche", "analyse", "panorama"].includes(params.get("vue")) ? params.get("vue") : "veille";
     const scope = ["all", "focus", "ocean", "metro"].includes(params.get("scope")) ? params.get("scope") : "all";
     if (state.view === "veille") {
       state.scope = scope;
@@ -108,6 +109,17 @@
       state.filters.admission = ["ACCEPTED", "CANDIDATE"].includes(params.get("admission")) ? params.get("admission") : "";
       state.sort = ["date-asc", "org"].includes(params.get("sort")) ? params.get("sort") : "date-desc";
       state.page = Math.max(1, Math.floor(Number(params.get("page")) || 1));
+    }
+    if (state.view === "panorama") {
+      const pick = (key, allowed, fallback) => allowed.includes(params.get(key)) ? params.get(key) : fallback;
+      const year = params.get("annee") || "";
+      state.panorama = {
+        year: /^(\d{4}|all)$/.test(year) ? year : "",
+        territory: pick("territoire", ["focus", "reunion", "mayotte"], "focus"),
+        format: pick("format", ["mur", "frise"], "mur"),
+        theme: pick("fond", ["blanc", "noir"], "blanc"),
+        candidates: params.get("candidats") === "1",
+      };
     }
     state.incidentId = params.get("incident") || "";
     state.diagnostic = params.get("diagnostic") === "1";
@@ -128,6 +140,14 @@
       if (state.filters.period !== "all") params.set("period", state.filters.period);
       if (state.sort !== "date-desc") params.set("sort", state.sort);
       if (state.page > 1) params.set("page", String(state.page));
+    }
+    if (state.view === "panorama") {
+      const { year, territory, format, theme, candidates } = state.panorama;
+      if (year) params.set("annee", year);
+      if (territory !== "focus") params.set("territoire", territory);
+      if (format !== "mur") params.set("format", format);
+      if (theme !== "blanc") params.set("fond", theme);
+      if (candidates) params.set("candidats", "1");
     }
     if (state.incidentId) params.set("incident", state.incidentId);
     if (state.diagnostic) params.set("diagnostic", "1");
@@ -418,6 +438,15 @@
     $("#signals-list").innerHTML = signals.map(signalHtml).join("");
   }
 
+  async function renderPanorama() {
+    const [incidents, facts] = await Promise.all([ensureIncidents(), ensureFacts()]);
+    if (state.view !== "panorama") return;
+    const asOf = state.status?.run?.as_of;
+    await window.CyberwatchPanorama?.render({ incidents, facts, settings: state.panorama, asOf: asOf ? new Intl.DateTimeFormat("fr-FR", { timeZone: "Indian/Reunion" }).format(new Date(asOf)) : "" });
+    if (state.view === "panorama") syncUrl();
+    renderIntegrityAlert();
+  }
+
   function renderSources() {
     const labels = { OK: "Disponible", PARTIAL: "Partielle", FAIL: "Indisponible", SKIPPED: "Non consultée" };
     $("#sources-detail-body").innerHTML = (state.status?.sources || []).map((source) => `<tr><th scope="row">${esc(sourceLabel(source.id))}</th><td><span class="source-state" data-status="${esc(source.status || "unknown")}">${esc(labels[source.status] || "État inconnu")}</span></td><td>${esc(formatDateTime(source.last_run))}</td><td>${source.status === "OK" ? "—" : esc(source.reason || "Couverture limitée.")}</td></tr>`).join("");
@@ -648,6 +677,7 @@
       else state.analysisPeriod = event.target.value;
       syncUrl(); renderAnalyse();
     }));
+    window.CyberwatchPanorama?.bind(() => state.panorama, () => { syncUrl(); renderPanorama(); });
     $("#theme-toggle").addEventListener("click", () => {
       const dark = getComputedStyle(document.documentElement).colorScheme === "dark";
       const next = dark ? "light" : "dark";
@@ -726,6 +756,7 @@
     $$(".view").forEach((view) => { view.hidden = view.id !== `view-${state.view}`; });
     if (state.view === "veille") renderVeille();
     else if (state.view === "recherche") renderRecherche();
+    else if (state.view === "panorama") renderPanorama();
     else renderAnalyse();
     renderIntegrityAlert();
     document.dispatchEvent(new CustomEvent("cyberwatch:render", { detail: { scope: state.scope } }));

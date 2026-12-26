@@ -8,7 +8,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
 <link rel="alternate" type="application/atom+xml" title="Cyberwatch — La Réunion / Mayotte" href="assets/data/reunion-mayotte.xml">
 <link rel="stylesheet" href="assets/style.css?v=20261001-2">
-<link rel="stylesheet" href="assets/dashboard-v2.css?v=20261025-2">
+<link rel="stylesheet" href="assets/dashboard-v2.css?v=20261226-1">
 <link rel="stylesheet" href="assets/dashboard-compact.css?v=20261001-2">
 </head>
 <body>
@@ -28,6 +28,7 @@
     <button type="button" data-view="veille" aria-current="page">Veille</button>
     <button type="button" data-view="recherche" aria-current="false">Recherche</button>
     <button type="button" data-view="analyse" aria-current="false">Analyse</button>
+    <button type="button" data-view="panorama" aria-current="false">Panorama</button>
   </nav>
 
   <section id="view-veille" class="view" aria-labelledby="veille-title">
@@ -67,6 +68,22 @@
       <section class="card" id="signals-card" hidden><div class="card-head"><h3>Ce qui change</h3></div><div id="signals-list" class="signal-list"></div></section>
     </div>
   </section>
+
+  <section id="view-panorama" class="view" hidden aria-labelledby="panorama-title">
+    <div class="view-heading"><h2 id="panorama-title">Panorama</h2><div class="analysis-controls">
+      <label class="scope-field"><span>Année</span><select id="p-year"></select></label>
+      <label class="scope-field"><span>Territoire</span><select id="p-territory"></select></label>
+      <label class="scope-field"><span>Format</span><select id="p-format"></select></label>
+      <label class="scope-field"><span>Fond</span><select id="p-theme"><option value="blanc">Blanc</option><option value="noir">Noir</option></select></label>
+    </div></div>
+    <div class="panorama-bar">
+      <label class="panorama-check"><input id="p-candidates" type="checkbox"><span>Inclure les signaux à confirmer</span></label>
+      <span id="p-status" class="view-context" role="status"></span>
+      <div id="p-actions" class="panorama-actions"><button id="p-copy" type="button" class="btn">Copier l’image</button><button id="p-png" type="button" class="btn">Télécharger en PNG</button><button id="p-pptx" type="button" class="btn btn-primary">Exporter en PowerPoint</button></div>
+    </div>
+    <div id="p-board" class="panorama-board"></div>
+    <nav id="p-pager" class="pager" aria-label="Diapositives" hidden><button type="button" class="btn" data-panorama-page="-1">← Précédente</button><span id="p-page" role="status"></span><button type="button" class="btn" data-panorama-page="1">Suivante →</button></nav>
+  </section>
 </main>
 
 <dialog id="detail-dialog" class="detail-dialog" aria-labelledby="detail-dialog-title">
@@ -81,7 +98,8 @@
   <details class="ops-fold" id="production-fold"><summary><span id="production-title">Diagnostic technique</span></summary><div class="ops-fold-body"><div class="production-metrics" id="production-metrics"></div></div></details>
 </dialog>
 <script src="assets/dashboard-failsafe.js?v=20261122-1"></script>
-<script src="assets/dashboard-v2.js?v=20261123-1"></script>
+<script src="assets/dashboard-panorama.js?v=20261226-1"></script>
+<script src="assets/dashboard-v2.js?v=20261226-1"></script>
 <script src="assets/dashboard-integrity.js?v=20261001-2"></script>
 </body>
 </html>

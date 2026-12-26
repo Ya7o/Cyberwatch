@@ -54,6 +54,10 @@ gh workflow run collect.yml --ref main -f operation=PURGE
 
 `collect.yml` est le seul workflow qui écrit les données. `ci.yml` valide le produit et `monitor.yml` surveille la fraîcheur sans modifier le corpus.
 
+## Panorama
+
+L'onglet Panorama présente les incidents de La Réunion et de Mayotte par année, en image ou en PowerPoint modifiable. Pour ajouter un logo, déposer un PNG dans `assets/logos/` et déclarer le nom publié de l'organisation dans `assets/logos/index.json` ; sans logo, la carte affiche les initiales. Les marques et logos restent la propriété de leurs titulaires.
+
 ## Développement
 
 ```bash
@@ -63,6 +67,7 @@ python -m cyberwatch check
 python -m cyberwatch validate-business
 node --check assets/dashboard-v2.js
 node --check assets/dashboard-integrity.js
+node --check assets/dashboard-panorama.js
 ```
 
 Une collecte locale peut accéder au réseau et à l'API si `OPENAI_API_KEY` est présente ; elle n'est pas le chemin de publication de production.
