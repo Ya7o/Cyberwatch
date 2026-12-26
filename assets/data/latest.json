@@ -309,9 +309,9 @@
    "FRENCHBREACHES"
   ],
   "summary": "Un tiers non autorisé a accédé aux données de réservation de clients de Campanile.",
-  "threat": "Intrusion",
+  "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "confirmed"
   }
  },
  {
@@ -758,11 +758,11 @@
   "location": "France métropolitaine",
   "org": "SUEZ",
   "organisation_links": [],
-  "personal_data_exposed": false,
+  "personal_data_exposed": true,
   "sector": "Énergie / Utilities",
   "sector_status": {
    "confidence": 0.8,
-   "evidence": "SUEZ, le géant français de la gestion de l'eau, après avoir identifié la suspension de plusieurs plateformes numériques [étiquette source écartée : Industrie]",
+   "evidence": "SUEZ, le géant français de la gestion de l'eau [étiquette source écartée : Industrie]",
    "evidence_url": "https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h",
    "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
    "status": "inferred"
@@ -777,7 +777,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "27 sites internet utilisés par des abonnés de SUEZ sont indisponibles.",
+  "summary": "Une cyberattaque visant SUEZ a rendu indisponibles 27 sites d’eau.",
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
@@ -818,7 +818,7 @@
    "FRENCHBREACHES"
   ],
   "summary": "Les données de clients des Contamines-Montjoie pourraient avoir été consultées ou copiées lors d’une cyberattaque contre e-Liberty.",
-  "threat": "Fuite de données",
+  "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
   }
@@ -827,7 +827,7 @@
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-25",
-  "high_sensitivity_data_exposed": false,
+  "high_sensitivity_data_exposed": true,
   "id": "INC-2F8DCA492D37",
   "location": "France métropolitaine",
   "org": "GR Pneus",
@@ -851,7 +851,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Un pirate affirme détenir les données de 1 919 clients de GR Pneus, sans confirmation indépendante.",
+  "summary": "Un pirate affirme détenir les données de 1 919 clients de GR Pneus.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -901,13 +901,13 @@
   "org": "RailAway",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Culture / Médias / Loisirs",
+  "sector": "Transport / Logistique",
   "sector_status": {
-   "confidence": 0.8,
-   "evidence": "RailAway est une entreprise suisse spécialisée dans les offres combinant transports publics et activités de loisirs [étiquette source écartée : Transport]",
+   "confidence": 0.7,
+   "evidence": "Transport",
    "evidence_url": "https://frenchbreaches.com/alertes/railaway-cff-cyberattaque-piratage-fuite-donnees-31000-clients-my3de31y3ung37vgmd1",
-   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
-   "status": "inferred"
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
@@ -919,7 +919,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Les données personnelles d’environ 31 000 clients de RailAway ont été dérobées après l’exploitation d’une faille chez un partenaire technologique.",
+  "summary": "RailAway confirme le vol de données de 31 000 clients.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -957,7 +957,7 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
+  "credentials_or_secrets_exposed": false,
   "date": "2026-12-25",
   "high_sensitivity_data_exposed": false,
   "id": "INC-066E7641301B",
@@ -1013,7 +1013,7 @@
    "discarded_source_labels": [
     "Services aux entreprises"
    ],
-   "evidence": "Le géant français de la publicité Publicis Groupe",
+   "evidence": "Le géant français de la publicité Publicis Groupe est visé par une revendication de cyberattaque impliquant son agence média Starcom.",
    "evidence_url": "https://frenchbreaches.com/alertes/publicis-groupe-starcom-cyberattaque-fuite-donnees-publicitaires-my3b9y3teftbylevesu",
    "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
    "status": "inferred"
@@ -1029,7 +1029,7 @@
    "FRENCHBREACHES",
    "RANSOMWARE_LIVE"
   ],
-  "summary": "N0N revendique une cyberattaque impliquant Starcom, sans confirmation de Publicis Groupe.",
+  "summary": "Des cybercriminels menacent de divulguer des fichiers liés à Publicis Groupe après une revendication de piratage.",
   "threat": "Ransomware",
   "threat_status": {
    "status": "claimed"
@@ -1344,7 +1344,7 @@
    "FRENCHBREACHES",
    "RANSOMWARE_LIVE"
   ],
-  "summary": "Vexy revendique détenir 5,66 Gio de données attribuées à Regard Caméra, sans confirmation indépendante.",
+  "summary": "Des cybercriminels revendiquent une cyberattaque contre Regard Caméra.",
   "threat": "Ransomware",
   "threat_status": {
    "status": "reported"
@@ -2057,7 +2057,7 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Un accès non autorisé chez Extenso a exposé des données personnelles d’usagers du stationnement résidentiel.",
+  "summary": "Une filiale de Flowbird piratée : les automobilistes de plusieurs villes touchés",
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
@@ -7637,11 +7637,11 @@
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
+   "confidence": 0.8,
+   "evidence": "Soie Royale, marque spécialisée dans les produits de beauté…",
    "evidence_url": "https://frenchbreaches.com/alertes/soie-royale-via-arobases-mxr81t3zm0a4i0lvj2",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "SEMANTIC_ACTIVITY_MATCH",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -7653,7 +7653,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Soie Royale (via Arobases)",
+  "summary": "Une revendication fait état de données de clients de Soie Royale potentiellement divulguées.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -7721,10 +7721,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Mon Aspiration Centrale (via Arobases)",
-  "threat": "Inconnu",
+  "summary": "Une revendication porte sur la diffusion de données du site Mon Aspiration Centrale via le piratage d’Arobases.",
+  "threat": "Intrusion",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -8156,10 +8156,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Equip-Land (via Arobases)",
+  "summary": "Une revendication de fuite porte sur une base de données attribuée à Equip-Land.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -10162,13 +10162,13 @@
   "org": "DomiFa",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
+   "confidence": 0.8,
+   "evidence": "DomiFa, un service numérique de l'État français [étiquette source écartée : public]",
    "evidence_url": "https://frenchbreaches.com/alertes/domifa-mxngnfsouwx3mgj7wo",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -10191,7 +10191,7 @@
    "BONJOURLAFUITE",
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "DomiFa reconnaît une rupture de confidentialité de données personnelles de ses utilisateurs et des personnes domiciliées.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -10301,7 +10301,7 @@
    "FRENCHBREACHES",
    "RANSOMWARE_LIVE"
   ],
-  "summary": "",
+  "summary": "Qilin revendique le vol de 2 To de données appartenant à Globecast, sans confirmation indépendante.",
   "threat": "Ransomware",
   "threat_status": {
    "status": "claimed"
@@ -11084,10 +11084,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Nalo confirme un accès non autorisé à un formulaire de contact et une fuite de données personnelles.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -11148,13 +11148,16 @@
    "https://cegedim.com"
   ],
   "personal_data_exposed": true,
-  "sector": "Santé",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Santé",
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Santé"
+   ],
+   "evidence": "Cegedim est un groupe français spécialisé dans les technologies et services numériques [étiquette source écartée : Santé]",
    "evidence_url": "https://frenchbreaches.com/alertes/cegedim-mxjor8hnkb0yedh420a",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -11172,7 +11175,7 @@
    "FRENCHBREACHES",
    "RANSOMWARE_LIVE"
   ],
-  "summary": "",
+  "summary": "Cegedim confirme une exfiltration de données liée à une application de son prestataire Ivanti.",
   "threat": "Ransomware",
   "threat_status": {
    "status": "claimed"
@@ -11246,7 +11249,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Moselis (via Maileva)",
+  "summary": "Moselis indique que des données personnelles traitées lors de ses envois postaux ont été concernées par un incident chez son prestataire Maileva.",
   "threat": "Inconnu",
   "threat_status": {
    "status": "unknown"
@@ -11301,8 +11304,8 @@
   "sector": "Commerce / Distribution",
   "sector_status": {
    "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/charlie-crane-paris-mxjqwy4gmwb77droe6l",
+   "evidence": "Retail & E-Commerce",
+   "evidence_url": "https://charliecraneparis.com",
    "reason": "SOURCE_SECTOR_RAW",
    "status": "reported"
   },
@@ -11317,7 +11320,7 @@
    "FRENCHBREACHES",
    "RANSOMWARE_LIVE"
   ],
-  "summary": "",
+  "summary": "Deux groupes revendiquent des données de Charlie Crane Paris, sans confirmation officielle.",
   "threat": "Ransomware",
   "threat_status": {
    "status": "claimed"
@@ -12722,13 +12725,11 @@
   "org": "La Bonne App",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Inconnu",
   "sector_status": {
-   "confidence": 0.8,
-   "evidence": "La Bonne App permet aux consommateurs de cumuler des points de fidélité et de bénéficier de réductions dans les restaurants participants de cinq enseignes : [étiquette source écartée : Technologie]",
-   "evidence_url": "https://frenchbreaches.com/alertes/la-bonne-app-mxgcorztjooj5euvq6",
-   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
-   "status": "inferred"
+   "evidence": "Commerce / Distribution | Hébergement / Tourisme / Restauration",
+   "reason": "SOURCE_SECTOR_CONFLICT",
+   "status": "unknown"
   },
   "source_links": [
    {
@@ -13394,13 +13395,16 @@
   "org": "Oxatis",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Numérique / Technologie",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Technologie",
-   "evidence_url": "https://frenchbreaches.com/alertes/oxatis-mxdln1djp5g0hr6jkdr",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Numérique / Technologie"
+   ],
+   "evidence": "Oxatis est l’un des acteurs historiques des solutions e-commerce en Europe",
+   "evidence_url": "https://www.cyberattaque.org/oxatis-le-leader-europeen-du-e-commerce-victime-dune-cyberattaque/",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -13701,9 +13705,9 @@
   "sector": "Agriculture / Agroalimentaire",
   "sector_status": {
    "confidence": 0.8,
-   "evidence": "Educagri est un portail institutionnel consacré à l’enseignement agricole public français, qui relève du ministère de l’Agriculture, de l’Agro-alimentaire et de la Souveraineté alimentaire. [étiquette source écartée : Éducation]",
-   "evidence_url": "https://frenchbreaches.com/alertes/educagri-mxcfv6op4ki3a707k7e",
-   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "evidence": "Educagri.fr est un portail d’information et de promotion de l’enseignement agricole public français.",
+   "evidence_url": "https://www.cyberattaque.org/educagri-les-donnees-de-100-000-personnes-en-fuite-apres-une-cyberattaque/",
+   "reason": "ACTIVITY_RULE",
    "status": "inferred"
   },
   "source_links": [
@@ -14459,13 +14463,16 @@
   "org": "Yazio",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Numérique / Technologie",
+  "sector": "Santé",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Technologie",
-   "evidence_url": "https://frenchbreaches.com/alertes/yazio-mx9cqbcayoe78u8omtc",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Numérique / Technologie"
+   ],
+   "evidence": "Développée par l’entreprise allemande YAZIO GmbH, basée à Erfurt, Yazio est une application spécialisée dans le suivi alimentaire, la gestion du poids et l’activité physique.",
+   "evidence_url": "https://www.cyberattaque.org/yazio-une-cyberattaque-expose-le-poids-et-les-objectifs-alimentaires-de-ses-utilisateurs/",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
    {
