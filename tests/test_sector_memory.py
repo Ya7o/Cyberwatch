@@ -9,7 +9,7 @@ import json
 
 import pytest
 
-from cyberwatch import config, sector_memory, sector_resolution
+from cyberwatch import config, org_identity, sector_memory, sector_resolution
 from cyberwatch.enrichment import Enrichment, load_reference
 from cyberwatch.model import Item
 from cyberwatch.normalize import organisation_key
@@ -61,7 +61,9 @@ def test_un_autre_incident_de_la_meme_organisation_donne_le_secteur():
 
 def test_une_filiale_de_pays_suit_la_marque_que_la_preuve_nomme():
     items = [_item("IKEA Suisse", "A"), _item("IKEA France", "B")]
-    found = _recall(items, [_unknown("A"), _known("B", "SEMANTIC_ACTIVITY_MATCH", IKEA)])
+    # Le registre publié peut rapprocher les deux filiales : la règle se vérifie sans lui.
+    with org_identity.applied_registry([]):
+        found = _recall(items, [_unknown("A"), _known("B", "SEMANTIC_ACTIVITY_MATCH", IKEA)])
     assert (found["A"].sector, found["A"].reason) == (config.SECTOR_RETAIL, sector_memory.SAME_BRAND)
 
 

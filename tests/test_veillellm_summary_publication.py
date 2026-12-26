@@ -26,16 +26,20 @@ def test_regional_snapshot_summary_is_not_published_as_a_card_headline():
 
 def test_regional_snapshot_summary_is_published_for_candidate():
     regional = site._regional_admission_by_key()
-    key = (organisation_key("Commune de Saint-Leu"), "2026-02-04")
+    record = next(
+        record for record in store.load_regional_records()
+        if record["admission"] == "CANDIDATE"
+    )
+    key = (organisation_key(record["organisation"]), record["date"])
 
     assert key in regional
     assert regional[key]["admission"] == "CANDIDATE"
     assert regional[key]["summary"]
 
     row = {
-        "id": "INC-SAINT-LEU",
-        "org": "Commune de Saint-Leu",
-        "date": "2026-02-04",
+        "id": "INC-CANDIDATE",
+        "org": record["organisation"],
+        "date": record["date"],
         "sources": ["VEILLE_LLM"],
     }
     site._decorate_admission([row])

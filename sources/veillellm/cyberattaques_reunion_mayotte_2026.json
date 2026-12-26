@@ -6,15 +6,15 @@
     ],
     "year": 2026,
     "generated_at": "2026-12-26T18:25:43+04:00",
-    "record_count": 29,
+    "record_count": 28,
     "accepted_count": 15,
-    "candidate_count": 14,
+    "candidate_count": 13,
     "schema": "cyberwatch-veille-v2",
     "watch_result": {
       "new_incidents": 1,
       "enriched_incidents": 4,
-      "corrected_incidents": 0,
-      "note": "Rattrapage du 26 décembre 2026 : ajout de l'incident informatique signalé par la Ville de Saint-Paul le 15 octobre (CANDIDATE, origine inconnue). Enrichissements documentaires de Bureau Vallée (notification relative au prestataire, sans confirmation locale), DTPN 974 (avancement initial de l'enquête), CSSM (mesures de sécurisation), AlphaTango (enquête judiciaire). Aucun changement d'admission ni correction d'un record existant. Les autres signaux examinés restent à confirmer."
+      "corrected_incidents": 1,
+      "note": "Rattrapage du 26 décembre 2026 : ajout de l'incident informatique signalé par la Ville de Saint-Paul le 15 octobre (CANDIDATE, origine inconnue). Enrichissements documentaires de Bureau Vallée (notification relative au prestataire, sans confirmation locale), DTPN 974 (avancement initial de l'enquête), CSSM (mesures de sécurisation), AlphaTango (enquête judiciaire). Retrait de la fiche Saint-Leu du 4 février (dossier de passeport introuvable, sans élément cyber). Aucun changement d'admission. Les autres signaux examinés restent à confirmer."
     },
     "coverage": {
       "method": "Rattrapage du 26 décembre 2026, semaine ISO 52 (modulo 6 = 4) : tranche juillet-août 2026 et publications des 30 derniers jours (27 novembre-26 décembre), recherche étendue à toute l’année pour les dossiers en suspens depuis le 1er janvier. Les 13 CANDIDATE, dont les quatre menaces Inconnu, ont fait l’objet de recherches ciblées; aucun signal social non résolu n’était listé au départ. Requêtes de presse et autorités par domaine avec vérification des dates des articles ouverts : Réunion et Mayotte La 1ère, Zinfos974, LINFO.re, Imaz Press, Clicanoo, Le Quotidien, Free Dom, Journal de Mayotte, L’Info Kwezi, Mayotte Hebdo, préfectures, rectorats, ARS, Cyber Réunion. Requêtes nominatives pour les 24 communes réunionnaises et les 17 mahoraises, ainsi qu’une sélection d’intercommunalités, collectivités, établissements de santé/enseignement, chambres consulaires et entreprises, sur Facebook/LinkedIn et sites institutionnels indexés. Pages effectivement lues : communiqué de la Ville de Saint-Paul, articles Zinfos974, LINFO.re, Imaz Press, Journal de Mayotte, L’Info Kwezi, Info976, Prosanté, GDN Journal, Le Parisien/AFP, La Poste, Univers Freebox, Cyberattaque.org, FrenchBreaches, annuaire Cyber Réunion, publication LinkedIn OCOI CyberDay Mayotte, communiqué historique Saint-Philippe, ainsi que l’article sur la matinale du Département-Région du 27 juillet et le bilan OCOI du 17 août. Recherche de la deuxième enseigne frigorifique non nommée. Les quatre pages pays de ransomware.live ont été demandées mais n’ont pas pu être lues.",
@@ -99,6 +99,10 @@
         {
           "organisation": "Collectivités mahoraises non nommées — messageries compromises",
           "reason": "Publication LinkedIn OCOI annonçant CyberDay Mayotte du 22 octobre 2026 : hausse des signalements de messageries de collectivités compromises, sans victime ni date précise ; chevauchement possible avec les records existants. Pas de record distinct. https://fr.linkedin.com/posts/ocoi_cybermois-cyberdaymayotte-mayotte-activity-7518595538674528256-HlpF"
+        },
+        {
+          "organisation": "Commune de Saint-Leu — dossier de passeport introuvable (4 février 2026)",
+          "reason": "Dossier administratif d’une administrée introuvable en mairie, rapporté par Free Dom : aucun élément cyber. Fiche retirée le 26 décembre 2026 à la demande de l’utilisateur ; ne pas la recréer. Sans rapport avec l’incident informatique du 22 avril, qui reste suivi. https://freedom.fr/podcast-passeport-carte-didentite-six-mois-dattente-pour-un-dossier-perdu-a-la-mairie-de-saint-leu/"
         }
       ],
       "unresolved_social_signals": [
@@ -114,25 +118,6 @@
     }
   },
   "records": [
-    {
-      "date": "2026-02-04",
-      "organisation": "Commune de Saint-Leu",
-      "admission": "CANDIDATE",
-      "admission_reason": "Aucune preuve publique d'une origine cyber.",
-      "territoire": "La Réunion",
-      "localisation": "Saint-Leu",
-      "secteur": "Administration / Collectivité",
-      "type_menace": "Inconnu",
-      "acteur": "Non identifié",
-      "statut": "Incident de donnée numérique signalé ; origine cyber non démontrée",
-      "score_cyberattaque": 15,
-      "impact_connu": "Une administrée a appris que son dossier numérique de renouvellement de passeport et de carte d’identité, déposé plusieurs mois auparavant et présenté comme archivé, était introuvable ; elle a dû recommencer ses démarches.",
-      "sources": [
-        "https://freedom.fr/podcast-passeport-carte-didentite-six-mois-dattente-pour-un-dossier-perdu-a-la-mairie-de-saint-leu/"
-      ],
-      "synthese": "Signal faible concernant la disponibilité ou l’intégrité d’une donnée administrative numérique. Aucun élément public ne démontre une cyberattaque.",
-      "evolution": "inchange"
-    },
     {
       "date": "2026-02-19",
       "organisation": "EPF Réunion / VALGO",
