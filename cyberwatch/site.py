@@ -153,23 +153,12 @@ def _regional_admission_by_key() -> dict[tuple[str, str], dict]:
     """Indexe l'admission du snapshot Veille LLM par organisation et date.
 
     ``ACCEPTED`` gagne toujours si plusieurs lignes convergent vers la même clé.
-    Le snapshot reste la source canonique de cette distinction, sans ajouter de
-    colonne au modèle CSV historique des incidents.
+    Le snapshot collecté reste la source canonique de cette distinction, sans
+    ajouter de colonne au modèle CSV historique des incidents. Le fichier déposé
+    le matin n'est jamais lu ici : ses dossiers n'ont pas encore d'incident.
     """
-    spec = sources.by_id("VEILLE_LLM")
-    relative = str(spec.params.get("path") or "").strip() if spec else ""
-    if not relative:
-        return {}
-    path = (store.ROOT / relative).resolve()
-    try:
-        payload = json.loads(path.read_text(encoding="utf-8"))
-    except (OSError, TypeError, ValueError):
-        return {}
-
     indexed: dict[tuple[str, str], dict] = {}
-    for record in payload.get("records") or []:
-        if not isinstance(record, dict):
-            continue
+    for record in store.load_regional_records():
         organisation = str(record.get("organisation") or "").strip()
         date = str(record.get("date") or "").strip()
         admission = str(record.get("admission") or "").strip().upper()

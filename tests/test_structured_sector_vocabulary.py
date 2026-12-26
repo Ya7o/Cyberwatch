@@ -35,6 +35,10 @@ def _corpus_values() -> set[str]:
                 for row in csv.DictReader(handle)} - {""}
 
 
+def _undecided(values: set[str]) -> list[str]:
+    return sorted(value for value in values if structured_sector_status(value) == "UNMAPPED")
+
+
 # --------------------------------------------------------------------------
 # Couverture du vocabulaire réellement publié par les sources
 # --------------------------------------------------------------------------
@@ -52,11 +56,19 @@ def test_aucun_libelle_connu_ne_tombe_entre_les_mailles():
 
 
 def test_le_corpus_courant_n_introduit_aucun_libelle_inconnu():
-    """Garde-fou de dérive : une rubrique inédite doit être tranchée, pas subie."""
+    """Garde-fou de dérive : une rubrique inédite doit être tranchée, pas subie.
+
+    Une simple variante (« Education » pour « Éducation ») est déjà tranchée par
+    la taxonomie : seule une rubrique que le code ne sait pas classer échoue.
+    """
     if not CORPUS.exists():
         pytest.skip("corpus absent (base purgée)")
     known = {e["raw"] for e in VOCABULARY} | set(config.SECTORS)
-    assert sorted(_corpus_values() - known) == []
+    assert _undecided(_corpus_values() - known) == []
+
+
+def test_une_variante_reconnue_est_tranchee_mais_pas_une_rubrique_inconnue():
+    assert _undecided({"Education", "EDUCATION", "Zorglub"}) == ["Zorglub"]
 
 
 # --------------------------------------------------------------------------

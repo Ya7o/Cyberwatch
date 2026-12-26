@@ -101,6 +101,12 @@ si une nouvelle publication est ajoutée en tête des sources, afin de préserve
 l'identité de l'incident. La disparition de l'URL d'ancrage ou une correction
 de date/organisation demande une réconciliation d'identité distincte.
 
+Chaque collecte enregistre la veille qu'elle vient de lire dans
+`data/regional_snapshot.json`, et le site se construit sur cette copie. Un dépôt
+matinal ne modifie donc aucun fichier publié avant la collecte suivante : la
+routine n'a rien à régénérer. D'ici là, le dashboard annonce les nouveaux
+dossiers comme « en attente de synchronisation ».
+
 Le bloc régional couvre 90 jours. Son raccourci vers les signaux à confirmer
 ouvre toute la base Réunion / Mayotte, y compris les candidats plus anciens.
 

@@ -458,23 +458,8 @@ def incidents_payload(
 
 def _local_analysis_by_incident(items: list[Item]) -> dict[str, dict]:
     """Joint le snapshot Veille LLM aux incidents sans en faire une preuve éditoriale."""
-    spec = sources.by_id("VEILLE_LLM")
-    if spec is None:
-        return {}
-    relative = str(spec.params.get("path") or "").strip()
-    if not relative:
-        return {}
-    path = (store.ROOT / relative).resolve()
-    try:
-        data = json.loads(path.read_text(encoding="utf-8"))
-    except (OSError, ValueError, TypeError):
-        return {}
-
-    records = data.get("records") or []
     by_key: dict[tuple[str, str], dict] = {}
-    for record in records:
-        if not isinstance(record, dict):
-            continue
+    for record in store.load_regional_records():
         if str(record.get("admission") or "").strip().upper() != "ACCEPTED":
             continue
         try:

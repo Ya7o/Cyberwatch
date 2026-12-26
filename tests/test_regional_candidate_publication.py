@@ -47,6 +47,7 @@ def test_candidate_publication_and_confirmation_preserve_identity(tmp_path, monk
         store.save_incidents(incidents)
         store.save_incident_id_registry(updated)
         store.save_source_facts(facts)
+        store.save_regional_snapshot(snapshot)
         store.save_snapshot({"Run_ID": "RUN-TEST", "Items_Count": len(items), "Incidents_Count": len(incidents),
                              "Items_Hash": identity.items_hash(items), "Incidents_Hash": identity.incidents_hash(incidents)})
         site.build()

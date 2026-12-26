@@ -1,0 +1,646 @@
+{
+ "metadata": {
+  "accepted_count": 14,
+  "candidate_count": 12,
+  "coverage": {
+   "excluded_candidates": [
+    {
+     "organisation": "SFR — cyberattaque nationale de juillet 2026",
+     "reason": "Aucune source consultée ne démontre que les systèmes ou données propres à La Réunion ou Mayotte appartiennent au périmètre compromis."
+    },
+    {
+     "organisation": "DGFiP — attaques de juin et juillet 2026",
+     "reason": "Aucune source consultée n'établit qu'un contribuable ou système propre à La Réunion ou Mayotte figure dans les données compromises."
+    },
+    {
+     "organisation": "Welyb / AGIRIS CONNECT",
+     "reason": "Incident de sécurité national documenté et relayé par la presse réunionnaise, mais aucune source publique consultée ne démontre qu'un cabinet ou client de La Réunion ou Mayotte figure dans le périmètre compromis."
+    },
+    {
+     "organisation": "ÉduConnect",
+     "reason": "La compromission initiale est située fin 2025 ; événement hors périmètre annuel 2026."
+    },
+    {
+     "organisation": "Université de Mayotte",
+     "reason": "L'incident documenté remonte à décembre 2023 ; hors périmètre annuel 2026."
+    },
+    {
+     "organisation": "CAF / Cnaf — Vacaf",
+     "reason": "Incident de cybersécurité national confirmé le 10 octobre 2026, mais aucune source publique consultée ne démontre qu'un bénéficiaire ou système propre à La Réunion ou Mayotte figure dans le périmètre compromis."
+    },
+    {
+     "organisation": "Deuxième enseigne de grande consommation non nommée — La Réunion",
+     "reason": "Imaz Press rapporte le 21 octobre 2026 une seconde cyberattaque confirmée à Cyber Réunion, mais le nom de l’entreprise n’a pas été communiqué. Aucun record distinct ne peut être créé ni dédoublonné sans victime identifiée."
+    },
+    {
+     "organisation": "Autres sites administratifs de La Réunion et Mayotte — 21-22 octobre 2026",
+     "reason": "La CSSM est désormais suivie séparément en CANDIDATE en raison de son impact local documenté. Pour les autres sites, mesures préventives ou lien cyber territorial non établi, sans preuve de compromission locale."
+    },
+    {
+     "organisation": "SIKOA — cyberattaque du 2 novembre 2026",
+     "reason": "Acturadar classe ce signal dans le département 974, mais le répertoire SIRENE identifie SIKOA comme la SA HLM de la Guadeloupe, dont le siège est à Pointe-à-Pitre (97110). Aucun périmètre réunionnais ou mahorais n’est démontré ; incident hors champ."
+    },
+    {
+     "organisation": "Établissement français du sang (EFS) / Coolworld — attaque nationale du 2 novembre 2026",
+     "reason": "Zinfos974 relaie une attaque nationale contre le prestataire frigorifique Coolworld et cite notamment des installations en Bourgogne-Franche-Comté, mais aucune source consultée ne démontre qu’un site, système ou produit sanguin de La Réunion ou de Mayotte figure dans le périmètre touché."
+    },
+    {
+     "organisation": "SIDEVAM 976 — cyberattaque décrite dans un rapport publié en 2026",
+     "reason": "Le rapport de la chambre régionale des comptes publié en 2026 cite un rapport d’incident daté du 9 octobre 2025. L’événement est hors périmètre annuel 2026 et n’est pas admis comme nouveau record."
+    },
+    {
+     "organisation": "DHL Group — accès non autorisé annoncé le 10 décembre 2026",
+     "reason": "Le communiqué de DHL Group est accessible sur une page du site localisée pour l’Île de La Réunion, mais ne cite aucun client professionnel, salarié, système ou donnée réunionnaise ou mahoraise dans le périmètre compromis. La seule présence de cette publication sur la déclinaison régionale du site ne démontre pas un impact local."
+    },
+    {
+     "organisation": "BTEE SA / application AWHM — cyberattaque confirmée en décembre 2026",
+     "reason": "BTEE SA confirme un incident chez le prestataire informatique hébergeant son application de gestion du risque animalier et des données de 62 aéroports sont revendiquées. Les sources consultées citent notamment Roissy, Orly et Rennes, mais ni l’aéroport Roland-Garros ni Dzaoudzi-Pamandzi. L’affirmation générale des attaquants selon laquelle ils auraient eu accès aux aéroports français ne suffit pas à démontrer un périmètre réunionnais ou mahorais."
+    },
+    {
+     "organisation": "CCIJP — cyberattaque confirmée en décembre 2026",
+     "reason": "Le communiqué de la Commission confirme le vol de données, mais les sources examinées ne documentent pas de données ou de systèmes de La Réunion ou de Mayotte dans le périmètre touché. https://ccijp.fr/la-commission-de-la-carte-de-presse-victime-dune-cyberattaque-ayant-entraine-le-vol-de-donnees-personnelles/"
+    },
+    {
+     "organisation": "ANTAI / amendes.gouv.fr — suspension conservatoire de décembre 2026",
+     "reason": "Zinfos974 rapporte le 25 décembre une suspension du télépaiement après une revendication. L’origine des données n’est pas établie dans les sources examinées, qui ne documentent aucun périmètre réunionnais ou mahorais touché. https://www.zinfos974.com/cyberattaque-presumee-le-paiement-en-ligne-des-contraventions-suspendu/"
+    },
+    {
+     "organisation": "Ministère de l’Intérieur / HESPERIS — signal du 24 décembre 2026",
+     "reason": "Le communiqué ministériel du 24 décembre confirme la détection de connexions suspectes et l’ouverture d’investigations, sans identifier de données ou de systèmes réunionnais ou mahorais touchés. https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion"
+    }
+   ],
+   "limitations": "La recherche publique indexée n’est pas exhaustive. Aucun nouveau dossier admissible relevé sur les deux territoires. L’entretien de Réunion La 1ère n’a pas pu être ouvert directement ; la demande de rançon et les dossiers manquants sont rapportés avec attribution à la source secondaire. Les relevés d’ATLAS et Securlabs documentent une même revendication de The Gentlemen, et non une confirmation indépendante de l’auteur, d’un chiffrement ou d’une publication des données. La nature et le volume des données copiées restent inconnus. Le télépaiement des contraventions et HESPERIS ne documentent pas de périmètre réunionnais ou mahorais touché dans les sources examinées. Le lien GESBAC-CIREST reste non confirmé pour l’incident.",
+   "method": "Veille du 26 décembre 2026 sur La Réunion et Mayotte, priorité aux publications des deux dernières semaines. Nouveaux signaux recherchés séparément du suivi des dossiers. Recherches ciblées sur les autorités, notamment le ministère de l’Intérieur, et dans la presse locale (Zinfos974, LINFO.re, Imaz Press, Free Dom, Journal de Mayotte, L’Info Kwezi, Mayotte Hebdo). Suivi ciblé d’Isautier, E.Leclerc, CIREST/GESBAC, Maileva, CSSM, BRED et SOS Oxygène. Pour Isautier, examen des pages de Fuites Infos, Sémaphore Cyber, ATLAS/Brandefense et Securlabs, en complément des articles locaux relatifs au communiqué du groupe.",
+   "unresolved_social_signals": [
+    "https://www.facebook.com/story.php?story_fbid=1368160182013544&id=saintleu.re"
+   ]
+  },
+  "generated_at": "2026-12-26T09:23:22+04:00",
+  "normalisation": {
+   "admission_explicite": true,
+   "secteur_obligatoire": true,
+   "territoire_obligatoire": true,
+   "type_menace_obligatoire": true
+  },
+  "record_count": 26,
+  "schema": "cyberwatch-veille-v2",
+  "scope": [
+   "La Réunion",
+   "Mayotte"
+  ],
+  "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
+  "watch_result": {
+   "corrected_incidents": 0,
+   "enriched_incidents": 1,
+   "new_incidents": 0,
+   "note": "Veille du 26 décembre 2026 : le dossier Isautier est enrichi par la revendication relevée le 25 décembre, sans attribution confirmée, et par un compte rendu de l’entretien du 23 décembre faisant état d’une demande de rançon. Aucun nouveau dossier admissible ni correction."
+  },
+  "year": 2026
+ },
+ "records": [
+  {
+   "acteur": "Non identifié",
+   "admission": "CANDIDATE",
+   "admission_reason": "Aucune preuve publique d'une origine cyber.",
+   "date": "2026-02-04",
+   "evolution": "inchange",
+   "impact_connu": "Une administrée a appris que son dossier numérique de renouvellement de passeport et de carte d’identité, déposé plusieurs mois auparavant et présenté comme archivé, était introuvable ; elle a dû recommencer ses démarches.",
+   "localisation": "Saint-Leu",
+   "organisation": "Commune de Saint-Leu",
+   "score_cyberattaque": 15,
+   "secteur": "Administration / Collectivité",
+   "sources": [
+    "https://freedom.fr/podcast-passeport-carte-didentite-six-mois-dattente-pour-un-dossier-perdu-a-la-mairie-de-saint-leu/"
+   ],
+   "statut": "Incident de donnée numérique signalé ; origine cyber non démontrée",
+   "synthese": "Signal faible concernant la disponibilité ou l’intégrité d’une donnée administrative numérique. Aucun élément public ne démontre une cyberattaque.",
+   "territoire": "La Réunion",
+   "type_menace": "Inconnu"
+  },
+  {
+   "acteur": "incransom",
+   "admission": "ACCEPTED",
+   "admission_reason": "Fuite de données revendiquée et rattachée explicitement à une entité réunionnaise.",
+   "date": "2026-02-19",
+   "evolution": "inchange",
+   "impact_connu": "Des données attribuées à l'EPF Réunion sont citées dans une fuite revendiquée visant VALGO ; volume global revendiqué de 279 Go.",
+   "localisation": "Sainte-Marie",
+   "organisation": "EPF Réunion / VALGO",
+   "score_cyberattaque": 65,
+   "secteur": "Administration / Collectivité",
+   "sources": [
+    "https://frenchbreaches.com/alertes/valgo-sa-rw_Vm1Gc1oyOGdVMEZBYVc1amNtRnVjMjl0"
+   ],
+   "statut": "Revendication non corroborée",
+   "synthese": "Fuite de données revendiquée via un tiers et concernant explicitement l’EPF Réunion, sans confirmation publique retrouvée de l’EPF.",
+   "territoire": "La Réunion",
+   "type_menace": "Fuite de données"
+  },
+  {
+   "acteur": "KillNet (revendication non vérifiée)",
+   "admission": "CANDIDATE",
+   "admission_reason": "Revendication KillNet visant explicitement une organisation réunionnaise, qualifiée de non vérifiée par la veille spécialisée ; aucune confirmation publique de la victime.",
+   "date": "2026-04-24",
+   "evolution": "corrige",
+   "impact_connu": "KillNet a revendiqué en avril un contrôle direct de réseaux de technologie opérationnelle attribués à STOR Solutions. Vecert a qualifié cette revendication de non vérifiée ; aucun accès, arrêt de service ou impact chez STOR Solutions n'est confirmé publiquement.",
+   "localisation": "Sainte-Clotilde / Saint-Denis",
+   "organisation": "STOR Solutions",
+   "score_cyberattaque": 40,
+   "secteur": "Numérique / Technologie",
+   "sources": [
+    "https://www.cyberattaque.org/stor-solutions-datacenter-cyberattaque-canal-alpha/",
+    "https://www.bankinfosecurity.net/rush-to-build-data-centers-leaves-ot-security-behind-a-32538"
+   ],
+   "statut": "Revendication non vérifiée ; aucun impact établi",
+   "synthese": "Revendication KillNet contre un datacenter de STOR Solutions à La Réunion. La veille spécialisée la qualifie de non vérifiée ; aucune preuve indépendante d'une intrusion ou d'un impact n'est publique.",
+   "territoire": "La Réunion",
+   "type_menace": "Intrusion"
+  },
+  {
+   "acteur": "ChimeraZ",
+   "admission": "ACCEPTED",
+   "admission_reason": "Fuite de données documentée et incident rapporté comme confirmé par la victime.",
+   "date": "2026-05-31",
+   "evolution": "inchange",
+   "impact_connu": "Publication d'une base attribuée à Air Austral contenant des informations professionnelles de salariés. Les sources OSINT évoquent environ 1 000 comptes, mais l'authenticité complète, l'origine des données et l'ampleur restent non confirmées indépendamment.",
+   "localisation": "Sainte-Marie",
+   "organisation": "Air Austral",
+   "score_cyberattaque": 100,
+   "secteur": "Transport / Logistique",
+   "sources": [
+    "https://www.cyberattaque.org/air-austral-les-donnees-de-1-000-employes-diffusees-publiquement/",
+    "https://frenchbreaches.com/alertes/air-austral-mpvvb04ho44kuefgda",
+    "https://www.facebook.com/lequotidien/posts/dabord-relay%C3%A9e-par-plusieurs-sites-sp%C3%A9cialis%C3%A9s-linformation-a-%C3%A9t%C3%A9-confirm%C3%A9e-par-/1629082165889606/"
+   ],
+   "statut": "Incident rapporté comme confirmé par la compagnie ; attribution et ampleur non corroborées",
+   "synthese": "L’existence de l’incident est rapportée comme confirmée par la compagnie ; la fuite de données est documentée, mais l’attribution, le vecteur et le volume revendiqué restent à distinguer de cette confirmation.",
+   "territoire": "La Réunion",
+   "type_menace": "Fuite de données"
+  },
+  {
+   "acteur": "Inconnu",
+   "admission": "ACCEPTED",
+   "admission_reason": "Incident de cybersécurité confirmé officiellement par la victime.",
+   "date": "2026-06-11",
+   "evolution": "corrige",
+   "impact_connu": "Messagerie affectée, envoi de courriels non sollicités, mesures conservatoires et correctives ; aucune fuite de données identifiée à ce stade selon la Ville.",
+   "localisation": "Mamoudzou",
+   "organisation": "Ville de Mamoudzou",
+   "score_cyberattaque": 100,
+   "secteur": "Administration / Collectivité",
+   "sources": [
+    "https://www.mamoudzou.yt/actualite/incident-de-cybersecurite-la-ville-de-mamoudzou-prend-toutes-les-mesures-pour-proteger-ses-systemes-et-ses-partenaires/",
+    "https://lejournaldemayotte.yt/2026/06/11/incident-de-cybersecurite-la-ville-de-mamoudzou-assure-proteger-ses-systemes/"
+   ],
+   "statut": "Incident de messagerie confirmé ; mécanisme de compromission non précisé",
+   "synthese": "La Ville de Mamoudzou confirme un incident affectant sa messagerie et l'envoi de courriels non sollicités. Elle indique n'avoir identifié aucune fuite de données ; elle ne précise pas si un compte ou un serveur a été compromis.",
+   "territoire": "Mayotte",
+   "type_menace": "Autre cyber"
+  },
+  {
+   "acteur": "Non identifié",
+   "admission": "CANDIDATE",
+   "admission_reason": "Incident informatique documenté, mais origine cyber non démontrée.",
+   "date": "2026-06-13",
+   "evolution": "inchange",
+   "impact_connu": "Certains services municipaux ne fonctionnaient plus, perturbant temporairement les démarches et l'accès aux informations.",
+   "localisation": "Ouangani",
+   "organisation": "Commune de Ouangani",
+   "score_cyberattaque": 25,
+   "secteur": "Administration / Collectivité",
+   "sources": [
+    "https://www.govserv.org/FR/Ouangani/102429281625245/Ville-de-Ouangani"
+   ],
+   "statut": "Incident informatique confirmé ; origine cyber non démontrée",
+   "synthese": "Incident informatique municipal confirmé, sans élément public permettant de qualifier la menace cyber.",
+   "territoire": "Mayotte",
+   "type_menace": "Inconnu"
+  },
+  {
+   "acteur": "0xSec",
+   "admission": "ACCEPTED",
+   "admission_reason": "Fuite de données revendiquée visant explicitement l'entreprise réunionnaise.",
+   "date": "2026-06-29",
+   "evolution": "inchange",
+   "impact_connu": "EGEP Réunion est citée parmi huit entreprises dont des bases ou documents liés à Axonaut auraient été compromis ; le vecteur d'accès n'est pas établi.",
+   "localisation": "Saint-Joseph",
+   "organisation": "EGEP Réunion",
+   "score_cyberattaque": 60,
+   "secteur": "Construction / BTP",
+   "sources": [
+    "https://frenchbreaches.com/alertes/axonaut-mqygp4ygl2o4wc6v2i"
+   ],
+   "statut": "Revendication non corroborée",
+   "synthese": "Fuite de documents et données revendiquée pour une entreprise réunionnaise, sans confirmation indépendante de l’origine de la compromission.",
+   "territoire": "La Réunion",
+   "type_menace": "Fuite de données"
+  },
+  {
+   "acteur": "Non identifié",
+   "admission": "CANDIDATE",
+   "admission_reason": "Impact informatique documenté sans preuve d'une action cyber.",
+   "date": "2026-06-29",
+   "evolution": "inchange",
+   "impact_connu": "Édition du journal réduite de 32 à 16 pages à la suite d'un incident informatique.",
+   "localisation": "La Réunion",
+   "organisation": "Le Quotidien de La Réunion",
+   "score_cyberattaque": 30,
+   "secteur": "Inconnu",
+   "sources": [
+    "https://www.zinfos974.com/le-quotidien-offert-ce-lundi-29-juin/"
+   ],
+   "statut": "Incident informatique confirmé ; origine cyber non démontrée",
+   "synthese": "Impact informatique confirmé, mais information insuffisante pour rattacher l’incident à une menace cyber canonique.",
+   "territoire": "La Réunion",
+   "type_menace": "Inconnu"
+  },
+  {
+   "acteur": "0xSec",
+   "admission": "ACCEPTED",
+   "admission_reason": "Exfiltration revendiquée avec échantillons de données attribués à l'établissement.",
+   "date": "2026-06-30",
+   "evolution": "inchange",
+   "impact_connu": "L'auteur revendique 716 enregistrements ; les échantillons montrent des données d'identité, de scolarité et des identifiants liés à Pix.",
+   "localisation": "Bras-Panon",
+   "organisation": "Lycée polyvalent Paul Moreau",
+   "score_cyberattaque": 80,
+   "secteur": "Éducation / Formation",
+   "sources": [
+    "https://frenchbreaches.com/alertes/lyc-e-polyvalent-paul-moreau-mr0pgi7zh4w9k8gxh3d"
+   ],
+   "statut": "Revendication crédible avec échantillons ; non confirmée officiellement",
+   "synthese": "Exfiltration et diffusion revendiquées d’une base d’élèves ; échantillons publiés mais absence de confirmation officielle.",
+   "territoire": "La Réunion",
+   "type_menace": "Fuite de données"
+  },
+  {
+   "acteur": "ZeroBytes (revendication, attribution non confirmée officiellement)",
+   "admission": "ACCEPTED",
+   "admission_reason": "Intrusion et exfiltration confirmées par le ministère ; la veille gouvernementale Outre-mer rapporte explicitement des données liées à l’académie de La Réunion dans le périmètre rendu public.",
+   "date": "2026-07-25",
+   "evolution": "inchange",
+   "impact_connu": "Le ministère confirme une intrusion frauduleuse dans la nuit du 25 juillet et une exfiltration de données personnelles de personnels ayant exercé en académie depuis 2001. Une veille gouvernementale Outre-mer du 18 août, relayant la presse locale, indique que des fichiers revendiqués concernent notamment l’académie de La Réunion. L’étendue exacte du périmètre réunionnais n’est pas établie publiquement.",
+   "localisation": "Académie de La Réunion",
+   "organisation": "Ministère de l’Éducation nationale / Académie de La Réunion",
+   "score_cyberattaque": 100,
+   "secteur": "Éducation / Formation",
+   "sources": [
+    "https://www.education.gouv.fr/incident-de-securite-affectant-les-donnees-de-personnels-de-l-education-nationale-505407",
+    "https://www.education.gouv.fr/incident-de-securite-affectant-des-donnees-detenues-par-le-ministere-de-l-education-nationale-505441",
+    "https://documentation.outre-mer.gouv.fr/Record.htm?idlist=1&record=19154690124919728729"
+   ],
+   "statut": "Incident confirmé par le ministère ; périmètre exact des données locales encore en cours d’expertise",
+   "synthese": "Cyberattaque confirmée contre un système du ministère de l’Éducation nationale, avec exfiltration de données de personnels ; le lien avec l’académie de La Réunion est explicitement rapporté, tandis que le détail des données locales reste à préciser.",
+   "territoire": "La Réunion",
+   "type_menace": "Fuite de données"
+  },
+  {
+   "acteur": "ZeroBytes (revendication)",
+   "admission": "CANDIDATE",
+   "admission_reason": "Le vol de données a été confirmé par la direction de Bureau Vallée et l'enseigne dispose de magasins à La Réunion, mais aucune source publique consultée ne démontre que des données de clients réunionnais figurent dans le périmètre compromis.",
+   "date": "2026-08-09",
+   "evolution": "inchange",
+   "impact_connu": "Une fuite de données clients de Bureau Vallée est documentée au niveau national ; l'exposition de clients réunionnais reste non établie publiquement.",
+   "localisation": "La Réunion",
+   "organisation": "Bureau Vallée",
+   "score_cyberattaque": 45,
+   "secteur": "Commerce / Distribution",
+   "sources": [
+    "https://ayinedjimi-consultants.fr/news/fuite-donnees-bureau-vallee-2026"
+   ],
+   "statut": "Incident national confirmé ; périmètre réunionnais non démontré",
+   "synthese": "Incident cyber avéré pour l'enseigne nationale, conservé comme signal territorial plausible en raison de son implantation à La Réunion, sans preuve publique d'un impact local.",
+   "territoire": "La Réunion",
+   "type_menace": "Fuite de données"
+  },
+  {
+   "acteur": "Non identifié",
+   "admission": "CANDIDATE",
+   "admission_reason": "Un délégué syndical a allégué que l'ancien système informatique de manutention avait été volontairement mis hors service lors de la transition du port de Longoni. L'allégation n'est pas corroborée ; les sources disponibles documentent aussi un différend opérationnel et juridique ainsi que des difficultés d'adaptation des outils.",
+   "date": "2026-08-31",
+   "evolution": "inchange",
+   "impact_connu": "Arrêt temporaire des opérations de manutention au port de Longoni dans un contexte de transition de gouvernance ; aucun incident cyber distinct n'est établi.",
+   "localisation": "Port de Longoni",
+   "organisation": "MANU-PORT",
+   "score_cyberattaque": 20,
+   "secteur": "Transport / Logistique",
+   "sources": [
+    "https://documentation.outre-mer.gouv.fr/Record.htm?idlist=3&record=19154760124919729429",
+    "https://www.memento.fr/article_03-09-2026-le-port-de-longoni-regule-l-entree-des-conteneurs-apres-l-arret-des-manutentions-de-manu-port"
+   ],
+   "statut": "Allégation non corroborée ; explications opérationnelles concurrentes",
+   "synthese": "Signal à investiguer : une source syndicale a dénoncé une mise hors service volontaire de l'ancien système utilisé par MANU-PORT lors de la reprise du port de Longoni. Les sources ultérieures décrivent surtout une transition opérationnelle et juridique conflictuelle, des outils à adapter et une reprise d'activité après accord. Aucun élément public nouveau ne confirme ni ne réfute formellement une action cyber distincte.",
+   "territoire": "Mayotte",
+   "type_menace": "Inconnu"
+  },
+  {
+   "acteur": "Qilin (revendications des 15 et 23 octobre 2026, attribution non confirmée)",
+   "admission": "ACCEPTED",
+   "admission_reason": "Cyberattaque confirmée publiquement par la collectivité et reprise par plusieurs sources locales.",
+   "date": "2026-09-09",
+   "evolution": "enrichi",
+   "impact_connu": "Services municipaux fortement perturbés et fonctionnement en mode dégradé ; accès Internet et lignes téléphoniques coupés par mesure de sécurité. Le 15 octobre 2026, le groupe Qilin a inscrit la commune sur son site de fuite selon plusieurs agrégateurs spécialisés. Une seconde fiche intitulée « Tamponnt », publiée le 23 octobre et rattachée au domaine letampon.fr, est désormais documentée par deux agrégateurs. Aucun échantillon, volume de données, demande de rançon, publication de données ou exfiltration n'est confirmé publiquement.",
+   "localisation": "Le Tampon",
+   "organisation": "Ville du Tampon",
+   "score_cyberattaque": 100,
+   "secteur": "Administration / Collectivité",
+   "sources": [
+    "https://la1ere.franceinfo.fr/reunion/la-mairie-du-tampon-victime-d-une-cyberattaque-les-services-momentanement-indisponibles-1736807.html",
+    "https://www.cyberattaque.org/le-tampon-une-cyberattaque-frappe-la-mairie-et-perturbe-fortement-les-services-municipaux/",
+    "https://frenchbreaches.com/alertes/ville-du-tampon-mtu8oc7tsqxl3kzgkvm",
+    "https://www.linfo.re/la-reunion/societe/la-mairie-du-tampon-victime-d-une-cyberattaque-il-pourrait-y-avoir-une-fuite-de-donnees-c-est-une-hypothese",
+    "https://cyberthreatintelligence.net/ransomware-victim/commune-du-tampon-qilin-2026",
+    "https://socradar.io/free-tools/ransomware-intelligence/victims/commune-du-tampon-qilin-d5934920",
+    "https://cyberthreatintelligence.net/ransomware-victim/tamponnt-qilin-2026"
+   ],
+   "statut": "Cyberattaque confirmée par la collectivité ; deux inscriptions attribuées à Qilin sur un site de fuite ; rançongiciel et exfiltration non démontrés",
+   "synthese": "La mairie du Tampon a confirmé une cyberattaque survenue le 9 septembre 2026, qui a fortement perturbé ses services. Qilin a inscrit la commune sur son site de fuite le 15 octobre. Une seconde entrée « Tamponnt », datée du 23 octobre, est rattachée explicitement à letampon.fr par une source de renseignement cyber et apparaît séparément de l'entrée du 15 octobre dans un autre agrégateur. Ces publications constituent des revendications ; elles ne démontrent ni une infection par rançongiciel, ni une exfiltration, ni un lien technique avec l'attaque de septembre. L'attribution, le vecteur, une éventuelle demande de rançon et toute publication effective de données restent non confirmés par la collectivité ou une autorité.",
+   "territoire": "La Réunion",
+   "type_menace": "Autre cyber"
+  },
+  {
+   "acteur": "Élève de première de l'établissement (auteur présumé)",
+   "admission": "ACCEPTED",
+   "admission_reason": "Le rectorat rapporte qu'un élève a été pris en flagrant délit de tentative de connexion au serveur ; l'analyse technique attribue les arrêts répétés à l'activation manuelle d'une commande de redémarrage via un compte administrateur.",
+   "date": "2026-09-14",
+   "evolution": "enrichi",
+   "impact_connu": "Arrêts intempestifs et répétés du serveur pédagogique pendant plusieurs jours, perturbant le partage de documents et l'accès à un serveur qui stocke aussi des dossiers personnels d'élèves. Aucune exfiltration de données n'est établie publiquement. Le 29 septembre 2026, des élèves se sont mobilisés devant le lycée pour demander des informations sur la sécurité de leurs données personnelles et sur les responsabilités.",
+   "localisation": "Saint-Louis",
+   "organisation": "Lycée polyvalent Jean Joly",
+   "score_cyberattaque": 100,
+   "secteur": "Éducation / Formation",
+   "sources": [
+    "https://imazpress.com/toute-l-actu/attaque-informatique-sur-le-lycee-de-saint-louis-jean-joly",
+    "https://imazpress.com/toute-l-actu/saint-louis-cyberattaque-lycee-jean-joly-manifestation",
+    "https://imazpress.com/toute-l-actu/manif-lycee-jean-joly-saint-louis"
+   ],
+   "statut": "Action cyber établie par l'investigation du rectorat ; auteur présumé identifié et plainte déposée; mobilisation des élèves le 29 septembre pour la protection des données",
+   "synthese": "Le serveur pédagogique du lycée Jean Joly a subi des redémarrages manuels répétés au moyen d'un compte administrateur. Le 14 septembre, un élève a été surpris lors d'une tentative de connexion ; le rectorat qualifie les faits d'atteinte à la sécurité numérique et le proviseur a déposé plainte. Les publications des 26 et 29 septembre documentent les demandes de transparence des élèves puis leur mobilisation. Elles constituent un suivi de cet incident ; elles ne démontrent ni une nouvelle attaque ni une exfiltration.",
+   "territoire": "La Réunion",
+   "type_menace": "Intrusion"
+  },
+  {
+   "acteur": "Inconnu",
+   "admission": "CANDIDATE",
+   "admission_reason": "L’Info Kwezi affirme le 16 novembre 2026 que Mayotte figure parmi les territoires touchés par la fuite Maileva, mais ne publie ni organisme client mahorais, ni notification locale, ni ventilation géographique permettant de corroborer indépendamment ce périmètre. L’attaque et la fuite nationales sont confirmées par La Poste.",
+   "date": "2026-09-23",
+   "evolution": "nouveau",
+   "impact_connu": "Un nombre inconnu de destinataires à Mayotte pourrait avoir vu exposés ses nom, prénom et adresse postale. Aucun organisme client mahorais ni volume territorial n’est public.",
+   "localisation": "Mayotte",
+   "organisation": "Maileva / destinataires à Mayotte",
+   "score_cyberattaque": 60,
+   "secteur": "Services aux entreprises",
+   "sources": [
+    "https://www.linfokwezi.fr/cyberattaque-geante-mayotte-parmi-les-22-millions-de-victimes/",
+    "https://www.lapostegroupe.com/fr/actualite/cyberattaque-de-maileva-ce-quil-faut-savoir",
+    "https://www.cyberattaque.org/maileva-docaposte-la-poste-cyberattaque/"
+   ],
+   "statut": "Incident national confirmé ; périmètre mahorais affirmé par une source locale, à corroborer",
+   "synthese": "Maileva, filiale de Docaposte, a confirmé une fuite nationale touchant 22 millions de destinataires. L’Info Kwezi indique que Mayotte est concernée, sans identifier de client local ni fournir de ventilation ; le rattachement territorial reste donc à confirmer.",
+   "territoire": "Mayotte",
+   "type_menace": "Fuite de données"
+  },
+  {
+   "acteur": "Fonctionnaire de police mise en cause (faits allégués, identité non publiée)",
+   "admission": "CANDIDATE",
+   "admission_reason": "Le parquet de Saint-Denis confirme une enquête pour détournement de finalité de fichier et corruption, mais les consultations et transmissions alléguées ne sont pas établies publiquement à ce stade.",
+   "date": "2026-09-30",
+   "evolution": "nouveau",
+   "impact_connu": "Une fonctionnaire est soupçonnée d'avoir consulté des informations sur des personnes et transmis ou vendu des documents et renseignements confidentiels issus de fichiers policiers. Les fichiers concernés, la période, le nombre de personnes et la réalité des transmissions ne sont pas établis publiquement.",
+   "localisation": "Saint-Denis",
+   "organisation": "Police nationale / DTPN 974",
+   "score_cyberattaque": 50,
+   "secteur": "Administration / Collectivité",
+   "sources": [
+    "https://www.linfo.re/la-reunion/faits-divers/une-policiere-a-la-reunion-poursuivie-pour-detournement-de-fichier-et-corruption",
+    "https://imazpress.com/selection-de-la-redaction/saint-denis-une-policiere-placee-en-garde-a-vue-pour-avoir-vendu-des-fichiers-confidentiels",
+    "https://www.piratage.fr/incidents/interieur-policiere-saint-denis-reunion-fichiers-septembre-2026"
+   ],
+   "statut": "Enquête en cours ; garde à vue du 28 septembre levée le même jour, sans mise en examen publiquement rapportée",
+   "synthese": "Signal de menace interne à Saint-Denis : une policière est soupçonnée d'avoir utilisé ses accès professionnels pour rechercher des personnes et communiquer des informations confidentielles contre rémunération. L'ouverture de l'enquête est confirmée par le parquet ; les faits matériels restent au stade de l'allégation, ce qui justifie le maintien en CANDIDATE.",
+   "territoire": "La Réunion",
+   "type_menace": "Fuite de données"
+  },
+  {
+   "acteur": "Unité cyber-offensive Shahid Kaveh (CGRI-CEC, Iran)",
+   "admission": "ACCEPTED",
+   "admission_reason": "Zinfos974 et Imaz Press documentent le piratage des installations frigorifiques du magasin identifié ; le propriétaire du Leader Price de Saint-André confirme à LINFO.re une attaque informatique à distance, chiffre les pertes globales et indique avoir déposé plainte. Imaz Press rattache l’incident, survenu au même moment et selon le même mode opératoire, à la campagne nationale contre les contrôleurs frigorifiques. Le C4 et France Diplomatie attribuent officiellement cette campagne à l’unité cyber-offensive Shahid Kaveh du centre électronique et cyber du Corps des Gardiens de la Révolution Islamique iranien. Le 21 novembre, Zinfos974 relie explicitement les attaques contre les systèmes de réfrigération, notamment à La Réunion, à cette attribution française et rappelle le cas du Leader Price de Saint-André. Le vecteur technique exact du magasin reste non public.",
+   "date": "2026-10-12",
+   "evolution": "enrichi",
+   "impact_connu": "Les températures des congélateurs ont atteint 50 °C et les produits frais et surgelés ont été perdus. Zinfos974 rapporte 60 000 euros de préjudice et Imaz Press 66 000 euros ; le propriétaire estime auprès de LINFO.re les pertes globales à 100 000 euros, avec une fréquentation en baisse de 20 % la semaine suivante et un déficit d’image.",
+   "localisation": "Saint-André",
+   "organisation": "Leader Price de Saint-André",
+   "score_cyberattaque": 100,
+   "secteur": "Commerce / Distribution",
+   "sources": [
+    "https://www.zinfos974.com/saint-andre-les-congelateurs-du-leader-price-pirates-60-000-euros-de-prejudice/",
+    "https://imazpress.com/selection-de-la-redaction/congelateurs-pirates",
+    "https://www.linfo.re/la-reunion/faits-divers/saint-andre-les-congelateurs-d-un-supermarche-pirates-100-000-euros-de-pertes",
+    "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/declaration-d-attribution-a-l-iran-de-cyberattaques-visant-la-france",
+    "https://cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-009/",
+    "https://www.lemonde.fr/pixels/article/2026/11/10/derriere-la-cyberattaque-contre-les-frigos-de-supermarches-l-iran-et-l-unite-cyber-des-gardiens-de-la-revolution_6808819_4408996.html",
+    "https://www.zinfos974.com/a-la-reunion-on-a-tendance-a-croire-quon-est-a-labri-pourquoi-notre-ile-est-de-plus-en-plus-exposee-aux-cyberattaques/"
+   ],
+   "statut": "Cyberattaque confirmée publiquement par le propriétaire ; plainte déposée ; campagne officiellement attribuée par la France à l’unité Shahid Kaveh du CGRI-CEC ; information judiciaire ouverte à Paris et mandats d’arrêt internationaux requis contre trois responsables ; vecteur technique exact du magasin non public",
+   "synthese": "Dans la nuit du 11 au 12 octobre 2026, les installations frigorifiques du Leader Price de Saint-André ont été piratées à distance et portées jusqu’à 50 °C. Le propriétaire a confirmé l’incident à LINFO.re, fait état de pertes globales estimées à 100 000 euros et indiqué qu’une plainte avait été déposée. Imaz Press indique que le magasin, équipé de contrôleurs Danfoss, a été touché au même moment et de la même manière que les sites de l’Hexagone. Le 9 novembre, le C4 et France Diplomatie ont attribué la campagne nationale contre plus de 700 sites de la grande distribution à l’unité cyber-offensive Shahid Kaveh du CGRI-CEC iranien. Le 21 novembre, Zinfos974 a explicitement présenté les attaques contre les systèmes de réfrigération, notamment à La Réunion, comme relevant de cette attribution et a rappelé le cas de Saint-André. Le parquet de Paris a ouvert une information judiciaire, confiée à l’Ofac et à la DGSI, et requis des mandats d’arrêt internationaux contre le chef du groupe et ses deux adjoints. Les sources officielles ne nomment pas individuellement le magasin et le vecteur technique exact propre au site reste non public.",
+   "territoire": "La Réunion",
+   "type_menace": "Autre cyber"
+  },
+  {
+   "acteur": "Non identifié",
+   "admission": "ACCEPTED",
+   "admission_reason": "Transcontinents confirme sur son site officiel qu’un accès non autorisé à son outil de réservation, les 20 et 21 octobre 2026, a permis l’extraction de données personnelles et d’informations de réservation de clients.",
+   "date": "2026-10-20",
+   "evolution": "corrigé",
+   "impact_connu": "Des noms, adresses électroniques, numéros de téléphone et informations de réservation (hôtel, vols et dates) ont été extraits. Des clients ont reçu de faux messages WhatsApp reprenant de véritables détails de séjour afin de les pousser vers un lien frauduleux. Aucune donnée bancaire n’était conservée dans l’outil ; le nombre de clients concernés et d’éventuelles pertes financières ne sont pas publics.",
+   "localisation": "La Réunion",
+   "organisation": "Transcontinents Réunion",
+   "score_cyberattaque": 100,
+   "secteur": "Commerce / Distribution",
+   "sources": [
+    "https://transcontinents.com/alerte-fraude/",
+    "https://www.cyberattaque.org/transcontinents-des-hackers-exploitent-les-reservations-de-lagence-de-voyages-reunionnaise/",
+    "https://frenchbreaches.com/blog/hotels-gites-voyages-une-vague-de-cyberattaques-inquiete-avant-noel"
+   ],
+   "statut": "Incident confirmé par l’entreprise ; accès bloqué, sécurité renforcée, CNIL informée et plainte déposée",
+   "synthese": "Transcontinents Réunion a confirmé qu’un tiers non autorisé avait accédé à son outil de réservation les 20 et 21 octobre 2026 et extrait des données de voyageurs. Les informations compromises servent à des tentatives d’hameçonnage ciblées par WhatsApp. L’entreprise a bloqué l’accès, renforcé la sécurité, informé la CNIL et déposé plainte. Le vecteur initial, le nombre de personnes concernées et tout lien technique avec d’autres incidents du secteur touristique restent inconnus.",
+   "territoire": "La Réunion",
+   "type_menace": "Fuite de données"
+  },
+  {
+   "acteur": "Inconnu",
+   "admission": "CANDIDATE",
+   "admission_reason": "Impact opérationnel territorial documenté à Mayotte à la suite d’un incident de sécurité informatique national ; aucune compromission locale, exploitation des vulnérabilités ou fuite de données démontrée. À confirmer.",
+   "date": "2026-10-22",
+   "evolution": "nouveau",
+   "impact_connu": "Le 22 octobre, indisponibilité de cssm.fr et de démarches en ligne (caf.fr, ameli.fr, urssaf.fr) ainsi que des lignes téléphoniques de la CSSM ; accueils physiques maintenus. Rétablissement des services en ligne annoncé le 26 octobre. Impact local lié à un incident national, sans preuve d’attaque directe de la CSSM.",
+   "localisation": "Mayotte",
+   "organisation": "Caisse de sécurité sociale de Mayotte (CSSM)",
+   "score_cyberattaque": 45,
+   "secteur": "Administration / Collectivité",
+   "sources": [
+    "https://www.linfokwezi.fr/les-demarches-en-ligne-et-le-telephone-a-larret-a-la-cssm-a-cause-du-probleme-national-de-securite-informatique/",
+    "https://lejournaldemayotte.yt/2026/10/26/les-services-en-ligne-de-la-cssm-retablis/",
+    "https://lejournaldemayotte.yt/2026/10/22/alerte-informatique-des-sites-administratifs-inaccessibles-a-mayotte-sur-fond-de-menace-mondiale/"
+   ],
+   "statut": "Services en ligne rétablis le 26 octobre 2026 ; qualification cyber locale à confirmer",
+   "synthese": "À confirmer — perturbation réelle des services numériques et téléphoniques de la CSSM à Mayotte, attribuée dans sa communication à un incident de sécurité informatique détecté au niveau national. Le lien technique direct avec les vulnérabilités évoquées dans la presse n’est pas établi et aucune compromission locale n’est démontrée.",
+   "territoire": "Mayotte",
+   "type_menace": "Incident tiers"
+  },
+  {
+   "acteur": "Non identifié",
+   "admission": "ACCEPTED",
+   "admission_reason": "L’entreprise affirme à Mémento avoir été victime d’une cyberattaque contre le logiciel de gestion de ses chambres froides ; l’action cyber et la victime réunionnaise sont identifiées, même si les détails techniques et l’ampleur de l’impact ne sont pas corroborés indépendamment.",
+   "date": "2026-11-02",
+   "evolution": "nouveau",
+   "impact_connu": "Dans la soirée du 2 novembre, un accès non autorisé au logiciel de gestion des chambres froides aurait permis de modifier les consignes de température jusqu’à +100 °C. Le montant du préjudice, une éventuelle perte de marchandises et l’effet sur la continuité d’activité ne sont pas établis publiquement.",
+   "localisation": "Saint-Leu",
+   "organisation": "L’Île en Glace",
+   "score_cyberattaque": 100,
+   "secteur": "Industrie / Manufacture",
+   "sources": [
+    "https://www.memento.fr/article_03-11-2026-piratage-ile-en-glace-victime-d-un-piratage-informatique-ses-chambres-froides-ciblees"
+   ],
+   "statut": "Cyberattaque déclarée par l’entreprise à la presse locale ; aucune revendication signalée ; préjudice non chiffré",
+   "synthese": "L’entreprise réunionnaise L’Île en Glace affirme avoir subi le 2 novembre 2026 une cyberattaque visant le logiciel de gestion de ses chambres froides. Mémento rapporte une pénétration du logiciel et une modification des consignes de température jusqu’à +100 °C. Aucun acteur, vecteur exact, rapport forensique, montant de préjudice, perte de marchandises ou interruption d’activité n’est confirmé publiquement.",
+   "territoire": "La Réunion",
+   "type_menace": "Intrusion"
+  },
+  {
+   "acteur": "36dock (revendiqué, non confirmé)",
+   "admission": "CANDIDATE",
+   "admission_reason": "SOS Oxygène confirme avoir détecté le 30 novembre 2026 à 8 h 47 un accès externe malveillant à certaines données administratives d’un logiciel et avoir informé des patients d’une violation de données personnelles. FrenchBreaches recense dans une base attribuée à l’entreprise 8 475 enregistrements associés au libellé « CPAM de La Réunion », mais SOS Oxygène ne confirme ni que cette base provient de l’incident détecté ni la répartition des patients par territoire. Le périmètre réunionnais reste documenté et plausible, mais non démontré.",
+   "date": "2026-11-30",
+   "evolution": "corrige",
+   "impact_connu": "SOS Oxygène indique qu’un accès malveillant a pu permettre la consultation de données administratives et a informé des patients par SMS le 7 décembre. La base revendiquée contient des identités, adresses postales, dates de naissance, numéros de Sécurité sociale et organismes de rattachement ; 8 475 lignes sont associées au libellé « CPAM de La Réunion ». Ce total ne correspond pas nécessairement à des patients distincts, ne démontre pas leur résidence à La Réunion et le lien de la base avec l’incident du 30 novembre n’est pas confirmé.",
+   "localisation": "La Réunion (périmètre exact non confirmé)",
+   "organisation": "SOS Oxygène",
+   "score_cyberattaque": 75,
+   "secteur": "Santé",
+   "sources": [
+    "https://frenchbreaches.com/alertes/sos-oxygene-piratage-fuite-donnees-710000-patients-mx52ktq92fis1pparfn",
+    "https://pasivite.fr/actualites/alerte-1265-sos-oxygene-confirme-une-cyberattaque-une-base-de-plus-de-713-000-dossiers-est-diffusee",
+    "https://www.cyberattaque.org/sos-oxygene-confirme-une-cyberattaque-710-000-patients-revendiques/"
+   ],
+   "statut": "Violation de données personnelles confirmée par SOS Oxygène ; périmètre réunionnais et lien avec la base revendiquée à confirmer",
+   "synthese": "SOS Oxygène a informé ses patients le 7 décembre d’une violation de données personnelles après avoir détecté le 30 novembre à 8 h 47 un accès externe malveillant à certaines données administratives d’un logiciel. Une base diffusée le 28 novembre et attribuée à l’entreprise contient 8 475 lignes citant la CPAM de La Réunion selon FrenchBreaches. Le lien entre cette base et l’incident ainsi que le périmètre réel des patients réunionnais restent non confirmés, justifiant le maintien en CANDIDATE.",
+   "territoire": "La Réunion",
+   "type_menace": "Fuite de données"
+  },
+  {
+   "acteur": "Inconnu",
+   "admission": "CANDIDATE",
+   "admission_reason": "La BRED confirme une cyberattaque et une fuite de données le 1er décembre 2026. La presse locale documente l’indisponibilité des services bancaires en ligne pour des clients réunionnais, mais la banque ne publie aucune ventilation régionale des moins de 3 % de clients dont les données sont concernées. L’impact opérationnel local est établi ; l’exposition de données de clients réunionnais reste non démontrée.",
+   "date": "2026-12-01",
+   "evolution": "enrichi",
+   "impact_connu": "Des clients à La Réunion n’ont temporairement pas pu consulter leurs comptes depuis l’application ou le portail en ligne. Certaines opérations ont pu être retardées. Imaz Press indique le 4 décembre que le portail et l’application sont de nouveau accessibles, le rétablissement des autres services se poursuivant progressivement. La BRED indique que moins de 3 % de sa clientèle est concernée par la fuite et qu’aucun impact financier ni opération frauduleuse liée à l’incident n’a été identifié, sans préciser la part réunionnaise.",
+   "localisation": "La Réunion (services perturbés ; périmètre des données non confirmé)",
+   "organisation": "BRED Banque Populaire / clients à La Réunion",
+   "score_cyberattaque": 65,
+   "secteur": "Finance / Assurance",
+   "sources": [
+    "https://newsroom.bred.fr/actualites/reouverture-des-acces-a-nos-services-bancaires-4c8a8-9c1c2.html",
+    "https://www.bred.fr/securite/questions-reponses",
+    "https://www.linfo.re/la-reunion/faits-divers/cyberattaque-la-bred-victime-d-une-fuite-de-donnees",
+    "https://www.zinfos974.com/cyberattaque-a-la-bred-une-fuite-de-donnees-et-des-services-suspendus/",
+    "https://imazpress.com/toute-l-actu/cyberattaque-banque-bred-2"
+   ],
+   "statut": "Services bancaires en ligne de nouveau accessibles le 4 décembre ; fuite nationale confirmée, périmètre des données réunionnaises à confirmer",
+   "synthese": "La BRED Banque Populaire a confirmé une cyberattaque le 1er décembre ayant entraîné une fuite de données et la suspension temporaire de services. Des clients réunionnais ont subi l’indisponibilité des accès ; le portail et l’application sont annoncés de nouveau disponibles le 4 décembre. La banque ne fournit aucun décompte territorial des clients dont les données sont exposées, ce qui maintient le signal en CANDIDATE.",
+   "territoire": "La Réunion",
+   "type_menace": "Fuite de données"
+  },
+  {
+   "acteur": "Chimera (revendiqué, non confirmé)",
+   "admission": "CANDIDATE",
+   "admission_reason": "Cyberattaque.org et Fuites Infos indiquent avoir analysé le fichier diffusé par Chimera le 5 décembre 2026 et y avoir identifié des commandes rattachées à 27 restaurants, dont celui de Saint-Denis de La Réunion. Le périmètre réunionnais est donc explicitement documenté, mais La Boîte à Pizza n’a pas confirmé publiquement l’incident, la provenance exacte du fichier ni son intégrité complète.",
+   "date": "2026-12-05",
+   "evolution": "nouveau",
+   "impact_connu": "L’archive attribuée au site laboiteapizza.com comprendrait 21 707 enregistrements de commandes nationales, avec noms, coordonnées, adresses postales et de livraison, historique de commandes, restaurant, montant, moyen de paiement et adresse IP. Cyberattaque.org indique que le restaurant de Saint-Denis de La Réunion figure dans le fichier, sans publier le nombre d’enregistrements locaux ni établir que les 969 commandes comportant un code d’accès concernent La Réunion. Aucun mot de passe ni numéro de carte bancaire n’a été identifié dans les fichiers analysés.",
+   "localisation": "Saint-Denis (restaurant cité dans la base attribuée)",
+   "organisation": "La Boîte à Pizza — Saint-Denis de La Réunion",
+   "score_cyberattaque": 70,
+   "secteur": "Commerce / Distribution",
+   "sources": [
+    "https://www.cyberattaque.org/la-boite-a-pizza-21-000-commandes-diffusees-par-un-hacker/",
+    "https://fuitesinfos.fr/article/2026-12-05-la-boite-a-pizza",
+    "https://frenchbreaches.com/alertes/la-boite-a-pizza-fuite-donnees-piratage-arobases-mxanzds5c9knyusgklt"
+   ],
+   "statut": "Fuite revendiquée et archive analysée par plusieurs sources spécialisées ; incident non confirmé par l’enseigne et volume réunionnais non publié",
+   "synthese": "Le 5 décembre 2026, Chimera a diffusé une archive attribuée au site de commande de La Boîte à Pizza. Cyberattaque.org et Fuites Infos disent avoir analysé le fichier et identifié des commandes liées à 27 restaurants, dont Saint-Denis de La Réunion, ce qui établit un signal territorial explicite au-delà de la simple présence commerciale de l’enseigne. L’enseigne n’a toutefois pas confirmé l’incident, la provenance exacte ou l’intégrité complète de la base ; le volume de clients réunionnais et la présence éventuelle de codes d’accès locaux ne sont pas publics. Le dossier est donc admis en CANDIDATE.",
+   "territoire": "La Réunion",
+   "type_menace": "Fuite de données"
+  },
+  {
+   "acteur": "Inconnu",
+   "admission": "ACCEPTED",
+   "admission_reason": "Le 17 décembre 2026, la CIREST publie sous sa signature qu’une intrusion malveillante a été détectée dans la semaine sur les serveurs de son prestataire chargé du logiciel d’attribution des bacs poubelles. Cette communication directe de la collectivité, relayée par Zinfos974, établit l’action cyber et son lien avec un service métier réunionnais identifié. Une référence publique de GESBAC identifie la CIREST comme utilisatrice de ce logiciel, mais aucune source consultée ne nomme explicitement GESBAC comme le prestataire touché dans l’incident communiqué le 17 décembre ; ce rapprochement n’est donc pas retenu comme une identification confirmée. Le jour exact de l’intrusion n’est pas publié au-delà de la mention « cette semaine » ; la date du record reste celle du signalement public.",
+   "date": "2026-12-17",
+   "evolution": "enrichi",
+   "impact_connu": "L’intrusion concerne les serveurs hébergeant le logiciel utilisé par la CIREST pour gérer l’attribution des bacs à ordures ménagères. Les données traitées comprennent notamment les noms, adresses postales et numéros de téléphone des habitants. Selon les premières constatations communiquées par le prestataire et relayées par la collectivité, aucune violation de données personnelles n’a été constatée. Les références publiques de GESBAC confirment que la CIREST utilise ce logiciel, sans établir que l’incident annoncé par la CIREST est celui rapporté séparément chez GESBAC. Aucune interruption de service, exfiltration ou ampleur technique n’est publiée pour le périmètre CIREST.",
+   "localisation": "Territoire de la CIREST (Réunion Est)",
+   "organisation": "CIREST / prestataire du logiciel de gestion des bacs",
+   "score_cyberattaque": 100,
+   "secteur": "Administration / Collectivité",
+   "sources": [
+    "https://freedom.fr/cirest-une-intrusion-informatique-detectee-chez-un-prestataire/",
+    "https://www.zinfos974.com/bacs-poubelles-intrusion-informatique-chez-un-prestataire-de-la-cirest/",
+    "https://www.gesbac.fr/quelques-references.html"
+   ],
+   "statut": "Intrusion malveillante confirmée chez un prestataire ; aucune violation de données personnelles constatée à ce stade",
+   "synthese": "Le 17 décembre 2026, la CIREST a directement informé les habitants d’une intrusion malveillante survenue dans la semaine chez le prestataire hébergeant son logiciel de gestion des bacs poubelles. Le périmètre réunionnais est direct et le lien avec le service métier de la collectivité est explicite. Une référence officielle de GESBAC documente que la CIREST utilise son logiciel, mais ni la CIREST ni les sources sur l’incident ne nomment le prestataire : l’identité de GESBAC n’est donc pas attribuée à cet incident. Les premières vérifications n’ont pas mis en évidence de violation des noms, adresses et numéros de téléphone traités ; le jour précis de l’intrusion, le vecteur et l’ampleur technique ne sont pas publics.",
+   "territoire": "La Réunion",
+   "type_menace": "Incident tiers"
+  },
+  {
+   "acteur": "Inconnu",
+   "admission": "ACCEPTED",
+   "admission_reason": "La FAQ officielle E.Leclerc confirme qu’un accès non autorisé à une base de données contenant des informations personnelles liées aux cartes de fidélité a été identifié le 18 décembre 2026. Zinfos974 indique explicitement que des détenteurs de carte E.Leclerc à La Réunion ont reçu le courriel d’information de l’enseigne. Cette notification locale documentée établit un périmètre réunionnais au-delà de la seule implantation commerciale de l’enseigne, même si le nombre de clients réunionnais concernés et les magasins de rattachement ne sont pas publiés.",
+   "date": "2026-12-18",
+   "evolution": "enrichi",
+   "impact_connu": "La FAQ officielle E.Leclerc précise que les données concernées sont les nom, prénom, date de naissance, adresse postale, numéro de téléphone, adresse électronique et numéro de carte de fidélité. Elle exclut les codes secrets des cartes, les mots de passe des comptes et les données bancaires. E.Leclerc indique avoir immédiatement bloqué les accès non autorisés, maîtrisé l’incident et engagé les formalités auprès de la CNIL. Des clients détenteurs de carte à La Réunion ont reçu l’information, mais l’enseigne ne publie ni leur nombre, ni les magasins concernés, ni une ventilation territoriale de la base.",
+   "localisation": "La Réunion (détenteurs de carte fidélité informés ; magasins non ventilés)",
+   "organisation": "E.Leclerc / détenteurs de carte fidélité à La Réunion",
+   "score_cyberattaque": 100,
+   "secteur": "Commerce / Distribution",
+   "sources": [
+    "https://www.zinfos974.com/les-magasins-e-leclerc-victimes-dune-fuite-de-donnees-clients/",
+    "https://www.linfo.re/france/societe/cyberattaque-chez-e-leclerc-les-detenteurs-d-une-carte-de-fidelite-concernes",
+    "https://frenchbreaches.com/alertes/leclerc-piratage-fuite-donnees-cartes-fidelite-mxuc76npl6lxrx7i2jp",
+    "https://faq.e.leclerc/hc/fr/articles/54308346644369-Vos-questions-sur-la-s%C3%A9curit%C3%A9-de-vos-donn%C3%A9es-Carte-de-fid%C3%A9lit%C3%A9-E-Leclerc",
+    "https://www.leparisien.fr/economie/aucune-donnee-bancaire-na-ete-volee-michel-edouard-leclerc-porte-plainte-apres-la-cyberattaque-visant-ses-magasins-22-12-2026-H6BX6L3XTBEJDO3COF4LXVUQCY.php"
+   ],
+   "statut": "Accès non autorisé confirmé ; accès bloqué et incident annoncé comme maîtrisé ; formalités auprès de la CNIL en cours ; dépôt de plainte annoncé le 22 décembre",
+   "synthese": "Le 18 décembre 2026, E.Leclerc a identifié un accès non autorisé à une base de données de son programme de fidélité. La FAQ officielle de l’enseigne confirme l’incident, les catégories de données et les mesures de confinement. Zinfos974 rapporte que des détenteurs de carte à La Réunion ont reçu le courriel d’information, ce qui établit un périmètre local explicite. Les données concernées incluent identité, coordonnées et numéro de carte de fidélité ; les données bancaires, codes secrets et mots de passe sont annoncés comme non concernés. Le volume et la répartition des clients réunionnais ne sont pas publics. Le 22 décembre, Michel-Édouard Leclerc a annoncé que les centres E.Leclerc avaient déposé plainte, selon Le Parisien, qui relaie son intervention sur BFMTV et RMC.",
+   "territoire": "La Réunion",
+   "type_menace": "Fuite de données"
+  },
+  {
+   "acteur": "The Gentlemen (revendication du 25 décembre, attribution non confirmée)",
+   "admission": "ACCEPTED",
+   "admission_reason": "LINFO.re a documenté le 23 décembre l’intrusion du 18 décembre chez le groupe Isautier, basé à Saint-Pierre. Le 24 décembre, la direction confirme la cyberattaque et la copie non autorisée de données dans une déclaration relayée par Imaz Press et Zinfos974. La qualification Intrusion est maintenue : le message de rançongiciel rapporté ne suffit pas à établir un chiffrement.",
+   "date": "2026-12-18",
+   "evolution": "enrichi",
+   "impact_connu": "Le groupe confirme la copie non autorisée de certaines données, dont la nature et l’étendue restent à déterminer. LINFO.re avait rapporté le téléchargement de plusieurs gigaoctets ; ce volume n’est pas confirmé par le groupe. La production a été maintenue, les services internes ont repris le 21 décembre et aucun impact commercial significatif n’avait été constaté au 24 décembre. Le groupe indique avoir engagé l’information des personnes susceptibles d’être concernées. Aucun chiffrement ni diffusion publique des fichiers n’est établi.",
+   "localisation": "Saint-Pierre (implantation du groupe)",
+   "organisation": "Groupe Isautier",
+   "score_cyberattaque": 100,
+   "secteur": "Industrie / Manufacture",
+   "sources": [
+    "https://www.linfo.re/la-reunion/faits-divers/saint-pierre-le-groupe-isautier-victime-d-une-cyberattaque",
+    "https://www.zinfos974.com/cyberattaque-chez-isautier-plusieurs-gigaoctets-de-donnees-derobes-une-enquete-ouverte/",
+    "https://www.isautier.com/campagne-de-distillation-rhum-isautier/",
+    "https://imazpress.com/toute-l-actu/groupe-isautier",
+    "https://www.zinfos974.com/le-groupe-isautier-victime-dune-cyberattaque-des-donnees-copiees/",
+    "https://atlas.brandefense.io/ransomware-intelligence/victims/groupe-isautier-com-27b2f0",
+    "https://securlabs.org/incident/rw_c2af681aff9cf8a9",
+    "https://fuitesinfos.fr/article/2026-12-23-groupe-isautier"
+   ],
+   "statut": "Cyberattaque et copie non autorisée de données confirmées par le groupe ; investigations en cours, autorités informées",
+   "synthese": "Le groupe Isautier confirme, dans une déclaration relayée le 24 décembre 2026, que la cyberattaque du 18 décembre a touché une partie de son système d’information et que des données ont été copiées sans autorisation. La production a été maintenue et les services internes ont repris le 21 décembre. Les autorités ont été informées et le groupe a engagé l’information des personnes potentiellement concernées. La nature et l’étendue des données restent à préciser. LINFO.re avait rapporté la saisine de l’OFAC après le dépôt d’une plainte auprès de la gendarmerie, ainsi qu’un message associé à un rançongiciel, sans preuve de chiffrement. Fuites Infos, citant un entretien du directeur général avec Réunion La 1ère le 23 décembre, rapporte une demande de rançon et des dossiers manquants. Le 25 décembre, les observatoires ATLAS (Brandefense) et Securlabs relèvent une revendication de The Gentlemen visant le groupe. Cela ne confirme ni l’attribution de l’intrusion du 18 décembre, ni le chiffrement, ni la publication des données copiées.",
+   "territoire": "La Réunion",
+   "type_menace": "Intrusion"
+  }
+ ]
+}

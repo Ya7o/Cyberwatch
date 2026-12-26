@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import os
 import subprocess
 from collections import defaultdict
@@ -12,6 +13,7 @@ from .model import Incident, Item
 
 if TYPE_CHECKING:  # pragma: no cover - typage seul
     from .runner import RunReport
+    from .status import SourceOutcome
 
 
 def code_commit() -> str:
@@ -144,6 +146,24 @@ def run_log_row(report: RunReport, counts: dict[str, int]) -> dict[str, object]:
     }
 
 
+def save_collected_regional_watch(outcomes: list[SourceOutcome]) -> None:
+    """Fige la veille régionale que ce run vient de lire.
+
+    Le site se construit sur cette copie : un dépôt matinal ne le modifie donc
+    plus avant d'être collecté. Une lecture en échec garde la copie précédente.
+    """
+    from . import status
+
+    spec = sources.by_id("VEILLE_LLM")
+    if spec is None or not any(
+        outcome.source_id == spec.source_id and outcome.status in {status.OK, status.PARTIAL}
+        for outcome in outcomes
+    ):
+        return
+    path = store.ROOT / str(spec.params["path"])
+    store.save_regional_snapshot(json.loads(path.read_text(encoding="utf-8")))
+
+
 def save_canonical_snapshot(report: RunReport, *, operation: str, full: bool) -> None:
     """Écrit les données canoniques puis la provenance du snapshot.
 
@@ -159,6 +179,7 @@ def save_canonical_snapshot(report: RunReport, *, operation: str, full: bool) ->
     store.save_incident_id_registry(report.incident_id_registry)
     if full:
         store.save_source_facts(report.source_facts)
+        save_collected_regional_watch(report.outcomes)
         # Les décisions du filet LLM deviennent canoniques uniquement avec le
         # snapshot final. Un run cassé ne peut donc plus polluer la MAJ suivante.
         store.save_incident_dedup_registry(report.incident_dedup_rows)

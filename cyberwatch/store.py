@@ -57,6 +57,9 @@ SECTOR_RESOLUTION_CSV = DATA_DIR / "sector_resolution.csv"
 SOURCE_FACTS_CSV = DATA_DIR / "source_facts.csv"
 SNAPSHOT_JSON = DATA_DIR / "snapshot.json"
 BASELINE_JSON = DATA_DIR / "baseline.json"
+#: Veille Réunion / Mayotte telle que la dernière collecte l'a lue. Le fichier
+#: déposé dans ``sources/`` la devance de plusieurs heures chaque matin.
+REGIONAL_SNAPSHOT_JSON = DATA_DIR / "regional_snapshot.json"
 
 BASE_UNINITIALIZED = "UNINITIALIZED"
 BASE_VALID = "VALID"
@@ -326,6 +329,16 @@ def load_snapshot(path: Path | None = None) -> dict:
 
 def save_snapshot(payload: dict, path: Path | None = None) -> None:
     write_json(path or SNAPSHOT_JSON, payload)
+
+
+def load_regional_records() -> list[dict]:
+    """Dossiers de la veille régionale collectée, vides après une purge."""
+    records = load_snapshot(REGIONAL_SNAPSHOT_JSON).get("records")
+    return [row for row in records if isinstance(row, dict)] if isinstance(records, list) else []
+
+
+def save_regional_snapshot(payload: dict) -> None:
+    write_json(REGIONAL_SNAPSHOT_JSON, payload)
 
 
 def load_baseline(path: Path | None = None) -> dict:
