@@ -168,13 +168,10 @@ def assign_incident_ids(
     for row in records.values():
         target = row["Redirect_To"]
         seen = {row["Incident_ID"]}
-        while target and target in records and target not in seen:
+        while target in records and target not in seen and records[target]["Redirect_To"]:
             seen.add(target)
-            next_target = records[target]["Redirect_To"]
-            if not next_target:
-                break
-            target = next_target
-        if target and target not in seen:
+            target = records[target]["Redirect_To"]
+        if target not in seen:
             row["Redirect_To"] = target
 
     return assigned, sorted(records.values(), key=lambda row: row["Incident_ID"])

@@ -94,6 +94,37 @@ def test_merge_keeps_oldest_registered_anchor_and_redirects_other(make_item):
     assert rows[new_id]["Redirect_To"] == old_id
 
 
+def test_successive_merges_flatten_redirects_to_final_incident(make_item):
+    """Un incident déjà redirigé suit son incident cible quand celui-ci est fusionné."""
+    items = [
+        make_item(
+            source=source,
+            org="Globex",
+            published="2026-08-01",
+            url=f"https://{source.lower()}",
+            collected=f"2026-08-0{day}T10:00:00+04:00",
+        )
+        for day, source in enumerate(("A", "B", "C"), start=1)
+    ]
+    final, middle, first = (
+        identity.incident_id(item.Organisation_Key, item.Item_ID) for item in items
+    )
+    registry = [
+        {"Incident_ID": incident, "Anchor_Item_ID": item.Item_ID, "Organisation_Key": item.Organisation_Key, "Redirect_To": target}
+        for incident, item, target in zip((final, middle, first), items, ("", "", middle))
+    ]
+
+    assigned, updated = assign_incident_ids([items], registry)
+
+    assert assigned == [final]
+    assert {row["Incident_ID"]: row["Redirect_To"] for row in updated} == {
+        final: "",
+        middle: final,
+        first: final,
+    }
+    assert validate_registry(updated, items) == []
+
+
 def test_split_keeps_old_id_only_on_component_with_historical_anchor(make_item):
     bridge = make_item(
         source="CYBERATTAQUE_ORG",
