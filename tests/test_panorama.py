@@ -117,5 +117,7 @@ def test_onglet_panorama_est_branche_sans_charger_l_export_au_demarrage():
     assert 'data-view="panorama"' in html
     assert html.index("assets/dashboard-panorama.js") < html.index("assets/dashboard-v2.js")
     assert "pptxgen" not in html
+    # Aucun export proposé tant que la diapositive n'est pas composée.
+    assert 'id="p-actions" class="panorama-actions" hidden' in html
     assert (ROOT / "assets" / "vendor" / "pptxgen.LICENSE").exists()
     assert 'state.view === "panorama"' in dashboard

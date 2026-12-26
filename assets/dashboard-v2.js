@@ -442,7 +442,7 @@
     const [incidents, facts] = await Promise.all([ensureIncidents(), ensureFacts()]);
     if (state.view !== "panorama") return;
     const asOf = state.status?.run?.as_of;
-    await window.CyberwatchPanorama?.render({ incidents, facts, settings: state.panorama, asOf: asOf ? new Intl.DateTimeFormat("fr-FR", { timeZone: "Indian/Reunion" }).format(new Date(asOf)) : "" });
+    await window.CyberwatchPanorama?.render({ incidents, facts, settings: state.panorama, available: state.incidentsLoaded, asOf: asOf ? new Intl.DateTimeFormat("fr-FR", { timeZone: "Indian/Reunion" }).format(new Date(asOf)) : "" });
     if (state.view === "panorama") syncUrl();
     renderIntegrityAlert();
   }

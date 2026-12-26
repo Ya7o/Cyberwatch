@@ -79,9 +79,9 @@
     <div class="panorama-bar">
       <label class="panorama-check"><input id="p-candidates" type="checkbox"><span>Inclure les signaux à confirmer</span></label>
       <span id="p-status" class="view-context" role="status"></span>
-      <div id="p-actions" class="panorama-actions"><button id="p-copy" type="button" class="btn">Copier l’image</button><button id="p-png" type="button" class="btn">Télécharger en PNG</button><button id="p-pptx" type="button" class="btn btn-primary">Exporter en PowerPoint</button></div>
+      <div id="p-actions" class="panorama-actions" hidden><button id="p-copy" type="button" class="btn">Copier l’image</button><button id="p-png" type="button" class="btn">Télécharger en PNG</button><button id="p-pptx" type="button" class="btn btn-primary">Exporter en PowerPoint</button></div>
     </div>
-    <div id="p-board" class="panorama-board"></div>
+    <div id="p-board" class="panorama-board"><p class="empty-state">Chargement…</p></div>
     <nav id="p-pager" class="pager" aria-label="Diapositives" hidden><button type="button" class="btn" data-panorama-page="-1">← Précédente</button><span id="p-page" role="status"></span><button type="button" class="btn" data-panorama-page="1">Suivante →</button></nav>
   </section>
 </main>
@@ -98,8 +98,8 @@
   <details class="ops-fold" id="production-fold"><summary><span id="production-title">Diagnostic technique</span></summary><div class="ops-fold-body"><div class="production-metrics" id="production-metrics"></div></div></details>
 </dialog>
 <script src="assets/dashboard-failsafe.js?v=20261122-1"></script>
-<script src="assets/dashboard-panorama.js?v=20261226-1"></script>
-<script src="assets/dashboard-v2.js?v=20261226-1"></script>
+<script src="assets/dashboard-panorama.js?v=20261226-2"></script>
+<script src="assets/dashboard-v2.js?v=20261226-2"></script>
 <script src="assets/dashboard-integrity.js?v=20261001-2"></script>
 </body>
 </html>

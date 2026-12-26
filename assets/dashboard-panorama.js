@@ -380,7 +380,7 @@
     setTimeout(() => URL.revokeObjectURL(link.href), 10000);
   }
 
-  const view = { slides: [], page: 0, svg: "", token: 0 };
+  const view = { slides: [], page: 0, svg: "", token: 0, available: true };
   const $ = (selector) => document.querySelector(selector);
   const say = (message) => { $("#p-status").textContent = message; };
   const options = (entries, current) => entries.map(([value, label]) => `<option value="${esc(value)}"${value === current ? " selected" : ""}>${esc(label)}</option>`).join("");
@@ -394,7 +394,7 @@
     const slide = view.slides[view.page];
     $("#p-actions").hidden = !slide;
     $("#p-pager").hidden = view.slides.length < 2;
-    if (!slide) { $("#p-board").innerHTML = '<p class="empty-state">Aucun incident publié dans ce périmètre.</p>'; return; }
+    if (!slide) { $("#p-board").innerHTML = `<p class="empty-state">${view.available ? "Aucun incident publié dans ce périmètre." : "Données indisponibles. Actualisez la page."}</p>`; return; }
     view.svg = toSvg(composeSlide(slide), cache.logos, `Cyberattaques ${TERRITORIES[slide.settings.territory].title} en ${slide.year} : ${slide.rows.map((row) => row.nom).join(", ")}`);
     $("#p-board").innerHTML = view.svg;
     $("#p-page").textContent = `Diapositive ${view.page + 1} sur ${view.slides.length}`;
@@ -402,9 +402,8 @@
     $('[data-panorama-page="1"]').disabled = view.page === view.slides.length - 1;
   }
 
-  async function render({ incidents, facts, settings, asOf }) {
+  async function render({ incidents, facts, settings, asOf, available }) {
     const token = ++view.token;
-    say("");
     const lookup = await loadCatalogue().catch((error) => { console.error("Cyberwatch :", error); return catalogue([]); });
     const rows = selectIncidents(incidents, facts, settings, lookup);
     const years = yearsOf(rows);
@@ -418,7 +417,9 @@
     $("#p-candidates").checked = settings.candidates;
     view.slides = settings.year ? buildSlides(rows, { ...settings }, asOf) : [];
     view.page = 0;
+    view.available = available;
     showSlide();
+    say(cache.lookup && rows.every((row) => !row.logo || cache.logos.has(row.logo)) ? "" : "Des logos n’ont pas pu être chargés. Actualisez la page avant d’exporter.");
   }
 
   async function run(button, pending, action) {
