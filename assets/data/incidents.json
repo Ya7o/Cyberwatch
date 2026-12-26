@@ -136,9 +136,9 @@
    "FRENCHBREACHES"
   ],
   "summary": "Un tiers non autorisé a accédé aux données de réservation de clients de Campanile.",
-  "threat": "Fuite de données",
+  "threat": "Intrusion",
   "threat_status": {
-   "status": "confirmed"
+   "status": "reported"
   }
  },
  {
@@ -663,7 +663,7 @@
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-25",
-  "high_sensitivity_data_exposed": true,
+  "high_sensitivity_data_exposed": false,
   "id": "INC-2F8DCA492D37",
   "location": "France métropolitaine",
   "org": "GR Pneus",
@@ -687,7 +687,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Un pirate affirme détenir les données de 1 919 clients de GR Pneus.",
+  "summary": "Un pirate affirme détenir les données de 1 919 clients de GR Pneus, sans confirmation indépendante.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -768,7 +768,7 @@
    "FRENCHBREACHES"
   ],
   "summary": "Les données de clients des Contamines-Montjoie pourraient avoir été consultées ou copiées lors d’une cyberattaque contre e-Liberty.",
-  "threat": "Intrusion",
+  "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
   }
@@ -865,7 +865,7 @@
    "discarded_source_labels": [
     "Services aux entreprises"
    ],
-   "evidence": "Le géant français de la publicité Publicis Groupe est visé par une revendication de cyberattaque impliquant son agence média Starcom.",
+   "evidence": "Le géant français de la publicité Publicis Groupe",
    "evidence_url": "https://frenchbreaches.com/alertes/publicis-groupe-starcom-cyberattaque-fuite-donnees-publicitaires-my3b9y3teftbylevesu",
    "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
    "status": "inferred"
@@ -881,7 +881,7 @@
    "FRENCHBREACHES",
    "RANSOMWARE_LIVE"
   ],
-  "summary": "Des cybercriminels menacent de divulguer des fichiers liés à Publicis Groupe après une revendication de piratage.",
+  "summary": "N0N revendique une cyberattaque impliquant Starcom, sans confirmation de Publicis Groupe.",
   "threat": "Ransomware",
   "threat_status": {
    "status": "claimed"
@@ -897,13 +897,13 @@
   "org": "RailAway",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Transport / Logistique",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Transport",
+   "confidence": 0.8,
+   "evidence": "RailAway est une entreprise suisse spécialisée dans les offres combinant transports publics et activités de loisirs [étiquette source écartée : Transport]",
    "evidence_url": "https://frenchbreaches.com/alertes/railaway-cff-cyberattaque-piratage-fuite-donnees-31000-clients-my3de31y3ung37vgmd1",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -915,7 +915,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "RailAway confirme le vol de données de 31 000 clients.",
+  "summary": "Les données personnelles d’environ 31 000 clients de RailAway ont été dérobées après l’exploitation d’une faille chez un partenaire technologique.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -970,11 +970,11 @@
   "location": "France métropolitaine",
   "org": "SUEZ",
   "organisation_links": [],
-  "personal_data_exposed": true,
+  "personal_data_exposed": false,
   "sector": "Énergie / Utilities",
   "sector_status": {
    "confidence": 0.8,
-   "evidence": "SUEZ, le géant français de la gestion de l'eau [étiquette source écartée : Industrie]",
+   "evidence": "SUEZ, le géant français de la gestion de l'eau, après avoir identifié la suspension de plusieurs plateformes numériques [étiquette source écartée : Industrie]",
    "evidence_url": "https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h",
    "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
    "status": "inferred"
@@ -989,7 +989,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Une cyberattaque visant SUEZ a rendu indisponibles 27 sites d’eau.",
+  "summary": "27 sites internet utilisés par des abonnés de SUEZ sont indisponibles.",
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
@@ -997,7 +997,7 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
+  "credentials_or_secrets_exposed": true,
   "date": "2026-12-25",
   "high_sensitivity_data_exposed": false,
   "id": "INC-066E7641301B",
@@ -1714,7 +1714,7 @@
    "FRENCHBREACHES",
    "RANSOMWARE_LIVE"
   ],
-  "summary": "Des cybercriminels revendiquent une cyberattaque contre Regard Caméra.",
+  "summary": "Vexy revendique détenir 5,66 Gio de données attribuées à Regard Caméra, sans confirmation indépendante.",
   "threat": "Ransomware",
   "threat_status": {
    "status": "reported"
@@ -6326,7 +6326,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Dieppe-Maritime (via GESBAC)",
+  "summary": "Des données personnelles des usagers de Dieppe-Maritime pourraient avoir été consultées ou copiées lors d’un incident chez son prestataire GESBAC.",
   "threat": "Inconnu",
   "threat_status": {
    "status": "unknown"
@@ -6683,10 +6683,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Interco Normandie Sud Eure (via GESBAC)",
-  "threat": "Inconnu",
+  "summary": "Les serveurs du prestataire GESBAC hébergeant le logiciel de gestion des déchets de l’intercommunalité ont fait l’objet d’une intrusion.",
+  "threat": "Intrusion",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -7163,7 +7163,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Saint-Lô Agglo serait concernée par l’incident de sécurité ayant touché son prestataire GESBAC.",
+  "summary": "Saint-Lô Agglo (via GESBAC)",
   "threat": "Inconnu",
   "threat_status": {
    "status": "unknown"
@@ -7442,7 +7442,7 @@
  },
  {
   "admission": "CANDIDATE",
-  "admission_reason": "La DSAC confirme le 21 décembre 2026 une cyberattaque contre AlphaTango et l’extraction de données personnelles. Univers Freebox, citant Clicanoo, rapporte que des télépilotes réunionnais sont concernés et que le média local a consulté le courriel d’information de la DSAC. L’article d’origine n’a pas pu être ouvert et aucun décompte réunionnais n’est publié.",
+  "admission_reason": "La DSAC confirme le 21 décembre 2026 une cyberattaque contre AlphaTango et l’extraction de données personnelles. Clicanoo, qui a consulté son courriel aux utilisateurs, écrit le 22 décembre que la plateforme sert aux pilotes de drones de La Réunion, mais que le nombre de Réunionnais concernés reste inconnu.",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-17",
   "high_sensitivity_data_exposed": false,
@@ -7474,6 +7474,11 @@
     "label": "leparisien.fr",
     "source": "VEILLE_LLM",
     "url": "https://www.leparisien.fr/high-tech/le-site-internet-alphatango-repertoire-des-drones-en-france-vise-par-une-cyberattaque-23-12-2026-M2QM3ZSWWBBUZFHGJ223CMQWB4.php"
+   },
+   {
+    "label": "clicanoo.re",
+    "source": "VEILLE_LLM",
+    "url": "https://www.clicanoo.re/article/societe/2026/12/22/cyberattaque-les-donnees-des-pilotes-de-drones-reunionnais-menacees"
    }
   ],
   "sources": [
@@ -7547,7 +7552,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Un individu affirme avoir diffusé une base de données appartenant à Bigmagie.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -7661,10 +7666,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "C&A (via Bazaarvoice)",
+  "summary": "Des données de clients de C&A ont été dérobées lors d’une intrusion chez son prestataire Bazaarvoice.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -7695,10 +7700,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "La CCI Paris Île-de-France confirme une fuite de données liée à une cyberattaque chez un prestataire informatique.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -8012,16 +8017,11 @@
   "org": "Ledger",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Numérique / Technologie",
+  "sector": "Inconnu",
   "sector_status": {
-   "confidence": 0.8,
-   "discarded_source_labels": [
-    "Commerce / Distribution"
-   ],
-   "evidence": "Ledger est l’un des leaders mondiaux de la sécurisation des cryptoactifs",
-   "evidence_url": "https://www.cyberattaque.org/ledger-les-commandes-de-ses-clients-en-fuite-apres-une-cyberattaque/",
-   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
-   "status": "inferred"
+   "evidence": "Industrie / Manufacture | Numérique / Technologie",
+   "reason": "SOURCE_SECTOR_CONFLICT",
+   "status": "unknown"
   },
   "source_links": [
    {
@@ -8107,7 +8107,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Moreau Sport (via Arobases)",
+  "summary": "Une revendication fait état de la diffusion de données attribuées à Moreau Sport, sans confirmation publique de l’entreprise.",
   "threat": "Inconnu",
   "threat_status": {
    "status": "unknown"
@@ -8125,11 +8125,11 @@
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
+   "confidence": 0.8,
+   "evidence": "Nuxe, célèbre marque de cosmétiques notamment",
    "evidence_url": "https://frenchbreaches.com/alertes/nuxe-via-yotpo-mxqv8j78ps25wmln",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -8147,7 +8147,7 @@
    "BONJOURLAFUITE",
    "FRENCHBREACHES"
   ],
-  "summary": "Nuxe (via Yotpo)",
+  "summary": "Des données de clients Nuxe ont été potentiellement compromises lors d’un incident chez son prestataire Yotpo.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -8188,7 +8188,7 @@
    "FRENCHBREACHES"
   ],
   "summary": "Une intrusion a exposé des données de clients de la boutique en ligne d’Omega.",
-  "threat": "Intrusion",
+  "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
   }
@@ -8345,8 +8345,8 @@
   "sector": "Commerce / Distribution",
   "sector_status": {
    "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/sonepar-mxs4vglmi0dfukerm8",
+   "evidence": "Retail & E-Commerce",
+   "evidence_url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion#v-sonepar",
    "reason": "SOURCE_SECTOR_RAW",
    "status": "reported"
   },
@@ -8361,7 +8361,7 @@
    "FRENCHBREACHES",
    "RANSOMWARE_LIVE"
   ],
-  "summary": "",
+  "summary": "Un groupe de ransomware revendique une cyberattaque contre Sonepar, sans confirmation officielle.",
   "threat": "Ransomware",
   "threat_status": {
    "status": "claimed"
@@ -8571,7 +8571,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Wonder e-card confirme une cyberattaque ayant entraîné la suspension temporaire de certains outils informatiques.",
   "threat": "Inconnu",
   "threat_status": {
    "status": "unknown"
@@ -8605,7 +8605,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Un incident chez un prestataire externe d’Adecco Belgique a compromis des données personnelles d’environ 60 000 personnes.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -8623,11 +8623,11 @@
   "personal_data_exposed": false,
   "sector": "Finance / Assurance",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Finance",
+   "confidence": 0.8,
+   "evidence": "All Specialty Underwriting (ASU), une société belge spécialisée dans les assurances et la réassurance",
    "evidence_url": "https://frenchbreaches.com/alertes/all-specialty-underwriting-mxqflo7ikwi0ltftrb",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -8639,7 +8639,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Tempest revendique le vol et la publication de 2,3 Go de données attribuées à All Specialty Underwriting.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -9361,11 +9361,11 @@
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
+   "confidence": 0.8,
+   "evidence": "Rip Curl, célèbre marque australienne de vêtements et d'équipements de surf",
    "evidence_url": "https://frenchbreaches.com/alertes/rip-curl-via-yotpo-mxqkyucx46flli41d2l",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -9377,7 +9377,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Rip Curl (via Yotpo)",
+  "summary": "Un tiers non autorisé a accédé à des données personnelles liées aux commandes de clients de Rip Curl via Yotpo.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -9535,16 +9535,11 @@
   "org": "Thomas Brioche",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Agriculture / Agroalimentaire",
+  "sector": "Inconnu",
   "sector_status": {
-   "confidence": 0.8,
-   "discarded_source_labels": [
-    "Commerce / Distribution"
-   ],
-   "evidence": "Fondée en 1896 et implantée aux Essarts-en-Bocage, en Vendée, Thomas Brioche est une entreprise familiale spécialisée dans la fabrication de brioches, de gâches et de préfous vendéens.",
-   "evidence_url": "https://www.cyberattaque.org/thomas-brioche-le-fabricant-vendeen-vise-par-une-cyberattaque-pres-de-39-000-fichiers-en-fuite/",
-   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
-   "status": "inferred"
+   "evidence": "Agriculture / Agroalimentaire | Industrie / Manufacture",
+   "reason": "SOURCE_SECTOR_CONFLICT",
+   "status": "unknown"
   },
   "source_links": [
    {
@@ -11545,10 +11540,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
-  "threat": "Inconnu",
+  "summary": "Une intrusion a affecté les serveurs de GESBAC, prestataire informatique utilisé par 49 collectivités françaises.",
+  "threat": "Intrusion",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -13336,7 +13331,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Le site des médiathèques du Mans a été détourné et des courriels indésirables ont été envoyés à 169 destinataires.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
