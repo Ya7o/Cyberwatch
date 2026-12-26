@@ -2,7 +2,9 @@
 
 Ce dossier porte une seule source de production : la veille complémentaire
 La Réunion / Mayotte, déposée chaque jour par une routine externe. Le texte
-ci-dessous est le prompt de cette routine. Aucun code ne le lit.
+ci-dessous est le prompt de cette routine. Aucun code ne le lit. Une seconde
+routine, hebdomadaire, rattrape ce que la quotidienne a manqué : son prompt suit
+le premier, et `memoire_rattrapage.json` retient ce qu'elle a déjà relu.
 
 FrenchBreaches, Cyberattaque.org, BonjourLaFuite et ransomware.live ont leurs
 propres collecteurs : la routine ne recrée jamais leurs tables.
@@ -40,12 +42,18 @@ abouti, incident passant par un prestataire.
 Dans cet ordre :
 
 1. communiqué de la victime ou d'une autorité — mairie, préfecture, rectorat,
-   ARS, CNIL, ANSSI, gendarmerie ;
+   ARS, CNIL, ANSSI, gendarmerie —, sur son site comme sur ses pages Facebook et
+   LinkedIn officielles ;
 2. presse locale — Réunion la 1ère, Zinfos974, Imaz Press, Clicanoo, Le
    Quotidien, Journal de Mayotte, Flash Infos Mayotte ;
 3. sources cyber spécialisées et sites de revendication.
 
-Tu ne repars jamais de zéro : les incidents 2026 déjà présents dans le fichier
+Le mot « cyberattaque » manque souvent dans un communiqué : cherche aussi
+« incident informatique », « incident technique », « système informatique »,
+« services perturbés » et « messagerie indisponible ». Un post officiel que tu ne
+peux pas ouvrir se signale en tête du compte rendu, avec son lien.
+
+Tu ne repars jamais de zéro : les incidents déjà présents dans le fichier
 sont conservés, et tu les enrichis si une information nouvelle paraît.
 
 ### Admission
@@ -71,6 +79,12 @@ Le score est un indicateur analytique ; il ne décide jamais l'admission.
   signal. Un extrait de moteur de recherche n'est pas une preuve.
 - Une attaque nationale (SFR, Bureau Vallée…) n'entre que si une source montre
   des données ou des systèmes réunionnais ou mahorais dans le périmètre touché.
+  Nomme alors l'organisation « Enseigne / part locale », territoire compris
+  (« BRED Banque Populaire / clients à La Réunion ») : c'est à cette forme que la
+  base reconnaît la part locale et la garde distincte de l'incident national.
+- Quand une source dément une fuite, écris « rien n'indique que des données
+  personnelles aient été touchées », sans employer « fuite de données » : la
+  menace est classée d'après ces mots.
 - Ne produis ni CSV, ni table FrenchBreaches, ni table Cyberattaque.org.
 
 ### Format — à vérifier avant de commiter
@@ -84,6 +98,78 @@ aucun champ en moins.
   même erreur, même conséquence.
 - `secteur` et `type_menace` uniquement dans les listes du schéma.
 - `metadata.generated_at` = maintenant.
+
+---
+
+## Prompt du rattrapage hebdomadaire
+
+La routine quotidienne couvre les deux dernières semaines. Ta mission : retrouver
+ce qu'elle a manqué depuis le 1er janvier 2026 et faire avancer les dossiers en
+suspens. Les règles d'admission, les interdits et le format ci-dessus
+s'appliquent ; la priorité aux 14 derniers jours et le commit quotidien, non.
+
+### Avant de commencer
+
+Lis sur `main` ce README, `schema-v2.json`, le fichier de veille et
+`memoire_rattrapage.json`. Relève le SHA des deux fichiers JSON.
+
+La mémoire décide du travail de la semaine :
+
+- `tranches` — relis la tranche dont `derniere_relecture` est la plus ancienne ; à
+  date égale, `titres` avant `approfondi`, puis la plus ancienne dans l'année.
+  Ajoute une tranche dès que deux nouveaux mois sont écoulés, en 2027 aussi ;
+- `sources_lues` — ne relis pas une source sur une période déjà lue, sauf si son
+  constat dit qu'il reste un manque ;
+- `liens` — réessaie seulement ceux qui sont « à ouvrir ».
+
+`titres` veut dire que seuls les titres ou les adresses ont été balayés ;
+`approfondi`, que des recherches nominatives ont été menées et les articles lus.
+
+### Ce que tu fais
+
+1. **Dossiers en suspens.** Reprends chaque `CANDIDATE`, chaque menace
+   « Inconnu », chaque `unresolved_social_signals` et chaque entrée
+   d'`excluded_candidates` écartée faute de victime nommée. Conclus : confirmé,
+   enrichi, inchangé ou écarté, avec la source.
+2. **Tranche de la semaine.** Recherches nominatives sur les 24 communes de La
+   Réunion, les 17 de Mayotte, les intercommunalités, la Région, les
+   Départements, les hôpitaux, l'enseignement, les chambres consulaires et les
+   grandes entreprises locales, limitées aux mois de la tranche.
+3. **Trente derniers jours.** Presse locale, autorités et CSIRT La Réunion. Lis
+   aussi les bilans, interviews et comptes rendus d'événements cyber : une attaque
+   ancienne y est souvent citée des mois plus tard.
+4. **Revendications.** ransomware.live est relevé chaque jour par son collecteur :
+   compare les lignes `RANSOMWARE_LIVE` de La Réunion et de Mayotte dans
+   `data/items.csv` à la veille, sans ouvrir le site s'il t'est refusé. Une
+   revendication n'est jamais une confirmation de la victime.
+
+Ne contourne ni connexion, ni blocage, ni contrôle de sécurité.
+
+### Ce que tu écris
+
+Deux fichiers, et eux seuls, avec le message
+`data: rattrapage hebdomadaire <AAAA-MM-JJ>` — dans un même commit si ton outil le
+permet, sinon la veille puis la mémoire :
+
+- le fichier de veille : conserve tous les records, leur date et leur URL
+  d'ancrage, sauf correction prouvée ; ne recrée jamais une entrée
+  d'`excluded_candidates` ; date un nouveau record du jour de l'incident, jamais de
+  sa découverte ;
+- `memoire_rattrapage.json` : mets à jour la tranche relue, `sources_lues` et
+  `liens`, puis ajoute une ligne à `passages` (`date`, `tranche`, `nouveaux`,
+  `enrichis`) même si tu n'as rien trouvé. Ne garde que les 26 derniers passages.
+  Quand je te donne le contenu d'un lien, passe-le en « lu le … » avec son constat.
+
+Avant d'écrire : aucun workflow `COLLECT` en cours, schéma et compteurs valides,
+SHA inchangés — sinon repars de la version actuelle. Après : relis les deux
+fichiers et le commit sur `main`. Si l'écriture est refusée, conserve `main` et
+donne le message exact.
+
+### Ton compte rendu
+
+Dans l'ordre : liens à ouvrir par moi ; trouvés en rattrapage, avec la raison
+probable de l'oubli ; dossiers en suspens ; total, `ACCEPTED`, `CANDIDATE` et
+commit ; tranche relue, tranche suivante et limites.
 
 ---
 

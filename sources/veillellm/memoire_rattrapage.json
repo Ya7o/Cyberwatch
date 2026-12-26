@@ -1,0 +1,77 @@
+{
+  "schema": "cyberwatch-rattrapage-v1",
+  "tranches": [
+    { "mois": ["2026-01", "2026-02"], "derniere_relecture": "2026-12-26", "niveau": "titres" },
+    { "mois": ["2026-03", "2026-04"], "derniere_relecture": "2026-12-26", "niveau": "titres" },
+    { "mois": ["2026-05", "2026-06"], "derniere_relecture": "2026-12-26", "niveau": "titres" },
+    { "mois": ["2026-07", "2026-08"], "derniere_relecture": "2026-12-26", "niveau": "approfondi" },
+    { "mois": ["2026-09", "2026-10"], "derniere_relecture": "2026-12-26", "niveau": "titres" },
+    { "mois": ["2026-11", "2026-12"], "derniere_relecture": "2026-12-26", "niveau": "titres" }
+  ],
+  "sources_lues": [
+    {
+      "source": "ransomware.live, pages Réunion et Mayotte",
+      "periode": "2026-01-01/2026-12-26",
+      "lu_le": "2026-12-26",
+      "constat": "Trois victimes listées : Commune du Tampon (15 octobre 2026) et Ville de Ouangani (10 juillet 2026), déjà suivies ; ANYWHERE.RE (21 novembre 2025), société américaine, écartée."
+    },
+    {
+      "source": "Imaz Press, plan de site 2026",
+      "periode": "2026-01-01/2026-12-26",
+      "lu_le": "2026-12-26",
+      "constat": "Adresses balayées par mots-clés. Certaines ne décrivent pas le sujet (« saint-paul-177 ») : l’incident de Saint-Paul du 15 octobre n’est pas ressorti."
+    },
+    {
+      "source": "L’Info Kwezi, Mayotte Hebdo, Info Outre-mer, plans de site 2026",
+      "periode": "2026-01-01/2026-12-26",
+      "lu_le": "2026-12-26",
+      "constat": "Adresses balayées par mots-clés."
+    },
+    {
+      "source": "Free Dom, plan de site 2026",
+      "periode": "2026-03-01/2026-12-26",
+      "lu_le": "2026-12-26",
+      "constat": "Adresses balayées par mots-clés ; janvier et février restent à relire."
+    }
+  ],
+  "liens": [
+    {
+      "url": "https://www.clicanoo.re/article/societe/2026/12/22/cyberattaque-les-donnees-des-pilotes-de-drones-reunionnais-menacees",
+      "dossier": "AlphaTango (DGAC) / télépilotes à La Réunion",
+      "statut": "à ouvrir",
+      "constat": "Article d’origine sur les télépilotes réunionnais : dirait s’il existe un nombre ou une confirmation locale."
+    },
+    {
+      "url": "https://www.bankinfosecurity.net/rush-to-build-data-centers-leaves-ot-security-behind-a-32538",
+      "dossier": "STOR Solutions",
+      "statut": "à ouvrir",
+      "constat": ""
+    },
+    {
+      "url": "https://www.facebook.com/saintleu.re/posts/1368160182013544",
+      "dossier": "Commune de Saint-Leu, 22 avril 2026",
+      "statut": "lu le 2026-12-26",
+      "constat": "Post officiel : « Incident informatique en cours », systèmes isolés, partenaires spécialisés mobilisés, origine non précisée. Aucun bilan ultérieur trouvé."
+    },
+    {
+      "url": "https://imazpress.com/zoom/saint-paul-177",
+      "dossier": "Ville de Saint-Paul, 15 octobre 2026",
+      "statut": "lu le 2026-12-26",
+      "constat": "Article du 16 octobre qui reprend le communiqué de la Ville : incident technique, diagnostic en cours. Rien sur l’origine."
+    },
+    {
+      "url": "https://www.mairie-saintpaul.re/maintenance-du-portail-des-demarches-en-ligne-interruption-temporaire-le-mercredi-14-octobre-2026/",
+      "dossier": "Ville de Saint-Paul, 15 octobre 2026",
+      "statut": "introuvable le 2026-12-26",
+      "constat": "Erreur 404."
+    }
+  ],
+  "passages": [
+    {
+      "date": "2026-12-26",
+      "tranche": ["2026-07", "2026-08"],
+      "nouveaux": ["Ville de Saint-Paul, 15 octobre 2026"],
+      "enrichis": ["Bureau Vallée", "Police nationale / DTPN 974", "Caisse de sécurité sociale de Mayotte (CSSM)", "AlphaTango (DGAC) / télépilotes à La Réunion"]
+    }
+  ]
+}
