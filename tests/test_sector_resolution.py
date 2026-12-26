@@ -2,7 +2,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from cyberwatch import config, sector_resolution, site
+from cyberwatch import config, sector, sector_resolution, site
 from cyberwatch.model import Item
 import json
 
@@ -276,3 +276,26 @@ def test_une_activite_explicite_prime_toujours_sur_la_rubrique_de_source():
     assert decision.sector == config.SECTOR_ENERGY
     assert decision.reason == "ACTIVITY_OVERRIDES_SOURCE_LABEL"
     assert "Industrie" in decision.evidence
+
+
+@pytest.mark.parametrize("label,expected", [
+    (config.SECTOR_RETAIL, config.SECTOR_RETAIL),      # la rubrique confirme une activité
+    (config.SECTOR_HEALTH, config.SECTOR_UNKNOWN),     # elle n'en introduit pas une troisième
+    ("", config.SECTOR_UNKNOWN),
+])
+def test_une_rubrique_departage_deux_activites_sans_en_inventer(label, expected):
+    rows = [{"Resolved_Sector": config.SECTOR_RETAIL, "Reason": "ACTIVITY_RULE"},
+            {"Resolved_Sector": config.SECTOR_INDUSTRY, "Reason": "SEMANTIC_ACTIVITY_MATCH",
+             "Source_Label_Sector": label}]
+    assert sector_resolution.component_sector_rows(rows) == expected
+    assert sector_resolution.component_sector_rows(rows[::-1]) == expected
+
+
+@pytest.mark.parametrize("activity,expected", [
+    ("Acme commercialise des garanties couvrant les pannes de moteur et d'autres équipements.", config.SECTOR_FINANCE),
+    ("Acme commercialise des équipements de jardin.", config.SECTOR_RETAIL),
+    ("Acme est un service de mobilité électrique.", config.SECTOR_UNKNOWN),
+    ("Acme est un service de mobilité partagée.", config.SECTOR_TRANSPORT),
+])
+def test_un_verbe_de_vente_ou_la_mobilite_ne_suffisent_pas(activity, expected):
+    assert sector.classify_sector_activity(activity) == expected

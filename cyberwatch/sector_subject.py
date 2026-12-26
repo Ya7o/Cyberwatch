@@ -26,7 +26,7 @@ _MAX_SENTENCE_CHARS = 600
 _SPECIFIC = (
     r"magazines?|hebdomadaires?|quotidiens?|mensuels?|bimestriels?|trimestriels?|journal|journaux|revues?|"
     r"medias?|radios?|webradios?|musees?|theatres?|cinemas?|bibliotheques?|mediatheques?|"
-    r"fabricants?|grossistes?|transporteurs?|hebergeurs?|assureurs?|courtiers?|banques?|neobanques?|mutuelles?|"
+    r"fabricants?|manufactures?|grossistes?|transporteurs?|hebergeurs?|assureurs?|courtiers?|banques?|neobanques?|mutuelles?|"
     r"pharmacies?|cliniques?|hopital|hopitaux|restaurants?|hotels?|campings?|librairies?|"
     r"mairies?|ecoles?|universites?|lycees?|colleges?"
 )
@@ -140,11 +140,11 @@ _TRADES: tuple[tuple[str, str], ...] = (
     (config.SECTOR_CONSTRUCTION, r"bailleurs? social|bailleurs? sociaux|promoteurs? immobiliers?"),
     (config.SECTOR_CONSTRUCTION, rf"(?:entreprise|societe|specialiste)s? {_ANY}(?:dans |de )(?:le |la )?(?:chauffage|plomberie)"),
     (config.SECTOR_RETAIL, rf"(?:enseigne|marque|maison|boutique|magasin|specialiste|entreprise|societe)s? {_ANY}"
-                           r"(?:de |d'|des |la vente de |la distribution d')(?:\w+ de )?(?:chaussures|vetements|pret-a-porter|"
+                           r"(?:de |d'|des |la vente de |la distribution d')(?:\w+ de )?(?:chaussures|baskets|vetements|pret-a-porter|"
                            r"joaillerie|bijoux|montres|cosmetiques|jouets|meubles|outillage|articles de sport)"),
     (config.SECTOR_TRANSPORT, r"transporteurs?|compagnies? (?:\w+ )?(?:aeriennes?|ferroviaires?|maritimes?)"),
     (config.SECTOR_EDUCATION, r"(?:ecole|universite|lycee|college)s?|(?:centre|organisme)s? (?:\w+ )?de formation"),
-    (config.SECTOR_INDUSTRY, r"fabricants?|constructeurs? (?:\w+ )?automobiles?"),
+    (config.SECTOR_INDUSTRY, r"fabricants?|manufactures?|constructeurs? (?:\w+ )?automobiles?"),
     (config.SECTOR_ADMIN, r"communes? (?:d'environ|de|situee|\w+ de)|communaute (?:de communes|d'agglomeration)"),
 )
 _TRADE = tuple((sector, re.compile(rf"(?:{_DETERMINER})?{_ADJECTIVES}(?:{pattern})(?!\w)"))
@@ -300,6 +300,19 @@ def descriptions(organisation: str, text: str) -> Iterator[Description]:
 def described(organisation: str, text: str) -> Description | None:
     """Première description qui énonce un métier, ou ``None``."""
     return next((found for found in descriptions(organisation, text) if found.substantive), None)
+
+
+def opens_on_organisation(text: str) -> bool:
+    """Le texte s'ouvre sur une nature d'organisation, avec ou sans métier."""
+    return bool(_NOUN_PHRASE.match(fold(text)))
+
+
+def names_trade(text: str) -> bool:
+    """Le texte s'ouvre sur un métier : « Fabricant de thermomètres depuis 1870 »."""
+    folded = fold(text)
+    head = _NOUN_PHRASE.match(folded)
+    stop = _close(folded, 0)
+    return bool(head and _substantive(folded[:stop], text, head) and not _NOT_A_DESCRIPTION.search(folded[:stop]))
 
 
 #: Vocabulaire de chacune des deux moitiés de la rubrique « Télécom & Médias ».

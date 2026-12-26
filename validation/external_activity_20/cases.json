@@ -1,6 +1,6 @@
 {
- "description": "Corpus d'activation du niveau 2 : vingt incidents dont le secteur doit être justifié par une preuve téléchargée, ou refusé. L'évaluation ne fait aucun appel réseau ; le client HTTP, le résolveur DNS et les appels de modèle sont injectés.",
- "version": "2026-09-13.external-activity.1",
+ "description": "Corpus d'activation du niveau 2 : incidents dont le secteur doit être justifié par une preuve téléchargée, ou refusé. L'évaluation ne fait aucun appel réseau ; le client HTTP, le résolveur DNS et les appels de modèle sont injectés.",
+ "version": "2026-12-26.external-activity.2",
  "cases": [
   {
    "case_id": "01-nom-simple-site-officiel",
@@ -482,7 +482,7 @@
   {
    "case_id": "16-registre-homonyme-qare",
    "kind": "registry",
-   "tests": "fiche de registre concordante par le nom, sans corroboration indépendante",
+   "tests": "fiche de registre concordante par le nom, dont le siège contredit la commune publiée",
    "organisation_raw": "Qare",
    "expected": {
     "sector": "Inconnu",
@@ -497,7 +497,7 @@
     "Location": "France métropolitaine"
    },
    "fact": {
-    "Fine_Location": ""
+    "Fine_Location": "Lille"
    },
    "dns": {
     "recherche-entreprises.api.gouv.fr": [
@@ -654,6 +654,187 @@
      "body_file": "fixtures/01-passpass.html"
     }
    }
+  },
+  {
+   "case_id": "21-site-officiel-description",
+   "kind": "page",
+   "tests": "le métier est dans la description de la page, pas dans une phrase qui nomme la victime",
+   "organisation_raw": "Thermalia",
+   "expected": {
+    "sector": "Industrie / Manufacture",
+    "sector_reason": "ACTIVITY_RULE",
+    "external_status": "EXTERNAL_ACTIVITY_VERIFIED",
+    "max_requests": 1,
+    "max_llm_calls": 0
+   },
+   "env": {
+    "EXTERNAL_ACTIVITY_SOURCES": "owned_url"
+   },
+   "owned_urls": [
+    "https://thermalia.fr/"
+   ],
+   "dns": {
+    "thermalia.fr": [
+     "93.184.216.34"
+    ]
+   },
+   "fixtures": {
+    "https://thermalia.fr/": {
+     "status_code": 200,
+     "content_type": "text/html; charset=utf-8",
+     "body_file": "fixtures/21-thermalia.html"
+    }
+   }
+  },
+  {
+   "case_id": "22-site-officiel-a-la-premiere-personne",
+   "kind": "page",
+   "tests": "« Nous installons… » désigné par le modèle, identité portée par le titre et le domaine",
+   "organisation_raw": "Solvéa",
+   "expected": {
+    "sector": "Construction / BTP",
+    "sector_reason": "SEMANTIC_ACTIVITY_MATCH",
+    "external_status": "EXTERNAL_ACTIVITY_VERIFIED",
+    "max_requests": 1,
+    "max_llm_calls": 2
+   },
+   "env": {
+    "EXTERNAL_ACTIVITY_SOURCES": "owned_url"
+   },
+   "owned_urls": [
+    "https://solvea.fr/"
+   ],
+   "dns": {
+    "solvea.fr": [
+     "93.184.216.34"
+    ]
+   },
+   "llm": {
+    "found": true,
+    "quote": "Nous installons et entretenons des pompes à chaleur chez les particuliers."
+   },
+   "taxonomy": {
+    "sector": "Construction / BTP"
+   },
+   "fixtures": {
+    "https://solvea.fr/": {
+     "status_code": 200,
+     "content_type": "text/html; charset=utf-8",
+     "body_file": "fixtures/22-solvea.html"
+    }
+   }
+  },
+  {
+   "case_id": "23-site-qui-ne-nomme-pas-la-victime",
+   "kind": "page",
+   "tests": "description exploitable, mais ni le titre ni le domaine ne sont ceux de la victime",
+   "organisation_raw": "Solvéa",
+   "expected": {
+    "sector": "Inconnu",
+    "external_status": "EXTERNAL_IDENTITY_NOT_NAMED",
+    "max_requests": 1,
+    "max_llm_calls": 0
+   },
+   "env": {
+    "EXTERNAL_ACTIVITY_SOURCES": "owned_url"
+   },
+   "owned_urls": [
+    "https://pages-hebergees.fr/"
+   ],
+   "dns": {
+    "pages-hebergees.fr": [
+     "93.184.216.34"
+    ]
+   },
+   "fixtures": {
+    "https://pages-hebergees.fr/": {
+     "status_code": 200,
+     "content_type": "text/html; charset=utf-8",
+     "body_file": "fixtures/23-autre-site.html"
+    }
+   }
+  },
+  {
+   "case_id": "24-encyclopedie-titre-exact",
+   "kind": "encyclopedia",
+   "tests": "fiche réduite à une marque, article au titre exact et sans homonyme",
+   "organisation_raw": "Chronélis",
+   "expected": {
+    "sector": "Commerce / Distribution",
+    "sector_reason": "ACTIVITY_RULE",
+    "external_status": "EXTERNAL_ACTIVITY_VERIFIED",
+    "max_requests": 1,
+    "max_llm_calls": 0
+   },
+   "env": {
+    "EXTERNAL_ACTIVITY_SOURCES": "encyclopedia"
+   },
+   "dns": {
+    "fr.wikipedia.org": [
+     "93.184.216.34"
+    ]
+   },
+   "fixtures": {
+    "https://fr.wikipedia.org/wiki/Chron%C3%A9lis": {
+     "status_code": 200,
+     "content_type": "text/html; charset=utf-8",
+     "body_file": "fixtures/24-chronelis.html"
+    }
+   }
+  },
+  {
+   "case_id": "25-encyclopedie-homonyme",
+   "kind": "encyclopedia",
+   "tests": "l’article signale un homonyme : le nom seul ne prouve plus rien",
+   "organisation_raw": "Polarys",
+   "expected": {
+    "sector": "Inconnu",
+    "external_status": "EXTERNAL_IDENTITY_AMBIGUOUS_PAGE",
+    "max_requests": 1,
+    "max_llm_calls": 0
+   },
+   "env": {
+    "EXTERNAL_ACTIVITY_SOURCES": "encyclopedia"
+   },
+   "dns": {
+    "fr.wikipedia.org": [
+     "93.184.216.34"
+    ]
+   },
+   "fixtures": {
+    "https://fr.wikipedia.org/wiki/Polarys": {
+     "status_code": 200,
+     "content_type": "text/html; charset=utf-8",
+     "body_file": "fixtures/25-polaris.html"
+    }
+   }
+  },
+  {
+   "case_id": "26-registre-sans-commune",
+   "kind": "registry",
+   "tests": "aucune corroboration possible : la requête n’est pas émise",
+   "organisation_raw": "Qare",
+   "expected": {
+    "sector": "Inconnu",
+    "external_status": "EXTERNAL_NO_CANDIDATE",
+    "max_requests": 0,
+    "max_llm_calls": 0
+   },
+   "env": {
+    "EXTERNAL_ACTIVITY_SOURCES": "entreprises_registry"
+   },
+   "item": {
+    "Location": "France métropolitaine"
+   },
+   "fact": {
+    "Fine_Location": ""
+   },
+   "dns": {
+    "recherche-entreprises.api.gouv.fr": [
+     "93.184.216.34"
+    ]
+   },
+   "fixtures": {}
   }
  ]
 }

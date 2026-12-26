@@ -4,7 +4,7 @@ from __future__ import annotations
 import re
 
 from .normalize import searchable
-from .sector_subject import described
+from .sector_subject import described, names_trade
 
 ACTIVITY_FIELDS = {"activity_description", "activity_sector_match"}
 _ACTIVITY = re.compile(
@@ -163,6 +163,17 @@ def describes_incident(value: str) -> bool:
     # Une apposition métier avant le récit reste une preuve d'activité :
     # « Acme, plateforme dédiée à l'emploi, est concernée » est exploitable.
     return bool(event and not _ACTIVITY.search(normalized[:event.start()]))
+
+
+def states_membership(value: str) -> bool:
+    """L'appartenance à un groupe ne dit pas ce que fait la victime."""
+    return bool(_MEMBERSHIP.search(searchable(value)))
+
+
+def states_trade(value: str) -> bool:
+    """Le texte énonce un métier, indépendamment de qui il décrit."""
+    normalized = searchable(value)
+    return bool(_ACTIVITY.search(normalized) or _OFFER.search(normalized) or names_trade(value))
 
 
 def supported_activity(organisation: str, value: str, evidence: str) -> bool:

@@ -30,10 +30,10 @@ def replay_rejected(directory: Path, write: bool) -> int:
         store.read_csv(directory / "sector_resolution.csv"),
     )
     changed = sector_repair.replay_rejected_activities(items, facts, cache, events, scope)
-    if write:
+    if write and changed:
         store.write_csv(directory / "source_facts.csv", SOURCE_FACT_COLUMNS, facts)
         store.write_json(directory / "source_facts_ai_cache.json", cache)
-    print(json.dumps({"scope": len(scope), "changed_facts": changed, "written": write},
+    print(json.dumps({"scope": len(scope), "changed_facts": changed, "written": bool(write and changed)},
                      ensure_ascii=False, indent=2))
     return 0
 

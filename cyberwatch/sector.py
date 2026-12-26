@@ -341,6 +341,9 @@ def classify_sector_activity(activity_description: str) -> str:
     # A brokerage remains insurance even when its products include health cover.
     if re.search(r"\b(?:courtier|courtage)\b.{0,30}\bassurances?\b", blob):
         return config.SECTOR_FINANCE
+    # Vendre une garantie contre les pannes relève de l'assurance, pas du commerce.
+    if re.search(r"\bgaranties? (?:couvrant|contre|mecaniques?|panne)\b|\bextensions? de garantie\b", blob):
+        return config.SECTOR_FINANCE
     # Software publishers keep their own activity, including when the
     # software serves hotels, hospitals or schools.
     if re.search(r"\bediteur\b.{0,40}\b(?:logiciels?|applications?)\b", blob):
@@ -356,7 +359,8 @@ def classify_sector_activity(activity_description: str) -> str:
                                     "reparation et la modernisation de stores", "reparation et la modernisation de volets",
                                     "reparation de volets", "reparation de stores")):
         return config.SECTOR_CONSTRUCTION
-    if any(term in blob for term in ("service de mobilite", "service regional de mobilite", "titres de transport")):
+    # La « mobilité électrique » désigne le plus souvent la recharge, pas le transport.
+    if re.search(r"\bservice (?:regional )?de mobilite\b(?! electrique)|titres de transport", blob):
         return config.SECTOR_TRANSPORT
     if ("plateforme" in blob or "logiciel" in blob or "solution" in blob) and any(
         term in blob for term in ("programmes de fidelite", "fidelisation", "gestion de la relation client")

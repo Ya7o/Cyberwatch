@@ -8,8 +8,10 @@ from pathlib import Path
 
 from . import config, duplicate_audit, incident_dedup, org_identity, qualification, sector, store
 from . import dedup as dedup_engine
+from .enrichment import load_reference
 from .model import Incident, Item
 from .normalize import classify_location, classify_sector, classify_threat, looks_cyber
+from .victim_identity import unknown_without_victim
 
 FRESHNESS_TARGET_HOURS = 36.0
 SCHEDULED_SUCCESS_TARGET_PCT = 95.0
@@ -231,6 +233,7 @@ def metric_row(
         "Incidents_Count": incident_count,
         "Sector_Unknown_Count": sector_unknown,
         "Sector_Unknown_Pct": f"{_pct(sector_unknown, incident_count):.2f}",
+        "Sector_Unknown_Unnamed_Count": unknown_without_victim(incidents, load_reference()),
         "Location_Unknown_Count": location_unknown,
         "Location_Unknown_Pct": f"{_pct(location_unknown, incident_count):.2f}",
         "New_Items_Count": len(new_items),
@@ -375,6 +378,8 @@ def snapshot_payload(run_log: list[dict], run_id: str) -> dict:
         },
         "quality": {
             "sector_unknown_pct": _pct(sector_unknown, len(incidents)),
+            "sector_unknown_count": sector_unknown,
+            "sector_unknown_unnamed_count": unknown_without_victim(incidents, load_reference()),
             "location_unknown_pct": _pct(location_unknown, len(incidents)),
             "potential_duplicate_pairs": int(_float(latest.get("Potential_Duplicate_Pairs"))),
             "potential_duplicate_rate_pct": _float(latest.get("Potential_Duplicate_Rate_Pct")),
@@ -525,9 +530,8 @@ def health_payload(*, now: dt.datetime | None = None) -> dict:
         reasons.append(f"snapshot âgé de {age_hours:.1f} h (cible < {FRESHNESS_TARGET_HOURS:.0f} h)")
 
     incidents = store.load_incidents()
-    sector_unknown_pct = _pct(
-        sum(row.Secteur == config.SECTOR_UNKNOWN for row in incidents), len(incidents)
-    )
+    sector_unknown = sum(row.Secteur == config.SECTOR_UNKNOWN for row in incidents)
+    sector_unknown_pct = _pct(sector_unknown, len(incidents))
     location_unknown_pct = _pct(
         sum(row.Localisation == config.LOC_INCONNU for row in incidents), len(incidents)
     )
@@ -556,6 +560,8 @@ def health_payload(*, now: dt.datetime | None = None) -> dict:
         "quality": {
             "sector_unknown_pct": None if sector_unknown_pct < 0 else sector_unknown_pct,
             "sector_unknown_target_pct": SECTOR_UNKNOWN_TARGET_PCT,
+            "sector_unknown_count": sector_unknown,
+            "sector_unknown_unnamed_count": unknown_without_victim(incidents, load_reference()),
             "sector_inferred_items": len(inferred_rows),
             "sector_referenced_items": len(referenced_rows),
             "sector_non_confirmed_items": len(inferred_rows) + len(referenced_rows),
@@ -625,7 +631,9 @@ def markdown_report(payload: dict) -> str:
             if reliability.get("includes_unpublished_failures")
             else "journal publié uniquement ; échecs avant publication exclus"
         ),
-        f"- Secteur inconnu : **{sector_unknown}** (cible < {quality['sector_unknown_target_pct']:.0f} %)",
+        f"- Secteur inconnu : **{sector_unknown}** (cible < {quality['sector_unknown_target_pct']:.0f} %)"
+        f" — {quality['sector_unknown_count']} incident(s), dont "
+        f"{quality['sector_unknown_unnamed_count']} sans victime identifiable",
         "- Rubriques source non reconnues : **{}**".format(
             ", ".join(quality["source_sector_unmapped_labels"]) or "aucune"
         ),

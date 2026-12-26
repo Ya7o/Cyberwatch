@@ -438,6 +438,12 @@
     const location = Number(quality.location_unknown_pct);
     const sectorKnown = sector >= 0;
     const locationKnown = location >= 0;
+    // Une fiche sans victime nommée ne peut pas recevoir de secteur : elle
+    // reste dans le total, mais ne signale pas un défaut de qualification.
+    const unnamed = Number(quality.sector_unknown_unnamed_count || 0);
+    const unnamedDetail = unnamed
+      ? ` · ${formatNumber(unnamed)} sur ${formatNumber(quality.sector_unknown_count)} sans victime identifiable`
+      : "";
     const dedupValue = (key) => quality[key] === null || quality[key] === undefined
       ? "n.d."
       : formatNumber(quality[key]);
@@ -473,7 +479,7 @@
         pairs ? pairsPending === 0 : null,
       ),
       productionMetric("Série planifiée", `${reliability.consecutive_successes || 0}/${reliability.required_consecutive_successes || 7}`, observed ? `${Number(reliability.success_rate_pct).toFixed(2)} % de succès · ${reliability.includes_unpublished_failures ? "échecs avant publication inclus" : "journal publié, échecs avant publication exclus"}` : "preuve en acquisition", observed && reliability.includes_unpublished_failures ? Boolean(reliability.seven_run_proof_ready) : null),
-      productionMetric("Secteur inconnu", sectorKnown ? `${sector.toFixed(2)} %` : "n.d.", `cible < ${targets.sector_unknown_pct || 20} %`, sectorKnown ? sector < Number(targets.sector_unknown_pct || 20) : null),
+      productionMetric("Secteur inconnu", sectorKnown ? `${sector.toFixed(2)} %` : "n.d.", `cible < ${targets.sector_unknown_pct || 20} %${unnamedDetail}`, sectorKnown ? sector < Number(targets.sector_unknown_pct || 20) : null),
       productionMetric("Localisation inconnue", locationKnown ? `${location.toFixed(2)} %` : "n.d.", `cible < ${targets.location_unknown_pct || 5} %`, locationKnown ? location < Number(targets.location_unknown_pct || 5) : null),
       productionMetric("Doublons potentiellement manqués", dedupValue("missed_duplicate_candidate_pairs"), "paires encore séparées", null),
       productionMetric("Fusions faibles à vérifier", dedupValue("weak_merge_review_pairs"), "paires déjà regroupées", null),

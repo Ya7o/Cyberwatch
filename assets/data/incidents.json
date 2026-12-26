@@ -1379,10 +1379,13 @@
   "org": "Ma Garantie Auto",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Finance / Assurance",
   "sector_status": {
-   "reason": "ACTIVITY_RULE | ACTIVITY_SECTOR_CONFLICT",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Ma Garantie Auto, spécialiste français de l’assurance couvrant les pannes mécaniques des véhicules d’occasion, est visée par une revendication de cyberattaque publiée ce mercredi 23 décembre 2026.",
+   "evidence_url": "https://www.cyberattaque.org/ma-garantie-auto-visee-par-une-cyberattaque-les-donnees-des-automobilistes-exposees/",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -19386,11 +19389,16 @@
   "org": "La Fabrique d’Écharpe",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "evidence": "Commerce / Distribution | Industrie / Manufacture",
-   "reason": "SOURCE_SECTOR_CONFLICT",
-   "status": "unknown"
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Industrie / Manufacture"
+   ],
+   "evidence": "La Fabrique d’Écharpe est une enseigne française spécialisée dans les accessoires textiles, notamment les écharpes, les châles et les créations personnalisées.",
+   "evidence_url": "https://frenchbreaches.com/alertes/la-fabrique-d-charpe-via-arobases-mwtuyslfziyg0gpig68",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -19467,11 +19475,16 @@
   "org": "Les Gazons Parisiens",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "evidence": "Agriculture / Agroalimentaire | Commerce / Distribution",
-   "reason": "SOURCE_SECTOR_CONFLICT",
-   "status": "unknown"
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Agriculture / Agroalimentaire"
+   ],
+   "evidence": "Les Gazons Parisiens, entreprise française spécialisée dans la vente de gazon naturel, fait l’objet d’une importante fuite de…",
+   "evidence_url": "https://www.cyberattaque.org/les-gazons-parisiens-plus-de-10-000-clients-exposes-avec-leurs-donnees-de-paiement-apres-une-cyberattaque/",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -29428,11 +29441,13 @@
   "org": "Plenitude On The Road",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Énergie / Utilities",
   "sector_status": {
-   "evidence": "Transport / Logistique | Énergie / Utilities",
-   "reason": "SOURCE_SECTOR_CONFLICT",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Plenitude On The Road, spécialiste des services de recharge pour véhicules électriques, confirme avoir été victime d'une cyberattaque entre les 19 et 20 octobre 2026, ayant entraîné un accès non autorisé à sa base de données clients et une fuite d'informations personnelles. [étiquette source écartée : Commerce]",
+   "evidence_url": "https://frenchbreaches.com/alertes/plenitude-on-the-road-mvkzvkaghaihpwmydjt",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -37031,11 +37046,16 @@
   "org": "Azaé",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Santé",
   "sector_status": {
-   "evidence": "Commerce / Distribution | Santé",
-   "reason": "SOURCE_SECTOR_CONFLICT",
-   "status": "unknown"
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Commerce / Distribution"
+   ],
+   "evidence": "Azaé , réseau français spécialisé dans les services à la personne et l’aide à domicile, fait l’objet d’une importante fuite de données revendiquée par le hacker ChimeraZ .",
+   "evidence_url": "https://www.cyberattaque.org/azae-cyberattaque-fichiers-revelent-des-informations-medicales-sur-des-beneficiaires/",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
    {

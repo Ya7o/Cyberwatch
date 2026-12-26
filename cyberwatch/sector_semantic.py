@@ -95,9 +95,13 @@ def gap(item: Item, fact: dict, reference: dict) -> tuple[str, str] | None:
     subject = activity_subject(item, fact)
     if not proof or proven_role(subject, activity, proof) or not supported_activity(subject, activity, proof):
         return None
-    if _valid(sector_policy.classify_sector_activity(activity)):
-        return None
-    if _valid(sector_policy.classify_sector_activity(proof)):
+    from .organisation_activity_page import page_proof, sector_of
+    if page_proof(proof):
+        # Un mot-clé d'une page promotionnelle ne classe rien à lui seul.
+        settled = _valid(sector_of(subject, activity))
+    else:
+        settled = any(_valid(sector_policy.classify_sector_activity(text)) for text in (activity, proof))
+    if settled:
         return None
     if _decision_from_reference(item, reference or {}):
         return None

@@ -71,7 +71,7 @@ jobs:
           DEDUP_AI_DAILY_MAX_BATCHES: "3"
           # Niveau 2 : résolution externe d'activité métier. Activé après le
           # benchmark d'activation (validation/external_activity_20/report.md,
-          # 20/20, dix portes bloquantes franchies). Le moteur possède son
+          # 26/26, dix portes bloquantes franchies). Le moteur possède son
           # propre budget réseau et ne peut pas entamer celui de la collecte ;
           # son budget de modèle vit dans DEFAULT_TASK_BUDGETS, pas ici.
           EXTERNAL_ACTIVITY_MULTISOURCE: "1"

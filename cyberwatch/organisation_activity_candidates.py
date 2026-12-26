@@ -4,7 +4,7 @@ Ce module est pur. Il ne télécharge rien, ne juge rien et ne produit aucune
 citation : il rend des URL à essayer, dans un ordre explicite. Toute la
 responsabilité de la preuve reste à Cyberwatch, en aval.
 
-Deux providers déterministes sont livrés, dans cet ordre :
+Trois providers déterministes sont livrés, dans cet ordre :
 
 1. ``owned_url`` — des URL que Cyberwatch **possède déjà** : le
    ``Victim_Website`` extrait par une autre source pour la même identité
@@ -14,7 +14,11 @@ Deux providers déterministes sont livrés, dans cet ordre :
 2. ``entreprises_registry`` — le registre public, interrogé par nom. Le nom
    sert à *chercher* ; c'est la vérification en aval qui décide, et elle exige
    une corroboration indépendante (voir
-   :mod:`cyberwatch.organisation_activity_registry`).
+   :mod:`cyberwatch.organisation_activity_registry`). Sans commune ni territoire
+   d'outre-mer, elle est impossible : la requête n'est pas émise.
+3. ``encyclopedia`` — l'article dont le titre est exactement le nom publié. C'est
+   la seule piste pour une fiche réduite à une marque connue (voir
+   :mod:`cyberwatch.organisation_activity_page`).
 
 Aucun moteur de recherche généraliste n'est implémenté, ni simulé. Un tel
 provider s'injecte : il suffit qu'il rende des :class:`ActivityCandidate`.
@@ -26,14 +30,17 @@ from .model import Item
 from .org_identity import effective_organisation_key
 from .normalize import organisation_key
 from .organisation_activity import (
+    PROVIDER_ENCYCLOPEDIA,
     PROVIDER_OWNED_URL,
     PROVIDER_REGISTRY,
+    SOURCE_ENCYCLOPEDIA,
     SOURCE_OFFICIAL_SITE,
     SOURCE_PUBLIC_REGISTRY,
     ActivityCandidate,
     SourcePolicy,
 )
-from .organisation_activity_registry import registry_query_url
+from .organisation_activity_page import encyclopedia_url
+from .organisation_activity_registry import corroborable, registry_query_url
 
 
 def _normalised(url: str) -> str:
@@ -89,13 +96,22 @@ def reference_url(organisation: str, organisation_key_value: str,
     return ""
 
 
+def places(organisation_key_value: str, items: list[Item], facts: list[dict]) -> list[tuple[str, str]]:
+    """Territoires et communes publiés pour cette identité, toutes sources confondues."""
+    fine = {str(fact.get("Item_ID") or ""): str(fact.get("Fine_Location") or "") for fact in facts}
+    return sorted({
+        (str(item.Location or ""), fine.get(item.Item_ID, "")) for item in items
+        if effective_organisation_key(item.Organisation_Raw, item.Organisation_Key) == organisation_key_value
+    })
+
+
 def discover(organisation: str, organisation_key_value: str, items: list[Item],
              facts: list[dict], reference: dict,
              policy: SourcePolicy) -> list[ActivityCandidate]:
     """Candidats autorisés par la policy, ordonnés par rang croissant.
 
     L'ordre est celui du cahier des charges : URL déjà connue, puis registre
-    public. Le plafond par organisation s'applique **après** l'ordonnancement,
+    public, puis encyclopédie. Le plafond par organisation s'applique **après** l'ordonnancement,
     pour qu'il tronque les sources les moins fiables et jamais les meilleures.
     """
     candidates: list[ActivityCandidate] = []
@@ -111,9 +127,16 @@ def discover(organisation: str, organisation_key_value: str, items: list[Item],
         )
     if not policy.provider_rejection(PROVIDER_REGISTRY):
         query = registry_query_url(organisation, policy.registry_url)
-        if query:
+        located = any(corroborable(*place) for place in places(organisation_key_value, items, facts))
+        if query and located:
             candidates.append(ActivityCandidate(
                 url=query, provider=PROVIDER_REGISTRY,
                 source_type=SOURCE_PUBLIC_REGISTRY, rank=1))
+    if not policy.provider_rejection(PROVIDER_ENCYCLOPEDIA):
+        article = encyclopedia_url(organisation)
+        if article:
+            candidates.append(ActivityCandidate(
+                url=article, provider=PROVIDER_ENCYCLOPEDIA,
+                source_type=SOURCE_ENCYCLOPEDIA, rank=2))
     ordered = sorted(candidates, key=lambda item: (item.rank, item.source_type, item.url))
     return ordered[:max(0, policy.budgets.max_candidates)]

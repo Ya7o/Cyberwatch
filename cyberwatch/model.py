@@ -223,6 +223,7 @@ PRODUCTION_METRIC_COLUMNS = [
     "Incidents_Count",
     "Sector_Unknown_Count",
     "Sector_Unknown_Pct",
+    "Sector_Unknown_Unnamed_Count",
     "Location_Unknown_Count",
     "Location_Unknown_Pct",
     "New_Items_Count",
@@ -259,7 +260,8 @@ PRODUCTION_METRIC_COLUMNS = [
 SECTOR_RESOLUTION_COLUMNS = [
     "Run_ID", "As_Of", "Item_ID", "Source_ID", "Organisation_Key",
     "Organisation", "Previous_Sector", "Resolved_Sector", "Status",
-    "Reason", "Confidence", "Evidence", "Evidence_URL", "Policy_Version",
+    "Reason", "Confidence", "Evidence", "Evidence_URL", "Source_Label_Sector",
+    "Policy_Version",
 ]
 
 # --------------------------------------------------------------------------

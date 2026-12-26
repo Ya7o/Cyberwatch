@@ -12,7 +12,7 @@ from .model import Incident, Item
 from .normalize import organisation_key, searchable
 
 SECTOR_UNKNOWN_TARGET_PCT = 10.0  # Alerte, jamais un secteur par défaut.
-POLICY_VERSION = "2026-12-26.sector.11"
+POLICY_VERSION = "2026-12-26.sector.12"
 
 
 @dataclass(frozen=True)
@@ -23,6 +23,8 @@ class SectorDecision:
     confidence: float
     evidence: str
     evidence_url: str = ""
+    #: Secteur de la rubrique publiée par la source, retenue ou écartée.
+    label_sector: str = ""
 
 
 def _valid(sector: str) -> bool:
@@ -36,6 +38,7 @@ def _unknown(reason: str = "NO_ACTIVITY_EVIDENCE", evidence: str = "") -> Sector
 def _decision_from_facts(item: Item, fact: dict) -> SectorDecision | None:
     from .blf_org_enrichment import KEY, activity_subject, metadata
     from .organisation_activity import structured_proof
+    from .organisation_activity_page import page_proof, sector_of
     from .sector_activity import supported_activity
 
     provenance = metadata(fact.get("Source_Metadata_JSON")).get(KEY, {})
@@ -69,7 +72,11 @@ def _decision_from_facts(item: Item, fact: dict) -> SectorDecision | None:
         matched = str(fact.get("Activity_Sector_Semantic") or "").strip()
     from .sector_roles import proven_role
     role = proven_role(activity_subject(item, fact), activity, proof)
-    rule = role.sector if role else sector_policy.classify_sector_activity(activity)
+    if role:
+        rule = role.sector
+    else:
+        rule = (sector_of(activity_subject(item, fact), activity) if page_proof(proof)
+                else sector_policy.classify_sector_activity(activity))
     proof_rule = (config.SECTOR_UNKNOWN if role or structured_proof(proof)
                   else sector_policy.classify_sector_activity(proof))
     if _valid(proof_rule) and proof_rule != rule:
@@ -84,7 +91,8 @@ def _decision_from_facts(item: Item, fact: dict) -> SectorDecision | None:
         if reported and reported.sector != value:
             reason = "ACTIVITY_OVERRIDES_SOURCE_LABEL"
             proof = f"{proof} [étiquette source écartée : {raw}]"
-        return SectorDecision(value, "inferred", reason, 0.80, proof, activity_url)
+        return SectorDecision(value, "inferred", reason, 0.80, proof, activity_url,
+                              label_sector=reported.sector if reported else "")
     return reported or _unknown("ACTIVITY_TAXONOMY_UNRESOLVED", proof)
 
 
@@ -233,7 +241,7 @@ def resolve_items(
             "Resolved_Sector": decision.sector, "Status": decision.status,
             "Reason": decision.reason, "Confidence": f"{decision.confidence:.2f}",
             "Evidence": decision.evidence, "Evidence_URL": decision.evidence_url,
-            "Policy_Version": POLICY_VERSION,
+            "Source_Label_Sector": decision.label_sector, "Policy_Version": POLICY_VERSION,
         })
     return sorted(rows, key=lambda row: (row["Organisation_Key"], row["Item_ID"]))
 
@@ -242,7 +250,8 @@ def component_sector(items: list[Item]) -> str:
     """Un désaccord entre sources ne dépend jamais de leur ordre."""
     return component_sector_rows([
         {"Resolved_Sector": item.Sector,
-         "Reason": getattr(getattr(item, "_sector_decision", None), "reason", "")}
+         "Reason": getattr(getattr(item, "_sector_decision", None), "reason", ""),
+         "Source_Label_Sector": getattr(getattr(item, "_sector_decision", None), "label_sector", "")}
         for item in items
     ])
 
@@ -250,7 +259,9 @@ def component_sector(items: list[Item]) -> str:
 def component_sector_rows(rows: list[dict]) -> str:
     """An activity with evidence outranks an unsubstantiated source label.
 
-    Conflicting activities remain unresolved; no voting by source count.
+    Conflicting activities remain unresolved; no voting by source count. Une
+    rubrique de source ne tranche qu'entre deux activités déjà prouvées, quand
+    elle en confirme une seule : elle n'introduit jamais un troisième secteur.
     The same policy is used when projecting persisted decisions to the site.
     """
     if any("CONFLICT" in str(row.get("Reason", "")) for row in rows):
@@ -282,6 +293,12 @@ def component_sector_rows(rows: list[dict]) -> str:
         }
         if len(strongest) == 1:
             return next(iter(strongest))
+        if best_rank > 0:
+            labels = {str(row.get("Source_Label_Sector") or "") for row in known} | {
+                row["Resolved_Sector"] for row in known if row.get("Reason") == "SOURCE_SECTOR_RAW"}
+            confirmed = strongest & labels
+            if len(confirmed) == 1:
+                return next(iter(confirmed))
         supported = {row["Resolved_Sector"] for row in known if row.get("Reason") in {
             "REFERENCE_EXACT", "ACTIVITY_RULE", "SEMANTIC_ACTIVITY_MATCH",
             "ACTIVITY_OVERRIDES_SOURCE_LABEL", "ORGANISATION_NAME_RULE",

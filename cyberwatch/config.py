@@ -612,11 +612,12 @@ MAX_SECONDS_PER_RUN = 45 * 60
 # Plafonds volontairement petits : le niveau 2 lit une page « à propos » par
 # organisation, pas un site. Il possède son propre budget et ne peut donc
 # jamais consommer celui de la collecte, dont dépend la couverture des sources.
+# Cinq organisations par run ne suffisaient pas à résorber une file de 115.
 
-EXTERNAL_ACTIVITY_MAX_ORGS_PER_RUN = 5
+EXTERNAL_ACTIVITY_MAX_ORGS_PER_RUN = 15
 EXTERNAL_ACTIVITY_MAX_CANDIDATES_PER_ORG = 3
-EXTERNAL_ACTIVITY_MAX_REQUESTS = 12
-EXTERNAL_ACTIVITY_MAX_SECONDS = 60
+EXTERNAL_ACTIVITY_MAX_REQUESTS = 30
+EXTERNAL_ACTIVITY_MAX_SECONDS = 150
 EXTERNAL_ACTIVITY_TIMEOUT_SECONDS = 10
 #: 1 MiB : une page éditoriale tient très largement dedans, un binaire non.
 EXTERNAL_ACTIVITY_MAX_CONTENT_BYTES = 1024 * 1024
@@ -626,11 +627,16 @@ EXTERNAL_ACTIVITY_MAX_CONTENT_BYTES = 1024 * 1024
 EXTERNAL_ACTIVITY_TTL_DAYS = 180
 EXTERNAL_ACTIVITY_REJECTED_TTL_DAYS = 30
 EXTERNAL_ACTIVITY_UNRESOLVED_TTL_DAYS = 14
+#: Un refus antérieur a été prononcé par un lecteur qui ignorait la description
+#: des pages : il ne dit rien de ce que la version actuelle y trouverait.
+EXTERNAL_ACTIVITY_REFUSALS_SINCE = "2026-12-26"
 #: Registre public français, sans clé d'API. L'hôte est épinglé par la policy
 #: indépendamment de cette valeur : la changer ne permet pas d'atteindre un
 #: autre service.
 EXTERNAL_ACTIVITY_REGISTRY_URL = "https://recherche-entreprises.api.gouv.fr/search"
 EXTERNAL_ACTIVITY_REGISTRY_HOST = "recherche-entreprises.api.gouv.fr"
+#: Encyclopédie lue à l'adresse exacte du nom, jamais par son moteur de recherche.
+EXTERNAL_ACTIVITY_ENCYCLOPEDIA_HOST = "fr.wikipedia.org"
 
 # --------------------------------------------------------------------------
 # Couches de sourcing (§2)

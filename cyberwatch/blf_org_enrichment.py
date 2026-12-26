@@ -1,9 +1,9 @@
 """Activités des victimes : preuves historiques, puis résolution externe vérifiée.
 
 Niveau 1 — réutilisation d'une activité déjà prouvée par une source riche pour
-la même identité canonique, sans extraction ni inférence LLM. Les descriptions
-différentes sans compatibilité démontrée restent conflictuelles, même si elles
-partagent un secteur.
+la même identité canonique, sans extraction ni inférence LLM. Deux descriptions
+différentes restent conflictuelles, sauf si la chaîne sectorielle les a déjà
+résolues vers le même secteur : la formulation diffère, le métier non.
 
 Niveau 2 — si aucun historique n'existe, un resolver injecté peut aller chercher
 une activité à l'extérieur (:mod:`cyberwatch.organisation_activity_external`).
@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import json
 import logging
+from collections.abc import Callable
 from typing import Protocol
 from urllib.parse import urlsplit
 
@@ -164,11 +165,13 @@ def _same_site(left: dict, right: dict) -> bool:
     return bool(hosts[0]) and hosts[0] == hosts[1]
 
 
-def _select(candidates: list[dict]) -> tuple[dict | None, bool]:
-    # Pas de compatibilité supposée depuis un secteur commun : seules les
-    # descriptions normalisées identiques sont démontrées équivalentes ici.
+def _select(candidates: list[dict], sector_of: Callable[[str], str]) -> tuple[dict | None, bool]:
+    # Des formulations différentes ne sont compatibles que si chacune prouve,
+    # seule, le même secteur connu.
     if len({searchable(c["activity_description"]) for c in candidates}) > 1:
-        return None, True
+        sectors = {sector_of(c["source_item_id"]) for c in candidates}
+        if len(sectors) != 1 or config.SECTOR_UNKNOWN in sectors:
+            return None, True
     return (max(candidates, key=lambda c: (c["score"], c["date"], c["source_item_id"]))
             if candidates else None), False
 
@@ -254,9 +257,17 @@ def enrich(items: list[Item], facts: list[dict], *, incident_decisions: list[dic
         meta["blf_origin"] = "BLF_NATIVE"
         fact["Source_Metadata_JSON"] = _dump(meta)
 
+    by_item = {item.Item_ID: item for item in items}
+
+    def historical_sector(item_id: str) -> str:
+        return resolve_item(by_item[item_id], by_id[item_id], reference).sector
+
     history = _candidates(items, by_id)
     changed = []
     components = group_components(items, incident_decision_map(incident_decisions or []))
+    priority = getattr(provider, "priority", None)
+    if callable(priority):
+        components = sorted(components, key=priority)
     for component in components:
         blf_only = all(i.Source_ID == BLF for i in component)
         if not blf_only and (not policy or not all(policy.authorises(i.Source_ID) for i in component)):
@@ -283,7 +294,7 @@ def enrich(items: list[Item], facts: list[dict], *, incident_decisions: list[dic
                 if c["date"] and c["date"] <= item.Published_Date and (
                     blf_only or (c["evidence_url"] and _same_site(fact, by_id[c["source_item_id"]]))
                 )]
-            chosen, conflict = _select(candidates)
+            chosen, conflict = _select(candidates, historical_sector)
             record = {"origin": "BLF_ACTIVITY_CONFLICT" if conflict else "BLF_NO_ACTIVITY_EVIDENCE"}
             if conflict:
                 record["source_item_ids"] = sorted(c["source_item_id"] for c in candidates)

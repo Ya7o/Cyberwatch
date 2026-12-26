@@ -22,7 +22,8 @@ SITE = "https://exemple-passpass.fr/qui-sommes-nous"
 QUOTE = "PassPass est un service de vente de titres de transport."
 PAGE = f"<html><article><h1>À propos</h1><p>{QUOTE}</p><p>Nous contacter.</p></article></html>"
 DNS = {"exemple-passpass.fr": ["93.184.216.34"],
-       "recherche-entreprises.api.gouv.fr": ["93.184.216.34"]}
+       "recherche-entreprises.api.gouv.fr": ["93.184.216.34"],
+       "fr.wikipedia.org": ["93.184.216.34"]}
 
 
 @pytest.fixture(autouse=True)
@@ -448,3 +449,93 @@ def test_mixed_component_shares_one_verified_request(monkeypatch):
     blf.enrich(items, facts)
     sector_resolution.resolve_items(items, facts, {})
     assert sector_resolution.component_sector(items) == config.SECTOR_UNKNOWN
+
+
+# --------------------------------------------------------------------------
+# Emploi du budget : aucune place perdue sur une fiche sans piste
+# --------------------------------------------------------------------------
+
+def _named(name, item_id, *, website="", published="2026-09-12", location=config.LOC_FRANCE):
+    from cyberwatch.normalize import organisation_key
+    item = _item(name, organisation_key(name), item_id)
+    item.Location, item.Published_Date = location, published
+    return item, _fact(item, website)
+
+
+def test_sans_commune_le_registre_n_est_pas_interroge(monkeypatch):
+    monkeypatch.setenv("EXTERNAL_ACTIVITY_SOURCES", "entreprises_registry")
+    item, fact = _named("Qare", "ITM-q")
+    engine, client = _engine([item], [fact], {})
+    blf.enrich([item], [fact], provider=engine)
+    assert client.calls == []
+    assert engine.counters.organisations_attempted == 0
+    assert engine.last_status == oa.EXTERNAL_NO_CANDIDATE
+
+
+def test_un_site_connu_passe_avant_l_ordre_alphabetique(monkeypatch):
+    monkeypatch.setenv("EXTERNAL_ACTIVITY_MAX_ORGS_PER_RUN", "1")
+    pairs = [_named("Abaca", "ITM-a", published="2026-09-20"), _named("PassPass", "ITM-z", website=SITE)]
+    items, facts = [list(column) for column in zip(*pairs)]
+    engine, client = _engine(items, facts, {SITE: ok(PAGE)})
+    blf.enrich(items, facts, provider=engine)
+    assert client.calls == [SITE]
+
+
+def test_une_victime_non_nommee_ne_declenche_aucune_recherche():
+    item, fact = _named("Company #155", "ITM-c")
+    engine, client = _engine([item], [fact], {})
+    blf.enrich([item], [fact], provider=engine)
+    assert client.calls == [] and engine.last_status == oa.EXTERNAL_NOT_ELIGIBLE
+
+
+def test_un_article_absent_n_est_pas_reessaye_a_chaque_run(monkeypatch):
+    monkeypatch.setattr(config, "EXTERNAL_ACTIVITY_REFUSALS_SINCE", "2026-01-01")
+    item, fact = _named("Abaca", "ITM-a")
+    engine, client = _engine([item], [fact], {})
+    blf.enrich([item], [fact], provider=engine)
+    assert client.calls == ["https://fr.wikipedia.org/wiki/Abaca"]
+    again, second = _engine([item], [fact], {}, rows=engine.rows, now="2026-09-13T00:00:00+00:00")
+    blf.enrich([item], [fact], provider=again)
+    assert second.calls == []
+
+
+def test_un_refus_de_l_ancien_lecteur_est_rejuge():
+    item, fact = _named("PassPass", "ITM-z", website=SITE)
+    rows = {"passpass": evidence_store.outcome_row(
+        "PassPass", "passpass", status=evidence_store.STATUS_REJECTED,
+        rejection_code=oa.EXTERNAL_IDENTITY_NOT_NAMED, last_checked_at="2026-12-25T00:00:00+00:00")}
+    engine, client = _engine([item], [fact], {SITE: ok(PAGE)}, rows=rows, now="2026-12-26T00:00:00+00:00")
+    blf.enrich([item], [fact], provider=engine)
+    assert client.calls == [SITE]
+
+
+def test_un_site_en_panne_ne_prend_pas_la_place_des_autres(monkeypatch):
+    """Réessayé, mais après les organisations jamais lues, et sans perdre son motif."""
+    monkeypatch.setenv("EXTERNAL_ACTIVITY_MAX_ORGS_PER_RUN", "1")
+    monkeypatch.setenv("EXTERNAL_ACTIVITY_SOURCES", "owned_url")
+    broken, broken_fact = _named("Abaca", "ITM-a", website="https://abaca.fr/", published="2026-09-20")
+    other, other_fact = _named("PassPass", "ITM-z", website=SITE)
+    rows = {"abaca": evidence_store.outcome_row(
+        "Abaca", "abaca", status=evidence_store.STATUS_ERROR,
+        rejection_code=oa.EXTERNAL_FETCH_FAILED, last_checked_at="2026-12-26T00:00:00+00:00")}
+    engine, client = _engine([broken, other], [broken_fact, other_fact], {SITE: ok(PAGE)}, rows=rows)
+    blf.enrich([broken, other], [broken_fact, other_fact], provider=engine)
+    assert client.calls == [SITE]
+    assert engine.rows["abaca"].Rejection_Code == oa.EXTERNAL_FETCH_FAILED
+
+
+def test_la_commune_d_une_autre_source_autorise_le_registre():
+    """Toutes les observations d'une même identité servent à la rattacher."""
+    from cyberwatch import organisation_activity_candidates as discovery
+    from cyberwatch.organisation_activity_registry import corroborable
+    first, first_fact = _named("Qare", "ITM-1")
+    second, second_fact = _named("Qare", "ITM-2")
+    second_fact["Fine_Location"] = "Lille"
+    policy = oa.load_policy()
+
+    def providers(facts):
+        return [c.provider for c in discovery.discover("Qare", "qare", [first, second], facts, {}, policy)]
+
+    assert providers([first_fact, {**second_fact, "Fine_Location": ""}]) == [oa.PROVIDER_ENCYCLOPEDIA]
+    assert providers([first_fact, second_fact]) == [oa.PROVIDER_REGISTRY, oa.PROVIDER_ENCYCLOPEDIA]
+    assert corroborable("La Réunion", "") and not corroborable("France métropolitaine", "")

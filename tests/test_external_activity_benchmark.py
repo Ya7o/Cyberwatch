@@ -38,9 +38,9 @@ def report():
     return bench.evaluate(CASES)
 
 
-def test_le_corpus_compte_vingt_incidents_et_toutes_ses_fixtures():
+def test_le_corpus_est_complet_avec_toutes_ses_fixtures():
     payload = json.loads(CASES.read_text(encoding="utf-8"))
-    assert len(payload["cases"]) == 20
+    assert len(payload["cases"]) == bench.MIN_CASES
     base = CASES.parent
     for case in payload["cases"]:
         for url, entry in case.get("fixtures", {}).items():
@@ -55,7 +55,8 @@ def test_le_corpus_couvre_toutes_les_familles_exigees():
     for marker in ("nom-simple", "homonyme", "marque", "site-officiel-difficile",
                    "mappee-par-le-mapper", "reellement-ambigue", "piege-prestataire",
                    "piege-filiale", "conflit-de-preuve", "cible-interdite",
-                   "reutilisation-du-cache", "registre"):
+                   "reutilisation-du-cache", "registre", "site-officiel-description",
+                   "encyclopedie-titre-exact", "encyclopedie-homonyme", "registre-sans-commune"):
         assert marker in identifiers, marker
     kinds = {case["kind"] for case in payload["cases"]}
     assert {"prose", "registry", "safety", "cache"} <= kinds
@@ -119,7 +120,7 @@ def test_le_rapport_publie_est_a_jour():
     """Le rapport versionné doit correspondre au corpus versionné."""
     published = json.loads(
         (CASES.parent / "report.json").read_text(encoding="utf-8"))
-    assert published["cases"] == 20
+    assert published["cases"] == bench.MIN_CASES
     assert published["passed"] is True
     assert published["version"] == json.loads(
         CASES.read_text(encoding="utf-8"))["version"]

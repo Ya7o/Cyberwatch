@@ -304,3 +304,19 @@ def test_editorial_replay_uses_current_totals_and_preserves_history(monkeypatch)
     assert result["production"]["quality"]["pending_review_pairs"] == 2
     assert result["production"]["quality"]["potential_duplicate_rate_pct"] == 50
     assert production.snapshot_payload([run], "OLD")["quality"]["pending_review_pairs"] is None
+
+
+def test_les_fiches_sans_victime_sont_comptees_a_part_sans_quitter_le_total(monkeypatch):
+    incidents = [Incident(Incident_ID=str(index), Organisation=name, Secteur="Inconnu")
+                 for index, name in enumerate(("Company #155", "Rolex"))]
+    monkeypatch.setattr(store, "load_incidents", lambda: incidents)
+    monkeypatch.setattr(store, "load_production_metrics", lambda: [])
+    row = production.metric_row(
+        run_id="RUN-S", as_of="2026-09-07T00:00:00+00:00", trigger="schedule",
+        overall_status="OK", published=True, items=[], incidents=incidents,
+        duration_seconds=1, requests=0, llm_calls=0, llm_cost_usd=0,
+    )
+    quality = production.snapshot_payload([], "RUN-S")["quality"]
+    assert quality["sector_unknown_pct"] == 100.0
+    assert (quality["sector_unknown_count"], quality["sector_unknown_unnamed_count"]) == (2, 1)
+    assert (row["Sector_Unknown_Count"], row["Sector_Unknown_Unnamed_Count"]) == (2, 1)

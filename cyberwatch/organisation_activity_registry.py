@@ -166,6 +166,11 @@ def commune_matches(fine_location: str, commune: str) -> bool:
     return left <= right or right <= left
 
 
+def corroborable(location: str, fine_location: str) -> bool:
+    """Une fiche pourrait-elle être rattachée ? Sinon, inutile de la demander."""
+    return bool(_significant(fine_location)) or location.strip() in CORROBORATING_DEPARTMENTS.values()
+
+
 def geographic_rejection(record: RegistryRecord, location: str,
                          fine_location: str) -> str:
     """Corroboration indépendante, à l'échelle commune ou département d'outre-mer.

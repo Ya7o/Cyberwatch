@@ -143,6 +143,18 @@ def test_conflict_abstains_even_with_provider(replay):
     assert sector_resolution.resolve_item(item, fact, {}).reason == "BLF_ACTIVITY_CONFLICT"
 
 
+def test_two_wordings_of_the_same_sector_are_not_a_conflict(replay):
+    """Assurimo : deux articles, deux formulations, un seul métier."""
+    item, fact, old, old_fact = replay
+    other = replace(old, Item_ID="ITM-other", Published_Date="2026-02-01")
+    activity = "PassPass est un service de transport de voyageurs."
+    other_fact = {**old_fact, "Item_ID": other.Item_ID, "Activity_Description": activity,
+                  "Evidence_JSON": json.dumps({"Activity_Description": activity})}
+    blf.enrich([item, old, other], [fact, old_fact, other_fact])
+    assert origin(fact) == "BLF_ACTIVITY_REUSE"
+    assert fact["Activity_Description"] == activity
+
+
 def test_best_proof_then_recent_proof(replay):
     item, fact, old, old_fact = replay
     recent = replace(old, Item_ID="ITM-recent", Published_Date="2026-02-01")

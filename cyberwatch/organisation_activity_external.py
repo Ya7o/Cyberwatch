@@ -30,12 +30,14 @@ from . import organisation_activity_candidates as discovery
 from . import organisation_activity_registry as registry
 from . import organisation_activity_store as evidence_store
 from . import organisation_activity_llm as quote_llm
+from . import organisation_activity_page as page
 from . import status as status_codes
 from .collectors.editorial_html import editorial_text, usable_detail
-from .http import Budget, HttpClient
+from .http import Budget, FetchResult, HttpClient
 from .model import Item
 from .org_identity import effective_organisation_key
 from .organisation_activity import ActivityCandidate, VerifiedActivityEvidence
+from .victim_identity import unidentifiable
 
 logger = logging.getLogger(__name__)
 
@@ -195,9 +197,20 @@ class ExternalActivityEngine:
         if _decision_from_reference(item, self.reference):
             return None, contract.EXTERNAL_NOT_ELIGIBLE
 
+        if unidentifiable(item.Organisation_Raw):
+            return None, contract.EXTERNAL_NOT_ELIGIBLE
+
         cached, verdict = self._cached(key)
         if verdict in _TERMINAL_CACHE:
             return cached, self.last_status
+        # Découvrir ne coûte rien : une fiche sans piste ne doit pas occuper la
+        # place d'une organisation dont le site est connu.
+        candidates = discovery.discover(item.Organisation_Raw, key, self.items,
+                                        self.facts, self.reference, self.policy)
+        self.counters.candidates_discovered += len(candidates)
+        if not candidates:
+            return self._store_outcome(item, key, evidence_store.STATUS_UNRESOLVED,
+                                       contract.EXTERNAL_NO_CANDIDATE)
         if self.counters.organisations_attempted >= self.policy.budgets.max_orgs:
             return self._store_outcome(item, key, evidence_store.STATUS_ERROR,
                                        contract.EXTERNAL_BUDGET_EXHAUSTED)
@@ -205,7 +218,26 @@ class ExternalActivityEngine:
             return self._store_outcome(item, key, evidence_store.STATUS_ERROR,
                                        contract.EXTERNAL_BUDGET_EXHAUSTED)
         self.counters.organisations_attempted += 1
-        return self._attempt(item, key)
+        return self._attempt(item, key, candidates)
+
+    def _unreachable(self, key: str) -> bool:
+        """Le dernier essai de cette organisation a échoué au téléchargement."""
+        row = self.rows.get(key)
+        return bool(row and row.Status == evidence_store.STATUS_ERROR
+                    and row.Rejection_Code == contract.EXTERNAL_FETCH_FAILED)
+
+    def priority(self, component: list[Item]) -> tuple[bool, bool, int]:
+        """Ordre d'essai : site officiel connu d'abord, puis incident le plus récent.
+
+        Un site en panne est réessayé, mais après les organisations jamais
+        lues : sinon les mêmes échecs prendraient les places de chaque run.
+        """
+        dates = [str(item.Published_Date or "").replace("-", "")[:8] for item in component]
+        website = any(str(self.facts_by_item.get(item.Item_ID, {}).get("Victim_Website") or "").strip()
+                      for item in component)
+        unreachable = any(self._unreachable(effective_organisation_key(
+            item.Organisation_Raw, item.Organisation_Key)) for item in component)
+        return unreachable, not website, -max((int(date) for date in dates if date.isdigit()), default=0)
 
     def _cached(self, key: str) -> tuple[VerifiedActivityEvidence | None, str]:
         """Lecture du référentiel. Une preuve est toujours re-vérifiée à la relecture."""
@@ -221,6 +253,10 @@ class ExternalActivityEngine:
         if verdict != evidence_store.HIT or row is None:
             self.counters.cache_misses += 1
             return None, verdict
+        if (row.Status != evidence_store.STATUS_VERIFIED
+                and row.Last_Checked_At[:10] < config.EXTERNAL_ACTIVITY_REFUSALS_SINCE):
+            self.counters.cache_misses += 1
+            return None, evidence_store.EXPIRED
         self.counters.cache_hits += 1
         if row.Status != evidence_store.STATUS_VERIFIED:
             self.last_status = row.Rejection_Code or contract.EXTERNAL_NO_CANDIDATE
@@ -228,14 +264,9 @@ class ExternalActivityEngine:
         self.last_status = contract.EXTERNAL_ACTIVITY_CACHE_HIT
         return evidence_store.to_evidence(row), evidence_store.HIT
 
-    def _attempt(self, item: Item, key: str) -> tuple[VerifiedActivityEvidence | None, str]:
+    def _attempt(self, item: Item, key: str, candidates: list[ActivityCandidate],
+                 ) -> tuple[VerifiedActivityEvidence | None, str]:
         """Essaie les candidats dans l'ordre ; le premier vérifié l'emporte."""
-        candidates = discovery.discover(item.Organisation_Raw, key, self.items,
-                                        self.facts, self.reference, self.policy)
-        self.counters.candidates_discovered += len(candidates)
-        if not candidates:
-            return self._store_outcome(item, key, evidence_store.STATUS_UNRESOLVED,
-                                       contract.EXTERNAL_NO_CANDIDATE)
         quote_used = False
         last = ""
         for candidate in candidates:
@@ -243,15 +274,18 @@ class ExternalActivityEngine:
                 last = _most_informative(last, contract.EXTERNAL_BUDGET_EXHAUSTED)
                 self.counters.budget_blocked += 1
                 break
-            body, refusal = self._fetch(candidate)
-            if body is None:
+            response, refusal = self._fetch(candidate)
+            if response is None:
                 last = _most_informative(last, refusal)
                 continue
+            body = response.text
             if candidate.source_type == contract.SOURCE_PUBLIC_REGISTRY:
                 found, refusal = self._verify_structured(item, key, candidate, body)
+            elif candidate.source_type == contract.SOURCE_ENCYCLOPEDIA:
+                found, refusal = self._verify_article(item, key, candidate, body)
             else:
-                found, refusal, quote_used = self._verify_prose(
-                    item, key, candidate, body, quote_used)
+                found, refusal, quote_used = self._verify_page(
+                    item, key, candidate, body, quote_used, response.final_url)
             if found is not None:
                 self.counters.verified += 1
                 return self._store_verified(item, key, found)
@@ -265,8 +299,8 @@ class ExternalActivityEngine:
 
     # -- transport ---------------------------------------------------------
 
-    def _fetch(self, candidate: ActivityCandidate) -> tuple[str | None, str]:
-        """Corps téléchargé sous garde de cible, ou motif. Jamais d'exception."""
+    def _fetch(self, candidate: ActivityCandidate) -> tuple[FetchResult | None, str]:
+        """Réponse téléchargée sous garde de cible, ou motif. Jamais d'exception."""
         spec = self.policy.source_type(candidate.source_type)
         if spec is None:
             return None, contract.EXTERNAL_SOURCE_NOT_AUTHORISED
@@ -293,59 +327,107 @@ class ExternalActivityEngine:
             return None, contract.EXTERNAL_ERROR
         self.counters.candidates_fetched += 1
         if not response.ok:
+            if candidate.source_type == contract.SOURCE_ENCYCLOPEDIA and response.status_code == 404:
+                # Aucun article à ce nom : une réponse, pas une panne à réessayer.
+                return None, contract.EXTERNAL_NO_CANDIDATE
             mapped = _URL_REFUSALS.get(response.reason_code, contract.EXTERNAL_FETCH_FAILED)
             if mapped == contract.EXTERNAL_FETCH_FAILED:
                 self.counters.fetch_failures += 1
             return None, mapped
-        return response.text, ""
+        return response, ""
 
     # -- vérification ------------------------------------------------------
 
-    def _verify_prose(self, item: Item, key: str, candidate: ActivityCandidate,
-                      body: str, quote_used: bool,
-                      ) -> tuple[VerifiedActivityEvidence | None, str, bool]:
-        """Portes 5 à 14 du chemin prose, dans l'ordre du moins coûteux au plus.
+    def _verify_page(self, item: Item, key: str, candidate: ActivityCandidate,
+                     body: str, quote_used: bool, final_url: str = "",
+                     ) -> tuple[VerifiedActivityEvidence | None, str, bool]:
+        """Site officiel : phrase qui nomme la victime, description, puis modèle.
 
-        L'appel LLM de la porte 9 n'est atteignable qu'après les portes pures
-        d'identité : c'est ce qui garantit qu'aucun chemin déterministe ne
-        consomme d'appel, et qu'au plus un appel est émis par organisation.
+        L'appel LLM n'est atteignable qu'après les portes pures d'identité :
+        c'est ce qui garantit qu'aucun chemin déterministe ne consomme d'appel,
+        et qu'au plus un appel est émis par organisation.
         """
-        from .sector_activity import activity_from_text, victim_is_identifiable
+        from .sector_activity import activity_from_text
 
+        name = item.Organisation_Raw
         text = editorial_text(body) or body
-        if not text.strip():
-            return None, contract.EXTERNAL_NO_TEXT, quote_used
-        if not usable_detail(text, ""):
-            return None, contract.EXTERNAL_CHALLENGE_BODY, quote_used
-        if not victim_is_identifiable(item.Organisation_Raw, text):
-            return None, contract.EXTERNAL_IDENTITY_NOT_NAMED, quote_used
-
-        activity, quote = activity_from_text(item.Organisation_Raw, text)
-        if quote:
-            self.counters.quotes_deterministic += 1
-        elif quote_used or not self.policy.quote_llm:
+        # Un domaine redirigé vers un autre n'est plus celui de la victime.
+        site = page.official_site(name, key, final_url or candidate.url, body)
+        refusal, quote = self._unreadable(name, text), ""
+        if not refusal:
+            activity, quote = activity_from_text(name, text)
+            if quote:
+                self.counters.quotes_deterministic += 1
+                refusal = contract.verify_prose_evidence(name, key, activity, quote, text)
+                if not refusal:
+                    return self._evidence(item, key, candidate, activity, quote, text,
+                                          contract.VERIFY_PROSE_LITERAL), "", quote_used
+        for description in site.descriptions if site else ():
+            found = self._page_evidence(item, key, candidate, site, description, body)
+            if found:
+                self.counters.quotes_deterministic += 1
+                return found, "", quote_used
+        # Une page qui appartient à la victime n'a pas à la nommer dans son texte.
+        if refusal and not (site and refusal == contract.EXTERNAL_IDENTITY_NOT_NAMED and not quote):
+            return None, refusal, quote_used
+        if quote_used or not self.policy.quote_llm:
             return None, contract.EXTERNAL_NO_QUOTE, quote_used
-        else:
-            quote_used = True
-            quote, origin = quote_llm.select_quote(
-                item.Organisation_Raw, text, call=self.quote_call)
-            if origin == quote_llm.ORIGIN_CALL:
-                self.counters.llm_calls += 1
-                self.counters.quotes_llm += 1
-            if origin == quote_llm.ORIGIN_BUDGET:
-                return None, contract.EXTERNAL_LLM_BUDGET_EXHAUSTED, quote_used
-            if not quote:
-                return None, contract.EXTERNAL_NO_QUOTE, quote_used
-            # La valeur EST la citation : le modèle ne peut introduire aucune
-            # valeur propre, seulement désigner une phrase de la page.
-            activity = quote
+        found, refusal = self._model_quote(item, key, candidate, site, text)
+        return found, refusal, True
 
-        rejection = contract.verify_prose_evidence(
-            item.Organisation_Raw, key, activity, quote, text)
-        if rejection:
-            return None, rejection, quote_used
-        return self._evidence(item, key, candidate, activity, quote, text,
-                              contract.VERIFY_PROSE_LITERAL), "", quote_used
+    @staticmethod
+    def _unreadable(organisation: str, text: str) -> str:
+        from .sector_activity import victim_is_identifiable
+
+        if not text.strip():
+            return contract.EXTERNAL_NO_TEXT
+        if not usable_detail(text, ""):
+            return contract.EXTERNAL_CHALLENGE_BODY
+        if not victim_is_identifiable(organisation, text):
+            return contract.EXTERNAL_IDENTITY_NOT_NAMED
+        return ""
+
+    def _model_quote(self, item: Item, key: str, candidate: ActivityCandidate,
+                     site: page.Page | None, text: str) -> tuple[VerifiedActivityEvidence | None, str]:
+        """La valeur EST la citation : le modèle désigne une phrase, rien d'autre."""
+        name = item.Organisation_Raw
+        quote, origin = quote_llm.select_quote(name, text, call=self.quote_call)
+        if origin == quote_llm.ORIGIN_CALL:
+            self.counters.llm_calls += 1
+            self.counters.quotes_llm += 1
+        if origin == quote_llm.ORIGIN_BUDGET:
+            return None, contract.EXTERNAL_LLM_BUDGET_EXHAUSTED
+        if not quote:
+            return None, contract.EXTERNAL_NO_QUOTE
+        refusal = contract.verify_prose_evidence(name, key, quote, quote, text)
+        if not refusal:
+            return self._evidence(item, key, candidate, quote, quote, text,
+                                  contract.VERIFY_PROSE_LITERAL), ""
+        if site and refusal == contract.EXTERNAL_IDENTITY_NOT_NAMED:
+            # « Nous concevons… » : la phrase est ancrée dans la page, et c'est
+            # le nom affiché par le site qui dit qui parle.
+            return self._page_evidence(item, key, candidate, site, quote, text), refusal
+        return None, refusal
+
+    def _page_evidence(self, item: Item, key: str, candidate: ActivityCandidate, source: page.Page,
+                       description: str, body: str) -> VerifiedActivityEvidence | None:
+        """Preuve de page, si elle passe la porte pure à l'écriture et à la relecture."""
+        name = item.Organisation_Raw
+        quote = page.proof(source.kind, source.name, source.host, description)
+        if (page.verify(name, key, description, quote)
+                or not contract.structured_activity_supports(name, description, quote)):
+            return None
+        return self._evidence(item, key, candidate, description, quote, body,
+                              contract.VERIFY_PAGE_STRUCTURED)
+
+    def _verify_article(self, item: Item, key: str, candidate: ActivityCandidate,
+                        body: str) -> tuple[VerifiedActivityEvidence | None, str]:
+        """Encyclopédie : titre exact, aucun homonyme, métier dans l'introduction."""
+        article, refusal = page.encyclopedia_article(item.Organisation_Raw, key, candidate.url, body)
+        if article is None:
+            return None, refusal
+        found = self._page_evidence(item, key, candidate, article, article.descriptions[0], body)
+        return found, "" if found else contract.EXTERNAL_ACTIVITY_NOT_DESCRIBED
 
     def _verify_structured(self, item: Item, key: str, candidate: ActivityCandidate,
                            body: str) -> tuple[VerifiedActivityEvidence | None, str]:
@@ -353,11 +435,10 @@ class ExternalActivityEngine:
         record, rejection = registry.select(registry.parse(body), key)
         if record is None or rejection:
             return None, rejection or contract.EXTERNAL_IDENTITY_UNVERIFIED
-        fact = self.facts_by_item.get(item.Item_ID, {})
-        geo = registry.geographic_rejection(
-            record, item.Location, str(fact.get("Fine_Location") or ""))
-        if geo:
-            return None, geo
+        located = [registry.geographic_rejection(record, *place)
+                   for place in discovery.places(key, self.items, self.facts)]
+        if all(located):
+            return None, contract.EXTERNAL_IDENTITY_UNVERIFIED
         activity, naf_rejection = registry.activity_label(record)
         if naf_rejection:
             return None, naf_rejection
@@ -405,6 +486,10 @@ class ExternalActivityEngine:
         """
         if external_status == contract.EXTERNAL_BUDGET_EXHAUSTED:
             self.counters.budget_blocked += 1
+            if self._unreachable(key):
+                # Pas essayé cette fois : la panne constatée reste le dernier fait connu.
+                self.counters.reject(external_status)
+                return None, external_status
         self.counters.reject(external_status)
         self.rows = evidence_store.upsert(self.rows, evidence_store.outcome_row(
             item.Organisation_Raw, key, status=status, rejection_code=external_status,

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Benchmark d'activation du niveau 2 : 20 incidents, hors ligne.
+"""Benchmark d'activation du niveau 2 : 26 incidents, hors ligne.
 
 Rejoue le moteur réel — portes, sécurité d'URL, cache, mapper sectoriel — sur
 un corpus de cas figés. Le client HTTP, le résolveur DNS et les appels de modèle
@@ -41,7 +41,9 @@ from cyberwatch.http import Budget, FetchResult  # noqa: E402
 from cyberwatch.model import Item  # noqa: E402
 
 #: Chaque cas décrit un incident dont le secteur doit être justifié ou refusé.
-BENCHMARK_VERSION = "2026-09-13.external-activity.1"
+BENCHMARK_VERSION = "2026-12-26.external-activity.2"
+#: Un corpus amputé ne vaut pas activation. Le dossier garde son nom d'origine.
+MIN_CASES = 26
 
 
 class BenchmarkClient:
@@ -299,7 +301,7 @@ def run_case(case: dict, base: Path) -> dict:
     }
 
 
-def gates(results: list[dict], expected_count: int = 20) -> list[dict]:
+def gates(results: list[dict], expected_count: int = MIN_CASES) -> list[dict]:
     """Portes bloquantes. Toutes doivent passer pour autoriser l'activation."""
     abstentions_expected = [r for r in results
                             if r["Expected_Sector"] == config.SECTOR_UNKNOWN]
@@ -365,7 +367,7 @@ def evaluate(cases_path: Path) -> dict:
     return {
         "version": payload.get("version", BENCHMARK_VERSION),
         "cases": len(results),
-        "passed": all(gate["ok"] for gate in verdicts) and len(cases) == 20,
+        "passed": all(gate["ok"] for gate in verdicts) and len(cases) >= MIN_CASES,
         "gates": verdicts,
         "totals": {
             "correct": sum(r["Correct"] for r in results),

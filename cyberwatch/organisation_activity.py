@@ -48,16 +48,21 @@ if TYPE_CHECKING:  # pragma: no cover — uniquement pour le typage
 #: Types de source, chacun avec sa méthode de vérification propre.
 SOURCE_OFFICIAL_SITE = "official_site"
 SOURCE_PUBLIC_REGISTRY = "public_registry"
+SOURCE_ENCYCLOPEDIA = "encyclopedia"
 
 #: Providers de découverte livrés. Tout autre provider est injecté.
 PROVIDER_OWNED_URL = "owned_url"
 PROVIDER_REGISTRY = "entreprises_registry"
+PROVIDER_ENCYCLOPEDIA = "encyclopedia"
 
 #: Méthode ayant établi la preuve. Persistée, car c'est elle qui dit *quelle*
 #: porte pure rejouer lors d'une relecture du cache.
 VERIFY_PROSE_LITERAL = "PROSE_LITERAL_QUOTE"
 VERIFY_REGISTRY_STRUCTURED = "REGISTRY_STRUCTURED_RECORD"
-VERIFICATION_METHODS = frozenset({VERIFY_PROSE_LITERAL, VERIFY_REGISTRY_STRUCTURED})
+VERIFY_PAGE_STRUCTURED = "PAGE_STRUCTURED_DESCRIPTION"
+VERIFICATION_METHODS = frozenset({
+    VERIFY_PROSE_LITERAL, VERIFY_REGISTRY_STRUCTURED, VERIFY_PAGE_STRUCTURED,
+})
 
 #: Origines du contrat BLF (`Source_Metadata_JSON["blf_activity"]["origin"]`).
 #: Une seule valeur est ajoutée par le niveau 2 ; les autres préexistent et
@@ -96,6 +101,7 @@ EXTERNAL_IDENTITY_NOT_NAMED = "EXTERNAL_IDENTITY_NOT_NAMED"
 EXTERNAL_IDENTITY_HOMONYM = "EXTERNAL_IDENTITY_HOMONYM"
 EXTERNAL_IDENTITY_UNVERIFIED = "EXTERNAL_IDENTITY_UNVERIFIED"
 EXTERNAL_IDENTITY_AMBIGUOUS_REGISTRY = "EXTERNAL_IDENTITY_AMBIGUOUS_REGISTRY"
+EXTERNAL_IDENTITY_AMBIGUOUS_PAGE = "EXTERNAL_IDENTITY_AMBIGUOUS_PAGE"
 EXTERNAL_NO_QUOTE = "EXTERNAL_NO_QUOTE"
 EXTERNAL_QUOTE_NOT_GROUNDED = "EXTERNAL_QUOTE_NOT_GROUNDED"
 EXTERNAL_QUOTE_DESCRIBES_INCIDENT = "EXTERNAL_QUOTE_DESCRIBES_INCIDENT"
@@ -118,7 +124,8 @@ EXTERNAL_STATUSES = frozenset({
     EXTERNAL_REDIRECT_REJECTED, EXTERNAL_CONTENT_REJECTED, EXTERNAL_FETCH_FAILED,
     EXTERNAL_ROBOTS_DISALLOW, EXTERNAL_NO_TEXT, EXTERNAL_CHALLENGE_BODY,
     EXTERNAL_IDENTITY_NOT_NAMED, EXTERNAL_IDENTITY_HOMONYM, EXTERNAL_IDENTITY_UNVERIFIED,
-    EXTERNAL_IDENTITY_AMBIGUOUS_REGISTRY, EXTERNAL_NO_QUOTE, EXTERNAL_QUOTE_NOT_GROUNDED,
+    EXTERNAL_IDENTITY_AMBIGUOUS_REGISTRY, EXTERNAL_IDENTITY_AMBIGUOUS_PAGE,
+    EXTERNAL_NO_QUOTE, EXTERNAL_QUOTE_NOT_GROUNDED,
     EXTERNAL_QUOTE_DESCRIBES_INCIDENT, EXTERNAL_ACTIVITY_THIRD_PARTY,
     EXTERNAL_ACTIVITY_IDENTITY_AMBIGUOUS, EXTERNAL_ACTIVITY_NOT_DESCRIBED,
     EXTERNAL_ACTIVITY_UNSUPPORTED, EXTERNAL_EVIDENCE_SECTOR_CONFLICT,
@@ -263,7 +270,7 @@ def load_policy(env: Mapping[str, str] | None = None) -> SourcePolicy:
     requested = {
         part.strip() for part in str(
             values.get("EXTERNAL_ACTIVITY_SOURCES",
-                       f"{PROVIDER_OWNED_URL},{PROVIDER_REGISTRY}")
+                       f"{PROVIDER_OWNED_URL},{PROVIDER_REGISTRY},{PROVIDER_ENCYCLOPEDIA}")
         ).split(",") if part.strip()
     }
     budgets = Budgets(
@@ -301,6 +308,9 @@ def load_policy(env: Mapping[str, str] | None = None) -> SourcePolicy:
             SourceType(SOURCE_PUBLIC_REGISTRY, 1, VERIFY_REGISTRY_STRUCTURED,
                        frozenset({config.EXTERNAL_ACTIVITY_REGISTRY_HOST}), True,
                        ("application/json",), min(max_bytes, 256 * 1024)),
+            SourceType(SOURCE_ENCYCLOPEDIA, 2, VERIFY_PAGE_STRUCTURED,
+                       frozenset({config.EXTERNAL_ACTIVITY_ENCYCLOPEDIA_HOST}), True,
+                       ("text/html",), 4 * max_bytes),
         ),
         shadow=_flag(values, "EXTERNAL_ACTIVITY_SHADOW_MODE", "1"),
         quote_llm=_flag(values, "EXTERNAL_ACTIVITY_QUOTE_LLM_ENABLED", "1"),
@@ -640,8 +650,10 @@ def structured_proof(evidence: str) -> bool:
     l'ensemble des citations du corpus existant. C'est ce discriminant qui
     autorise ``sector_activity.supported_activity`` à brancher sans risque.
     """
+    from .organisation_activity_page import page_proof
+
     text = str(evidence or "").lstrip()
-    return text.startswith("{") and REGISTRY_MARKER in text
+    return (text.startswith("{") and REGISTRY_MARKER in text) or page_proof(text)
 
 
 def _registry_payload(evidence: str) -> dict | None:
@@ -665,6 +677,10 @@ def structured_activity_supports(organisation: str, value: str, evidence: str) -
     que la valeur d'activité est **exactement** le libellé officiel de la
     division NAF du code cité. Rien n'est déduit, tout est relu.
     """
+    from . import organisation_activity_page as page
+
+    if page.page_proof(evidence):
+        return not page.verify(organisation, canonical_name_key(organisation), value, evidence)
     payload = _registry_payload(evidence)
     if payload is None or not str(value or "").strip():
         return False
@@ -717,6 +733,10 @@ def accepts(evidence: VerifiedActivityEvidence | None, item: "Item") -> str:
     if evidence.verification_method == VERIFY_REGISTRY_STRUCTURED:
         return verify_structured_evidence(
             evidence.organisation, key, evidence.activity_description, evidence.evidence_quote)
+    if evidence.verification_method == VERIFY_PAGE_STRUCTURED:
+        from .organisation_activity_page import verify
+
+        return verify(evidence.organisation, key, evidence.activity_description, evidence.evidence_quote)
     if evidence.verification_method != VERIFY_PROSE_LITERAL:
         return EXTERNAL_ERROR
     return verify_prose_evidence(
@@ -737,10 +757,13 @@ def candidate_sector(organisation: str, activity: str, quote: str,
     """
     from . import sector_semantic
 
-    rule = sector_policy.classify_sector_activity(activity)
+    from . import organisation_activity_page as page
+
+    on_page = page.page_proof(quote)
+    rule = page.sector_of(organisation, activity) if on_page else sector_policy.classify_sector_activity(activity)
     if rule != config.SECTOR_UNKNOWN:
         return rule, "rule"
-    proof_rule = sector_policy.classify_sector_activity(quote)
+    proof_rule = config.SECTOR_UNKNOWN if on_page else sector_policy.classify_sector_activity(quote)
     if proof_rule != config.SECTOR_UNKNOWN:
         return proof_rule, "evidence_rule"
     verdict = sector_semantic.map_activity(
