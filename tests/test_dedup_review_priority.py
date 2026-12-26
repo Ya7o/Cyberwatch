@@ -105,3 +105,32 @@ def test_citer_une_graphie_suffit_mais_pas_un_seul_des_deux_noms(items, left, ri
     )
     assert dedup_ai_validation._identity_evidence_covers_both(
         _candidate(corpus, *corpus), decision) is grounded
+
+
+@pytest.mark.parametrize("local,national", [
+    ("BRED Banque Populaire / clients à La Réunion", "BRED Banque Populaire"),
+    ("Maileva / destinataires à Mayotte", "Maileva"),
+    ("La Boîte à Pizza — Saint-Denis de La Réunion", "La Boîte à Pizza"),
+    ("AlphaTango (DGAC) / télépilotes à La Réunion", "AlphaTango"),
+])
+@pytest.mark.parametrize("location", ["France métropolitaine", "Inconnu"])
+def test_la_part_locale_d_un_incident_national_reste_distincte(make_item, local, national, location):
+    left = make_item(source="VEILLE_LLM", org=local, published="2026-12-17", url="https://veille.test")
+    right = make_item(source="FRENCHBREACHES", org=national, published="2026-12-17",
+                      url="https://national.test", location=location)
+    corpus = [left, right]
+    assert duplicate_audit.find_daily_llm_candidates(corpus, corpus)
+    assert not duplicate_audit.find_daily_llm_candidates(corpus, corpus, mergeable_only=True)
+    assert dedup_review.reconcile([_row(left, right), _row(right, left, same_organisation="SAME")], corpus, {}) == []
+
+
+def test_la_meme_victime_reunionnaise_reste_rapprochable(make_item):
+    veille = make_item(source="VEILLE_LLM", org="Groupe Isautier", published="2026-12-18", url="https://veille.test")
+    presse = make_item(source="CYBERATTAQUE_ORG", org="Rhums Isautier", published="2026-12-18",
+                       url="https://presse.test", location="Inconnu")
+    academie = make_item(source="VEILLE_LLM", org="Ministère de l’Éducation nationale / Académie de La Réunion",
+                         published="2026-12-18", url="https://veille.test/2")
+    locale = make_item(source="FRENCHBREACHES", org="Académie de La Réunion", published="2026-12-18",
+                       url="https://locale.test")
+    assert duplicate_audit.mergeable(veille, presse)
+    assert duplicate_audit.mergeable(academie, locale)

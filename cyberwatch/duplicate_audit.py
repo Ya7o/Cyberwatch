@@ -14,9 +14,10 @@ from collections.abc import Iterable, Mapping
 from dataclasses import dataclass
 from difflib import SequenceMatcher
 import json
+import re
 
 from . import config
-from .dedup import MERGE, NO_DECISION, decide_merge
+from .dedup import MERGE, NO_DECISION, PREFERRED_ENRICHMENT_SOURCE, decide_merge
 from .model import Item
 from .normalize import date_or_empty, organisation_acronym, organisation_key, searchable
 from .org_identity import effective_organisation_key
@@ -656,9 +657,34 @@ def mergeable_in_time(left: Item, right: Item) -> bool:
     return days is not None and days <= config.INCIDENT_GAP_DAYS
 
 
+#: « BRED Banque Populaire / clients à La Réunion » : la veille régionale nomme
+#: après un séparateur la part locale d'un incident national.
+_LOCAL_SHARE = re.compile(r"\s[/—–-]\s.*\b(?:réunion|mayotte|974|976)\b", re.IGNORECASE)
+_REGIONAL_LOCATIONS = frozenset({config.LOC_REUNION, config.LOC_MAYOTTE})
+
+
+def local_share_of_national(left: Item, right: Item) -> bool:
+    """Vrai si l'une des fiches suit la part locale de l'incident que l'autre décrit.
+
+    Les réunir publierait l'incident national comme un incident confirmé à La
+    Réunion ou à Mayotte et ferait disparaître la réserve de la veille.
+    """
+    return any(
+        local.Source_ID == PREFERRED_ENRICHMENT_SOURCE != other.Source_ID
+        and other.Location not in _REGIONAL_LOCATIONS
+        and _LOCAL_SHARE.search(local.Organisation_Raw or "")
+        for local, other in ((left, right), (right, left))
+    )
+
+
+def mergeable(left: Item, right: Item) -> bool:
+    """Vrai si un verdict SAME peut et doit réunir ces deux observations."""
+    return mergeable_in_time(left, right) and not local_share_of_national(left, right)
+
+
 def worth_waiting(left: Item, right: Item, signals: CandidateSignals | None) -> bool:
     """Vrai si une paire non revue mérite de rester en file jusqu'au prochain run."""
-    return mergeable_in_time(left, right) and (signals is None or signals.identity_lead)
+    return mergeable(left, right) and (signals is None or signals.identity_lead)
 
 
 def recency(candidate: DedupAuditCandidate) -> int:
@@ -687,8 +713,8 @@ def find_daily_llm_candidates(
     le petit ensemble d'items nouveaux ou rafraîchis dans la fenêtre MAJ contre
     le corpus existant (et entre eux). Le classement est déterministe et borné
     à ``max_candidates_per_item`` candidats par nouvel item. Avec
-    ``mergeable_only``, une paire trop éloignée dans le temps est écartée avant
-    ce classement : elle n'occupe ni une place du top-K, ni la capacité du LLM.
+    ``mergeable_only``, une paire trop éloignée dans le temps, ou formée d'un
+    incident national et de sa part locale, est écartée avant ce classement : elle n'occupe ni une place du top-K, ni la capacité du LLM.
     """
     company_ids = company_ids or {}
     victim_websites = victim_websites or {}
@@ -717,7 +743,7 @@ def find_daily_llm_candidates(
             if pair_key in seen_pairs:
                 continue
             left, right = _ordered_pair(scope_item, other)
-            if mergeable_only and not mergeable_in_time(left, right):
+            if mergeable_only and not mergeable(left, right):
                 continue
             deterministic = decide_merge(left, right)
             if deterministic.action != NO_DECISION and deterministic.reason_code != "INCIDENT_KEEP_TIME_GAP":

@@ -7443,7 +7443,7 @@
   "date": "2026-12-17",
   "high_sensitivity_data_exposed": false,
   "id": "INC-ECF9F7EB7877",
-  "location": "La Réunion",
+  "location": "France métropolitaine",
   "org": "AlphaTango",
   "organisation_links": [],
   "personal_data_exposed": true,
@@ -7470,21 +7470,6 @@
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/alphatango-dgac-mxrubt1lq6xxd4sfzd"
-   },
-   {
-    "label": "universfreebox.com",
-    "source": "VEILLE_LLM",
-    "url": "https://www.universfreebox.com/article/603311/des-pilotes-de-drones-reunionnais-concernes-par-une-cyberattaque"
-   },
-   {
-    "label": "piratage.fr",
-    "source": "VEILLE_LLM",
-    "url": "https://www.piratage.fr/incidents/dgac-alphatango-decembre-2026"
-   },
-   {
-    "label": "leparisien.fr",
-    "source": "VEILLE_LLM",
-    "url": "https://www.leparisien.fr/high-tech/le-site-internet-alphatango-repertoire-des-drones-en-france-vise-par-une-cyberattaque-23-12-2026-M2QM3ZSWWBBUZFHGJ223CMQWB4.php"
    }
   ],
   "sources": [
@@ -7991,6 +7976,51 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
+  }
+ },
+ {
+  "admission": "CANDIDATE",
+  "admission_reason": "La DSAC confirme le 21 décembre 2026 une cyberattaque contre AlphaTango et l’extraction de données personnelles. Univers Freebox, citant Clicanoo, rapporte que des télépilotes réunionnais sont concernés et que le média local a consulté le courriel d’information de la DSAC. L’article d’origine n’a pas pu être ouvert et aucun décompte réunionnais n’est publié.",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-17",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-7E3C9625C64B",
+  "location": "La Réunion",
+  "org": "AlphaTango (DGAC) / télépilotes à La Réunion",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Administration / Collectivité",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Administration / Collectivité",
+   "evidence_url": "https://www.universfreebox.com/article/603311/des-pilotes-de-drones-reunionnais-concernes-par-une-cyberattaque",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "universfreebox.com",
+    "source": "VEILLE_LLM",
+    "url": "https://www.universfreebox.com/article/603311/des-pilotes-de-drones-reunionnais-concernes-par-une-cyberattaque"
+   },
+   {
+    "label": "piratage.fr",
+    "source": "VEILLE_LLM",
+    "url": "https://www.piratage.fr/incidents/dgac-alphatango-decembre-2026"
+   },
+   {
+    "label": "leparisien.fr",
+    "source": "VEILLE_LLM",
+    "url": "https://www.leparisien.fr/high-tech/le-site-internet-alphatango-repertoire-des-drones-en-france-vise-par-une-cyberattaque-23-12-2026-M2QM3ZSWWBBUZFHGJ223CMQWB4.php"
+   }
+  ],
+  "sources": [
+   "VEILLE_LLM"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
   }
  },
  {
@@ -13861,7 +13891,7 @@
   "date": "2026-12-05",
   "high_sensitivity_data_exposed": false,
   "id": "INC-FCD7029D1240",
-  "location": "La Réunion",
+  "location": "France métropolitaine",
   "org": "La Boîte à Pizza",
   "organisation_links": [],
   "personal_data_exposed": true,
@@ -13886,16 +13916,6 @@
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/la-bo-te-pizza-mxanzds5c9knyusgklt"
-   },
-   {
-    "label": "fuitesinfos.fr",
-    "source": "VEILLE_LLM",
-    "url": "https://fuitesinfos.fr/article/2026-12-05-la-boite-a-pizza"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "VEILLE_LLM",
-    "url": "https://frenchbreaches.com/alertes/la-boite-a-pizza-fuite-donnees-piratage-arobases-mxanzds5c9knyusgklt"
    }
   ],
   "sources": [
@@ -13905,7 +13925,7 @@
   "summary": "La Boîte à Pizza : 21 000 commandes diffusées par un hacker",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "unknown"
   }
  },
  {
@@ -14215,6 +14235,51 @@
    "FRENCHBREACHES"
   ],
   "summary": "Toys Shopping (via Arobases)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "CANDIDATE",
+  "admission_reason": "Cyberattaque.org et Fuites Infos indiquent avoir analysé le fichier diffusé par Chimera le 5 décembre 2026 et y avoir identifié des commandes rattachées à 27 restaurants, dont celui de Saint-Denis de La Réunion. Le périmètre réunionnais est donc explicitement documenté, mais La Boîte à Pizza n’a pas confirmé publiquement l’incident, la provenance exacte du fichier ni son intégrité complète.",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-05",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-29083F9BE595",
+  "location": "La Réunion",
+  "org": "La Boîte à Pizza — Saint-Denis de La Réunion",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce / Distribution",
+   "evidence_url": "https://www.cyberattaque.org/la-boite-a-pizza-21-000-commandes-diffusees-par-un-hacker/",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "VEILLE_LLM",
+    "url": "https://www.cyberattaque.org/la-boite-a-pizza-21-000-commandes-diffusees-par-un-hacker/"
+   },
+   {
+    "label": "fuitesinfos.fr",
+    "source": "VEILLE_LLM",
+    "url": "https://fuitesinfos.fr/article/2026-12-05-la-boite-a-pizza"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "VEILLE_LLM",
+    "url": "https://frenchbreaches.com/alertes/la-boite-a-pizza-fuite-donnees-piratage-arobases-mxanzds5c9knyusgklt"
+   }
+  ],
+  "sources": [
+   "VEILLE_LLM"
+  ],
+  "summary": "",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "reported"

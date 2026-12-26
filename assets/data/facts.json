@@ -2745,6 +2745,24 @@
   ],
   "version": 3
  },
+ "INC-29083F9BE595": {
+  "display_summary": "",
+  "regional_watch": [
+   {
+    "acteur": "Chimera (revendiqué, non confirmé)",
+    "admission_reason": "Cyberattaque.org et Fuites Infos indiquent avoir analysé le fichier diffusé par Chimera le 5 décembre 2026 et y avoir identifié des commandes rattachées à 27 restaurants, dont celui de Saint-Denis de La Réunion. Le périmètre réunionnais est donc explicitement documenté, mais La Boîte à Pizza n’a pas confirmé publiquement l’incident, la provenance exacte du fichier ni son intégrité complète.",
+    "impact_connu": "L’archive attribuée au site laboiteapizza.com comprendrait 21 707 enregistrements de commandes nationales, avec noms, coordonnées, adresses postales et de livraison, historique de commandes, restaurant, montant, moyen de paiement et adresse IP. Cyberattaque.org indique que le restaurant de Saint-Denis de La Réunion figure dans le fichier, sans publier le nombre d’enregistrements locaux ni établir que les 969 commandes comportant un code d’accès concernent La Réunion. Aucun mot de passe ni numéro de carte bancaire n’a été identifié dans les fichiers analysés.",
+    "localisation": "Saint-Denis (restaurant cité dans la base attribuée)",
+    "score": 70,
+    "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
+    "statut": "Fuite revendiquée et archive analysée par plusieurs sources spécialisées ; incident non confirmé par l’enseigne et volume réunionnais non publié"
+   }
+  ],
+  "summary_paragraphs": [
+   "Le 5 décembre 2026, Chimera a diffusé une archive attribuée au site de commande de La Boîte à Pizza. Cyberattaque.org et Fuites Infos disent avoir analysé le fichier et identifié des commandes liées à 27 restaurants, dont Saint-Denis de La Réunion, ce qui établit un signal territorial explicite au-delà de la simple présence commerciale de l’enseigne. L’enseigne n’a toutefois pas confirmé l’incident, la provenance exacte ou l’intégrité complète de la base ; le volume de clients réunionnais et la présence éventuelle de codes d’accès locaux ne sont pas publics. Le dossier est donc admis en CANDIDATE."
+  ],
+  "version": 3
+ },
  "INC-299EF1EDE52F": {
   "display_summary": "Tourisme Bretagne (via Nurtik)",
   "summary_paragraphs": [],
@@ -8471,6 +8489,24 @@
   "summary_paragraphs": [
    "Yodeck confirme avoir subi une cyberattaque le 19 décembre 2026, avec diffusion de code malveillant sur les appareils d’affichage de ses clients.",
    "Un tiers non autorisé a accédé à certaines données personnelles conservées dans l’infrastructure cloud de Yodeck."
+  ],
+  "version": 3
+ },
+ "INC-7E3C9625C64B": {
+  "display_summary": "",
+  "regional_watch": [
+   {
+    "acteur": "BoredBadKids (revendication, attribution non confirmée)",
+    "admission_reason": "La DSAC confirme le 21 décembre 2026 une cyberattaque contre AlphaTango et l’extraction de données personnelles. Univers Freebox, citant Clicanoo, rapporte que des télépilotes réunionnais sont concernés et que le média local a consulté le courriel d’information de la DSAC. L’article d’origine n’a pas pu être ouvert et aucun décompte réunionnais n’est publié.",
+    "impact_connu": "Identités, coordonnées, caractéristiques des aéronefs et déclarations de vol ont pu être exposées. L’accès au portail a été coupé. Le volume de 1,7 million d’enregistrements est annoncé par le pirate et n’est pas vérifié.",
+    "localisation": "La Réunion (télépilotes inscrits ; nombre non publié)",
+    "score": 70,
+    "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
+    "statut": "Cyberattaque et extraction de données confirmées au niveau national ; périmètre réunionnais à confirmer ; enquête judiciaire annoncée le 23 décembre"
+   }
+  ],
+  "summary_paragraphs": [
+   "AlphaTango, le portail de l’État où s’enregistrent les exploitants de drones, a subi une cyberattaque révélée le 17 décembre 2026 et confirmée le 21. La presse locale, reprise par Univers Freebox, signale des télépilotes réunionnais parmi les utilisateurs concernés, sans en donner le nombre. Le Parisien avec AFP rapporte le 23 décembre la saisine de la section cybercriminalité du parquet de Paris et l’enquête confiée à l’Unité nationale cyber ; aucune ventilation réunionnaise n’est publiée. Le périmètre territorial reste à confirmer."
   ],
   "version": 3
  },
@@ -15547,17 +15583,6 @@
  },
  "INC-ECF9F7EB7877": {
   "display_summary": "AlphaTango : un pirate revendique la fuite de 1,7 million de données liées aux drones français",
-  "regional_watch": [
-   {
-    "acteur": "BoredBadKids (revendication, attribution non confirmée)",
-    "admission_reason": "La DSAC confirme le 21 décembre 2026 une cyberattaque contre AlphaTango et l’extraction de données personnelles. Univers Freebox, citant Clicanoo, rapporte que des télépilotes réunionnais sont concernés et que le média local a consulté le courriel d’information de la DSAC. L’article d’origine n’a pas pu être ouvert et aucun décompte réunionnais n’est publié.",
-    "impact_connu": "Identités, coordonnées, caractéristiques des aéronefs et déclarations de vol ont pu être exposées. L’accès au portail a été coupé. Le volume de 1,7 million d’enregistrements est annoncé par le pirate et n’est pas vérifié.",
-    "localisation": "La Réunion (télépilotes inscrits ; nombre non publié)",
-    "score": 70,
-    "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
-    "statut": "Cyberattaque et extraction de données confirmées au niveau national ; périmètre réunionnais à confirmer ; enquête judiciaire annoncée le 23 décembre"
-   }
-  ],
   "summary_paragraphs": [],
   "version": 3
  },
@@ -16380,17 +16405,6 @@
  },
  "INC-FCD7029D1240": {
   "display_summary": "La Boîte à Pizza : 21 000 commandes diffusées par un hacker",
-  "regional_watch": [
-   {
-    "acteur": "Chimera (revendiqué, non confirmé)",
-    "admission_reason": "Cyberattaque.org et Fuites Infos indiquent avoir analysé le fichier diffusé par Chimera le 5 décembre 2026 et y avoir identifié des commandes rattachées à 27 restaurants, dont celui de Saint-Denis de La Réunion. Le périmètre réunionnais est donc explicitement documenté, mais La Boîte à Pizza n’a pas confirmé publiquement l’incident, la provenance exacte du fichier ni son intégrité complète.",
-    "impact_connu": "L’archive attribuée au site laboiteapizza.com comprendrait 21 707 enregistrements de commandes nationales, avec noms, coordonnées, adresses postales et de livraison, historique de commandes, restaurant, montant, moyen de paiement et adresse IP. Cyberattaque.org indique que le restaurant de Saint-Denis de La Réunion figure dans le fichier, sans publier le nombre d’enregistrements locaux ni établir que les 969 commandes comportant un code d’accès concernent La Réunion. Aucun mot de passe ni numéro de carte bancaire n’a été identifié dans les fichiers analysés.",
-    "localisation": "Saint-Denis (restaurant cité dans la base attribuée)",
-    "score": 70,
-    "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
-    "statut": "Fuite revendiquée et archive analysée par plusieurs sources spécialisées ; incident non confirmé par l’enseigne et volume réunionnais non publié"
-   }
-  ],
   "summary_paragraphs": [
    "Un cybercriminel a revendiqué la publication d'une base de données du site laboiteapizza.com contenant 21 709 enregistrements.",
    "Le fichier revendiqué ferait 3 Mo et contiendrait notamment adresses e-mail et numéros de téléphone pour des milliers de clients."

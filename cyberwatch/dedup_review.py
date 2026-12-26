@@ -61,7 +61,7 @@ def _worth_waiting(left, right, same_organisation: str, signals) -> bool:
     DIFFERENT entre deux noms sans rapport ne laisse rien à décider.
     """
     if same_organisation == dedup_ai.SAME:
-        return duplicate_audit.mergeable_in_time(left, right)
+        return duplicate_audit.mergeable(left, right)
     return duplicate_audit.worth_waiting(left, right, signals)
 
 
