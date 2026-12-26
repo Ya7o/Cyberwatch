@@ -21,9 +21,10 @@
   "version": 3
  },
  "INC-0036E02176D5": {
-  "display_summary": "Des cybercriminels menacent de divulguer des fichiers liés à Publicis Groupe après une revendication de piratage.",
+  "display_summary": "N0N revendique une cyberattaque impliquant Starcom, sans confirmation de Publicis Groupe.",
   "summary_paragraphs": [
-   "Des cybercriminels menacent de divulguer des fichiers liés à Publicis Groupe après une revendication de cyberattaque."
+   "Le groupe N0N revendique un piratage visant Publicis Groupe et impliquant son agence média Starcom.",
+   "N0N affirme détenir des données d'audience publicitaire et menace de les publier."
   ],
   "version": 3
  },
@@ -515,6 +516,19 @@
  },
  "INC-066E7641301B": {
   "display_summary": "Des données personnelles d’automobilistes lyonnais ont été compromises lors d’une cyberattaque chez le prestataire du stationnement résidentiel.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
   "summary_paragraphs": [
    "La Ville de Lyon confirme avoir été touchée par une intrusion informatique chez son prestataire chargé du stationnement résidentiel.",
    "Les données bancaires et financières ne sont pas concernées, et aucune diffusion ou utilisation frauduleuse n’est confirmée."
@@ -1390,10 +1404,10 @@
   "version": 3
  },
  "INC-12B53F26EE99": {
-  "display_summary": "RailAway confirme le vol de données de 31 000 clients.",
+  "display_summary": "Les données personnelles d’environ 31 000 clients de RailAway ont été dérobées après l’exploitation d’une faille chez un partenaire technologique.",
   "summary_paragraphs": [
-   "RailAway a été victime d'une cyberattaque liée à l'exploitation d'une faille chez un partenaire technologique.",
-   "Le vol de données concerne 31 000 clients RailAway."
+   "RailAway indique que l’exploitation d’une faille chez un partenaire technologique a permis de dérober les données de clients.",
+   "Environ 31 000 clients sont concernés ; les données dérobées comprennent notamment leurs noms, adresses et dates de naissance."
   ],
   "version": 3
  },
@@ -1592,8 +1606,11 @@
   "version": 3
  },
  "INC-163D1D1D79BA": {
-  "display_summary": "Nuxe (via Yotpo)",
-  "summary_paragraphs": [],
+  "display_summary": "Des données de clients Nuxe ont été potentiellement compromises lors d’un incident chez son prestataire Yotpo.",
+  "summary_paragraphs": [
+   "Un tiers non autorisé a accédé à des données de clients Nuxe hébergées chez son prestataire Yotpo.",
+   "Les données potentiellement compromises comprennent les noms, prénoms, adresses e-mail et numéros de téléphone."
+  ],
   "version": 3
  },
  "INC-167FBE98A6EA": {
@@ -3155,7 +3172,7 @@
   "version": 3
  },
  "INC-2F8DCA492D37": {
-  "display_summary": "Un pirate affirme détenir les données de 1 919 clients de GR Pneus.",
+  "display_summary": "Un pirate affirme détenir les données de 1 919 clients de GR Pneus, sans confirmation indépendante.",
   "sensitive_data": {
    "types": [
     {
@@ -3165,20 +3182,13 @@
      "specifics": [],
      "status": "unknown",
      "value": "mots de passe"
-    },
-    {
-     "sources": [
-      "FRENCHBREACHES"
-     ],
-     "specifics": [],
-     "status": "unknown",
-     "value": "cartes de paiement"
     }
    ],
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Un pirate revendique une cyberattaque contre GR Pneus et affirme détenir les données de 1 919 clients."
+   "Un pirate affirme détenir des données de 1 919 clients et des accès administrateur de GR Pneus ; l'incident n'est pas confirmé.",
+   "La revendication mentionne 1 641 commandes et 1 672 enregistrements relatifs aux paiements ; aucun vol de numéros complets de cartes n'est établi."
   ],
   "version": 3
  },
@@ -3473,8 +3483,11 @@
   "version": 3
  },
  "INC-33227ADF66C4": {
-  "display_summary": "Rip Curl (via Yotpo)",
-  "summary_paragraphs": [],
+  "display_summary": "Un tiers non autorisé a accédé à des données personnelles liées aux commandes de clients de Rip Curl via Yotpo.",
+  "summary_paragraphs": [
+   "Rip Curl informe ses clients d’une possible fuite après une intrusion chez Yotpo, son prestataire de gestion des avis clients.",
+   "Les données potentiellement compromises comprennent des coordonnées et des informations relatives aux commandes ; le nombre de clients touchés est inconnu."
+  ],
   "version": 3
  },
  "INC-3336EBD9F855": {
@@ -3796,7 +3809,7 @@
   "version": 3
  },
  "INC-392D36D2CE72": {
-  "display_summary": "",
+  "display_summary": "Un incident chez un prestataire externe d’Adecco Belgique a compromis des données personnelles d’environ 60 000 personnes.",
   "sensitive_data": {
    "types": [
     {
@@ -3810,7 +3823,10 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Un incident informatique chez un prestataire d’Adecco Belgique a entraîné la compromission de données personnelles.",
+   "Les données concernées comprennent notamment des coordonnées bancaires, des données d’identification et des numéros de registre national belge."
+  ],
   "version": 3
  },
  "INC-3968EAFD86F6": {
@@ -3994,8 +4010,11 @@
   "version": 3
  },
  "INC-3C2ADC10119B": {
-  "display_summary": "",
-  "summary_paragraphs": [],
+  "display_summary": "Un individu affirme avoir diffusé une base de données appartenant à Bigmagie.",
+  "summary_paragraphs": [
+   "Un individu affirme avoir diffusé sur un forum cybercriminel une base de données appartenant à Bigmagie.",
+   "La revendication évoque les noms, prénoms, adresses e-mail, identifiants internes et dates et heures associées aux enregistrements."
+  ],
   "version": 3
  },
  "INC-3C57FBFF266A": {
@@ -4230,7 +4249,7 @@
   "version": 3
  },
  "INC-3EC4330A4E87": {
-  "display_summary": "",
+  "display_summary": "La CCI Paris Île-de-France confirme une fuite de données liée à une cyberattaque chez un prestataire informatique.",
   "sensitive_data": {
    "types": [
     {
@@ -4244,7 +4263,10 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Une cyberattaque chez un prestataire informatique a compromis des données personnelles, des commandes et des données bancaires partielles de clients de la CCI.",
+   "Les numéros complets des cartes bancaires et leurs cryptogrammes n'ont pas été compromis."
+  ],
   "version": 3
  },
  "INC-3ED22E5F6EA9": {
@@ -4672,9 +4694,10 @@
   "version": 3
  },
  "INC-457A99FBF820": {
-  "display_summary": "Une cyberattaque visant SUEZ a rendu indisponibles 27 sites d’eau.",
+  "display_summary": "27 sites internet utilisés par des abonnés de SUEZ sont indisponibles.",
   "summary_paragraphs": [
-   "Une cyberattaque visant SUEZ a rendu 27 sites d’eau indisponibles."
+   "Une cyberattaque visant SUEZ a entraîné l’indisponibilité de 27 sites internet.",
+   "Aucune fuite de données personnelles liée à l’attaque n’a été publiquement confirmée au 26 décembre 2026."
   ],
   "version": 3
  },
@@ -7458,7 +7481,7 @@
   "version": 3
  },
  "INC-6E3819706D27": {
-  "display_summary": "Interco Normandie Sud Eure (via GESBAC)",
+  "display_summary": "Les serveurs du prestataire GESBAC hébergeant le logiciel de gestion des déchets de l’intercommunalité ont fait l’objet d’une intrusion.",
   "summary_paragraphs": [],
   "version": 3
  },
@@ -8504,7 +8527,7 @@
   "regional_watch": [
    {
     "acteur": "BoredBadKids (revendication, attribution non confirmée)",
-    "admission_reason": "La DSAC confirme le 21 décembre 2026 une cyberattaque contre AlphaTango et l’extraction de données personnelles. Univers Freebox, citant Clicanoo, rapporte que des télépilotes réunionnais sont concernés et que le média local a consulté le courriel d’information de la DSAC. L’article d’origine n’a pas pu être ouvert et aucun décompte réunionnais n’est publié.",
+    "admission_reason": "La DSAC confirme le 21 décembre 2026 une cyberattaque contre AlphaTango et l’extraction de données personnelles. Clicanoo, qui a consulté son courriel aux utilisateurs, écrit le 22 décembre que la plateforme sert aux pilotes de drones de La Réunion, mais que le nombre de Réunionnais concernés reste inconnu.",
     "impact_connu": "Identités, coordonnées, caractéristiques des aéronefs et déclarations de vol ont pu être exposées. L’accès au portail a été coupé. Le volume de 1,7 million d’enregistrements est annoncé par le pirate et n’est pas vérifié.",
     "localisation": "La Réunion (télépilotes inscrits ; nombre non publié)",
     "score": 70,
@@ -8513,7 +8536,7 @@
    }
   ],
   "summary_paragraphs": [
-   "AlphaTango, le portail de l’État où s’enregistrent les exploitants de drones, a subi une cyberattaque révélée le 17 décembre 2026 et confirmée le 21. La presse locale, reprise par Univers Freebox, signale des télépilotes réunionnais parmi les utilisateurs concernés, sans en donner le nombre. Le Parisien avec AFP rapporte le 23 décembre la saisine de la section cybercriminalité du parquet de Paris et l’enquête confiée à l’Unité nationale cyber ; aucune ventilation réunionnaise n’est publiée. Le périmètre territorial reste à confirmer."
+   "AlphaTango, le portail de l’État où s’enregistrent les exploitants de drones, a subi une cyberattaque révélée le 17 décembre 2026 et confirmée le 21. Clicanoo signale que la plateforme est utilisée par des pilotes de drones à La Réunion et précise que le nombre de Réunionnais concernés reste inconnu. Le Parisien avec AFP rapporte le 23 décembre la saisine de la section cybercriminalité du parquet de Paris et l’enquête confiée à l’Unité nationale cyber ; aucune ventilation réunionnaise n’est publiée. Le périmètre territorial reste à confirmer."
   ],
   "version": 3
  },
@@ -8634,8 +8657,10 @@
   "version": 3
  },
  "INC-7F14A2756DB6": {
-  "display_summary": "C&A (via Bazaarvoice)",
-  "summary_paragraphs": [],
+  "display_summary": "Des données de clients de C&A ont été dérobées lors d’une intrusion chez son prestataire Bazaarvoice.",
+  "summary_paragraphs": [
+   "Des données de clients de C&A ont été dérobées lors d’une intrusion chez son prestataire Bazaarvoice."
+  ],
   "version": 3
  },
  "INC-7F3498C32854": {
@@ -8776,8 +8801,11 @@
   "version": 3
  },
  "INC-819F0265BF5D": {
-  "display_summary": "",
-  "summary_paragraphs": [],
+  "display_summary": "Un groupe de ransomware revendique une cyberattaque contre Sonepar, sans confirmation officielle.",
+  "summary_paragraphs": [
+   "Le groupe de ransomware N0n revendique le piratage de Sonepar ; l'attaque n'est pas confirmée.",
+   "Les cybercriminels affirment détenir des données de salariés répartis dans 10 pays et menacent de les publier."
+  ],
   "version": 3
  },
  "INC-81CF6EB04450": {
@@ -9395,9 +9423,10 @@
   "version": 3
  },
  "INC-8BFD3186C40C": {
-  "display_summary": "Des cybercriminels revendiquent une cyberattaque contre Regard Caméra.",
+  "display_summary": "Vexy revendique détenir 5,66 Gio de données attribuées à Regard Caméra, sans confirmation indépendante.",
   "summary_paragraphs": [
-   "Des cybercriminels revendiquent une cyberattaque contre Regard Caméra."
+   "Le groupe Vexy a ajouté Regard Caméra à sa liste de victimes présumées, sans confirmation de l'association.",
+   "Vexy affirme détenir 5,66 Gio de données attribuées à l'association ; le volume n'a pas été vérifié indépendamment."
   ],
   "version": 3
  },
@@ -10037,8 +10066,11 @@
   "version": 3
  },
  "INC-92C3237B3640": {
-  "display_summary": "Moreau Sport (via Arobases)",
-  "summary_paragraphs": [],
+  "display_summary": "Une revendication fait état de la diffusion de données attribuées à Moreau Sport, sans confirmation publique de l’entreprise.",
+  "summary_paragraphs": [
+   "Un individu affirme avoir diffusé sur un forum une base de données appartenant à Moreau Sport.",
+   "La revendication porte sur plus de 662 000 lignes de données ; le périmètre exact reste à établir."
+  ],
   "version": 3
  },
  "INC-93026E986785": {
@@ -10729,7 +10761,10 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "La mairie d’Asnières-sur-Seine a détecté un incident de cybersécurité le 15 décembre 2026.",
+   "Aucune fuite de données personnelles n’a été confirmée ; les investigations se poursuivent."
+  ],
   "version": 3
  },
  "INC-A383CB5B9D3A": {
@@ -11688,8 +11723,11 @@
   "version": 3
  },
  "INC-AF27D17B3909": {
-  "display_summary": "",
-  "summary_paragraphs": [],
+  "display_summary": "Tempest revendique le vol et la publication de 2,3 Go de données attribuées à All Specialty Underwriting.",
+  "summary_paragraphs": [
+   "Tempest revendique avoir compromis un espace de stockage associé à All Specialty Underwriting et dérobé des données.",
+   "Les pirates revendiquent 9 824 documents, dont 4 494 fichiers uniques, pour un volume de 2,3 Go."
+  ],
   "version": 3
  },
  "INC-AF688847CDBC": {
@@ -12590,8 +12628,11 @@
   "version": 3
  },
  "INC-BA61B9A88338": {
-  "display_summary": "Dieppe-Maritime (via GESBAC)",
-  "summary_paragraphs": [],
+  "display_summary": "Des données personnelles des usagers de Dieppe-Maritime pourraient avoir été consultées ou copiées lors d’un incident chez son prestataire GESBAC.",
+  "summary_paragraphs": [
+   "Des données personnelles des usagers de Dieppe-Maritime pourraient avoir été consultées ou copiées sans autorisation lors d’une cyberattaque visant GESBAC.",
+   "Les catégories potentiellement concernées incluent les noms, adresses postales, téléphones, adresses électroniques et informations sur la collecte des déchets."
+  ],
   "version": 3
  },
  "INC-BA6B1499689A": {
@@ -13320,8 +13361,11 @@
   "version": 3
  },
  "INC-C6E05BE43A49": {
-  "display_summary": "",
-  "summary_paragraphs": [],
+  "display_summary": "Le site des médiathèques du Mans a été détourné et des courriels indésirables ont été envoyés à 169 destinataires.",
+  "summary_paragraphs": [
+   "Les médiathèques du Mans ont subi une cyberattaque qui a détourné leur site et entraîné l'envoi de courriels indésirables.",
+   "La municipalité indique qu'aucune fuite de données personnelles n'a été constatée."
+  ],
   "version": 3
  },
  "INC-C70C8FD06F4F": {
@@ -14151,8 +14195,11 @@
   "version": 3
  },
  "INC-D369EBB0A4C2": {
-  "display_summary": "",
-  "summary_paragraphs": [],
+  "display_summary": "Wonder e-card confirme une cyberattaque ayant entraîné la suspension temporaire de certains outils informatiques.",
+  "summary_paragraphs": [
+   "Wonder e-card confirme une cyberattaque et suspend temporairement certains outils informatiques pour sécuriser ses services.",
+   "Aucune fuite de données personnelles ni perte financière des clients n'est établie au 17 décembre 2026."
+  ],
   "version": 3
  },
  "INC-D3D1543EEC42": {
@@ -14529,8 +14576,11 @@
   "version": 3
  },
  "INC-D9B02B8BD71E": {
-  "display_summary": "",
-  "summary_paragraphs": [],
+  "display_summary": "Une intrusion a affecté les serveurs de GESBAC, prestataire informatique utilisé par 49 collectivités françaises.",
+  "summary_paragraphs": [
+   "Une intrusion a affecté les serveurs de GESBAC les 10 et 11 décembre 2026.",
+   "L'incident concerne 49 collectivités ; aucun vol de données n'a été constaté, mais une consultation par des tiers reste possible."
+  ],
   "version": 3
  },
  "INC-D9E27A4834F8": {
@@ -14902,11 +14952,8 @@
   "version": 3
  },
  "INC-DF2B31E804CB": {
-  "display_summary": "Saint-Lô Agglo serait concernée par l’incident de sécurité ayant touché son prestataire GESBAC.",
-  "summary_paragraphs": [
-   "Saint-Lô Agglo serait concernée par un incident de sécurité ayant touché son prestataire GESBAC Environnement.",
-   "L’intrusion des serveurs de GESBAC les 10 et 11 décembre 2026 est rapportée, mais l’exposition des données à Saint-Lô Agglo reste à confirmer."
-  ],
+  "display_summary": "Saint-Lô Agglo (via GESBAC)",
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-DF4C35B8AD85": {
@@ -16284,7 +16331,10 @@
  },
  "INC-F8D84BDA6AE7": {
   "display_summary": "Ledger : les commandes de ses clients en fuite après une cyberattaque",
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Un tiers non autorisé a accédé à un système de Yotpo, prestataire de Ledger, et des données conservées pour Ledger ont été récupérées.",
+   "Les données concernées comprennent noms, adresses e-mail, dates et identifiants de commande, ainsi que les produits achetés."
+  ],
   "version": 3
  },
  "INC-FA1476D826EC": {
