@@ -21,10 +21,9 @@
   "version": 3
  },
  "INC-0036E02176D5": {
-  "display_summary": "N0N revendique une cyberattaque impliquant Starcom, sans confirmation de Publicis Groupe.",
+  "display_summary": "Des cybercriminels menacent de divulguer des fichiers liés à Publicis Groupe après une revendication de piratage.",
   "summary_paragraphs": [
-   "Le groupe N0N revendique un piratage visant Publicis Groupe et impliquant son agence média Starcom.",
-   "N0N affirme détenir des données d'audience publicitaire et menace de les publier."
+   "Des cybercriminels menacent de divulguer des fichiers liés à Publicis Groupe après une revendication de cyberattaque."
   ],
   "version": 3
  },
@@ -516,19 +515,6 @@
  },
  "INC-066E7641301B": {
   "display_summary": "Des données personnelles d’automobilistes lyonnais ont été compromises lors d’une cyberattaque chez le prestataire du stationnement résidentiel.",
-  "sensitive_data": {
-   "types": [
-    {
-     "sources": [
-      "FRENCHBREACHES"
-     ],
-     "specifics": [],
-     "status": "unknown",
-     "value": "mots de passe"
-    }
-   ],
-   "vulnerable_people": false
-  },
   "summary_paragraphs": [
    "La Ville de Lyon confirme avoir été touchée par une intrusion informatique chez son prestataire chargé du stationnement résidentiel.",
    "Les données bancaires et financières ne sont pas concernées, et aucune diffusion ou utilisation frauduleuse n’est confirmée."
@@ -651,7 +637,10 @@
  },
  "INC-08C1D93A8C34": {
   "display_summary": "Super U : les achats des clients exposés après une cyberattaque mondiale",
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Coopérative U informe ses clients d'une possible fuite de données après une intrusion chez son prestataire Bazaarvoice.",
+   "Les données susceptibles d’avoir été exposées incluent les coordonnées des clients et le détail ainsi que le montant de leurs achats."
+  ],
   "version": 3
  },
  "INC-08D1726AE6C0": {
@@ -1401,10 +1390,10 @@
   "version": 3
  },
  "INC-12B53F26EE99": {
-  "display_summary": "Les données personnelles d’environ 31 000 clients de RailAway ont été dérobées après l’exploitation d’une faille chez un partenaire technologique.",
+  "display_summary": "RailAway confirme le vol de données de 31 000 clients.",
   "summary_paragraphs": [
-   "RailAway indique que l’exploitation d’une faille chez un partenaire technologique a permis de dérober les données de clients.",
-   "Environ 31 000 clients sont concernés ; les données dérobées comprennent notamment leurs noms, adresses et dates de naissance."
+   "RailAway a été victime d'une cyberattaque liée à l'exploitation d'une faille chez un partenaire technologique.",
+   "Le vol de données concerne 31 000 clients RailAway."
   ],
   "version": 3
  },
@@ -2638,8 +2627,11 @@
   "version": 3
  },
  "INC-26D9D1FBCCB3": {
-  "display_summary": "",
-  "summary_paragraphs": [],
+  "display_summary": "Deux groupes revendiquent des données de Charlie Crane Paris, sans confirmation officielle.",
+  "summary_paragraphs": [
+   "LunarisSec affirme avoir identifié une vulnérabilité chez Charlie Crane Paris et revendique le vol de données personnelles et commerciales.",
+   "Alduin revendique 8,9 Go de données et indique les avoir publiées ; le lien avec la première revendication n'est pas établi."
+  ],
   "version": 3
  },
  "INC-27866DDB3159": {
@@ -3163,7 +3155,7 @@
   "version": 3
  },
  "INC-2F8DCA492D37": {
-  "display_summary": "Un pirate affirme détenir les données de 1 919 clients de GR Pneus, sans confirmation indépendante.",
+  "display_summary": "Un pirate affirme détenir les données de 1 919 clients de GR Pneus.",
   "sensitive_data": {
    "types": [
     {
@@ -3173,13 +3165,20 @@
      "specifics": [],
      "status": "unknown",
      "value": "mots de passe"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "cartes de paiement"
     }
    ],
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Un pirate affirme détenir des données de 1 919 clients et des accès administrateur de GR Pneus ; l'incident n'est pas confirmé.",
-   "La revendication mentionne 1 641 commandes et 1 672 enregistrements relatifs aux paiements ; aucun vol de numéros complets de cartes n'est établi."
+   "Un pirate revendique une cyberattaque contre GR Pneus et affirme détenir les données de 1 919 clients."
   ],
   "version": 3
  },
@@ -4498,7 +4497,10 @@
  },
  "INC-43054D13092C": {
   "display_summary": "Alltricks : les achats des sportifs exposés après une cyberattaque chez son fournisseur",
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Un incident chez Bazaarvoice, prestataire d’Alltricks, a entraîné un accès non autorisé à certaines données personnelles de clients.",
+   "Les données concernées comprennent les adresses e-mail, références clients, villes, produits achetés, montants et dates des commandes."
+  ],
   "version": 3
  },
  "INC-431BA5227F27": {
@@ -4557,8 +4559,11 @@
   "version": 3
  },
  "INC-43E90BC9C3FC": {
-  "display_summary": "Equip-Land (via Arobases)",
-  "summary_paragraphs": [],
+  "display_summary": "Une revendication de fuite porte sur une base de données attribuée à Equip-Land.",
+  "summary_paragraphs": [
+   "Un individu utilisant le pseudonyme Chimera affirme avoir diffusé sur un forum cybercriminel une base de données appartenant à Equip-Land.",
+   "La revendication porte sur plus de 2,5 millions de lignes ; le nombre de personnes distinctes concernées n'est pas établi."
+  ],
   "version": 3
  },
  "INC-447AE4B3A871": {
@@ -4667,10 +4672,9 @@
   "version": 3
  },
  "INC-457A99FBF820": {
-  "display_summary": "27 sites internet utilisés par des abonnés de SUEZ sont indisponibles.",
+  "display_summary": "Une cyberattaque visant SUEZ a rendu indisponibles 27 sites d’eau.",
   "summary_paragraphs": [
-   "Une cyberattaque visant SUEZ a entraîné l’indisponibilité de 27 sites internet.",
-   "Aucune fuite de données personnelles liée à l’attaque n’a été publiquement confirmée au 26 décembre 2026."
+   "Une cyberattaque visant SUEZ a rendu 27 sites d’eau indisponibles."
   ],
   "version": 3
  },
@@ -6077,8 +6081,11 @@
   "version": 3
  },
  "INC-5A5FAA422E32": {
-  "display_summary": "Moselis (via Maileva)",
-  "summary_paragraphs": [],
+  "display_summary": "Moselis indique que des données personnelles traitées lors de ses envois postaux ont été concernées par un incident chez son prestataire Maileva.",
+  "summary_paragraphs": [
+   "Moselis indique que des informations personnelles traitées lors de ses envois postaux ont été concernées par un incident chez son prestataire.",
+   "Les informations concernées comprennent les données d’identité, les adresses postales et celles relatives aux envois de courrier."
+  ],
   "version": 3
  },
  "INC-5A6B90646229": {
@@ -7456,7 +7463,7 @@
   "version": 3
  },
  "INC-6EBDF4360137": {
-  "display_summary": "",
+  "display_summary": "Cegedim confirme une exfiltration de données liée à une application de son prestataire Ivanti.",
   "sensitive_data": {
    "types": [
     {
@@ -8684,7 +8691,10 @@
  },
  "INC-80AAE3A755AE": {
   "display_summary": "L’office de tourisme d’Auxerre alerte 30 000 personnes après une cyberattaque",
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Une cyberattaque visant un prestataire de l’Office de tourisme de l’Auxerrois a entraîné une fuite de données.",
+   "Environ 2 000 adresses e-mail auraient été récupérées, et certaines servent déjà à envoyer des messages frauduleux."
+  ],
   "version": 3
  },
  "INC-811D64816D28": {
@@ -9202,7 +9212,10 @@
  },
  "INC-888568CD87E5": {
   "display_summary": "YouVape victime d’une cyberattaque : les coordonnées de ses clients en fuite",
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "You Vape confirme un incident de sécurité avec accès non autorisé à un outil interne et consultation de données clients.",
+   "L’accès a été détecté et bloqué le jour même ; You Vape indique avoir corrigé la faille et renforcé les contrôles d’accès."
+  ],
   "version": 3
  },
  "INC-88C00BEE687A": {
@@ -9332,7 +9345,7 @@
   "version": 3
  },
  "INC-8AB57E673A86": {
-  "display_summary": "",
+  "display_summary": "Qilin revendique le vol de 2 To de données appartenant à Globecast, sans confirmation indépendante.",
   "sensitive_data": {
    "types": [
     {
@@ -9346,7 +9359,10 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Qilin revendique détenir 2 To de données appartenant à Globecast, mais l'intrusion n'est pas confirmée.",
+   "Les aperçus publiés semblent contenir des données personnelles, des documents commerciaux et des informations sur les infrastructures."
+  ],
   "version": 3
  },
  "INC-8B3F7078B9CD": {
@@ -9379,10 +9395,9 @@
   "version": 3
  },
  "INC-8BFD3186C40C": {
-  "display_summary": "Vexy revendique détenir 5,66 Gio de données attribuées à Regard Caméra, sans confirmation indépendante.",
+  "display_summary": "Des cybercriminels revendiquent une cyberattaque contre Regard Caméra.",
   "summary_paragraphs": [
-   "Le groupe Vexy a ajouté Regard Caméra à sa liste de victimes présumées, sans confirmation de l'association.",
-   "Vexy affirme détenir 5,66 Gio de données attribuées à l'association ; le volume n'a pas été vérifié indépendamment."
+   "Des cybercriminels revendiquent une cyberattaque contre Regard Caméra."
   ],
   "version": 3
  },
@@ -10316,7 +10331,7 @@
   "version": 3
  },
  "INC-9B30018FED92": {
-  "display_summary": "Un accès non autorisé chez Extenso a exposé des données personnelles d’usagers du stationnement résidentiel.",
+  "display_summary": "Une filiale de Flowbird piratée : les automobilistes de plusieurs villes touchés",
   "sensitive_data": {
    "types": [
     {
@@ -10338,10 +10353,7 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [
-   "Un accès non autorisé aux données personnelles d’usagers a eu lieu chez le prestataire Extenso de la Ville de Versailles.",
-   "Les données exposées pour les usagers concernés comprennent leurs noms, adresses, coordonnées et secteurs de stationnement résidentiel."
-  ],
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-9B7B6F1DF9AE": {
@@ -11989,8 +12001,11 @@
   "version": 3
  },
  "INC-B43350C25750": {
-  "display_summary": "Mon Aspiration Centrale (via Arobases)",
-  "summary_paragraphs": [],
+  "display_summary": "Une revendication porte sur la diffusion de données du site Mon Aspiration Centrale via le piratage d’Arobases.",
+  "summary_paragraphs": [
+   "Un individu affirme avoir diffusé la base de données du site Mon Aspiration Centrale sur un forum cybercriminel.",
+   "La revendication porte sur 1 651 471 lignes et 328 Mo de données ; le nombre de personnes concernées reste inconnu."
+  ],
   "version": 3
  },
  "INC-B447ABA23653": {
@@ -12036,8 +12051,11 @@
   "version": 3
  },
  "INC-B4AFA04F0A25": {
-  "display_summary": "",
-  "summary_paragraphs": [],
+  "display_summary": "Nalo confirme un accès non autorisé à un formulaire de contact et une fuite de données personnelles.",
+  "summary_paragraphs": [
+   "Nalo confirme qu'un accès non autorisé à un formulaire de contact a entraîné une fuite de données personnelles.",
+   "Les données potentiellement récupérées comprennent les noms, prénoms et adresses e-mail."
+  ],
   "version": 3
  },
  "INC-B4EF3C2804B1": {
@@ -13585,8 +13603,11 @@
   "version": 3
  },
  "INC-CB0EC5C4BDE6": {
-  "display_summary": "Soie Royale (via Arobases)",
-  "summary_paragraphs": [],
+  "display_summary": "Une revendication fait état de données de clients de Soie Royale potentiellement divulguées.",
+  "summary_paragraphs": [
+   "Un individu affirme avoir diffusé sur un forum cybercriminel une base de données appartenant au site Soie Royale.",
+   "La revendication inclut notamment 11 410 adresses e-mail et 10 619 numéros de téléphone ; le nombre exact de personnes distinctes reste inconnu."
+  ],
   "version": 3
  },
  "INC-CB11202FCAB2": {
@@ -14512,35 +14533,6 @@
   "summary_paragraphs": [],
   "version": 3
  },
- "INC-D9E0F5221401": {
-  "display_summary": "Sécuritest nommé dans une publication revendiquant une fuite contenant mots de passe, paramètres d'accès distants et IBAN.",
-  "sensitive_data": {
-   "types": [
-    {
-     "sources": [
-      "CYBERATTAQUE_ORG"
-     ],
-     "specifics": [],
-     "status": "confirmed",
-     "value": "mots de passe"
-    },
-    {
-     "sources": [
-      "CYBERATTAQUE_ORG"
-     ],
-     "specifics": [],
-     "status": "unknown",
-     "value": "données bancaires"
-    }
-   ],
-   "vulnerable_people": false
-  },
-  "summary_paragraphs": [
-   "Des mots de passe lisibles, des paramètres de connexion distante et des coordonnées bancaires apparaissent dans les échantillons d’une fuite attribuée à SGS.",
-   "Une table de 1 000 entrées rassemble des codes de centres, des identifiants, des mots de passe et des paramètres techniques."
-  ],
-  "version": 3
- },
  "INC-D9E27A4834F8": {
   "display_summary": "Aqua-Store : les données clients et historiques de commandes volés après une cyberattaque",
   "summary_paragraphs": [
@@ -14682,8 +14674,32 @@
   "version": 3
  },
  "INC-DC44BD091E3A": {
-  "display_summary": "",
-  "summary_paragraphs": [],
+  "display_summary": "Sécuritest nommé dans une publication revendiquant une fuite contenant mots de passe, paramètres d'accès distants et IBAN.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "confirmed",
+     "value": "mots de passe"
+    },
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Des mots de passe lisibles, des paramètres de connexion distante et des coordonnées bancaires apparaissent dans les échantillons d’une fuite attribuée à SGS.",
+   "Une table de 1 000 entrées rassemble des codes de centres, des identifiants, des mots de passe et des paramètres techniques."
+  ],
   "version": 3
  },
  "INC-DC8AC46291C7": {
@@ -16565,8 +16581,11 @@
   "version": 3
  },
  "INC-FEFCE24C0BDF": {
-  "display_summary": "",
-  "summary_paragraphs": [],
+  "display_summary": "DomiFa reconnaît une rupture de confidentialité de données personnelles de ses utilisateurs et des personnes domiciliées.",
+  "summary_paragraphs": [
+   "Un incident informatique visant DomiFa a entraîné une rupture de confidentialité des données personnelles de ses utilisateurs et des personnes domiciliées.",
+   "Les informations concernées incluent des données d’identité, de contact, sociales et relatives aux ayants droit."
+  ],
   "version": 3
  },
  "INC-FF05712F8905": {
