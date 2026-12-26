@@ -709,7 +709,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "La page de paiement de FlexiSpot a été compromise et du code malveillant a été supprimé.",
+  "summary": "La page de paiement de FlexiSpot a été compromise et des données personnelles et bancaires pourraient avoir été accessibles.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -1344,7 +1344,7 @@
    "FRENCHBREACHES",
    "RANSOMWARE_LIVE"
   ],
-  "summary": "Vexy revendique détenir 5,66 Gio de données attribuées à Regard Caméra.",
+  "summary": "Vexy revendique détenir 5,66 Gio de données attribuées à Regard Caméra, sans confirmation indépendante.",
   "threat": "Ransomware",
   "threat_status": {
    "status": "reported"
@@ -2947,7 +2947,7 @@
    "confidence": 0.7,
    "evidence": "IKEA France : Fondé en Suède en 1943, IKEA est l’un des plus grands distributeurs de meubles et d’équipements pour la maison au monde.",
    "evidence_url": "https://www.cyberattaque.org/ikea-une-cyberattaque-mondiale-menace-les-donnees-de-ses-clients/",
-   "reason": "SAME_BRAND_OTHER_COUNTRY",
+   "reason": "SAME_ORGANISATION",
    "status": "inferred"
   },
   "source_links": [
@@ -3221,7 +3221,7 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Des fichiers clients de Renault Retail Group ont été accessibles à un tiers non autorisé après une cyberattaque chez un prestataire.",
+  "summary": "Renault : les plaques d’immatriculation de ses clients exposées après une cyberattaque",
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
@@ -5345,7 +5345,7 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Une fuite de données concernant le tunnel du Grand-Saint-Bernard a été revendiquée par le groupe Ven0m.",
+  "summary": "Tunnel du Grand-Saint-Bernard : les données sensibles de la salle de commande exposées après une cyberattaque",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "reported"
@@ -5940,7 +5940,7 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "E.Leclerc confirme un accès non autorisé à une base contenant des données personnelles associées aux cartes de fidélité.",
+  "summary": "E.Leclerc : les données des cartes de fidélité dérobées lors d’une nouvelle cyberattaque",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -6813,7 +6813,7 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Une base attribuée à Texinfine expose près de 28 000 comptes clients.",
+  "summary": "Laboratoires Texinfine : près de 28 000 comptes clients en fuite après une cyberattaque",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "reported"
@@ -7370,13 +7370,16 @@
   "org": "Ledger",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/ledger-via-yotpo-mxsb4ckmw70raql10fs",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Commerce / Distribution"
+   ],
+   "evidence": "Ledger est l’un des leaders mondiaux de la sécurisation des cryptoactifs",
+   "evidence_url": "https://www.cyberattaque.org/ledger-les-commandes-de-ses-clients-en-fuite-apres-une-cyberattaque/",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -7394,7 +7397,7 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Des données personnelles et de commande de clients Ledger ont été dérobées chez son prestataire Yotpo.",
+  "summary": "Ledger : les commandes de ses clients en fuite après une cyberattaque",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -7440,7 +7443,7 @@
   "date": "2026-12-17",
   "high_sensitivity_data_exposed": false,
   "id": "INC-ECF9F7EB7877",
-  "location": "France métropolitaine",
+  "location": "La Réunion",
   "org": "AlphaTango",
   "organisation_links": [],
   "personal_data_exposed": true,
@@ -7467,6 +7470,21 @@
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/alphatango-dgac-mxrubt1lq6xxd4sfzd"
+   },
+   {
+    "label": "universfreebox.com",
+    "source": "VEILLE_LLM",
+    "url": "https://www.universfreebox.com/article/603311/des-pilotes-de-drones-reunionnais-concernes-par-une-cyberattaque"
+   },
+   {
+    "label": "piratage.fr",
+    "source": "VEILLE_LLM",
+    "url": "https://www.piratage.fr/incidents/dgac-alphatango-decembre-2026"
+   },
+   {
+    "label": "leparisien.fr",
+    "source": "VEILLE_LLM",
+    "url": "https://www.leparisien.fr/high-tech/le-site-internet-alphatango-repertoire-des-drones-en-france-vise-par-une-cyberattaque-23-12-2026-M2QM3ZSWWBBUZFHGJ223CMQWB4.php"
    }
   ],
   "sources": [
@@ -7474,7 +7492,7 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Un pirate revendique la récupération de données issues d’AlphaTango.",
+  "summary": "AlphaTango : un pirate revendique la fuite de 1,7 million de données liées aux drones français",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -7976,46 +7994,6 @@
   }
  },
  {
-  "admission": "CANDIDATE",
-  "admission_reason": "La DSAC confirme le 21 décembre 2026 une cyberattaque contre AlphaTango et l’extraction de données personnelles. Univers Freebox, citant Clicanoo, rapporte que des télépilotes réunionnais sont concernés et que le média local a consulté le courriel d’information de la DSAC. L’article d’origine n’a pas pu être ouvert et aucun décompte réunionnais n’est publié.",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-17",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-7E3C9625C64B",
-  "location": "La Réunion",
-  "org": "AlphaTango (DGAC) / télépilotes à La Réunion",
-  "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Administration / Collectivité",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Administration / Collectivité",
-   "evidence_url": "https://www.universfreebox.com/article/603311/des-pilotes-de-drones-reunionnais-concernes-par-une-cyberattaque",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "universfreebox.com",
-    "source": "VEILLE_LLM",
-    "url": "https://www.universfreebox.com/article/603311/des-pilotes-de-drones-reunionnais-concernes-par-une-cyberattaque"
-   },
-   {
-    "label": "piratage.fr",
-    "source": "VEILLE_LLM",
-    "url": "https://www.piratage.fr/incidents/dgac-alphatango-decembre-2026"
-   }
-  ],
-  "sources": [
-   "VEILLE_LLM"
-  ],
-  "summary": "",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-17",
@@ -8455,10 +8433,10 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Ultra Premium Direct confirme un accès non autorisé à un outil interne ayant permis la consultation de données personnelles.",
+  "summary": "Ultra Premium Direct : deuxième fuite de données clients en moins de quatre mois",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "confirmed"
   }
  },
  {
@@ -9548,7 +9526,7 @@
    "FRENCHBREACHES",
    "RANSOMWARE_LIVE"
   ],
-  "summary": "WhiteArmor revendique une cyberattaque contre Ardian et diffuse des échantillons de données.",
+  "summary": "Ardian : des dossiers d’investissement et des documents financiers confidentiels en fuite",
   "threat": "Ransomware",
   "threat_status": {
    "status": "claimed"
@@ -10361,7 +10339,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Un tiers non autorisé a accédé à l’infrastructure du prestataire e-Liberty, utilisé pour les forfaits des Saisies.",
+  "summary": "Les Saisies (via e-Liberty)",
   "threat": "Inconnu",
   "threat_status": {
    "status": "unknown"
@@ -10735,7 +10713,7 @@
    "FRENCHBREACHES"
   ],
   "summary": "SNCF : les coordonnées bancaires des cheminots exposées après le piratage de leur logiciel de notes de frais",
-  "threat": "Intrusion",
+  "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
   }
@@ -11543,10 +11521,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
-  "threat": "Inconnu",
+  "summary": "Des données personnelles de clients d’Aqua-Techniques auraient été consultées ou copiées après un accès non autorisé chez un prestataire informatique.",
+  "threat": "Intrusion",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -11577,7 +11555,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Ledger signale une faille cryptographique susceptible d’affecter certaines applications de ses portefeuilles.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -11685,10 +11663,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
-  "threat": "Inconnu",
+  "summary": "Lighthouse confirme le vol de données personnelles de voyageurs après une intrusion dans ses systèmes.",
+  "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -11889,11 +11867,11 @@
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/vestiaire-collective-mxj3nbllk09z99in1m",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.8,
+   "evidence": "Vestiaire Collective, l’un des principaux acteurs internationaux de la revente d’articles de luxe de seconde main",
+   "evidence_url": "https://www.cyberattaque.org/vestiaire-collective-victime-dune-cyberattaque-les-donnees-personnelles-de-ses-clients-compromises/",
+   "reason": "SEMANTIC_ACTIVITY_MATCH",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -13883,7 +13861,7 @@
   "date": "2026-12-05",
   "high_sensitivity_data_exposed": false,
   "id": "INC-FCD7029D1240",
-  "location": "France métropolitaine",
+  "location": "La Réunion",
   "org": "La Boîte à Pizza",
   "organisation_links": [],
   "personal_data_exposed": true,
@@ -13908,6 +13886,16 @@
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/la-bo-te-pizza-mxanzds5c9knyusgklt"
+   },
+   {
+    "label": "fuitesinfos.fr",
+    "source": "VEILLE_LLM",
+    "url": "https://fuitesinfos.fr/article/2026-12-05-la-boite-a-pizza"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "VEILLE_LLM",
+    "url": "https://frenchbreaches.com/alertes/la-boite-a-pizza-fuite-donnees-piratage-arobases-mxanzds5c9knyusgklt"
    }
   ],
   "sources": [
@@ -13917,7 +13905,7 @@
   "summary": "La Boîte à Pizza : 21 000 commandes diffusées par un hacker",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "reported"
   }
  },
  {
@@ -14227,51 +14215,6 @@
    "FRENCHBREACHES"
   ],
   "summary": "Toys Shopping (via Arobases)",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "CANDIDATE",
-  "admission_reason": "Cyberattaque.org et Fuites Infos indiquent avoir analysé le fichier diffusé par Chimera le 5 décembre 2026 et y avoir identifié des commandes rattachées à 27 restaurants, dont celui de Saint-Denis de La Réunion. Le périmètre réunionnais est donc explicitement documenté, mais La Boîte à Pizza n’a pas confirmé publiquement l’incident, la provenance exacte du fichier ni son intégrité complète.",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-05",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-29083F9BE595",
-  "location": "La Réunion",
-  "org": "La Boîte à Pizza — Saint-Denis de La Réunion",
-  "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce / Distribution",
-   "evidence_url": "https://www.cyberattaque.org/la-boite-a-pizza-21-000-commandes-diffusees-par-un-hacker/",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "VEILLE_LLM",
-    "url": "https://www.cyberattaque.org/la-boite-a-pizza-21-000-commandes-diffusees-par-un-hacker/"
-   },
-   {
-    "label": "fuitesinfos.fr",
-    "source": "VEILLE_LLM",
-    "url": "https://fuitesinfos.fr/article/2026-12-05-la-boite-a-pizza"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "VEILLE_LLM",
-    "url": "https://frenchbreaches.com/alertes/la-boite-a-pizza-fuite-donnees-piratage-arobases-mxanzds5c9knyusgklt"
-   }
-  ],
-  "sources": [
-   "VEILLE_LLM"
-  ],
-  "summary": "",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "reported"

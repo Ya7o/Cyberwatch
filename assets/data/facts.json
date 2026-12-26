@@ -466,10 +466,10 @@
   "version": 3
  },
  "INC-04B8F2684BFF": {
-  "display_summary": "WhiteArmor revendique une cyberattaque contre Ardian et diffuse des échantillons de données.",
+  "display_summary": "Ardian : des dossiers d’investissement et des documents financiers confidentiels en fuite",
   "summary_paragraphs": [
-   "WhiteArmor a revendiqué une cyberattaque contre Ardian et a déjà diffusé plusieurs échantillons de données.",
-   "Ardian n’a pas officiellement confirmé l’incident, selon l’article."
+   "Ardian confirme un incident de cybersécurité ayant affecté plusieurs de ses systèmes internes.",
+   "Le vol des 581 Go de données revendiqués reste à confirmer."
   ],
   "version": 3
  },
@@ -1758,11 +1758,8 @@
   "version": 3
  },
  "INC-1892ECD67AA5": {
-  "display_summary": "E.Leclerc confirme un accès non autorisé à une base contenant des données personnelles associées aux cartes de fidélité.",
-  "summary_paragraphs": [
-   "E.Leclerc indique qu’un accès non autorisé à une base de données de clients a été identifié le 18 décembre 2026.",
-   "Les données compromises comprennent notamment les identités, coordonnées, dates de naissance et numéros de cartes de fidélité."
-  ],
+  "display_summary": "E.Leclerc : les données des cartes de fidélité dérobées lors d’une nouvelle cyberattaque",
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-18AE34BE063A": {
@@ -1933,7 +1930,10 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Un accès non autorisé chez Medius a touché des données de plusieurs entreprises clientes, dont la SNCF.",
+   "Selon la notification de SNCF Optim’services, noms, coordonnées, matricules, IBAN et BIC ont potentiellement été exposés."
+  ],
   "version": 3
  },
  "INC-1B274FA275AE": {
@@ -2511,7 +2511,7 @@
   "version": 3
  },
  "INC-246BC1C70AE8": {
-  "display_summary": "Ultra Premium Direct confirme un accès non autorisé à un outil interne ayant permis la consultation de données personnelles.",
+  "display_summary": "Ultra Premium Direct : deuxième fuite de données clients en moins de quatre mois",
   "sensitive_data": {
    "types": [
     {
@@ -2525,9 +2525,7 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [
-   "Ultra Premium Direct a détecté un accès non autorisé à un outil interne, qui a permis la consultation de données personnelles."
-  ],
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-246FF33C81FC": {
@@ -2718,24 +2716,6 @@
   ],
   "version": 3
  },
- "INC-28E45E300CB9": {
-  "display_summary": "",
-  "regional_watch": [
-   {
-    "acteur": "Non identifié",
-    "admission_reason": "Aucune preuve publique d'une origine cyber.",
-    "impact_connu": "Une administrée a appris que son dossier numérique de renouvellement de passeport et de carte d’identité, déposé plusieurs mois auparavant et présenté comme archivé, était introuvable ; elle a dû recommencer ses démarches.",
-    "localisation": "Saint-Leu",
-    "score": 15,
-    "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
-    "statut": "Incident de donnée numérique signalé ; origine cyber non démontrée"
-   }
-  ],
-  "summary_paragraphs": [
-   "Signal faible concernant la disponibilité ou l’intégrité d’une donnée administrative numérique. Aucun élément public ne démontre une cyberattaque."
-  ],
-  "version": 3
- },
  "INC-28FC1E063509": {
   "display_summary": "Arobases confirme un accès non autorisé à son serveur de sauvegarde entre le 29 octobre et le 1er novembre 2026.",
   "sensitive_data": {
@@ -2762,24 +2742,6 @@
   "summary_paragraphs": [
    "Un pirate affirme avoir récupéré et diffusé gratuitement les informations de 9 537 personnes, fichier d’environ 3 Mo publié le 29 septembre 2026.",
    "Les échantillons montrent noms, prénoms, dates de naissance et informations relatives à des rendez‑vous et séances d’optique."
-  ],
-  "version": 3
- },
- "INC-29083F9BE595": {
-  "display_summary": "",
-  "regional_watch": [
-   {
-    "acteur": "Chimera (revendiqué, non confirmé)",
-    "admission_reason": "Cyberattaque.org et Fuites Infos indiquent avoir analysé le fichier diffusé par Chimera le 5 décembre 2026 et y avoir identifié des commandes rattachées à 27 restaurants, dont celui de Saint-Denis de La Réunion. Le périmètre réunionnais est donc explicitement documenté, mais La Boîte à Pizza n’a pas confirmé publiquement l’incident, la provenance exacte du fichier ni son intégrité complète.",
-    "impact_connu": "L’archive attribuée au site laboiteapizza.com comprendrait 21 707 enregistrements de commandes nationales, avec noms, coordonnées, adresses postales et de livraison, historique de commandes, restaurant, montant, moyen de paiement et adresse IP. Cyberattaque.org indique que le restaurant de Saint-Denis de La Réunion figure dans le fichier, sans publier le nombre d’enregistrements locaux ni établir que les 969 commandes comportant un code d’accès concernent La Réunion. Aucun mot de passe ni numéro de carte bancaire n’a été identifié dans les fichiers analysés.",
-    "localisation": "Saint-Denis (restaurant cité dans la base attribuée)",
-    "score": 70,
-    "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
-    "statut": "Fuite revendiquée et archive analysée par plusieurs sources spécialisées ; incident non confirmé par l’enseigne et volume réunionnais non publié"
-   }
-  ],
-  "summary_paragraphs": [
-   "Le 5 décembre 2026, Chimera a diffusé une archive attribuée au site de commande de La Boîte à Pizza. Cyberattaque.org et Fuites Infos disent avoir analysé le fichier et identifié des commandes liées à 27 restaurants, dont Saint-Denis de La Réunion, ce qui établit un signal territorial explicite au-delà de la simple présence commerciale de l’enseigne. L’enseigne n’a toutefois pas confirmé l’incident, la provenance exacte ou l’intégrité complète de la base ; le volume de clients réunionnais et la présence éventuelle de codes d’accès locaux ne sont pas publics. Le dossier est donc admis en CANDIDATE."
   ],
   "version": 3
  },
@@ -3013,7 +2975,10 @@
  },
  "INC-2DA3198BC93B": {
   "display_summary": "Ordre de Malte : les dossiers de recrutement en fuite après une cyberattaque",
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Un individu non autorisé a exploité une faille de Flatchr, donnant accès à des fiches de candidats de l’Ordre de Malte France.",
+   "Les informations potentiellement compromises comprennent des coordonnées et des informations professionnelles ; le nombre de candidats concernés reste inconnu."
+  ],
   "version": 3
  },
  "INC-2DB21E269519": {
@@ -3225,7 +3190,10 @@
  },
  "INC-31134A47A850": {
   "display_summary": "Vestiaire Collective victime d’une cyberattaque : les données personnelles de ses clients compromises",
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Vestiaire Collective a détecté un accès non autorisé à un environnement de test contenant une partie des coordonnées de ses clients.",
+   "Les données concernées comprennent les noms, prénoms, adresses e-mail et noms d'utilisateur ; mots de passe et données de paiement exclus."
+  ],
   "version": 3
  },
  "INC-3139AFB2614E": {
@@ -4457,8 +4425,8 @@
   "regional_watch": [
    {
     "acteur": "Inconnu",
-    "admission_reason": "Impact opérationnel territorial documenté à Mayotte à la suite d’un incident de sécurité informatique national ; aucune compromission locale, exploitation des vulnérabilités ou fuite de données démontrée. À confirmer.",
-    "impact_connu": "Le 22 octobre, indisponibilité de cssm.fr et de démarches en ligne (caf.fr, ameli.fr, urssaf.fr) ainsi que des lignes téléphoniques de la CSSM ; accueils physiques maintenus. Rétablissement des services en ligne annoncé le 26 octobre. Impact local lié à un incident national, sans preuve d’attaque directe de la CSSM.",
+    "admission_reason": "Impact opérationnel territorial documenté à Mayotte à la suite d’un incident de sécurité informatique national. Info976 rapporte que la CSSM a annoncé la correction de la vulnérabilité et la sécurisation des accès. Aucune source ne démontre de compromission locale ni d’exploitation effective ; rien n’indique que des données personnelles aient été touchées.",
+    "impact_connu": "Le 22 octobre, indisponibilité de cssm.fr et de démarches en ligne (caf.fr, ameli.fr, urssaf.fr) ainsi que des lignes téléphoniques de la CSSM ; accueils physiques maintenus. Rétablissement des services en ligne annoncé le 26 octobre. Impact local lié à un incident national, sans preuve d’attaque directe de la CSSM. Info976 précise le 26 octobre, en citant la CSSM, que des mesures ont été prises pour corriger la vulnérabilité et sécuriser les accès.",
     "localisation": "Mayotte",
     "score": 45,
     "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
@@ -4466,7 +4434,7 @@
    }
   ],
   "summary_paragraphs": [
-   "À confirmer — perturbation réelle des services numériques et téléphoniques de la CSSM à Mayotte, attribuée dans sa communication à un incident de sécurité informatique détecté au niveau national. Le lien technique direct avec les vulnérabilités évoquées dans la presse n’est pas établi et aucune compromission locale n’est démontrée."
+   "À confirmer — perturbation réelle des services numériques et téléphoniques de la CSSM à Mayotte, attribuée dans sa communication à un incident de sécurité informatique détecté au niveau national. Le lien technique direct avec les vulnérabilités évoquées dans la presse n’est pas établi et aucune compromission locale n’est démontrée. Info976 rapporte le 26 octobre l’annonce de mesures de correction et de sécurisation, sans établir l’exploitation effective d’une faille ni une attaque directe contre la CSSM."
   ],
   "version": 3
  },
@@ -4739,7 +4707,10 @@
  },
  "INC-45BE8674D229": {
   "display_summary": "La ville de Gravelines confirme le vol de données personnelles d’usagers de huit services municipaux.",
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "La ville de Gravelines confirme le vol de données personnelles lié à une cyberattaque visant son prestataire de billetterie en ligne.",
+   "Les noms, prénoms et adresses postales des usagers ont été dérobés ; le nombre de personnes touchées n'a pas été communiqué."
+  ],
   "version": 3
  },
  "INC-45C1E638A824": {
@@ -4967,8 +4938,11 @@
   "version": 3
  },
  "INC-4B678427FED2": {
-  "display_summary": "La page de paiement de FlexiSpot a été compromise et du code malveillant a été supprimé.",
-  "summary_paragraphs": [],
+  "display_summary": "La page de paiement de FlexiSpot a été compromise et des données personnelles et bancaires pourraient avoir été accessibles.",
+  "summary_paragraphs": [
+   "FlexiSpot a détecté une modification non autorisée de la configuration de sa page de paiement en ligne française.",
+   "Des données personnelles et bancaires, dont le cryptogramme, pourraient avoir été compromises."
+  ],
   "version": 3
  },
  "INC-4B90FDB3D935": {
@@ -5163,7 +5137,10 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Le site officiel de La Ciotat a été défiguré et une revendication de cyberattaque a visé la municipalité.",
+   "Un cybercriminel a affirmé avoir récupéré plus de 11 Go de données."
+  ],
   "version": 3
  },
  "INC-4E02DCEE8F88": {
@@ -5941,6 +5918,24 @@
   ],
   "version": 3
  },
+ "INC-5780EC5562CC": {
+  "display_summary": "",
+  "regional_watch": [
+   {
+    "acteur": "Non identifié",
+    "admission_reason": "La Ville de Saint-Paul annonce officiellement le 15 octobre 2026 un incident technique affectant son système informatique et perturbant des services municipaux. Les équipes recherchent l’origine de l’incident. Aucune source publique lue ne démontre une origine malveillante ni une panne matérielle ; CANDIDATE à confirmer.",
+    "impact_connu": "Certains services municipaux sont temporairement indisponibles. La Ville indique que les équipes techniques recherchent la cause et travaillent au rétablissement. Les services précisément concernés et l’ampleur de l’incident ne sont pas publiés dans le communiqué.",
+    "localisation": "Saint-Paul",
+    "score": 35,
+    "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
+    "statut": "Incident informatique annoncé par la Ville ; origine et date de rétablissement non précisées"
+   }
+  ],
+  "summary_paragraphs": [
+   "Le 15 octobre 2026, la Ville de Saint-Paul publie un avis d’incident informatique en cours, reproduit sous sa signature par Zinfos974. La date retenue est celle du signalement public, faute de date de début plus précise. Le diagnostic était en cours ; ni cyberattaque ni cause matérielle ne sont établies. Signal à confirmer."
+  ],
+  "version": 3
+ },
  "INC-581A4963FAE4": {
   "display_summary": "Mixpanel confirme une nouvelle cyberattaque liée à l'exploitation d'une vulnérabilité dans son infrastructure.",
   "summary_paragraphs": [],
@@ -6668,7 +6663,7 @@
   "version": 3
  },
  "INC-62F2B2DC8741": {
-  "display_summary": "Une base attribuée à Texinfine expose près de 28 000 comptes clients.",
+  "display_summary": "Laboratoires Texinfine : près de 28 000 comptes clients en fuite après une cyberattaque",
   "sensitive_data": {
    "types": [
     {
@@ -6683,8 +6678,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Une base de données attribuée aux laboratoires Texinfine a été diffusée par le hacker Chimera.",
-   "L’analyse a recensé 27 591 comptes utilisateurs et des données de facturation couvrant septembre 2019 à octobre 2026."
+   "Un pirate affirme avoir publié des bases de données provenant du site d’ICP-Texinfine.",
+   "La fuite et son lien avec le piratage d’Arobases restent à confirmer indépendamment."
   ],
   "version": 3
  },
@@ -6741,8 +6736,11 @@
   "version": 3
  },
  "INC-64010BBAE0A5": {
-  "display_summary": "",
-  "summary_paragraphs": [],
+  "display_summary": "Lighthouse confirme le vol de données personnelles de voyageurs après une intrusion dans ses systèmes.",
+  "summary_paragraphs": [
+   "Un individu a accédé aux systèmes de Lighthouse le 7 décembre en utilisant la session d’un hôtel dont l’ordinateur avait été compromis.",
+   "Les données dérobées comprennent les noms, numéros de téléphone, adresses e-mail et dates de séjour des voyageurs."
+  ],
   "version": 3
  },
  "INC-6458E2DBB4B1": {
@@ -6942,7 +6940,7 @@
   "version": 3
  },
  "INC-66CCF4DB9086": {
-  "display_summary": "Un tiers non autorisé a accédé à l’infrastructure du prestataire e-Liberty, utilisé pour les forfaits des Saisies.",
+  "display_summary": "Les Saisies (via e-Liberty)",
   "sensitive_data": {
    "types": [
     {
@@ -6956,10 +6954,7 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [
-   "Un tiers non autorisé a accédé à l’infrastructure informatique d’e-Liberty, prestataire des Saisies pour la vente de forfaits.",
-   "La copie de données personnelles reste possible, mais l’exfiltration effective n’est pas établie."
-  ],
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-673354204E98": {
@@ -8479,26 +8474,8 @@
   ],
   "version": 3
  },
- "INC-7E3C9625C64B": {
-  "display_summary": "",
-  "regional_watch": [
-   {
-    "acteur": "BoredBadKids (revendication, attribution non confirmée)",
-    "admission_reason": "La DSAC confirme le 21 décembre 2026 une cyberattaque contre AlphaTango et l’extraction de données personnelles. Univers Freebox, citant Clicanoo, rapporte que des télépilotes réunionnais sont concernés et que le média local a consulté le courriel d’information de la DSAC. L’article d’origine n’a pas pu être ouvert et aucun décompte réunionnais n’est publié.",
-    "impact_connu": "Identités, coordonnées, caractéristiques des aéronefs et déclarations de vol ont pu être exposées. L’accès au portail a été coupé. Le volume de 1,7 million d’enregistrements est annoncé par le pirate et n’est pas vérifié.",
-    "localisation": "La Réunion (télépilotes inscrits ; nombre non publié)",
-    "score": 70,
-    "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
-    "statut": "Cyberattaque et extraction de données confirmées au niveau national ; périmètre réunionnais à confirmer"
-   }
-  ],
-  "summary_paragraphs": [
-   "AlphaTango, le portail de l’État où s’enregistrent les exploitants de drones, a subi une cyberattaque révélée le 17 décembre 2026 et confirmée le 21. La presse locale, reprise par Univers Freebox, signale des télépilotes réunionnais parmi les utilisateurs concernés, sans en donner le nombre."
-  ],
-  "version": 3
- },
  "INC-7E5642BA09EE": {
-  "display_summary": "Des fichiers clients de Renault Retail Group ont été accessibles à un tiers non autorisé après une cyberattaque chez un prestataire.",
+  "display_summary": "Renault : les plaques d’immatriculation de ses clients exposées après une cyberattaque",
   "sensitive_data": {
    "types": [
     {
@@ -8513,8 +8490,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Un tiers non autorisé a accédé à des fichiers clients de Renault Retail Group après une cyberattaque chez l’un de ses prestataires informatiques.",
-   "Les informations potentiellement compromises comprennent notamment les noms, coordonnées, immatriculations et le suivi des demandes des clients."
+   "Un incident chez un prestataire de Renault Retail Group a permis à un tiers non autorisé d’accéder à des fichiers contenant des données personnelles.",
+   "Les données susceptibles d’avoir été exposées comprennent notamment les noms, coordonnées, plaques d’immatriculation et informations sur les demandes clients."
   ],
   "version": 3
  },
@@ -8657,7 +8634,7 @@
    {
     "acteur": "Fonctionnaire de police mise en cause (faits allégués, identité non publiée)",
     "admission_reason": "Le parquet de Saint-Denis confirme une enquête pour détournement de finalité de fichier et corruption, mais les consultations et transmissions alléguées ne sont pas établies publiquement à ce stade.",
-    "impact_connu": "Une fonctionnaire est soupçonnée d'avoir consulté des informations sur des personnes et transmis ou vendu des documents et renseignements confidentiels issus de fichiers policiers. Les fichiers concernés, la période, le nombre de personnes et la réalité des transmissions ne sont pas établis publiquement.",
+    "impact_connu": "Une fonctionnaire est soupçonnée d'avoir consulté des informations sur des personnes et transmis ou vendu des documents et renseignements confidentiels issus de fichiers policiers. Les fichiers concernés, la période, le nombre de personnes et la réalité des transmissions ne sont pas établis publiquement. Zinfos974 rapporte le 1er octobre des perquisitions et des investigations visant à vérifier la matérialité et l’étendue des faits allégués. Cela n’établit pas la réalité des transmissions.",
     "localisation": "Saint-Denis",
     "score": 50,
     "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
@@ -8665,7 +8642,7 @@
    }
   ],
   "summary_paragraphs": [
-   "Signal de menace interne à Saint-Denis : une policière est soupçonnée d'avoir utilisé ses accès professionnels pour rechercher des personnes et communiquer des informations confidentielles contre rémunération. L'ouverture de l'enquête est confirmée par le parquet ; les faits matériels restent au stade de l'allégation, ce qui justifie le maintien en CANDIDATE."
+   "Signal de menace interne à Saint-Denis : une policière est soupçonnée d'avoir utilisé ses accès professionnels pour rechercher des personnes et communiquer des informations confidentielles contre rémunération. L'ouverture de l'enquête est confirmée par le parquet ; les faits matériels restent au stade de l'allégation, ce qui justifie le maintien en CANDIDATE. Zinfos974 précise que des perquisitions ont été effectuées et que les investigations devaient notamment établir si des informations avaient été transmises contre rémunération ; l’article ne démontre ni les faits allégués ni une issue judiciaire."
   ],
   "version": 3
  },
@@ -9366,8 +9343,11 @@
   "version": 3
  },
  "INC-8BFD3186C40C": {
-  "display_summary": "Vexy revendique détenir 5,66 Gio de données attribuées à Regard Caméra.",
-  "summary_paragraphs": [],
+  "display_summary": "Vexy revendique détenir 5,66 Gio de données attribuées à Regard Caméra, sans confirmation indépendante.",
+  "summary_paragraphs": [
+   "Le groupe Vexy a ajouté Regard Caméra à sa liste de victimes présumées, sans confirmation de l'association.",
+   "Vexy affirme détenir 5,66 Gio de données attribuées à l'association ; le volume n'a pas été vérifié indépendamment."
+  ],
   "version": 3
  },
  "INC-8C3B062EFF51": {
@@ -9376,7 +9356,7 @@
    {
     "acteur": "ZeroBytes (revendication)",
     "admission_reason": "Le vol de données a été confirmé par la direction de Bureau Vallée et l'enseigne dispose de magasins à La Réunion, mais aucune source publique consultée ne démontre que des données de clients réunionnais figurent dans le périmètre compromis.",
-    "impact_connu": "Une fuite de données clients de Bureau Vallée est documentée au niveau national ; l'exposition de clients réunionnais reste non établie publiquement.",
+    "impact_connu": "Une fuite de données clients de Bureau Vallée est documentée au niveau national ; l'exposition de clients réunionnais reste non établie publiquement. Selon GDN Journal (5 novembre), le directeur général avait indiqué le 18 août environ 22 000 clients concernés au niveau national, avec des informations d’identité et de contact. La notification ultérieure de l’enseigne décrite par GDN évoque deux incidents chez le prestataire des logiciels de caisse et de gestion, mais ne permet pas de rattacher avec certitude le premier à l’événement d’août ni de définir le périmètre réunionnais.",
     "localisation": "La Réunion",
     "score": 45,
     "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
@@ -9384,7 +9364,7 @@
    }
   ],
   "summary_paragraphs": [
-   "Incident cyber avéré pour l'enseigne nationale, conservé comme signal territorial plausible en raison de son implantation à La Réunion, sans preuve publique d'un impact local."
+   "Incident cyber avéré pour l'enseigne nationale, conservé comme signal territorial plausible en raison de son implantation à La Réunion, sans preuve publique d'un impact local. La lecture du courriel de notification rapportée par GDN Journal le 5 novembre apporte un éclairage sur deux incidents chez le prestataire, sans permettre de les confondre avec certitude avec l’événement d’août ni d’établir l’exposition de clients réunionnais."
   ],
   "version": 3
  },
@@ -10474,8 +10454,11 @@
   "version": 3
  },
  "INC-9DAFF99A5D75": {
-  "display_summary": "",
-  "summary_paragraphs": [],
+  "display_summary": "Ledger signale une faille cryptographique susceptible d’affecter certaines applications de ses portefeuilles.",
+  "summary_paragraphs": [
+   "Ledger a signalé une faille dans son application Bitcoin, susceptible de permettre le vol de bitcoins détenus par certains utilisateurs.",
+   "Ledger indique avoir identifié environ un bitcoin dans des transactions correspondant à une possible exploitation de la faille."
+  ],
   "version": 3
  },
  "INC-9DB850186703": {
@@ -10702,7 +10685,7 @@
   "version": 3
  },
  "INC-A383CB5B9D3A": {
-  "display_summary": "Une fuite de données concernant le tunnel du Grand-Saint-Bernard a été revendiquée par le groupe Ven0m.",
+  "display_summary": "Tunnel du Grand-Saint-Bernard : les données sensibles de la salle de commande exposées après une cyberattaque",
   "sensitive_data": {
    "types": [
     {
@@ -10718,8 +10701,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Le tunnel du Grand-Saint-Bernard est concerné par une fuite de données revendiquée par le groupe Ven0m.",
-   "L’article indique que l’origine serait la compromission d’un prestataire, selon Ven0m ; le lien n’a pas été confirmé."
+   "Une fuite de données concernant le tunnel du Grand-Saint-Bernard a été revendiquée le 19 décembre 2026, sans confirmation publique.",
+   "L’archive analysée contient notamment du code source, des données du personnel et des clés privées cryptographiques."
   ],
   "version": 3
  },
@@ -12878,8 +12861,11 @@
   "version": 3
  },
  "INC-C0FE1AC59BE8": {
-  "display_summary": "",
-  "summary_paragraphs": [],
+  "display_summary": "Des données personnelles de clients d’Aqua-Techniques auraient été consultées ou copiées après un accès non autorisé chez un prestataire informatique.",
+  "summary_paragraphs": [
+   "Un accès non autorisé à des données personnelles de clients d’Aqua-Techniques est survenu chez un prestataire informatique.",
+   "Les données potentiellement consultées ou copiées comprennent les noms, coordonnées et historiques de commandes."
+  ],
   "version": 3
  },
  "INC-C1CED4C6534B": {
@@ -13095,7 +13081,10 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Un tiers non autorisé a pénétré dans l’environnement cloud de Stuart et copié des données de coursiers et de candidats.",
+   "Les données dérobées peuvent inclure des IBAN, des pièces d’identité et des résultats de vérification du casier judiciaire."
+  ],
   "version": 3
  },
  "INC-C51E0C2AE395": {
@@ -15557,11 +15546,19 @@
   "version": 3
  },
  "INC-ECF9F7EB7877": {
-  "display_summary": "Un pirate revendique la récupération de données issues d’AlphaTango.",
-  "summary_paragraphs": [
-   "BBK revendique la récupération de données issues d’AlphaTango ; la DGAC n’a pas confirmé publiquement la revendication.",
-   "L’analyse des quatre fichiers totalise 1 719 036 enregistrements, sans établir le nombre de personnes impactées."
+  "display_summary": "AlphaTango : un pirate revendique la fuite de 1,7 million de données liées aux drones français",
+  "regional_watch": [
+   {
+    "acteur": "BoredBadKids (revendication, attribution non confirmée)",
+    "admission_reason": "La DSAC confirme le 21 décembre 2026 une cyberattaque contre AlphaTango et l’extraction de données personnelles. Univers Freebox, citant Clicanoo, rapporte que des télépilotes réunionnais sont concernés et que le média local a consulté le courriel d’information de la DSAC. L’article d’origine n’a pas pu être ouvert et aucun décompte réunionnais n’est publié.",
+    "impact_connu": "Identités, coordonnées, caractéristiques des aéronefs et déclarations de vol ont pu être exposées. L’accès au portail a été coupé. Le volume de 1,7 million d’enregistrements est annoncé par le pirate et n’est pas vérifié.",
+    "localisation": "La Réunion (télépilotes inscrits ; nombre non publié)",
+    "score": 70,
+    "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
+    "statut": "Cyberattaque et extraction de données confirmées au niveau national ; périmètre réunionnais à confirmer ; enquête judiciaire annoncée le 23 décembre"
+   }
   ],
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-ECFCA2BAF1E5": {
@@ -16245,11 +16242,8 @@
   "version": 3
  },
  "INC-F8D84BDA6AE7": {
-  "display_summary": "Des données personnelles et de commande de clients Ledger ont été dérobées chez son prestataire Yotpo.",
-  "summary_paragraphs": [
-   "Des données personnelles et de commande de clients Ledger ont été dérobées lors d'une cyberattaque chez son prestataire Yotpo.",
-   "Les données compromises incluent les noms, adresses email, dates et identifiants de commande, ainsi que les produits achetés."
-  ],
+  "display_summary": "Ledger : les commandes de ses clients en fuite après une cyberattaque",
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-FA1476D826EC": {
@@ -16386,6 +16380,17 @@
  },
  "INC-FCD7029D1240": {
   "display_summary": "La Boîte à Pizza : 21 000 commandes diffusées par un hacker",
+  "regional_watch": [
+   {
+    "acteur": "Chimera (revendiqué, non confirmé)",
+    "admission_reason": "Cyberattaque.org et Fuites Infos indiquent avoir analysé le fichier diffusé par Chimera le 5 décembre 2026 et y avoir identifié des commandes rattachées à 27 restaurants, dont celui de Saint-Denis de La Réunion. Le périmètre réunionnais est donc explicitement documenté, mais La Boîte à Pizza n’a pas confirmé publiquement l’incident, la provenance exacte du fichier ni son intégrité complète.",
+    "impact_connu": "L’archive attribuée au site laboiteapizza.com comprendrait 21 707 enregistrements de commandes nationales, avec noms, coordonnées, adresses postales et de livraison, historique de commandes, restaurant, montant, moyen de paiement et adresse IP. Cyberattaque.org indique que le restaurant de Saint-Denis de La Réunion figure dans le fichier, sans publier le nombre d’enregistrements locaux ni établir que les 969 commandes comportant un code d’accès concernent La Réunion. Aucun mot de passe ni numéro de carte bancaire n’a été identifié dans les fichiers analysés.",
+    "localisation": "Saint-Denis (restaurant cité dans la base attribuée)",
+    "score": 70,
+    "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
+    "statut": "Fuite revendiquée et archive analysée par plusieurs sources spécialisées ; incident non confirmé par l’enseigne et volume réunionnais non publié"
+   }
+  ],
   "summary_paragraphs": [
    "Un cybercriminel a revendiqué la publication d'une base de données du site laboiteapizza.com contenant 21 709 enregistrements.",
    "Le fichier revendiqué ferait 3 Mo et contiendrait notamment adresses e-mail et numéros de téléphone pour des milliers de clients."
