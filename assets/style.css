@@ -1,33 +1,39 @@
 /* Cyberwatch — feuille de style unique, sans dépendance externe.
    Un seul fichier pour toute la page : la coquille (jetons, en-tête) et les
-   trois vues (Veille / Recherche / Analyse) partagent le même langage visuel,
+   vues partagent le même langage visuel,
    ce qui évite exactement le genre de divergence qui a produit deux noms pour
    une même source ou deux styles de carte pour la même information.
    Les couleurs sont définies une seule fois en jetons sur :root (mode clair),
    puis redéfinies pour le mode sombre sous la préférence système ET sous le
-   sélecteur de thème, afin que le bouton l'emporte dans les deux sens. */
+   sélecteur de thème, afin que le bouton l'emporte dans les deux sens.
+   Palette noir, blanc, orange : le noir porte l'action, l'orange signale.
+   L'orange n'est jamais une couleur de texte sur fond clair (contraste). */
 
 :root {
   color-scheme: light;
 
-  --surface: #fcfcfb;
-  --plane: #f9f9f7;
-  --text-primary: #0b0b0b;
-  --text-secondary: #52514e;
-  --text-muted: #898781;
-  --grid: #e1e0d9;
-  --axis: #c3c2b7;
-  --border: rgba(11, 11, 11, 0.10);
+  --surface: #ffffff;
+  --plane: #f2f2f2;
+  --text-primary: #1f1f1f;
+  --text-secondary: #5c5c5c;
+  --text-muted: #6b6b6b;
+  --grid: #e2e2e2;
+  --border: #e2e2e2;
+  --field: #c8c8c8;
+  --field-hover: #8f8f8f;
 
-  --series-1: #2a78d6;
-  --series-2: #eb6834;
+  --accent: #ff7900;
+  --accent-soft: #fff1e3;
+  --strong: #000000;
+  --strong-hover: #2b2b2b;
+  --on-strong: #ffffff;
 
   /* Statuts — jeu réservé, jamais réutilisé pour une série.
      Toujours accompagnés du mot du statut : la couleur ne porte jamais seule. */
-  --status-ok: #0ca30c;
-  --status-partial: #fab219;
-  --status-fail: #d03b3b;
-  --status-skipped: #898781;
+  --status-ok: #1d6a39;
+  --status-partial: #ff7900;
+  --status-fail: #9b2c1f;
+  --status-skipped: #8a8a8a;
 
   --radius: 10px;
   --radius-sm: 6px;
@@ -38,31 +44,41 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --surface: #1a1a19;
-    --plane: #0d0d0d;
+    --surface: #1f1f1f;
+    --plane: #000000;
     --text-primary: #ffffff;
-    --text-secondary: #c3c2b7;
-    --text-muted: #898781;
-    --grid: #2c2c2a;
-    --axis: #383835;
-    --border: rgba(255, 255, 255, 0.10);
-    --series-1: #3987e5;
-    --series-2: #d95926;
+    --text-secondary: #c9c9c9;
+    --text-muted: #a3a3a3;
+    --grid: #3a3a3a;
+    --border: #3a3a3a;
+    --field: #5c5c5c;
+    --field-hover: #a3a3a3;
+    --accent-soft: #3b2208;
+    --strong: #ffffff;
+    --strong-hover: #d9d9d9;
+    --on-strong: #000000;
+    --status-ok: #4fb477;
+    --status-fail: #f0705c;
   }
 }
 
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --surface: #1a1a19;
-  --plane: #0d0d0d;
+  --surface: #1f1f1f;
+  --plane: #000000;
   --text-primary: #ffffff;
-  --text-secondary: #c3c2b7;
-  --text-muted: #898781;
-  --grid: #2c2c2a;
-  --axis: #383835;
-  --border: rgba(255, 255, 255, 0.10);
-  --series-1: #3987e5;
-  --series-2: #d95926;
+  --text-secondary: #c9c9c9;
+  --text-muted: #a3a3a3;
+  --grid: #3a3a3a;
+  --border: #3a3a3a;
+  --field: #5c5c5c;
+  --field-hover: #a3a3a3;
+  --accent-soft: #3b2208;
+  --strong: #ffffff;
+  --strong-hover: #d9d9d9;
+  --on-strong: #000000;
+  --status-ok: #4fb477;
+  --status-fail: #f0705c;
 }
 
 * { box-sizing: border-box; }
@@ -83,8 +99,9 @@ body {
 main.wrap { min-width: 0; }
 
 h1, h2, h3, h4 { margin: 0; line-height: 1.25; }
-a { color: var(--series-1); }
+a { color: var(--text-primary); text-decoration-color: var(--field-hover); text-underline-offset: 3px; }
 button { font-family: inherit; }
+input { accent-color: var(--strong); }
 
 /* ----------------------------------------------------------------- accès */
 
@@ -100,13 +117,17 @@ button { font-family: inherit; }
   color: var(--text-primary);
   font-size: 14px;
 }
-.skip-link:focus { left: 0; outline: 2px solid var(--series-1); outline-offset: 2px; }
+.skip-link:focus { left: 0; outline: 3px solid var(--accent); outline-offset: 2px; }
 
 /* ---------------------------------------------------------------- topbar */
 
+/* Bandeau noir dans les deux thèmes : ses couleurs ne dépendent pas du thème. */
 .topbar {
-  background: var(--surface);
-  border-bottom: 1px solid var(--border);
+  --status-ok: #4fb477;
+  --status-fail: #f0705c;
+  background: #000000;
+  color: #ffffff;
+  border-bottom: 1px solid #3a3a3a;
   position: sticky;
   top: 0;
   z-index: 20;
@@ -119,20 +140,20 @@ button { font-family: inherit; }
   padding-block: 14px;
 }
 .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
-.brand-mark { font-size: 26px; line-height: 1; }
+.brand-mark { width: 12px; height: 12px; margin-top: 7px; align-self: flex-start; flex: none; background: var(--accent); }
 .brand h1 { font-size: 20px; letter-spacing: -0.01em; }
-.brand-sub { margin: 2px 0 0; font-size: 13px; color: var(--text-secondary); }
+.brand-sub { margin: 2px 0 0; font-size: 13px; color: #c9c9c9; }
 
 .theme-toggle {
-  background: var(--plane);
-  border: 1px solid var(--border);
-  color: var(--text-secondary);
+  background: transparent;
+  border: 1px solid #5c5c5c;
+  color: #ffffff;
   border-radius: var(--radius-sm);
   width: 38px; height: 34px;
   font-size: 16px;
   cursor: pointer;
 }
-.theme-toggle:hover { color: var(--text-primary); }
+.theme-toggle:hover { background: #303030; }
 
 .topbar-right { display: flex; align-items: center; gap: 10px; flex: none; }
 
@@ -143,14 +164,14 @@ button { font-family: inherit; }
   font-size: 12.5px;
   font-weight: 560;
   text-decoration: none;
-  color: var(--text-secondary);
+  color: #ffffff;
   padding: 5px 11px 5px 9px;
   border-radius: 999px;
-  border: 1px solid var(--border);
-  background: var(--plane);
+  border: 1px solid #5c5c5c;
+  background: transparent;
   white-space: nowrap;
 }
-.run-pill:hover { color: var(--text-primary); }
+.run-pill:hover { background: #303030; }
 .run-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--status-skipped); flex: none; }
 .run-pill[data-status="HEALTHY"] .run-dot { background: var(--status-ok); }
 .run-pill[data-status="DEGRADED"] .run-dot { background: var(--status-partial); }
@@ -196,9 +217,9 @@ button { font-family: inherit; }
   cursor: pointer;
   white-space: nowrap;
 }
-.views button[aria-current="true"] { background: var(--plane); color: var(--text-primary); }
-.views button:hover { color: var(--text-primary); }
-.views button:focus-visible { outline: 2px solid var(--series-1); outline-offset: -2px; }
+.views button:hover { background: var(--plane); color: var(--text-primary); }
+.views button[aria-current="page"] { background: var(--strong); color: var(--on-strong); }
+.views button:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
 
 .view[hidden] { display: none; }
 
@@ -235,11 +256,11 @@ button { font-family: inherit; }
 .value-label { fill: var(--text-secondary); font-size: 11px; font-weight: 600; }
 .category-label { fill: var(--text-primary); font-size: 11px; }
 .month-value-label { fill: var(--text-primary); font-size: 11px; font-weight: 700; }
-.bar { fill: var(--series-1); }
+.bar { fill: var(--accent); }
 .bar-hit { fill: transparent; cursor: pointer; }
 .bar-hit:hover + .bar, .bar:hover { opacity: 0.82; }
 .bar-hit:focus { outline: none; }
-.bar-hit:focus + .bar { stroke: var(--series-1); stroke-width: 2; }
+.bar-hit:focus + .bar { stroke: var(--text-primary); stroke-width: 2; }
 
 .chart-note { font-size: 12px; color: var(--text-muted); margin-top: 4px; min-height: 1.2em; }
 .empty-chart { padding: 28px 4px; color: var(--text-muted); font-size: 13.5px; text-align: center; }
@@ -249,8 +270,8 @@ button { font-family: inherit; }
 .sparkline-row .label { font-size: 12.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .sparkline-row svg { display: block; width: 100%; height: 28px; }
 .sparkline-row .endpoint { font-size: 12px; color: var(--text-secondary); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.sparkline-row polyline { fill: none; stroke: var(--series-1); stroke-width: 1.75; }
-.sparkline-row circle { fill: var(--series-1); }
+.sparkline-row polyline { fill: none; stroke: var(--accent); stroke-width: 1.75; }
+.sparkline-row circle { fill: var(--accent); }
 
 /* ---------------------------------------------------------------- tables */
 
@@ -301,15 +322,16 @@ button { font-family: inherit; }
 .btn {
   font: inherit; font-size: 13.5px; padding: 9px 14px;
   min-height: 40px;
-  border-radius: var(--radius-sm); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); border: 1px solid var(--field);
   background: var(--surface); color: var(--text-primary); cursor: pointer;
 }
-.btn:hover { border-color: var(--series-1); }
+.btn:hover { background: var(--plane); border-color: var(--field-hover); }
 .btn:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
-  outline: 2px solid var(--series-1); outline-offset: 2px;
+  outline: 3px solid var(--accent); outline-offset: 2px;
 }
-.btn-primary { font-weight: 700; }
-.btn-link { border: 0; background: none; padding: 0; color: var(--series-1); text-decoration: underline; cursor: pointer; min-height: auto; }
+.btn-primary { font-weight: 700; background: var(--strong); border-color: var(--strong); color: var(--on-strong); }
+.btn-primary:hover { background: var(--strong-hover); border-color: var(--strong-hover); }
+.btn-link, .btn-link:hover { border: 0; background: none; padding: 0; color: var(--text-primary); text-decoration: underline; text-decoration-color: var(--field-hover); text-underline-offset: 3px; cursor: pointer; min-height: auto; }
 
 /* --------------------------------------------------------------- tooltip */
 
@@ -341,7 +363,7 @@ button { font-family: inherit; }
   margin: 8px 0 0;
   padding: 12px 14px;
   border: 1px solid var(--border);
-  border-left: 3px solid var(--series-1);
+  border-left: 3px solid var(--accent);
   border-radius: var(--radius-sm);
   background: var(--surface);
   font-size: 13.5px;
@@ -350,7 +372,7 @@ button { font-family: inherit; }
 
 /* --------------------------------------------------------- focus Réunion/Mayotte */
 
-.focus-card { border-left: 3px solid var(--series-2); }
+.focus-card { border-left: 3px solid var(--accent); }
 .focus-stats { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 10px 0; font-size: 13.5px; }
 .focus-stats strong { font-variant-numeric: tabular-nums; }
 .focus-note { margin: 8px 0; font-size: 13px; color: var(--text-secondary); }
@@ -381,7 +403,7 @@ button { font-family: inherit; }
 }
 .search-bar label { display: grid; gap: 5px; font-size: 12.5px; color: var(--text-secondary); }
 .search-bar input, .search-bar select {
-  min-height: 44px; border: 1px solid var(--border); border-radius: 9px;
+  min-height: 44px; border: 1px solid var(--field); border-radius: 9px;
   background: var(--surface); color: var(--text-primary); padding: 8px 10px; font: inherit;
 }
 .search-field { grid-column: span 1; }
@@ -524,7 +546,9 @@ button { font-family: inherit; }
 }
 
 @media (max-width: 560px) {
-  .wrap { padding: 0 14px; }
+  .wrap { padding-inline: 14px; }
+  .views { width: 100%; gap: 2px; }
+  .views button { flex: 1 1 auto; padding-inline: 6px; font-size: 13.5px; }
   .search-bar, .detail-grid { grid-template-columns: 1fr; }
   .search-field { grid-column: auto; }
   .detail-dialog { padding: 14px; }
