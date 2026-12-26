@@ -345,10 +345,13 @@
   "org": "ANTAI",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Administration / Collectivité",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Agence nationale de traitement automatisé des infractions",
+   "evidence_url": "https://www.cyberattaque.org/cyberattaque-antai-2-7-millions-de-contraventions-diffusees-sur-le-darkweb/",
+   "reason": "EXPANDED_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -376,10 +379,13 @@
   "org": "Basware",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Basware, géant finlandais de la facturation électronique et de l’automatisation des processus comptables",
+   "evidence_url": "https://www.cyberattaque.org/basware-pirate-une-cyberattaque-frappe-un-geant-mondial-de-la-facturation-electronique/",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -688,9 +694,9 @@
   "sector": "Finance / Assurance",
   "sector_status": {
    "confidence": 0.8,
-   "evidence": "Heymondo est une entreprise spécialisée dans les assurances voyage, proposant notamment ses services aux voyageurs français et internationaux. [étiquette source écartée : Commerce]",
-   "evidence_url": "https://frenchbreaches.com/alertes/heymondo-cyberattaque-fuite-donnees-passeports-clients-my1rccwmdhvwumattme",
-   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "evidence": "Heymondo, courtier international spécialisé dans les assurances voyage, confirme avoir été victime d’une cyberattaque ayant entraîné le téléchargement non autorisé de rapports contenant des données personnelles de ses clients.",
+   "evidence_url": "https://www.cyberattaque.org/une-cyberattaque-chez-heymondo-expose-les-numeros-de-passeport-de-ses-clients/",
+   "reason": "SEMANTIC_ACTIVITY_MATCH",
    "status": "inferred"
   },
   "source_links": [
@@ -1308,10 +1314,13 @@
   "org": "Gübelin",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "La maison suisse de joaillerie et d’horlogerie Gübelin",
+   "evidence_url": "https://www.cyberattaque.org/la-maison-suisse-de-joaillerie-gubelin-touchee-par-une-cyberattaque/",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -1663,10 +1672,13 @@
   "org": "Reporterre",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE | SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Reporterre, média indépendant spécialisé dans l'écologie",
+   "evidence_url": "https://frenchbreaches.com/alertes/reporterre-cyberattaque-fuite-donnees-donateurs-my0j73whuk48dyxztmc",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -2015,10 +2027,13 @@
   "org": "60 Millions de consommateurs",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.75,
+   "evidence": "Cyberattaque dans la presse française : les données personnelles des abonnés de 60 Millions de consommateurs compromises Un nouveau magazine français rejoint la liste des médias touchés par une cyberattaque visant un prestataire de gestion des abonnements.",
+   "evidence_url": "https://frenchbreaches.com/alertes/60-millions-consommateurs-cyberattaque-fuite-donnees-abonnes-opper-mxykr4glim6l1tc074c",
+   "reason": "SOURCE_RUBRIC_CONTEXT",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -2083,9 +2098,9 @@
   "sector": "Numérique / Technologie",
   "sector_status": {
    "confidence": 0.8,
-   "evidence": "Cegid est un éditeur français de logiciels spécialisé dans la comptabilité, la gestion financière, la fiscalité, la paie et les ressources humaines.",
-   "evidence_url": "https://frenchbreaches.com/alertes/cegid-cyberattaque-qonto-suspension-paiements-bancaires-mxyu88z6ocw8brw9nv",
-   "reason": "ACTIVITY_RULE",
+   "evidence": "Cegid, l’un des principaux éditeurs français de logiciels de gestion",
+   "evidence_url": "https://www.cyberattaque.org/une-cyberattaque-chez-cegid-perturbe-les-services-bancaires-des-entreprises/",
+   "reason": "ARTICLE_ROLE",
    "status": "inferred"
   },
   "source_links": [
@@ -2154,10 +2169,13 @@
   "org": "Ciel & Espace",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "le magazine Ciel & Espace",
+   "evidence_url": "https://frenchbreaches.com/alertes/ciel-espace-cyberattaque-piratage-opper-fuite-donnees-abonnes-mxz06r7187wzcqduex6",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -2415,10 +2433,13 @@
   "org": "La Revue Dessinée et TOPO",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.75,
+   "evidence": "Cyberattaque dans la presse française : La Revue Dessinée et TOPO alertent à leur tour leurs abonnés Deux nouveaux médias français confirment une fuite de données personnelles à la suite du piratage de leur prestataire chargé de la gestion des abonnements.",
+   "evidence_url": "https://frenchbreaches.com/alertes/la-revue-dessinee-topo-cyberattaque-fuite-donnees-opper-mxyq5s3t4up2zi7qi8v",
+   "reason": "SOURCE_RUBRIC_CONTEXT",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -2662,10 +2683,13 @@
   "org": "Screwfix",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Screwfix, enseigne britannique spécialisée dans la distribution d’outillage et de matériel de bricolage",
+   "evidence_url": "https://www.cyberattaque.org/screwfix-alerte-ses-clients-apres-une-cyberattaque-les-historiques-de-commandes-exposes/",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -2733,10 +2757,13 @@
   "org": "Socialter",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Le magazine français Socialter",
+   "evidence_url": "https://frenchbreaches.com/alertes/socialter-cyberattaque-fuite-donnees-abonnes-opper-mxz3s9ebycl3njgjc8",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -3144,10 +3171,13 @@
   "org": "Institut Supérieur de Formation de l’Enseignement catholique",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Éducation / Formation",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Institut Supérieur de Formation de l’Enseignement catholique",
+   "evidence_url": "https://bonjourlafuite.eu.org/img/ifsec.png",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -3209,10 +3239,13 @@
   "org": "L'Express",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "l'hebdomadaire français L'Express",
+   "evidence_url": "https://frenchbreaches.com/alertes/lexpress-cyberattaque-fuite-donnees-abonnes-opper-mxxs87wwg2llu1hgog",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -3240,10 +3273,13 @@
   "org": "Le Point",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "l'hebdomadaire Le Point",
+   "evidence_url": "https://frenchbreaches.com/alertes/le-point-cyberattaque-fuite-donnees-abonnes-opper-mxxu30if9ypvyn6co49",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -3441,10 +3477,13 @@
   "org": "Shelly",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Industrie / Manufacture",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Le fabricant européen d’équipements domotiques Shelly",
+   "evidence_url": "https://www.cyberattaque.org/une-cyberattaque-chez-shelly-menace-la-confidentialite-des-maisons-connectees/",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -3608,10 +3647,13 @@
   "org": "TADAAM",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.75,
+   "evidence": "Cyberattaque en Belgique : l’opérateur TADAAM alerte ses abonnés après une fuite de données",
+   "evidence_url": "https://frenchbreaches.com/alertes/tadaam-cyberattaque-fuite-donnees-clients-shopwedo-qls-belgique-mxxrqynxfrudvg0dr9f",
+   "reason": "SOURCE_RUBRIC_CONTEXT",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -3747,10 +3789,13 @@
   "org": "Charlie Hebdo",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "L'hebdomadaire satirique Charlie Hebdo",
+   "evidence_url": "https://frenchbreaches.com/alertes/charlie-hebdo-cyberattaque-piratage-fuite-donnees-abonnes-mxxfsok3rjfy0op5dp",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -3917,10 +3962,13 @@
   "org": "Le W3C",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Le World Wide Web Consortium (W3C), l’organisation internationale chargée d’élaborer les standards du Web, confirme avoir été victime d’une cyberattaque les 19 et 20 décembre 2026.",
+   "evidence_url": "https://www.cyberattaque.org/le-w3c-pirate-une-faille-critique-dans-le-validateur-html-expose-les-coulisses-du-web/",
+   "reason": "SEMANTIC_ACTIVITY_MATCH",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -4252,10 +4300,13 @@
   "org": "Birkenstock",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "de la célèbre marque allemande de chaussures Birkenstock",
+   "evidence_url": "https://www.cyberattaque.org/birkenstock-les-donnees-personnelles-et-les-commandes-de-ses-clients-derobees-lors-dune-cyberattaque/",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -4628,10 +4679,13 @@
   "org": "Journal du Dimanche",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE | SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Journal du Dimanche",
+   "evidence_url": "https://www.cyberattaque.org/le-journal-du-dimanche-confirme-avoir-ete-victime-dune-cyberattaque/",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -4807,11 +4861,13 @@
   "org": "NumeriPharm",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Santé",
   "sector_status": {
-   "evidence": "Administration / Collectivité | Santé",
-   "reason": "SOURCE_SECTOR_CONFLICT",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "NumeriPharm est une pharmacie en ligne exploitée par la pharmacie Druon, une officine située à Phalempin, dans le département du Nord, à proximité de Lille.",
+   "evidence_url": "https://www.cyberattaque.org/numeripharm-les-traitements-et-antecedents-medicaux-de-ses-clients-en-fuite/",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -4958,10 +5014,13 @@
   "org": "Patagonia",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "La marque américaine de vêtements et d’équipements outdoor Patagonia",
+   "evidence_url": "https://www.cyberattaque.org/patagonia-les-achats-de-ses-clients-entre-les-mains-de-hackers/",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -5094,13 +5153,13 @@
   "org": "Solidaris Brabant",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
+  "sector": "Santé",
   "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Solidaris Brabant est une importante mutualité belge active dans la région de Bruxelles-Capitale et dans le Brabant flamand. [étiquette source écartée : Santé]",
+   "confidence": 0.7,
+   "evidence": "Santé",
    "evidence_url": "https://frenchbreaches.com/alertes/solidaris-brabant-mxuffqouxgyjsb2unm",
-   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
-   "status": "inferred"
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
@@ -5270,10 +5329,13 @@
   "org": "Alternative économique",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE | SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.75,
+   "evidence": "Cyberattaque dans la presse : Alternatives Économiques confirme le vol de données de ses abonnés",
+   "evidence_url": "https://frenchbreaches.com/alertes/alternatives-economiques-cyberattaque-fuite-donnees-abonnes-opper-mxxlzm5gi81nz1m92f",
+   "reason": "SOURCE_RUBRIC_CONTEXT",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -5409,10 +5471,13 @@
   "org": "Bitstack",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Finance / Assurance",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Bitstack, l’application française spécialisée dans l’épargne et l’investissement en bitcoin",
+   "evidence_url": "https://www.cyberattaque.org/bitstack-les-iban-et-soldes-de-comptes-de-ses-clients-menaces-apres-un-incident-chez-xpollens/",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -5508,10 +5573,13 @@
   "org": "Direction générale de la cohésion sociale",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Administration / Collectivité",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Direction générale de la cohésion sociale",
+   "evidence_url": "https://bonjourlafuite.eu.org/img/dgcs.png",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -5885,10 +5953,13 @@
   "org": "L'Humanité",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "le quotidien français L'Humanité",
+   "evidence_url": "https://frenchbreaches.com/alertes/humanite-cyberattaque-fuite-donnees-abonnes-opper-mxxju2fy4on2kchvw2l",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -5919,9 +5990,9 @@
   "sector": "Culture / Médias / Loisirs",
   "sector_status": {
    "confidence": 0.8,
-   "evidence": "Fondé en 2016, Les Jours est un média indépendant français proposant des enquêtes et des reportages sous la forme de séries journalistiques accessibles par abonnement.",
-   "evidence_url": "https://frenchbreaches.com/alertes/les-jours-mxv87o4uocug1k663a",
-   "reason": "ACTIVITY_RULE",
+   "evidence": "Les Jours est un média indépendant français proposant des enquêtes et des reportages sous la forme de séries journalistiques accessibles par abonnement",
+   "evidence_url": "https://frenchbreaches.com/alertes/les-jours-cyberattaque-fuite-donnees-abonnes-mxv87o4uocug1k663a",
+   "reason": "ARTICLE_ROLE",
    "status": "inferred"
   },
   "source_links": [
@@ -7530,11 +7601,11 @@
   "personal_data_exposed": false,
   "sector": "Transport / Logistique",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Transport",
+   "confidence": 0.8,
+   "evidence": "Transports publics lausannois",
    "evidence_url": "https://frenchbreaches.com/alertes/transports-publics-lausannois-tl-mxqtd8wqq83skod6uy",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -10227,11 +10298,11 @@
   "personal_data_exposed": true,
   "sector": "Administration / Collectivité",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
-   "evidence_url": "https://frenchbreaches.com/alertes/direction-g-n-rale-du-tr-sor-minist-re-de-l-conomie-et-des-finances-mxkh24dwj78fqssvkb",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.8,
+   "evidence": "Direction Générale du Trésor",
+   "evidence_url": "https://bonjourlafuite.eu.org/img/direction-generale-tresor.png",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -11408,10 +11479,13 @@
   "org": "Hey",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE | SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.75,
+   "evidence": "hey!, marque de l'opérateur Orange Belgique, confirme avoir été victime d'une intrusion frauduleuse sur l'une de ses plateformes, ayant permis à des tiers non autorisés de consulter et de copier des informations personnelles.",
+   "evidence_url": "https://frenchbreaches.com/alertes/hey-mxic8n7876qstf8lhw5",
+   "reason": "SOURCE_RUBRIC_CONTEXT",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -13814,10 +13888,10 @@
   "personal_data_exposed": false,
   "sector": "Administration / Collectivité",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Government & Defense",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.8,
+   "evidence": "Greffe du Tribunal des Activités Économiques de Paris",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [],
   "sources": [
@@ -14266,10 +14340,13 @@
    "https://Reserver.fr"
   ],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Hébergement / Tourisme / Restauration",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "Hospitality",
+   "evidence_url": "https://Reserver.fr",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [],
   "sources": [
@@ -14351,13 +14428,16 @@
   "org": "Thule",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Industrie / Manufacture",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/thule-mx8zsanqxwhwykaywd",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Commerce / Distribution"
+   ],
+   "evidence": "Thule, célèbre fabricant suédois de coffres de toit, porte-vélos et équipements de transport",
+   "evidence_url": "https://www.cyberattaque.org/thule-une-cyberattaque-expose-les-commandes-de-ses-clients/",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -15697,10 +15777,13 @@
   "org": "Devesset",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Administration / Collectivité",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.75,
+   "evidence": "Communes publiées ensemble : Devesset, Gravières, Saint Agrève, Saint André en Vivarais, Saint Barthelemy de Vals, Saint Bauzile, Saint Laurent les Bains",
+   "evidence_url": "https://bonjourlafuite.eu.org/img/devesset.png",
+   "reason": "COMMUNE_CLUSTER",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -15768,10 +15851,13 @@
   "org": "Gravières",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Administration / Collectivité",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.75,
+   "evidence": "Communes publiées ensemble : Devesset, Gravières, Saint Agrève, Saint André en Vivarais, Saint Barthelemy de Vals, Saint Bauzile, Saint Laurent les Bains",
+   "evidence_url": "https://bonjourlafuite.eu.org/img/gravieres.png",
+   "reason": "COMMUNE_CLUSTER",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -15990,10 +16076,13 @@
   "org": "Saint Agrève",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Administration / Collectivité",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.75,
+   "evidence": "Communes publiées ensemble : Devesset, Gravières, Saint Agrève, Saint André en Vivarais, Saint Barthelemy de Vals, Saint Bauzile, Saint Laurent les Bains",
+   "evidence_url": "https://bonjourlafuite.eu.org/img/saint-agreve.png",
+   "reason": "COMMUNE_CLUSTER",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -16021,10 +16110,13 @@
   "org": "Saint André en Vivarais",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Administration / Collectivité",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.75,
+   "evidence": "Communes publiées ensemble : Devesset, Gravières, Saint Agrève, Saint André en Vivarais, Saint Barthelemy de Vals, Saint Bauzile, Saint Laurent les Bains",
+   "evidence_url": "https://bonjourlafuite.eu.org/img/saint-andre-en-vivarais.png",
+   "reason": "COMMUNE_CLUSTER",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -16052,10 +16144,13 @@
   "org": "Saint Barthelemy de Vals",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Administration / Collectivité",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.75,
+   "evidence": "Communes publiées ensemble : Devesset, Gravières, Saint Agrève, Saint André en Vivarais, Saint Barthelemy de Vals, Saint Bauzile, Saint Laurent les Bains",
+   "evidence_url": "https://bonjourlafuite.eu.org/img/saint-barthelemy-de-vals.png",
+   "reason": "COMMUNE_CLUSTER",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -16083,10 +16178,13 @@
   "org": "Saint Bauzile",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Administration / Collectivité",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.75,
+   "evidence": "Communes publiées ensemble : Devesset, Gravières, Saint Agrève, Saint André en Vivarais, Saint Barthelemy de Vals, Saint Bauzile, Saint Laurent les Bains",
+   "evidence_url": "https://bonjourlafuite.eu.org/img/saint-bauzile.png",
+   "reason": "COMMUNE_CLUSTER",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -16114,10 +16212,13 @@
   "org": "Saint Laurent les Bains",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Administration / Collectivité",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.75,
+   "evidence": "Communes publiées ensemble : Devesset, Gravières, Saint Agrève, Saint André en Vivarais, Saint Barthelemy de Vals, Saint Bauzile, Saint Laurent les Bains",
+   "evidence_url": "https://bonjourlafuite.eu.org/img/saint-laurent-les-bains.png",
+   "reason": "COMMUNE_CLUSTER",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -16148,9 +16249,9 @@
   "sector": "Numérique / Technologie",
   "sector_status": {
    "confidence": 0.8,
-   "evidence": "Shadow est une entreprise française spécialisée dans le cloud computing, notamment connue pour son service Shadow PC.",
-   "evidence_url": "https://frenchbreaches.com/alertes/shadow-mx4o2rq15kk9m1lxfh9",
-   "reason": "ACTIVITY_RULE",
+   "evidence": "Shadow, le spécialiste français du cloud gaming et des ordinateurs dématérialisés",
+   "evidence_url": "https://www.cyberattaque.org/shadow-des-hackers-utilisent-lia-pour-sattaquer-a-des-milliers-de-serveurs/",
+   "reason": "ARTICLE_ROLE",
    "status": "inferred"
   },
   "source_links": [
@@ -17412,10 +17513,13 @@
   "org": "Officiel des spectacles",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "L'Officiel des spectacles, célèbre guide des sorties culturelles",
+   "evidence_url": "https://frenchbreaches.com/alertes/officiel-des-spectacles-offi-mwybczxc3nhiv9vt3od",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -17517,10 +17621,13 @@
   "org": "SAP",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "SAP, l’un des plus importants éditeurs de logiciels",
+   "evidence_url": "https://www.cyberattaque.org/cyberattaque-chez-sap-le-code-source-du-geant-allemand-des-logiciels-vole-et-modifie/",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -17548,10 +17655,13 @@
   "org": "Transports publics genevois",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Transport / Logistique",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Transports publics genevois",
+   "evidence_url": "https://frenchbreaches.com/alertes/transports-publics-genevois-tpg-mwzgkl02ntydadgyx2o",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -17696,10 +17806,13 @@
   "org": "Commission de la carte d'identité des journalistes professionnels",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE | SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "La Commission de la carte d'identité des journalistes professionnels (CCIJP) est une institution paritaire et indépendante chargée de délivrer les cartes de presse aux journalistes professionnels en France.",
+   "evidence_url": "https://frenchbreaches.com/alertes/ccijp-piratage-carte-presse-fuite-donnees-journalistes-mxx3vbw8s4n1ardpstg",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -17767,11 +17880,13 @@
   "org": "Interservices",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Services aux entreprises",
   "sector_status": {
-   "evidence": "Numérique / Technologie | Services aux entreprises",
-   "reason": "SOURCE_SECTOR_CONFLICT",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "la coopérative française Interservices, spécialisée dans les services à la personne, informe ses clients d'une cyberattaque survenue chez l'un de ses prestataires informatiques.",
+   "evidence_url": "https://frenchbreaches.com/alertes/interservices-mwzgv6ijdu9au08bzil",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -17930,10 +18045,13 @@
   "org": "1Password",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "1Password, l’un des gestionnaires de mots de passe",
+   "evidence_url": "https://www.cyberattaque.org/1password-un-hacker-infiltre-ses-systemes-internes-et-vole-des-donnees-clients/",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -18759,10 +18877,13 @@
   "org": "Macadam",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Macadam, l’application mobile",
+   "evidence_url": "https://www.cyberattaque.org/macadam-lapplication-qui-recompense-vos-pas-victime-dune-cyberattaque/",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -20272,10 +20393,13 @@
    "https://pizwich.com"
   ],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Hébergement / Tourisme / Restauration",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "Hospitality",
+   "evidence_url": "http://yhgphvfgaecacgtlbn67u7yfhafe6evnj4gs4s2oyb3hzjnlhq45azqd.onion/blog/view/1795086268412852961_PG9grdpq",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
@@ -20729,10 +20853,13 @@
   "org": "Nord Chauffage Services",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Construction / BTP",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Nord Chauffage Services, une entreprise spécialisée dans le chauffage et la plomberie",
+   "evidence_url": "https://www.cyberattaque.org/cyberattaque-chez-nord-chauffage-services-les-donnees-personnelles-des-clients-de-ce-chauffagiste-exposees/",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -21222,11 +21349,16 @@
    "https://www.ipsos.com"
   ],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Services aux entreprises",
   "sector_status": {
-   "evidence": "Commerce / Distribution | Services aux entreprises",
-   "reason": "SOURCE_SECTOR_CONFLICT",
-   "status": "unknown"
+   "confidence": 0.7,
+   "discarded_source_labels": [
+    "Commerce / Distribution"
+   ],
+   "evidence": "Professional Services",
+   "evidence_url": "http://ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion/site/blog?uuid=cbe215de-76e5-4352-b02e-bdf04f3489f9",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "reported"
   },
   "source_links": [
    {
@@ -22370,11 +22502,11 @@
   "personal_data_exposed": true,
   "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "confidence": 0.9,
-   "evidence": "Chaîne publique et plateforme culturelle européenne",
-   "evidence_url": "https://corporate.arte.tv/fr/",
-   "reason": "REFERENCE_EXACT",
-   "status": "referenced"
+   "confidence": 0.8,
+   "evidence": "La chaîne de télévision franco-allemande ARTE",
+   "evidence_url": "https://frenchbreaches.com/alertes/arte-tv-mwci00v7k0eq5jt966i",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -22715,10 +22847,13 @@
   "org": "Parti Communiste Français",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Association / Syndicat",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Parti Communiste Français",
+   "evidence_url": "https://bonjourlafuite.eu.org/img/pcf.png",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -23249,11 +23384,11 @@
   "personal_data_exposed": true,
   "sector": "Administration / Collectivité",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
+   "confidence": 0.8,
+   "evidence": "Direction générale de l'aviation civile",
    "evidence_url": "https://frenchbreaches.com/alertes/direction-g-n-rale-de-l-aviation-civile-dgac-mwumgm25fozd06vnjy7",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -23357,7 +23492,7 @@
   "personal_data_exposed": true,
   "sector": "Inconnu",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
+   "reason": "ACTIVITY_TAXONOMY_UNRESOLVED | NO_ACTIVITY_EVIDENCE",
    "status": "unknown"
   },
   "source_links": [
@@ -24657,13 +24792,13 @@
   "org": "Fédération Française de Pelote Basque",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
+  "sector": "Sport",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
-   "evidence_url": "https://frenchbreaches.com/alertes/f-d-ration-fran-aise-de-pelote-basque-mw20iyw5ps3bd2eh4b",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.8,
+   "evidence": "Fédération française de pelote basque",
+   "evidence_url": "https://www.cyberattaque.org/federation-francaise-de-pelote-basque-cyberattaque/",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -24848,10 +24983,13 @@
   "org": "Réseau Mutu",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Mutu est un réseau de médias indépendants et participatifs",
+   "evidence_url": "https://www.cyberattaque.org/cyberattaque-reseau-mutu-pirate/",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -25205,10 +25343,13 @@
   "org": "Guécélard",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Administration / Collectivité",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "La mairie de Guécélard",
+   "evidence_url": "https://www.cyberattaque.org/guecelard-des-habitants-pieges-apres-le-piratage-de-la-messagerie-de-la-mairie/",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -26083,10 +26224,13 @@
   "org": "Solnet",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Solnet, fournisseur suisse d'accès à Internet et de services de télécommunications",
+   "evidence_url": "https://frenchbreaches.com/alertes/solnet-mvwjqg7ow72iqngt8te",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -26625,13 +26769,13 @@
   "org": "Parti Radicale de Gauche",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
+  "sector": "Association / Syndicat",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
+   "confidence": 0.8,
+   "evidence": "Parti Radicale de Gauche",
    "evidence_url": "https://frenchbreaches.com/alertes/parti-radicale-de-gauche-prg-mvurpr190cuwki1hy5g",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -27124,9 +27268,9 @@
   "sector": "Culture / Médias / Loisirs",
   "sector_status": {
    "confidence": 0.8,
-   "evidence": "Liberté FM est une radio locale qui cherche à donner la parole aux habitants, \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
-   "evidence_url": "https://frenchbreaches.com/alertes/libert-fm-mvtp7y5u8aoocygj9gc",
-   "reason": "SEMANTIC_ACTIVITY_MATCH",
+   "evidence": "Liberté FM, la radio associative de Ribérac, en Dordogne",
+   "evidence_url": "https://www.cyberattaque.org/liberte-fm-une-cyberattaque-frappe-la-radio-de-dordogne/",
+   "reason": "ARTICLE_ROLE",
    "status": "inferred"
   },
   "source_links": [
@@ -27694,10 +27838,13 @@
   "org": "GraphCom",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Services aux entreprises",
   "sector_status": {
-   "reason": "ACTIVITY_EVIDENCE_REJECTED",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Graphcom, une entreprise française spécialisée dans les solutions de communication digitale et multimédia",
+   "evidence_url": "https://frenchbreaches.com/alertes/graphcom-mvpuisyurgs39fw7wcn",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -27913,9 +28060,9 @@
   "sector": "Association / Syndicat",
   "sector_status": {
    "confidence": 0.8,
-   "evidence": "Fédération syndicale unitaire",
-   "evidence_url": "https://frenchbreaches.com/alertes/f-d-ration-syndicale-unitaire-fsu-mvo6q4sbdeahqvm9z7b",
-   "reason": "ORGANISATION_NAME_RULE",
+   "evidence": "Fédération Syndicale Unitaire",
+   "evidence_url": "https://www.cyberattaque.org/fsu-des-hackers-accedent-a-un-serveur-et-a-des-comptes-internes/",
+   "reason": "EXPANDED_NAME_RULE",
    "status": "inferred"
   },
   "source_links": [
@@ -28402,13 +28549,13 @@
   "org": "Le Parti communiste français",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
+  "sector": "Association / Syndicat",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
+   "confidence": 0.8,
+   "evidence": "Parti Communiste Français",
    "evidence_url": "https://frenchbreaches.com/alertes/parti-communiste-fran-ais-pcf-mvl13xuxyt1dju2rbve",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -28634,10 +28781,13 @@
   "org": "Fédération Française de Tir",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Sport",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Fédération Française de Tir",
+   "evidence_url": "https://bonjourlafuite.eu.org/img/fftir-1.png",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -28670,10 +28820,13 @@
   "org": "Graines de Culture",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "du réseau de médiathèques Graines de Culture(s)",
+   "evidence_url": "https://www.cyberattaque.org/graines-de-cultures-une-cyberattaque-coupe-le-portail-de-34-mediatheques-en-pevele-carembault/",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -28898,10 +29051,13 @@
   "org": "La Poste Mobile",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE | SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.75,
+   "evidence": "L'opérateur français La Poste Mobile est visé par une nouvelle revendication du groupe de hackers prorusse NoName057(16).",
+   "evidence_url": "https://frenchbreaches.com/alertes/la-poste-mobile-mvi3xiudmuk1ptig4ce",
+   "reason": "SOURCE_RUBRIC_CONTEXT",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -30083,10 +30239,13 @@
   "org": "Diocèse 92",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Association / Syndicat",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Diocèse 92",
+   "evidence_url": "https://bonjourlafuite.eu.org/img/diocese-92.jpg",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -30284,13 +30443,13 @@
   "org": "Fédération Française de Tir",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
+  "sector": "Sport",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
+   "confidence": 0.8,
+   "evidence": "Fédération Française de Tir",
    "evidence_url": "https://frenchbreaches.com/alertes/f-d-ration-fran-aise-de-tir-fftir-mvaxif0cry9qfg3y9t",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -30614,13 +30773,13 @@
   "org": "Paroisse Saint-Urbain–Sainte-Marie",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
+  "sector": "Association / Syndicat",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
-   "evidence_url": "https://frenchbreaches.com/alertes/paroisse-saint-urbain-sainte-marie-mvc6rymwndmz2b0dmbr",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.8,
+   "evidence": "Paroisse Saint-Urbain–Sainte-Marie",
+   "evidence_url": "https://www.cyberattaque.org/paroisse-saint-urbain-sainte-marie-les-emails-des-fideles-exposes-apres-une-cyberattaque/",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -30768,13 +30927,16 @@
   "org": "Courtepaille Bayeux",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Hébergement / Tourisme / Restauration",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/courtepaille-bayeux-mvb88as4rtz2lyik2s",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Commerce / Distribution"
+   ],
+   "evidence": "Le restaurant  Courtepaille Bayeux",
+   "evidence_url": "https://www.cyberattaque.org/courtepaille-bayeux-8-734-lignes-issues-de-loutil-de-reservation-en-fuite/",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -31947,13 +32109,16 @@
   "org": "G La Dalle",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Hébergement / Tourisme / Restauration",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/g-la-dalle-mv3xc2n46n3e6glqle",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Commerce / Distribution"
+   ],
+   "evidence": "G La Dalle , enseigne française de restauration rapide",
+   "evidence_url": "https://www.cyberattaque.org/g-la-dalle-les-clients-dune-centaine-de-restaurants-en-fuite-apres-une-cyberattaque/",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -32135,13 +32300,16 @@
   "org": "France Bourse",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/france-bourse-mv2jgulk2i7bo3dy9bf",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Commerce / Distribution"
+   ],
+   "evidence": "France Bourse , média français spécialisé dans l’information financière et l’accompagnement des investisseurs particuliers",
+   "evidence_url": "https://www.cyberattaque.org/france-bourse-les-revenus-de-milliers-dinvestisseurs-exposes-apres-une-cyberattaque/",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -34011,11 +34179,11 @@
   "personal_data_exposed": true,
   "sector": "Administration / Collectivité",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
+   "confidence": 0.8,
+   "evidence": "Agence nationale des fréquences",
    "evidence_url": "https://frenchbreaches.com/alertes/agence-nationale-des-fr-quences-anfr-mod3706u7p85pi7xpe3",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -34548,13 +34716,13 @@
   "org": "Fédération Belge de Taekwondo",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
+  "sector": "Sport",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
+   "confidence": 0.8,
+   "evidence": "Fédération Belge de Taekwondo",
    "evidence_url": "https://frenchbreaches.com/alertes/f-d-ration-belge-de-taekwondo-muu0b20duvxzilati3",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -35186,10 +35354,13 @@
   "org": "Genae Écully",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Sport",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "La salle de sport  Genae Écully",
+   "evidence_url": "https://www.cyberattaque.org/genae-ecully-cyberattaque-fitnesskpi-1-848-adherents-exposes-avec-leurs-paiements-et-habitudes-de-frequentation/",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -36072,11 +36243,11 @@
   "personal_data_exposed": false,
   "sector": "Administration / Collectivité",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
+   "confidence": 0.8,
+   "evidence": "Direction interministérielle du numérique",
    "evidence_url": "https://frenchbreaches.com/alertes/direction-interminist-rielle-du-num-rique-dinum-muol6l7pjtbxn5jirpc",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -36216,13 +36387,16 @@
   "org": "Frontières",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/fronti-res-muo3jsnd6wflxqyd4w8",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Commerce / Distribution"
+   ],
+   "evidence": "Frontières , média français de droite spécialisé dans l’enquête et le reportage",
+   "evidence_url": "https://www.cyberattaque.org/frontieres-les-donnees-personnelles-de-ses-utilisateurs-se-retrouvent-exposees/",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -36384,9 +36558,9 @@
   "sector": "Administration / Collectivité",
   "sector_status": {
    "confidence": 0.8,
-   "evidence": "Le SDIS 66 est le service public chargé des missions de secours et de lutte contre les incendies dans les Pyrénées-Orientales.",
+   "evidence": "SDIS 66",
    "evidence_url": "https://www.cyberattaque.org/sdis-66-118-892-interventions-et-pres-de-100-000-documents-medicaux-revendiques-par-un-hacker/",
-   "reason": "ACTIVITY_RULE",
+   "reason": "ORGANISATION_NAME_RULE",
    "status": "inferred"
   },
   "source_links": [
@@ -36417,11 +36591,11 @@
   "personal_data_exposed": true,
   "sector": "Administration / Collectivité",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
+   "confidence": 0.8,
+   "evidence": "SDIS des Pyrénées-Orientales",
    "evidence_url": "https://frenchbreaches.com/alertes/sdis-des-pyr-n-es-orientales-muofwgorb7tkmw3yu9a",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -36678,10 +36852,13 @@
   "org": "Groupe Proxitel",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Proxitel, entreprise française spécialisée dans les services télécoms et informatiques pour les professionnels",
+   "evidence_url": "https://frenchbreaches.com/alertes/groupe-proxitel-mumql7oahuw19uxxrcs",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -36712,9 +36889,9 @@
   "sector": "Santé",
   "sector_status": {
    "confidence": 0.8,
-   "evidence": "**Laboratoire LCS**, entreprise française spécialisée dans la conception et la fabrication de lentilles de contact sur mesure, fait l’objet d’une revendication de fuite de données.",
-   "evidence_url": "https://frenchbreaches.com/alertes/laboratoire-lcs-mumvnwq04l1mbwn1j5",
-   "reason": "ACTIVITY_RULE",
+   "evidence": "Laboratoire LCS , fabricant français de lentilles de contact de spécialité",
+   "evidence_url": "https://www.cyberattaque.org/cyberattaque-laboratoire-lcs-les-donnees-de-30-000-porteurs-de-lentilles-en-fuite/",
+   "reason": "ARTICLE_ROLE",
    "status": "inferred"
   },
   "source_links": [
@@ -37459,10 +37636,13 @@
   "org": "SDIS 80",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Administration / Collectivité",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "SDIS 80",
+   "evidence_url": "https://www.cyberattaque.org/sdis-80-pres-de-2-500-sapeurs-pompiers-et-agents-de-la-somme-dans-une-fuite-de-donnees/",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -37775,7 +37955,7 @@
   "personal_data_exposed": true,
   "sector": "Inconnu",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE | SOURCE_SECTOR_RAW_AMBIGUOUS",
+   "reason": "ACTIVITY_TAXONOMY_UNRESOLVED | NO_ACTIVITY_EVIDENCE",
    "status": "unknown"
   },
   "source_links": [
@@ -39011,10 +39191,13 @@
   "org": "Amadeus iHotelier",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Hébergement / Tourisme / Restauration",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Une cyberattaque contre Amadeus iHotelier, plateforme de réservation utilisée par de nombreux établissements hôteliers à travers le monde, commence à révéler l’ampleur de ses conséquences.",
+   "evidence_url": "https://www.cyberattaque.org/amadeus-ihotelier-une-cyberattaque-expose-les-reservations-de-plusieurs-hotels-en-france/",
+   "reason": "SEMANTIC_ACTIVITY_MATCH",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -39817,10 +40000,13 @@
    "https://greffe-tae-paris.fr"
   ],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Administration / Collectivité",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Greffe du Tribunal de Paris",
+   "evidence_url": "https://www.cyberattaque.org/greffe-du-tribunal-de-paris-des-adresses-privees-et-donnees-familiales-de-juges-en-fuite/",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -39890,11 +40076,11 @@
   "personal_data_exposed": true,
   "sector": "Administration / Collectivité",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
+   "confidence": 0.8,
+   "evidence": "Tribunal des activités économiques de Paris",
    "evidence_url": "https://frenchbreaches.com/alertes/tribunal-des-activit-s-conomiques-de-paris-tae-mu5i6aq2tacwkov45cr",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -40070,10 +40256,13 @@
   "org": "Propertips by iad",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Propertips by iad est une plateforme française d’apport d’affaires créée en 2014 sous le nom NosRezo.",
+   "evidence_url": "https://www.cyberattaque.org/propertips-iad-cyberattaque-nosrezo/",
+   "reason": "SEMANTIC_ACTIVITY_MATCH",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -41868,10 +42057,13 @@
   "org": "Le Quotidien de La Réunion",
   "organisation_links": [],
   "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Le Quotidien de La Réunion",
+   "evidence_url": "https://www.zinfos974.com/le-quotidien-offert-ce-lundi-29-juin/",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -42129,10 +42321,13 @@
   "org": "Mammut",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Industrie / Manufacture",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Le fabricant suisse d’équipements de montagne Mammut",
+   "evidence_url": "https://frenchbreaches.com/alertes/mammut-mv1btcphy4aqz64jyn",
+   "reason": "ARTICLE_ROLE",
+   "status": "inferred"
   },
   "source_links": [
    {

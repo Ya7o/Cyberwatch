@@ -11,6 +11,7 @@ from .model import SOURCE_FACT_COLUMNS, Item
 from .normalize import parse_date
 from .sector import classify_sector_activity
 from .sector_roles import article_role
+from .sector_subject import described
 from .source_facts import (
     _ACTOR_PATTERNS,
     _THIRD_PARTY_PATTERNS,
@@ -108,6 +109,11 @@ def _apply_semantic_details(
         role.evidence in activity_evidence and classify_sector_activity(llm_activity) != role.sector
     )):
         activity, activity_evidence = role.activity, role.evidence
+    # Ni le modèle ni les règles n'ont retenu de métier : la description accolée
+    # au nom reste une preuve littérale, que le rapprochement sémantique classe.
+    literal = None if activity else described(organisation, main_body)
+    if literal:
+        activity, activity_evidence = literal.text, literal.evidence
     if activity:
         fact["Activity_Description"] = activity
         if activity_evidence:

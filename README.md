@@ -29,7 +29,7 @@ Une `MAJ` collecte aujourd'hui et hier à La Réunion (UTC+4) et conserve le cor
 
 ## Qualification sectorielle
 
-Un secteur n'est publié que s'il repose sur une activité métier prouvée. L'ordre est : référentiel validé, nom institutionnel sûr, rubrique structurée de la source, activité citée dans l'article. À défaut, le secteur reste `Inconnu` avec un motif explicite — une abstention vaut mieux qu'une attribution non justifiée.
+Un secteur n'est publié que s'il repose sur une activité métier prouvée. L'ordre est : référentiel validé, nom institutionnel sûr, rubrique structurée de la source, activité citée dans l'article, puis métier accolé au nom de la victime dans l'article conservé. Un nom de commune ne compte que si la source en publie au moins trois de la même région le même jour. À défaut, le secteur reste `Inconnu` avec un motif explicite — une abstention vaut mieux qu'une attribution non justifiée.
 
 Pour BonjourLaFuite, qui ne publie qu'un nom et des types de données, deux niveaux comblent le vide. Le niveau 1 réutilise une activité déjà prouvée pour la même identité canonique. Le niveau 2 va chercher la preuve dehors : URL déjà connue de Cyberwatch, puis registre public `recherche-entreprises.api.gouv.fr`. Aucun moteur de recherche généraliste n'est implémenté ni simulé.
 

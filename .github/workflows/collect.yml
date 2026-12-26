@@ -62,6 +62,10 @@ jobs:
           OPENAI_MODEL: "gpt-6-luna"
           LLM_MAX_COST_USD_PER_RUN: "0.035"
           LLM_SOURCE_FACTS_MAX_COST_USD_PER_RUN: "0.029"
+          # Le coût reste borné ci-dessus. Le défaut de 30 appels différait
+          # chaque jour 11 à 38 articles alors que la moitié du budget restait.
+          SOURCE_FACTS_AI_MAX_CALLS_PER_RUN: "60"
+          SOURCE_FACTS_RETRY_MAX_PER_RUN: "20"
           DEDUP_AI_DAILY_ENABLED: "1"
           # Jusqu'à trois lots, 40 paires au total, budget partagé inchangé.
           DEDUP_AI_DAILY_MAX_BATCHES: "3"

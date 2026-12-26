@@ -11,9 +11,11 @@ from .sector_activity import (
     supported_activity,
     victim_is_identifiable,
 )
+from .sector_subject import described
 from .source_facts_ai_contract import (
     CACHE_STATUS_REJECTED,
     CACHE_STATUS_REJECTED_EXHAUSTED,
+    CONFIDENCE_THRESHOLD,
 )
 
 #: Familles de motifs. Elles séparent ce que le rapport doit distinguer : une
@@ -168,6 +170,39 @@ def rejection_reason(raw, context: str, organisation: str = "") -> str:
     return binding_rejection(organisation, " ".join(str(raw.get("evidence")).split()), context)
 
 
+def _attached_description(raw: dict, context: str, organisation: str) -> dict | None:
+    """Description accolée au nom, quand le modèle a cité une autre phrase.
+
+    Le modèle a bien reconnu un métier, mais sa citation ne nomme pas la
+    victime (« Le groupe développe… »). La preuve de rattachement est alors
+    cherchée dans l'article lui-même ; sans elle, la proposition reste refusée.
+    """
+    from .source_facts_ai_normalize import _valid_confidence
+
+    proposal = raw.get("activity_description")
+    if not isinstance(proposal, dict) or not str(proposal.get("value") or "").strip():
+        return None
+    confidence = _valid_confidence(proposal.get("confidence")) or 0.0
+    found = described(organisation, context) if confidence >= CONFIDENCE_THRESHOLD else None
+    if found is None:
+        return None
+    return {"value": found.text, "evidence": found.evidence, "confidence": confidence}
+
+
+def _proposed_sector(raw: dict, confidence: float) -> dict | None:
+    """Secteur proposé dont seule la citation manquait."""
+    from .source_facts_ai_normalize import _valid_confidence
+
+    proposal = raw.get("activity_sector_match")
+    if not isinstance(proposal, dict) or proposal.get("value") not in config.SECTORS:
+        return None
+    own = _valid_confidence(proposal.get("confidence")) or 0.0
+    if own < CONFIDENCE_THRESHOLD:
+        return None
+    return {"value": proposal["value"], "evidence": str(proposal.get("evidence") or ""),
+            "confidence": min(own, confidence)}
+
+
 def normalize_activity(raw: dict, context: str, organisation: str) -> tuple[dict, dict]:
     from .source_facts_ai import _normalize_fact
     from .sector import classify_sector_activity
@@ -209,6 +244,11 @@ def normalize_activity(raw: dict, context: str, organisation: str) -> tuple[dict
         if value:
             activity = {"value": value, "evidence": proof, "confidence": matched["confidence"]}
             reasons.pop("activity_description", None)
+    attached = None if activity else _attached_description(raw, context, organisation)
+    if attached:
+        activity = attached
+        reasons.pop("activity_description", None)
+        matched = matched or _proposed_sector(raw, attached["confidence"])
     if not activity:
         for field in ACTIVITY_FIELDS:
             reasons.setdefault(field, "NO_VALID_ACTIVITY_PAIR")
@@ -234,7 +274,7 @@ def normalize_activity(raw: dict, context: str, organisation: str) -> tuple[dict
         matched_sector = str(matched["value"])
         if proposed_sector != config.SECTOR_UNKNOWN and matched_sector != proposed_sector:
             reasons["activity_sector_match"] = "SECTOR_CONTRADICTS_ACTIVITY_EVIDENCE"
-        elif other in proof or proof in other:
+        elif attached or other in proof or proof in other:
             result["activity_sector_match"] = {**matched, "evidence": activity["evidence"]}
         else:
             reasons["activity_sector_match"] = "SECTOR_ACTIVITY_EVIDENCE_MISMATCH"

@@ -4,10 +4,11 @@ from __future__ import annotations
 import copy
 import json
 
-from . import sector_resolution
+from . import article_body, sector_resolution
 from .model import Item
 from .normalize import organisation_key
 from .sector_activity import ACTIVITY_FIELDS
+from .sector_subject import described
 from .source_facts_ai_activity import normalize_activity
 from .source_facts_ai_contract import FIELD_VERSIONS
 
@@ -62,6 +63,65 @@ def repair_activity_facts(items: list[Item], facts: list[dict], cache: dict) -> 
         if fact != before:
             changed.append(item.Item_ID)
     return changed
+
+
+def replay_rejected_activities(items: list[Item], facts: list[dict], cache: dict,
+                               events: list[dict], scope: set[str]) -> list[str]:
+    """Rejuge hors ligne les propositions déjà payées, refusées par d'anciennes règles.
+
+    Rien n'est redemandé au modèle : sa proposition est relue dans la trace du
+    même contenu d'article, puis soumise au validateur courant. Seuls les faits
+    sans activité du périmètre demandé peuvent changer.
+    """
+    by_id = {item.Item_ID: item for item in items}
+    proposals = {(e.get("item_id"), e.get("content_hash")): e["proposals"]
+                 for e in events if isinstance(e.get("proposals"), dict)}
+    by_key = {(e.get("item_id"), e.get("content_hash")): e
+              for e in cache.get("entries", {}).values()}
+    changed = []
+    for fact in facts:
+        item = by_id.get(fact.get("Item_ID"))
+        if item is None or item.Item_ID not in scope or str(fact.get("Activity_Description") or "").strip():
+            continue
+        metadata = json.loads(fact.get("Source_Metadata_JSON") or "{}")
+        key = (item.Item_ID, metadata.get("_source_facts_content_hash"))
+        context = article_body.body(str(metadata.get("editorial_context") or ""))
+        raw = {field: (proposals.get(key) or {}).get(field) for field in ACTIVITY_FIELDS}
+        normalized, _ = normalize_activity(raw, context, item.Organisation_Raw)
+        found = None if normalized else described(item.Organisation_Raw, context)
+        if found:
+            # Aucune proposition exploitable : la description littérale suffit
+            # au rapprochement taxonomique du prochain run.
+            normalized = {"activity_description": {"value": found.text, "evidence": found.evidence}}
+        if not normalized:
+            continue
+        evidence = json.loads(fact.get("Evidence_JSON") or "{}")
+        records = (by_key.get(key) or {}).get("fields")
+        for field, column in (("activity_description", "Activity_Description"),
+                              ("activity_sector_match", "Activity_Sector_Match")):
+            value = normalized.get(field)
+            if not value:
+                continue
+            fact[column], evidence[column] = value["value"], value["evidence"]
+            if isinstance(records, dict) and "confidence" in value:
+                metadata.setdefault("_source_facts_semantic_status", {})[field] = "accepted"
+                records[field] = {"version": FIELD_VERSIONS[field], "status": "accepted", "misses": 0,
+                                  "value": value, "validation": "REJECTED_PROPOSAL_REVIEW"}
+        metadata["_sector_repair"] = {"version": sector_resolution.POLICY_VERSION,
+                                      "method": "REJECTED_PROPOSALS"}
+        fact["Evidence_JSON"] = json.dumps(evidence, ensure_ascii=False, sort_keys=True)
+        fact["Source_Metadata_JSON"] = json.dumps(metadata, ensure_ascii=False, sort_keys=True)
+        changed.append(item.Item_ID)
+    return changed
+
+
+def unresolved_items(components: list[list[Item]], facts: list[dict], reference: dict,
+                     previous: list[dict]) -> set[str]:
+    """Observations des incidents que les règles courantes laissent sans secteur."""
+    items = [item for group in components for item in group]
+    sector_resolution.resolve_items(items, facts, reference, previous_rows=previous)
+    return {item.Item_ID for group in components
+            if sector_resolution.component_sector(group) == "Inconnu" for item in group}
 
 
 def incident_members(items: list[Item], incidents: list) -> dict[str, list[Item]]:

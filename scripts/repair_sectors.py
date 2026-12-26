@@ -9,8 +9,33 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from cyberwatch import enrichment, identity, sector_repair, store  # noqa: E402
+from cyberwatch import dedup, enrichment, identity, incident_dedup, sector_repair, store  # noqa: E402
 from cyberwatch.model import ITEM_COLUMNS, INCIDENT_COLUMNS, SOURCE_FACT_COLUMNS, SECTOR_RESOLUTION_COLUMNS, Item, Incident  # noqa: E402
+
+
+def replay_rejected(directory: Path, write: bool) -> int:
+    """Rejuge les propositions tracées des incidents sans secteur, sans appel LLM.
+
+    Seuls les faits et leur cache sont écrits ; les secteurs, les incidents et le
+    site se recalculent ensuite par ``apply_editorial_corrections.py --write``.
+    """
+    items = [Item.from_row(r) for r in store.read_csv(directory / "items.csv")]
+    facts = store.read_csv(directory / "source_facts.csv")
+    cache = json.loads((directory / "source_facts_ai_cache.json").read_text(encoding="utf-8"))
+    events = [event for path in sorted(directory.glob("llm_runs/*/source_facts_ai_trace.json"))
+              for event in json.loads(path.read_text(encoding="utf-8"))]
+    decisions = incident_dedup.decision_map(store.read_csv(directory / "incident_dedup_registry.csv"))
+    scope = sector_repair.unresolved_items(
+        dedup.group_components(items, decisions), facts, enrichment.load_reference(),
+        store.read_csv(directory / "sector_resolution.csv"),
+    )
+    changed = sector_repair.replay_rejected_activities(items, facts, cache, events, scope)
+    if write:
+        store.write_csv(directory / "source_facts.csv", SOURCE_FACT_COLUMNS, facts)
+        store.write_json(directory / "source_facts_ai_cache.json", cache)
+    print(json.dumps({"scope": len(scope), "changed_facts": changed, "written": write},
+                     ensure_ascii=False, indent=2))
+    return 0
 
 
 def main() -> int:
@@ -18,8 +43,12 @@ def main() -> int:
     parser.add_argument("--data-dir", type=Path, default=ROOT / "data")
     parser.add_argument("--output-dir", type=Path, help="Écrire une copie dans ce dossier")
     parser.add_argument("--write", action="store_true", help="Appliquer à data-dir après validation")
+    parser.add_argument("--replay-rejected", action="store_true",
+                        help="Rejuger seulement les propositions tracées des incidents sans secteur")
     args = parser.parse_args()
     directory = args.data_dir.resolve()
+    if args.replay_rejected:
+        return replay_rejected(directory, args.write)
     items = [Item.from_row(r) for r in store.read_csv(directory / "items.csv")]
     incidents = [Incident.from_row(r) for r in store.read_csv(directory / "incidents.csv")]
     facts = store.read_csv(directory / "source_facts.csv")

@@ -191,7 +191,8 @@ _SPORT_NAME_TERMS = (
     "equitation", "bridge", "savate", "ski", "vol libre", "aeronautique",
     "escalade", "twirling", "squash", "ulm", "pagaie", "handisport",
     "tennis de table", "echecs", "speleologie", "sport automobile", "sport universitaire",
-    "sport scolaire", "sport", "sports",
+    "sport scolaire", "sport", "sports", "tir", "pelote", "taekwondo", "petanque",
+    "triathlon", "boxe", "surf", "canoe kayak", "aviron", "arts martiaux",
 )
 
 _HEALTH_INSTITUTION_TERMS = (
@@ -244,6 +245,14 @@ def _safe_institutional_name_sector(organisation: str) -> str:
 
     if blob == "service public":
         return config.SECTOR_ADMIN
+    if re.match(r"(?:direction (?:generale|interministerielle|departementale|regionale) (?:de|des|du|d)|"
+                r"agence nationale|sdis|greffe du tribunal|tribunal) \S", blob):
+        return config.SECTOR_ADMIN
+    # La NAF range ensemble (division 94) syndicats, partis et organisations
+    # religieuses : ce sont des organisations associatives, pas des administrations.
+    if re.match(r"(?:le )?parti (?:politique|communiste|socialiste|radical\w*|democrate|ecologiste)\b|"
+                r"(?:diocese|archidiocese|paroisse) \S", blob):
+        return config.SECTOR_ASSOCIATION
 
     admin_prefixes = (
         "mairie ", "ville de ", "ville d ", "ville du ",
@@ -263,7 +272,7 @@ def _safe_institutional_name_sector(organisation: str) -> str:
 
     education_prefixes = (
         "universite ", "university of ", "ecole nationale ", "ecole superieure ",
-        "ecole elementaire ", "ecole ", "academie de ", "rectorat de ",
+        "ecole elementaire ", "ecole ", "institut superieur ", "academie de ", "rectorat de ",
         "lycee ", "college ", "campus france", "paris school of business",
         "ppa business school", "enseignement catholique", "sciences po",
     )
@@ -277,6 +286,10 @@ def _safe_institutional_name_sector(organisation: str) -> str:
 
     if blob.startswith("mutuelle "):
         return config.SECTOR_FINANCE
+    if blob.startswith(("transports publics ", "transports en commun ")):
+        return config.SECTOR_TRANSPORT
+    if re.match(r"(?:le )?(?:journal|quotidien) (?:de|du|des|d) \S", blob):
+        return config.SECTOR_CULTURE
 
     if "stade francais" in blob:
         return config.SECTOR_SPORT
@@ -314,9 +327,15 @@ def classify_sector_name(organisation: str) -> str:
     return _from_rules(organisation, safe_rules)
 
 
+_LOCATION = re.compile(r"\bdans (?:le departement|la region|la commune|la ville)\b")
+
+
 def classify_sector_activity(activity_description: str) -> str:
     """Classe une description d'activité explicitement extraite de la source."""
-    blob = searchable(activity_description)
+    # « … une officine située dans le département du Nord » : un lieu n'est pas
+    # un métier, et ne doit pas l'emporter sur celui que la phrase énonce.
+    activity_description = _LOCATION.sub(" ", searchable(activity_description))
+    blob = activity_description
     if re.search(r"\b(?:distribution|production|traitement|fourniture)\b.{0,45}\beau potable\b", blob):
         return config.SECTOR_ENERGY
     # A brokerage remains insurance even when its products include health cover.

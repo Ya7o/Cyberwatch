@@ -7,6 +7,7 @@ from dataclasses import dataclass
 from functools import lru_cache
 
 from . import config
+from .sector_subject import descriptions
 
 # Le métier commence juste après le sujet et son déterminant. Les mots des
 # compléments (clientèle, outils, lieux) ne participent pas au classement.
@@ -138,13 +139,23 @@ def roles_in(organisation: str, text: str) -> Iterator[Role]:
                        _ROLE_GROUPS[binding.lastgroup])
 
 
+def described_roles(organisation: str, text: str) -> Iterator[Role]:
+    """Métiers énoncés par la description accolée au nom, classés sans inférence."""
+    for found in descriptions(organisation, text):
+        if found.sector != config.SECTOR_UNKNOWN:
+            yield Role(found.text, found.evidence, found.sector)
+
+
 def article_role(organisation: str, *texts: str) -> Role | None:
-    roles = [role for text in texts for role in roles_in(organisation, text)]
+    """Métier unique énoncé par l'article ; deux métiers distincts n'en font aucun."""
+    roles: list[Role] = []
+    for reader in (roles_in, described_roles):
+        roles = roles or [role for text in texts for role in reader(organisation, text)]
     return roles[0] if roles and len({role.sector for role in roles}) == 1 else None
 
 
 def proven_role(organisation: str, activity: str, proof: str) -> Role | None:
     if not activity or activity == proof or activity not in proof:
         return None
-    return next((role for role in roles_in(organisation, proof)
+    return next((role for reader in (roles_in, described_roles) for role in reader(organisation, proof)
                  if role.activity == activity and role.evidence == proof), None)

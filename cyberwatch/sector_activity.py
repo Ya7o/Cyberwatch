@@ -4,6 +4,7 @@ from __future__ import annotations
 import re
 
 from .normalize import searchable
+from .sector_subject import described
 
 ACTIVITY_FIELDS = {"activity_description", "activity_sector_match"}
 _ACTIVITY = re.compile(
@@ -186,6 +187,10 @@ def supported_activity(organisation: str, value: str, evidence: str) -> bool:
     from .sector_roles import proven_role
     if proven_role(organisation, value, evidence):
         return True
+    if value and not describes_incident(value) and described(organisation, evidence):
+        # La description accolée au nom suffit : la suite de la phrase peut
+        # citer un prestataire piraté sans que le métier devienne le sien.
+        return True
     proof = searchable(evidence)
     segments = re.split(r"(?<=[.!?;])\s+|\n+", evidence)
     if len(segments) > 1:
@@ -207,7 +212,8 @@ def supported_activity(organisation: str, value: str, evidence: str) -> bool:
         return False
     # An incident notification mentioning the software in use does not prove
     # the claimed publisher activity (Medialog, October 2026).
-    if re.search(r"^(?:informe|confirme)\b.{0,90}\b(?:incident|intrusion|cyberattaque|fuite)\b", body):
+    if re.search(r"^(?:informe|confirme)\b.{0,90}\b(?:incident|intrusion|cyberattaque|fuite|compromission|piratage)\b",
+                 body):
         return False
     if re.search(r"\b(?:son|ses|le|un|du|d un) (?:prestataire|fournisseur|partenaire|client)\b", body):
         return False

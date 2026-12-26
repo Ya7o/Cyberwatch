@@ -5,14 +5,14 @@ import json
 from collections import Counter
 from dataclasses import dataclass
 
-from . import config, sector_activity
+from . import communes, config, sector_activity
 from . import sector as sector_policy
 from .collectors.base import RawEntry
 from .model import Incident, Item
-from .normalize import organisation_key
+from .normalize import organisation_key, searchable
 
 SECTOR_UNKNOWN_TARGET_PCT = 10.0  # Alerte, jamais un secteur par défaut.
-POLICY_VERSION = "2026-12-16.sector.10"
+POLICY_VERSION = "2026-12-26.sector.11"
 
 
 @dataclass(frozen=True)
@@ -141,6 +141,42 @@ def _previous_decision(item: Item, previous: dict) -> SectorDecision | None:
                           str(previous.get("Evidence_URL") or ""))
 
 
+def _article_decision(item: Item, fact: dict) -> SectorDecision | None:
+    """Ce que l'article conservé dit de la victime, sans appel ni inférence.
+
+    Rejouée à chaque run sur le texte déjà possédé : une règle ajoutée après la
+    collecte d'un article lui profite donc sans attendre une nouvelle collecte.
+    """
+    from . import article_body
+    from .blf_org_enrichment import metadata
+    from .sector_roles import article_role
+    from .sector_subject import expanded_name, press_or_telecom
+
+    context = metadata(fact.get("Source_Metadata_JSON")).get("editorial_context")
+    if not item.URL:
+        return None
+    context = context if isinstance(context, str) else ""
+    # Les règles suivantes exigent un métier accolé au nom : un prestataire
+    # cité ailleurs dans l'article ne peut pas les satisfaire.
+    local = None if fact.get("Third_Party") else sector_activity.victim_context(item.Organisation_Raw, context)
+    if local:
+        value, reason, quote = local
+        return SectorDecision(value, "inferred", reason, 0.80, quote, item.URL)
+    body = article_body.body(context)
+    role = article_role(item.Organisation_Raw, body)
+    if role:
+        return SectorDecision(role.sector, "inferred", "ARTICLE_ROLE", 0.80, role.evidence, item.URL)
+    full_name = expanded_name(item.Organisation_Raw, body)
+    named = sector_policy.classify_sector_name(full_name)
+    if _valid(named):
+        return SectorDecision(named, "inferred", "EXPANDED_NAME_RULE", 0.80, full_name, item.URL)
+    if searchable(str(fact.get("Source_Sector_Raw") or "")) == "telecom medias":
+        value, quote = press_or_telecom(item.Organisation_Raw, body)
+        if _valid(value):
+            return SectorDecision(value, "inferred", "SOURCE_RUBRIC_CONTEXT", 0.75, quote, item.URL)
+    return None
+
+
 def resolve_item(
     item: Item, fact: dict, reference: dict, previous: dict | None = None,
 ) -> SectorDecision:
@@ -153,15 +189,13 @@ def resolve_item(
         return SectorDecision(named, "inferred", "ORGANISATION_NAME_RULE", 0.80,
                               item.Organisation_Raw, item.URL)
     facts = _decision_from_facts(item, fact)
+    if facts and (_valid(facts.sector) or "CONFLICT" in facts.reason):
+        return facts
+    article = _article_decision(item, fact)
+    if article:
+        return article
     if facts:
         return facts
-    from .blf_org_enrichment import metadata
-
-    context = metadata(fact.get("Source_Metadata_JSON")).get("editorial_context")
-    local = sector_activity.victim_context(item.Organisation_Raw, context if isinstance(context, str) else "")
-    if local and item.URL and not fact.get("Third_Party"):
-        value, reason, quote = local
-        return SectorDecision(value, "inferred", reason, 0.80, quote, item.URL)
     if (previous or {}).get("Reason") in CONTEXT_REASONS:
         return _unresolved_source_sector(fact) or _unknown()
     preserved = _previous_decision(item, previous or {})
@@ -179,11 +213,16 @@ def resolve_items(
 ) -> list[dict]:
     facts = {str(row.get("Item_ID") or ""): row for row in source_facts}
     previous = {str(row.get("Item_ID") or ""): row for row in previous_rows or []}
+    municipal = communes.clustered(items)
     rows: list[dict] = []
     for item in items:
         before = item.Sector or config.SECTOR_UNKNOWN
         decision = resolve_item(item, facts.get(item.Item_ID, {}), reference,
                                 previous.get(item.Item_ID))
+        if not _valid(decision.sector) and "CONFLICT" not in decision.reason and item.Item_ID in municipal:
+            decision = SectorDecision(
+                config.SECTOR_ADMIN, "inferred", "COMMUNE_CLUSTER", 0.75,
+                "Communes publiées ensemble : " + ", ".join(municipal[item.Item_ID]), item.URL)
         item.Sector = decision.sector
         item._sector_decision = decision
         rows.append({
@@ -224,6 +263,9 @@ def component_sector_rows(rows: list[dict]) -> str:
         # forme juridique (« établissement public de coopération »).
         reason_rank = {
             **dict.fromkeys(CONTEXT_REASONS, 1),
+            # Lus après coup dans l'article : au-dessus d'une étiquette de
+            # source, jamais en conflit avec une activité déjà prouvée.
+            **dict.fromkeys(ARTICLE_REASONS, 0.5),
             "REFERENCE_EXACT": 3,
             "ORGANISATION_NAME_RULE": 2,
             "ACTIVITY_RULE": 1,
@@ -274,7 +316,8 @@ def unknown_rate(items: list[Item]) -> float:
 
 
 # Une valeur héritée sans preuve n'est pas une qualification achevée.
-CONTEXT_REASONS = frozenset({
+ARTICLE_REASONS = frozenset({"ARTICLE_ROLE", "EXPANDED_NAME_RULE", "SOURCE_RUBRIC_CONTEXT", "COMMUNE_CLUSTER"})
+CONTEXT_REASONS = ARTICLE_REASONS | frozenset({
     "SPORTS_LEAGUE", "MUNICIPAL_VICTIM", "BATTERY_MANUFACTURER",
     "HOLIDAY_BOOKINGS", "PRECIOUS_METALS_RETAIL",
 })

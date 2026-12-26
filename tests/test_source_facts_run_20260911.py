@@ -6,6 +6,7 @@ désormais accepté, ce qui était refusé à raison le reste, sous un motif exa
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 import pytest
@@ -14,7 +15,7 @@ from cyberwatch import runner_source_facts, source_facts_ai as sfa, source_facts
 from cyberwatch.collectors.base import RawEntry
 from cyberwatch.headline import is_publishable_for_organisation
 from cyberwatch.model import Item
-from cyberwatch.source_facts_ai_activity import normalize_activity, rejection_kind
+from cyberwatch.source_facts_ai_activity import normalize_activity, rejection_kind, rejection_reason
 from cyberwatch.source_facts_ai_contract import MAX_EVIDENCE_CHARS
 from cyberwatch.source_facts_ai_normalize import (
     _grounded,
@@ -99,11 +100,22 @@ def test_aqualter_une_preuve_de_316_caracteres_reste_rejetee():
         assert rejection_kind(reason) == "EVIDENCE_TOO_LONG"
 
 
-def test_aqualter_une_activite_prouvee_par_352_caracteres_reste_rejetee():
+def test_aqualter_une_citation_de_352_caracteres_cede_la_place_a_la_description_litterale():
+    """La citation du modèle reste refusée ; l'article, lui, énonce le métier."""
     case = _case(AQUALTER_ACTIVITY)
-    result, reasons = normalize_activity(case["proposal"], case["context"], case["organisation"])
+    proposal, context = case["proposal"], case["context"]
+    assert rejection_reason(proposal["activity_description"], context,
+                            case["organisation"]) == "EVIDENCE_TOO_LONG"
+    result, _ = normalize_activity(proposal, context, case["organisation"])
+    evidence = result["activity_description"]["evidence"]
+    assert evidence == "Aqualter, entreprise française spécialisée dans la gestion de l’eau"
+    assert evidence in context and len(evidence) <= MAX_EVIDENCE_CHARS
+
+    # Sans description accolée au nom, rien ne vient sauver la proposition.
+    anonymous = re.sub(r"Aqualter\s*,[^.]*?spécialisée", "L’entreprise spécialisée", context)
+    result, reasons = normalize_activity(proposal, anonymous, case["organisation"])
     assert result == {}
-    assert reasons["activity_description"] == "EVIDENCE_TOO_LONG"
+    assert reasons["activity_description"].startswith("EVIDENCE_")
 
 
 def test_aqualter_la_reponse_rejouee_enregistre_le_motif_exact(monkeypatch, tmp_path):
