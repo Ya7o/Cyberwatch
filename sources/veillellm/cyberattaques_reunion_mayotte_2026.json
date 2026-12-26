@@ -5,20 +5,20 @@
       "Mayotte"
     ],
     "year": 2026,
-    "generated_at": "2026-12-26T09:23:22+04:00",
-    "record_count": 26,
-    "accepted_count": 14,
-    "candidate_count": 12,
+    "generated_at": "2026-12-26T16:40:16+04:00",
+    "record_count": 28,
+    "accepted_count": 15,
+    "candidate_count": 13,
     "schema": "cyberwatch-veille-v2",
     "watch_result": {
-      "new_incidents": 0,
+      "new_incidents": 2,
       "enriched_incidents": 1,
-      "corrected_incidents": 0,
-      "note": "Veille du 26 décembre 2026 : le dossier Isautier est enrichi par la revendication relevée le 25 décembre, sans attribution confirmée, et par un compte rendu de l’entretien du 23 décembre faisant état d’une demande de rançon. Aucun nouveau dossier admissible ni correction."
+      "corrected_incidents": 1,
+      "note": "Veille du 26 décembre 2026, complétée par une revue rétrospective de l’année : ajout, à confirmer, de l’incident informatique de la Ville de Saint-Leu (22 avril) et du volet réunionnais d’AlphaTango (17 décembre) ; la commune de Ouangani passe en incident retenu, rançongiciel, sur la base de la revendication Deadlock et de la demande de rançon citée par Mayotte La 1ère. Le dossier Isautier est enrichi par la revendication du 25 décembre, sans attribution confirmée, et par l’entretien du directeur général avec Réunion La 1ère."
     },
     "coverage": {
-      "method": "Veille du 26 décembre 2026 sur La Réunion et Mayotte, priorité aux publications des deux dernières semaines. Nouveaux signaux recherchés séparément du suivi des dossiers. Recherches ciblées sur les autorités, notamment le ministère de l’Intérieur, et dans la presse locale (Zinfos974, LINFO.re, Imaz Press, Free Dom, Journal de Mayotte, L’Info Kwezi, Mayotte Hebdo). Suivi ciblé d’Isautier, E.Leclerc, CIREST/GESBAC, Maileva, CSSM, BRED et SOS Oxygène. Pour Isautier, examen des pages de Fuites Infos, Sémaphore Cyber, ATLAS/Brandefense et Securlabs, en complément des articles locaux relatifs au communiqué du groupe.",
-      "limitations": "La recherche publique indexée n’est pas exhaustive. Aucun nouveau dossier admissible relevé sur les deux territoires. L’entretien de Réunion La 1ère n’a pas pu être ouvert directement ; la demande de rançon et les dossiers manquants sont rapportés avec attribution à la source secondaire. Les relevés d’ATLAS et Securlabs documentent une même revendication de The Gentlemen, et non une confirmation indépendante de l’auteur, d’un chiffrement ou d’une publication des données. La nature et le volume des données copiées restent inconnus. Le télépaiement des contraventions et HESPERIS ne documentent pas de périmètre réunionnais ou mahorais touché dans les sources examinées. Le lien GESBAC-CIREST reste non confirmé pour l’incident.",
+      "method": "Veille du 26 décembre 2026 sur La Réunion et Mayotte, priorité aux publications des deux dernières semaines. Nouveaux signaux recherchés séparément du suivi des dossiers. Recherches ciblées sur les autorités, notamment le ministère de l’Intérieur, et dans la presse locale (Zinfos974, LINFO.re, Imaz Press, Free Dom, Journal de Mayotte, L’Info Kwezi, Mayotte Hebdo). Suivi ciblé d’Isautier, E.Leclerc, CIREST/GESBAC, Maileva, CSSM, BRED et SOS Oxygène. Pour Isautier, examen des pages de Fuites Infos, Sémaphore Cyber, ATLAS/Brandefense et Securlabs, en complément des articles locaux relatifs au communiqué du groupe. Revue rétrospective de l’année 2026 le 26 décembre : plans de site d’Imaz Press, Free Dom, L’Info Kwezi, Mayotte Hebdo et Info Outre-mer, articles de La 1ère, victimes de ransomware.live classées à La Réunion et à Mayotte, publication officielle de la Ville de Saint-Leu lue par l’intégration publique de Facebook.",
+      "limitations": "La recherche publique indexée n’est pas exhaustive. Les relevés d’ATLAS et Securlabs documentent une même revendication de The Gentlemen, et non une confirmation indépendante de l’auteur, d’un chiffrement ou d’une publication des données. La nature et le volume des données copiées restent inconnus. Le télépaiement des contraventions et HESPERIS ne documentent pas de périmètre réunionnais ou mahorais touché dans les sources examinées. Le lien GESBAC-CIREST reste non confirmé pour l’incident. Revue rétrospective : Clicanoo et Le Quotidien n’ont pas pu être consultés, LINFO.re et Zinfos974 ne l’ont été que partiellement, et les publications Facebook ou LinkedIn sans lien connu ne sont pas recensables.",
       "excluded_candidates": [
         {
           "organisation": "SFR — cyberattaque nationale de juillet 2026",
@@ -30,7 +30,7 @@
         },
         {
           "organisation": "Welyb / AGIRIS CONNECT",
-          "reason": "Incident de sécurité national documenté et relayé par la presse réunionnaise, mais aucune source publique consultée ne démontre qu'un cabinet ou client de La Réunion ou Mayotte figure dans le périmètre compromis."
+          "reason": "Incident de sécurité national documenté et relayé par la presse réunionnaise, mais aucune source publique consultée ne démontre qu'un cabinet ou client de La Réunion ou Mayotte figure dans le périmètre compromis. Imaz Press indique le 17 septembre 2026 que des cabinets d’experts-comptables locaux utilisaient ce service, sans établir que leurs données ont été compromises."
         },
         {
           "organisation": "ÉduConnect",
@@ -46,7 +46,7 @@
         },
         {
           "organisation": "Deuxième enseigne de grande consommation non nommée — La Réunion",
-          "reason": "Imaz Press rapporte le 21 octobre 2026 une seconde cyberattaque confirmée à Cyber Réunion, mais le nom de l’entreprise n’a pas été communiqué. Aucun record distinct ne peut être créé ni dédoublonné sans victime identifiée."
+          "reason": "Imaz Press rapporte le 21 octobre 2026 une seconde cyberattaque confirmée à Cyber Réunion, mais le nom de l’entreprise n’a pas été communiqué. Aucun record distinct ne peut être créé ni dédoublonné sans victime identifiée. Réunion La 1ère confirme de son côté des dérèglements depuis l’après-midi du 20 octobre, sans nommer l’enseigne."
         },
         {
           "organisation": "Autres sites administratifs de La Réunion et Mayotte — 21-22 octobre 2026",
@@ -83,11 +83,13 @@
         {
           "organisation": "Ministère de l’Intérieur / HESPERIS — signal du 24 décembre 2026",
           "reason": "Le communiqué ministériel du 24 décembre confirme la détection de connexions suspectes et l’ouverture d’investigations, sans identifier de données ou de systèmes réunionnais ou mahorais touchés. https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion"
+        },
+        {
+          "organisation": "ANYWHERE.RE — revendication Clop",
+          "reason": "Classée à La Réunion par ransomware.live à cause de son domaine en .re, l’entrée vise Anywhere Real Estate, société immobilière américaine. La revendication date de surcroît du 21 novembre 2025."
         }
       ],
-      "unresolved_social_signals": [
-        "https://www.facebook.com/story.php?story_fbid=1368160182013544&id=saintleu.re"
-      ]
+      "unresolved_social_signals": []
     },
     "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
     "normalisation": {
@@ -135,6 +137,25 @@
       ],
       "synthese": "Fuite de données revendiquée via un tiers et concernant explicitement l’EPF Réunion, sans confirmation publique retrouvée de l’EPF.",
       "evolution": "inchange"
+    },
+    {
+      "date": "2026-04-22",
+      "organisation": "Commune de Saint-Leu",
+      "admission": "CANDIDATE",
+      "admission_reason": "La Ville de Saint-Leu confirme officiellement, le 22 avril 2026, un incident informatique affectant une partie de son système d’information, avec isolement des systèmes touchés et recours à des partenaires spécialisés. Elle n’emploie pas le terme de cyberattaque et aucune source publique consultée n’établit une origine malveillante.",
+      "territoire": "La Réunion",
+      "localisation": "Saint-Leu",
+      "secteur": "Administration / Collectivité",
+      "type_menace": "Inconnu",
+      "acteur": "Non identifié",
+      "statut": "Incident informatique confirmé par la Ville ; origine non précisée publiquement",
+      "score_cyberattaque": 60,
+      "impact_connu": "Une partie du système d’information municipal est affectée. Les systèmes impactés ont été isolés et les vérifications techniques étaient en cours au 22 avril. Selon la Ville, rien n’indique à ce stade que des données personnelles aient été touchées ; ce point reste sous surveillance. La durée et les services concernés ne sont pas précisés.",
+      "sources": [
+        "https://www.facebook.com/saintleu.re/posts/1368160182013544"
+      ],
+      "synthese": "Dans une publication officielle du 22 avril 2026, la Ville de Saint-Leu annonce un incident informatique en cours, des mesures immédiates de sécurisation et un retour progressif à la normale. Elle annonce une actualisation si nécessaire ; aucun bilan public ni reprise par la presse n’a été retrouvé.",
+      "evolution": "nouveau"
     },
     {
       "date": "2026-04-24",
@@ -200,21 +221,23 @@
     {
       "date": "2026-06-13",
       "organisation": "Commune de Ouangani",
-      "admission": "CANDIDATE",
-      "admission_reason": "Incident informatique documenté, mais origine cyber non démontrée.",
+      "admission": "ACCEPTED",
+      "admission_reason": "Le groupe de rançongiciel Deadlock a revendiqué la commune de Ouangani le 10 juillet 2026, et Mayotte La 1ère cite le 22 octobre 2026 la « demande de rançon contre la commune de Ouangani » parmi les cyberattaques subies par le territoire. Le rapprochement avec l’incident informatique de juin est une déduction de la veille : la commune n’a pas confirmé publiquement l’origine de cet incident.",
       "territoire": "Mayotte",
       "localisation": "Ouangani",
       "secteur": "Administration / Collectivité",
-      "type_menace": "Inconnu",
-      "acteur": "Non identifié",
-      "statut": "Incident informatique confirmé ; origine cyber non démontrée",
-      "score_cyberattaque": 25,
+      "type_menace": "Ransomware",
+      "acteur": "Deadlock (revendication, attribution non confirmée par la commune)",
+      "statut": "Demande de rançon rapportée par Mayotte La 1ère et revendication de Deadlock ; pas de confirmation publique de la commune",
+      "score_cyberattaque": 85,
       "impact_connu": "Certains services municipaux ne fonctionnaient plus, perturbant temporairement les démarches et l'accès aux informations.",
       "sources": [
-        "https://www.govserv.org/FR/Ouangani/102429281625245/Ville-de-Ouangani"
+        "https://www.govserv.org/FR/Ouangani/102429281625245/Ville-de-Ouangani",
+        "https://la1ere.franceinfo.fr/mayotte/comprendre-anticiper-et-agir-face-aux-cybermenaces-les-cyber-days-s-ouvrent-a-mayotte-1750614.html",
+        "https://www.ransomware.live/id/TGEgdmlsbGUgZGUgT3VhbmdhbmlARGVhZGxvY2s"
       ],
-      "synthese": "Incident informatique municipal confirmé, sans élément public permettant de qualifier la menace cyber.",
-      "evolution": "inchange"
+      "synthese": "Un incident informatique municipal perturbe des services en juin 2026. Le 10 juillet, Deadlock revendique la commune sur son site de fuite, et Mayotte La 1ère évoque en octobre une demande de rançon. Ni le chiffrement, ni le vol de données, ni leur publication ne sont établis par les sources consultées.",
+      "evolution": "corrige"
     },
     {
       "date": "2026-06-29",
@@ -594,6 +617,26 @@
       "evolution": "enrichi"
     },
     {
+      "date": "2026-12-17",
+      "organisation": "AlphaTango (DGAC) / télépilotes à La Réunion",
+      "admission": "CANDIDATE",
+      "admission_reason": "La DSAC confirme le 21 décembre 2026 une cyberattaque contre AlphaTango et l’extraction de données personnelles. Univers Freebox, citant Clicanoo, rapporte que des télépilotes réunionnais sont concernés et que le média local a consulté le courriel d’information de la DSAC. L’article d’origine n’a pas pu être ouvert et aucun décompte réunionnais n’est publié.",
+      "territoire": "La Réunion",
+      "localisation": "La Réunion (télépilotes inscrits ; nombre non publié)",
+      "secteur": "Administration / Collectivité",
+      "type_menace": "Fuite de données",
+      "acteur": "BoredBadKids (revendication, attribution non confirmée)",
+      "statut": "Cyberattaque et extraction de données confirmées au niveau national ; périmètre réunionnais à confirmer",
+      "score_cyberattaque": 70,
+      "impact_connu": "Identités, coordonnées, caractéristiques des aéronefs et déclarations de vol ont pu être exposées. L’accès au portail a été coupé. Le volume de 1,7 million d’enregistrements est annoncé par le pirate et n’est pas vérifié.",
+      "sources": [
+        "https://www.universfreebox.com/article/603311/des-pilotes-de-drones-reunionnais-concernes-par-une-cyberattaque",
+        "https://www.piratage.fr/incidents/dgac-alphatango-decembre-2026"
+      ],
+      "synthese": "AlphaTango, le portail de l’État où s’enregistrent les exploitants de drones, a subi une cyberattaque révélée le 17 décembre 2026 et confirmée le 21. La presse locale, reprise par Univers Freebox, signale des télépilotes réunionnais parmi les utilisateurs concernés, sans en donner le nombre.",
+      "evolution": "nouveau"
+    },
+    {
       "date": "2026-12-18",
       "organisation": "E.Leclerc / détenteurs de carte fidélité à La Réunion",
       "admission": "ACCEPTED",
@@ -637,9 +680,10 @@
         "https://www.zinfos974.com/le-groupe-isautier-victime-dune-cyberattaque-des-donnees-copiees/",
         "https://atlas.brandefense.io/ransomware-intelligence/victims/groupe-isautier-com-27b2f0",
         "https://securlabs.org/incident/rw_c2af681aff9cf8a9",
-        "https://fuitesinfos.fr/article/2026-12-23-groupe-isautier"
+        "https://fuitesinfos.fr/article/2026-12-23-groupe-isautier",
+        "https://la1ere.franceinfo.fr/reunion/cyberattaque-isautier-egalement-touche-par-la-vague-cybercriminelle-1770134.html"
       ],
-      "synthese": "Le groupe Isautier confirme, dans une déclaration relayée le 24 décembre 2026, que la cyberattaque du 18 décembre a touché une partie de son système d’information et que des données ont été copiées sans autorisation. La production a été maintenue et les services internes ont repris le 21 décembre. Les autorités ont été informées et le groupe a engagé l’information des personnes potentiellement concernées. La nature et l’étendue des données restent à préciser. LINFO.re avait rapporté la saisine de l’OFAC après le dépôt d’une plainte auprès de la gendarmerie, ainsi qu’un message associé à un rançongiciel, sans preuve de chiffrement. Fuites Infos, citant un entretien du directeur général avec Réunion La 1ère le 23 décembre, rapporte une demande de rançon et des dossiers manquants. Le 25 décembre, les observatoires ATLAS (Brandefense) et Securlabs relèvent une revendication de The Gentlemen visant le groupe. Cela ne confirme ni l’attribution de l’intrusion du 18 décembre, ni le chiffrement, ni la publication des données copiées.",
+      "synthese": "Le groupe Isautier confirme, dans une déclaration relayée le 24 décembre 2026, que la cyberattaque du 18 décembre a touché une partie de son système d’information et que des données ont été copiées sans autorisation. La production a été maintenue et les services internes ont repris le 21 décembre. Les autorités ont été informées et le groupe a engagé l’information des personnes potentiellement concernées. La nature et l’étendue des données restent à préciser. LINFO.re avait rapporté la saisine de l’OFAC après le dépôt d’une plainte auprès de la gendarmerie, ainsi qu’un message associé à un rançongiciel, sans preuve de chiffrement. Le directeur général déclare à Réunion La 1ère, le 23 décembre, que le groupe n’avait plus accès à des données, que des dossiers étaient absents et qu’une demande de rançon a été reçue. Le 25 décembre, les observatoires ATLAS (Brandefense) et Securlabs relèvent une revendication de The Gentlemen visant le groupe. Cela ne confirme ni l’attribution de l’intrusion du 18 décembre, ni le chiffrement, ni la publication des données copiées.",
       "evolution": "enrichi"
     }
   ]
