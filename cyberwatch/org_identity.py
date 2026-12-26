@@ -14,6 +14,8 @@ from __future__ import annotations
 
 import csv
 import re
+from collections.abc import Iterator
+from contextlib import contextmanager
 from pathlib import Path
 
 from .normalize import _base_organisation_key, organisation_key
@@ -365,6 +367,66 @@ def merge_organisation_identity_rows(
         key=lambda row: (row.get("Alias_Key", ""), row.get("Canonical_Key", "")),
     )
     return merged_rows, problems
+
+
+@contextmanager
+def applied_registry(rows: list[dict[str, str]]) -> Iterator[None]:
+    """Applique un registre le temps d'un calcul, sans le persister."""
+    global ORGANISATION_IDENTITY_REGISTRY
+    previous = ORGANISATION_IDENTITY_REGISTRY
+    ORGANISATION_IDENTITY_REGISTRY = {
+        row["Alias_Key"]: row["Canonical_Key"] for row in rows
+        if row.get("Decision") == DECISION_SAME
+    }
+    try:
+        yield
+    finally:
+        ORGANISATION_IDENTITY_REGISTRY = previous
+
+
+def converge_organisation_identity_rows(
+    existing_rows: list[dict[str, str]],
+    new_rows: list[dict[str, str]],
+) -> list[dict[str, str]]:
+    """Exprime chaque nouvelle équivalence entre les canoniques déjà en vigueur.
+
+    « A = X » acquis puis « A = C » proposé signifie « X = C ». Présentée telle
+    quelle, la seconde ligne passait pour une collision et était perdue : trois
+    écritures d'un même nom suffisaient à laisser le doublon publié.
+    """
+    registry = {
+        alias: row["Canonical_Key"]
+        for alias, row in _organisation_identity_rows_by_alias(existing_rows, strict=False)[0].items()
+    }
+    labels = {
+        row.get(f"{side}_Key", ""): row.get(f"{side}_Raw", "")
+        for row in [*new_rows, *existing_rows] for side in ("Alias", "Canonical")
+    }
+
+    def root(key: str) -> str:
+        seen = {key}
+        while key in registry and registry[key] not in seen:
+            key = registry[key]
+            seen.add(key)
+        return key
+
+    converged: list[dict[str, str]] = []
+    for row in new_rows:
+        alias, canonical = row.get("Alias_Key", ""), row.get("Canonical_Key", "")
+        left, right = root(alias), root(canonical)
+        if left == right and alias != canonical:
+            if alias in registry:
+                converged.append({**row, "Canonical_Key": right})
+            continue
+        if left != alias:
+            left, right = sorted((left, right), key=lambda key: (len(key.split()), len(key), key))
+            row = {
+                **row, "Alias_Key": left, "Canonical_Key": right,
+                "Alias_Raw": labels.get(left, left), "Canonical_Raw": labels.get(right, right),
+            }
+        converged.append(row)
+        registry[left] = right
+    return converged
 
 
 def validate_organisation_identity_registry(rows: list[dict[str, str]]) -> list[str]:

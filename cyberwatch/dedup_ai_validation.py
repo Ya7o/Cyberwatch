@@ -25,6 +25,10 @@ from .dedup_ai_contract import (
 )
 from .duplicate_audit import DedupAuditCandidate
 from .normalize import organisation_key, searchable
+from .structural_identity import same_structure
+
+#: Similarité au-delà de laquelle deux clés sont deux graphies du même nom.
+SPELLING_VARIANT_SIMILARITY = 0.95
 
 
 def _rank_alias_canonical(
@@ -50,14 +54,24 @@ def _identity_evidence_covers_both(
     Les décisions batch peuvent accidentellement réutiliser les faits d'un seul
     côté. Une confiance élevée ne remplace pas une preuve qui nomme les deux
     libellés comparés.
+
+    Deux graphies d'un même nom font exception : en citer une nomme les deux.
+    Exiger l'autre rejetait des verdicts exacts sur « AvantagesJeunes » /
+    « Avantages Jeunes » ou « Pharmarcie » / « Pharmacie ».
     """
     evidence = searchable(" ".join((decision.evidence, *decision.matched_facts)))
-    def covered(item) -> bool:
-        key = organisation_key(item.Organisation_Raw) or item.Organisation_Key
-        normalized = searchable(key)
-        return bool(normalized) and normalized in evidence
-
-    return covered(candidate.left) and covered(candidate.right)
+    left_key, right_key = (
+        organisation_key(item.Organisation_Raw) or item.Organisation_Key
+        for item in (candidate.left, candidate.right)
+    )
+    covered = [bool(searchable(key)) and searchable(key) in evidence for key in (left_key, right_key)]
+    if (
+        same_structure(left_key, right_key)
+        or (candidate.signals is not None
+            and candidate.signals.organisation_similarity >= SPELLING_VARIANT_SIMILARITY)
+    ):
+        return any(covered)
+    return all(covered)
 
 
 def _identity_decision_is_grounded(

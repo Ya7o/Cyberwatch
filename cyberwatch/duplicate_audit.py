@@ -9,6 +9,8 @@ institutionnelles doivent rester auditables comme les autres.
 
 from __future__ import annotations
 
+from collections import Counter
+from collections.abc import Iterable, Mapping
 from dataclasses import dataclass
 from difflib import SequenceMatcher
 import json
@@ -99,6 +101,7 @@ class CandidateSignals:
     data_type_match: str = "MISSING"
     source_pair: str = ""
     source_native_id_match: str = "MISSING"
+    distinctive_word: bool = False
 
     @property
     def strong_signal_count(self) -> int:
@@ -113,7 +116,26 @@ class CandidateSignals:
 
     @property
     def any_signal(self) -> bool:
-        return self.strong_signal_count > 0 or self.fuzzy_score > DAILY_LLM_FUZZY_THRESHOLD
+        return (
+            self.strong_signal_count > 0
+            or self.distinctive_word
+            or self.fuzzy_score > DAILY_LLM_FUZZY_THRESHOLD
+        )
+
+    @property
+    def identity_lead(self) -> bool:
+        """Un indice porte sur le nom lui-même, pas sur une ressemblance de lettres.
+
+        Seules ces paires méritent d'attendre un prochain run. Sous ce seuil, le
+        filet a rendu 507 DIFFERENT pour 8 SAME : les mettre en file a fait
+        attendre des mois les doublons évidents (audit du 26 décembre 2026).
+        """
+        return (
+            self.strong_signal_count > 0
+            or self.organisation_exact
+            or self.distinctive_word
+            or self.organisation_similarity >= IDENTITY_LEAD_SIMILARITY
+        )
 
 
 #: Seuil minimal de similarité pour qu'une paire sans signal structurel entre
@@ -121,6 +143,15 @@ class CandidateSignals:
 #: des noms sans rapport (cas réel Printemps / SAD'S Interim) et permettait au
 #: LLM de créer un alias persistant sans aucun indice d'identité positif.
 DAILY_LLM_FUZZY_THRESHOLD = 0.5
+
+#: Similarité à partir de laquelle une simple proximité de lettres vaut une
+#: piste d'identité (coquilles : « Fritchi » / « Frichti »).
+IDENTITY_LEAD_SIMILARITY = 0.8
+
+#: Un mot porté par trois organisations au plus du corpus distingue une victime
+#: (« Cadillac », « Texinfine ») ; au-delà il est générique (« fédération »).
+DISTINCTIVE_WORD_MAX_ORGANISATIONS = 3
+DISTINCTIVE_WORD_MIN_LENGTH = 4
 
 #: Nombre maximal de candidats historiques conservés par nouvel item, après
 #: classement déterministe (§Lot 1). Limite le bruit envoyé au batch LLM.
@@ -488,6 +519,22 @@ def fact_comparison(signals: CandidateSignals) -> dict[str, list[str]]:
     }
 
 
+def organisation_word_frequency(items: Iterable[Item]) -> Counter[str]:
+    """Nombre d'organisations distinctes du corpus qui portent chaque mot."""
+    keys = {organisation_key(item.Organisation_Raw) or item.Organisation_Key for item in items}
+    return Counter(word for key in keys for word in set(key.split()))
+
+
+def _shares_distinctive_word(
+    left_words: set[str], right_words: set[str], frequency: Mapping[str, int],
+) -> bool:
+    return any(
+        len(word) >= DISTINCTIVE_WORD_MIN_LENGTH
+        and 0 < frequency.get(word, 0) <= DISTINCTIVE_WORD_MAX_ORGANISATIONS
+        for word in left_words & right_words
+    )
+
+
 def compute_candidate_signals(
     left: Item,
     right: Item,
@@ -495,6 +542,7 @@ def compute_candidate_signals(
     company_ids: dict[str, str] | None = None,
     victim_websites: dict[str, str] | None = None,
     facts_by_item: dict[str, dict] | None = None,
+    word_frequency: Mapping[str, int] | None = None,
 ) -> CandidateSignals:
     """Calcule les indices de rapprochement d'une paire, sans autoriser de fusion.
 
@@ -585,15 +633,38 @@ def compute_candidate_signals(
         data_type_match=data_type_match,
         source_pair="|".join(sorted((left.Source_ID, right.Source_ID))),
         source_native_id_match=native_match,
+        distinctive_word=_shares_distinctive_word(left_tokens, right_tokens, word_frequency or {}),
     )
 
 
 def signal_rank(signals: CandidateSignals) -> tuple:
-    """Identité étayée avant les ressemblances de noms et les acronymes."""
+    """Identité étayée, puis piste sur le nom, puis simple ressemblance de lettres."""
     identity = any((signals.organisation_exact, signals.compact_match,
                     signals.token_permutation, signals.shared_company_id,
                     signals.shared_victim_domain, signals.organisation_similarity >= 0.95))
-    return (0 if identity else 1, -signals.strong_signal_count, -signals.fuzzy_score)
+    tier = 0 if identity else 1 if signals.identity_lead else 2
+    return (tier, -signals.strong_signal_count, -signals.fuzzy_score)
+
+
+def mergeable_in_time(left: Item, right: Item) -> bool:
+    """Vrai si un verdict SAME pourrait encore réunir ces deux observations.
+
+    `dedup_ai_validation` refuse toute fusion au-delà de cette fenêtre : payer
+    une revue pour une telle paire ne peut supprimer aucun doublon.
+    """
+    days = _days_apart(left, right)
+    return days is not None and days <= config.INCIDENT_GAP_DAYS
+
+
+def worth_waiting(left: Item, right: Item, signals: CandidateSignals | None) -> bool:
+    """Vrai si une paire non revue mérite de rester en file jusqu'au prochain run."""
+    return mergeable_in_time(left, right) and (signals is None or signals.identity_lead)
+
+
+def recency(candidate: DedupAuditCandidate) -> int:
+    """Jour de la publication la plus récente de la paire, comparable entre paires."""
+    published = (date_or_empty(item.Published_Date) for item in (candidate.left, candidate.right))
+    return max((day.toordinal() for day in published if day is not None), default=0)
 
 
 def find_daily_llm_candidates(
@@ -605,6 +676,8 @@ def find_daily_llm_candidates(
     facts_by_item: dict[str, dict] | None = None,
     max_candidates_per_item: int = DAILY_LLM_MAX_CANDIDATES_PER_ITEM,
     deferred: list[DedupAuditCandidate] | None = None,
+    word_frequency: Mapping[str, int] | None = None,
+    mergeable_only: bool = False,
 ) -> list[DedupAuditCandidate]:
     """Périmètre quotidien restreint (§Lot 2) : nouveaux/rafraîchis × historique.
 
@@ -613,7 +686,9 @@ def find_daily_llm_candidates(
     faites. La fonction ne compare jamais toute la base à elle-même : seulement
     le petit ensemble d'items nouveaux ou rafraîchis dans la fenêtre MAJ contre
     le corpus existant (et entre eux). Le classement est déterministe et borné
-    à ``max_candidates_per_item`` candidats par nouvel item.
+    à ``max_candidates_per_item`` candidats par nouvel item. Avec
+    ``mergeable_only``, une paire trop éloignée dans le temps est écartée avant
+    ce classement : elle n'occupe ni une place du top-K, ni la capacité du LLM.
     """
     company_ids = company_ids or {}
     victim_websites = victim_websites or {}
@@ -642,6 +717,8 @@ def find_daily_llm_candidates(
             if pair_key in seen_pairs:
                 continue
             left, right = _ordered_pair(scope_item, other)
+            if mergeable_only and not mergeable_in_time(left, right):
+                continue
             deterministic = decide_merge(left, right)
             if deterministic.action != NO_DECISION and deterministic.reason_code != "INCIDENT_KEEP_TIME_GAP":
                 # Une fusion ou un veto déjà tranché reste déterministe. Le LLM
@@ -649,7 +726,7 @@ def find_daily_llm_candidates(
                 continue
             signals = compute_candidate_signals(
                 left, right, company_ids=company_ids, victim_websites=victim_websites,
-                facts_by_item=facts_by_item,
+                facts_by_item=facts_by_item, word_frequency=word_frequency,
             )
             if not signals.any_signal:
                 continue

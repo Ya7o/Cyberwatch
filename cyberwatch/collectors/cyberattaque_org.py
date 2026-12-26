@@ -88,9 +88,36 @@ _LEGACY_EDITORIAL_TAIL = re.compile(
     r"annonce\s+(?:avoir\s+)?(?:être|été|etre)\s+victime\b|"
     r"informe(?:\s+ses\s+clients)?\s+d['’]une\s+fuite\b|"
     r"ouvre\s+la\s+s[ée]rie\s+de\s+fuites\b|"
-    r"touch(?:é|ée|e)?|victime|cibl(?:é|ée|e)?|frapp(?:é|ée|e)?|"
-    r"pirat(?:é|ée)|vis(?:é|ée|e)?|pi(?:é|e)g(?:é|ée|e)?|menac(?:é|ée|e)?|conteste|alerte|au cœur|sous la menace)\b",
+    r"touch(?:é|ée|e)?s?|victimes?|cibl(?:é|ée|e)?s?|frapp(?:é|ée|e)?s?|"
+    r"pirat(?:é|ée)s?|vis(?:é|ée|e)?s?|pi(?:é|e)g(?:é|ée|e)?s?|menac(?:é|ée|e)?s?|"
+    r"conteste|alerte|au cœur|sous la menace)\b",
     re.I,
+)
+# Restes de phrase autour du nom. La casse est significative : un verbe ou un
+# descriptif rédigé en minuscules appartient à l'article, « La Ferme des
+# Animaux » ou « La Maison du Café » à la victime.
+_NARRATIVE_REMAINS = (
+    # « Heymondo expose les numéros de passeport de ses clients »
+    re.compile(
+        r"\s+(?:expose|menace|perturbe|paralyse|bloque|compromet|ferme|prive|affecte|interrompt)\s+"
+        r"(?:l['’]|(?:les?|la|des?|ses|son|sa|leurs?|une?|plus|près)\b).*$"
+    ),
+    # « Gucci et Prada visés par une cyberattaque »
+    re.compile(r"\s+(?:visé|ciblé|touché|frappé|piraté)e?s?(?:\s+par\b.*)?$"),
+    # « Bemove, filiale du groupe Figaro, »
+    re.compile(
+        r",\s+(?:(?:le|la|une?)\s+|l['’])?(?:filiale|spécialiste|éditeur|éditrice|marque|fournisseur|"
+        r"prestataire|leader|géant|distributeur|fabricant|enseigne|plateforme)\b.*$"
+    ),
+    # « La marque française Coucou Suzette aussi »
+    re.compile(r"\s+(?:aussi|également|encore)$"),
+    re.compile(r"\s*,$"),
+)
+#: « Le laboratoire Novabio », « Le site de l’INRAE » : le descriptif n'est pas
+#: le nom. Les établissements (clinique, mairie, école…) le gardent.
+_LEAD_DESCRIPTION = re.compile(
+    r"^L[ae]\s+(?:marque|maison|laboratoire|site|enseigne|société|entreprise|plateforme)"
+    r"(?:\s+[a-zà-ÿ][a-zà-ÿ-]*)*\s+(?:[ld]['’])?(?=[A-ZÀ-ÖØ-Þ0-9])"
 )
 _AFTER_COLON_CONFIRMS = re.compile(
     r":\s*(?:l['’]\s*)?(.+?)\s+confirme\s+(?:une?\s+)?cyberattaque\b", re.I,
@@ -137,8 +164,16 @@ def is_obvious_multi(title: str, summary: str = "", content: str = "") -> bool:
     return bool(re.search(r"\b(?:plusieurs|different(?:es|s))\s+ars\b", blob))
 
 
+def _strip_narrative(value: str) -> str:
+    """Retire les restes de phrase accolés au nom, sans jamais le vider."""
+    name = value
+    for pattern in _NARRATIVE_REMAINS:
+        name = pattern.sub("", name)
+    return _LEAD_DESCRIPTION.sub("", name) or value
+
+
 def _clean_candidate(value: str, *, corroborated: bool = False) -> str:
-    candidate = clean_organisation(value)
+    candidate = _strip_narrative(clean_organisation(value))
     candidate = re.sub(r"^(?:la|le)\s+(?=(?:mairie|ville|federation)\b)", "", candidate, flags=re.I)
     candidate = re.sub(r"^l[’'](?=(?:mairie|ville|federation)\b)", "", candidate, flags=re.I)
     candidate = re.sub(r"^le\s+(?=domaine\s+des\s+tournels\b)", "", candidate, flags=re.I)
@@ -305,7 +340,10 @@ def repair_existing_identities(
     for item in items:
         if editorial_tails_only and (
             item.Source_ID != "CYBERATTAQUE_ORG" or not item.Source_Item_ID
-            or not _LEGACY_EDITORIAL_TAIL.match(item.Title.split(":", 1)[0])
+            or not (
+                _LEGACY_EDITORIAL_TAIL.match(item.Title.split(":", 1)[0])
+                or _strip_narrative(item.Organisation_Raw) != item.Organisation_Raw
+            )
         ):
             repaired.append(item)
             continue

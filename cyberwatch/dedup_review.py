@@ -29,6 +29,7 @@ def retry_candidates(
     victim_websites: dict[str, str] | None = None,
 ) -> list:
     by_id = {item.Item_ID: item for item in items}
+    word_frequency = duplicate_audit.organisation_word_frequency(items)
     result = []
     for row in sorted(rows, key=lambda r: (r.get("attempts", 0), r.get("first_seen", ""), r.get("pair_key", ""))):
         status = row.get("status")
@@ -42,11 +43,26 @@ def retry_candidates(
         result.extend(duplicate_audit.find_daily_llm_candidates(
             [a], [a, b], max_candidates_per_item=1,
             facts_by_item=facts_by_item, victim_websites=victim_websites,
+            word_frequency=word_frequency, mergeable_only=True,
         ))
     # The retry limit must not hide a corroborated identity behind an older
-    # queue of fuzzy names. Keep the existing age order within each tier.
-    result.sort(key=lambda c: duplicate_audit.signal_rank(c.signals)[0])
+    # queue of fuzzy names, nor a recent duplicate behind months of backlog.
+    result.sort(key=lambda c: (
+        duplicate_audit.signal_rank(c.signals)[0], -duplicate_audit.recency(c),
+    ))
     return result[:max(0, limit)]
+
+
+def _worth_waiting(left, right, same_organisation: str, signals) -> bool:
+    """Vrai si la paire peut encore supprimer un doublon lors d'un prochain run.
+
+    Un verdict SAME resté sans effet mérite un regard tant qu'une fusion est
+    possible. Toute autre paire n'attend que si un indice porte sur le nom : un
+    DIFFERENT entre deux noms sans rapport ne laisse rien à décider.
+    """
+    if same_organisation == dedup_ai.SAME:
+        return duplicate_audit.mergeable_in_time(left, right)
+    return duplicate_audit.worth_waiting(left, right, signals)
 
 
 def requires_review(candidate, decision) -> bool:
@@ -90,9 +106,13 @@ def reconcile(
     rows: list[dict],
     items: list,
     incident_decisions: dict[str, str],
+    *,
+    facts_by_item: dict[str, dict] | None = None,
+    victim_websites: dict[str, str] | None = None,
 ) -> list[dict]:
-    """Retire les attentes résolues et qualifie les reprises épuisées."""
+    """Retire les attentes résolues ou sans objet et qualifie les reprises épuisées."""
     by_id = {item.Item_ID: item for item in items if item.Item_ID}
+    word_frequency = duplicate_audit.organisation_word_frequency(items)
     components = dedup.group_components(items, incident_decisions)
     grouped = {item.Item_ID: index for index, component in enumerate(components) for item in component}
     result: list[dict] = []
@@ -104,6 +124,14 @@ def reconcile(
         if row.get("status") in TERMINAL_STATUSES:
             continue
         if grouped.get(left) == grouped.get(right):
+            continue
+        signals = duplicate_audit.compute_candidate_signals(
+            by_id[left], by_id[right], word_frequency=word_frequency,
+            facts_by_item=facts_by_item, victim_websites=victim_websites,
+        )
+        if not _worth_waiting(
+            by_id[left], by_id[right], row.get("same_organisation", ""), signals,
+        ):
             continue
         attempts = int(row.get("attempts", 0) or 0)
         if row.get("status") == "ERROR" and attempts >= MAX_ERROR_ATTEMPTS:
@@ -231,7 +259,9 @@ def outcomes(
                 "Incomparable_Facts": list(decision.incomparable_facts),
             })
         state.review_rows.append(row)
-        if status in TERMINAL_STATUSES:
+        if status in TERMINAL_STATUSES or not _worth_waiting(
+            candidate.left, candidate.right, decision.same_organisation, candidate.signals,
+        ):
             pending.pop(key, None)
         else:
             pending[key] = row

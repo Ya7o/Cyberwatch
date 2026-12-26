@@ -761,23 +761,17 @@ def _apply_daily_dedup(
     report.organisation_identity_rows = dedup_state.organisation_identity_rows
     report.incident_dedup_rows = dedup_state.incident_dedup_rows
 
-    if not problems:
-        previous_registry = org_identity.ORGANISATION_IDENTITY_REGISTRY
-        org_identity.ORGANISATION_IDENTITY_REGISTRY = {
-            row["Alias_Key"]: row["Canonical_Key"]
-            for row in report.organisation_identity_rows
-            if row.get("Decision") == org_identity.DECISION_SAME
-        }
-        try:
-            report.incidents, report.incident_id_registry = build_incidents_with_registry(
-                report.items,
-                store.load_incident_id_registry(),
-                report.incident_dedup_rows,
-                report.source_facts,
-            )
-        finally:
-            org_identity.ORGANISATION_IDENTITY_REGISTRY = previous_registry
-
+    # Les registres portés par l'état sont toujours valides, même après un
+    # incident du filet : les incidents publiés doivent les refléter.
+    with org_identity.applied_registry(report.organisation_identity_rows):
+        report.incidents, report.incident_id_registry = build_incidents_with_registry(
+            report.items,
+            store.load_incident_id_registry(),
+            report.incident_dedup_rows,
+            report.source_facts,
+        )
+    for problem in problems:
+        print(f"  Dédoublonnage — à vérifier : {problem}")
     summary = report.dedup_ai_summary
     print(
         "  Vérification LLM finale : "

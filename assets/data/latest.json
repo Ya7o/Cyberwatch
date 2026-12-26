@@ -4,7 +4,7 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-25",
   "high_sensitivity_data_exposed": true,
-  "id": "INC-DF99A289C4A2",
+  "id": "INC-9125EF1F740C",
   "location": "France métropolitaine",
   "org": "Bemove",
   "organisation_links": [],
@@ -19,86 +19,24 @@
   },
   "source_links": [
    {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/bemove-filiale-du-groupe-figaro-touchee-par-une-cyberattaque-chez-son-prestataire-de-facturation-electronique/"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/bemove-figaro-cyberattaque-basware-fuite-donnees-bancaires-my32nyd9s249r4ja"
    }
   ],
   "sources": [
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
-  ],
-  "summary": "Bemove est concernée par l’incident de cybersécurité visant son prestataire Basware.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-25",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-9125EF1F740C",
-  "location": "Inconnu",
-  "org": "Bemove, filiale du groupe Figaro,",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Numérique / Technologie",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Bemove, filiale du groupe Figaro spécialisée dans les services numériques et les comparateurs en ligne, informe ses partenaires d’un incident de sécurité ayant potentiellement exposé des données professionnelles, des informations de facturation et des coordonnées bancaires.",
-   "evidence_url": "https://www.cyberattaque.org/bemove-filiale-du-groupe-figaro-touchee-par-une-cyberattaque-chez-son-prestataire-de-facturation-electronique/",
-   "reason": "SEMANTIC_ACTIVITY_MATCH",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/bemove-filiale-du-groupe-figaro-touchee-par-une-cyberattaque-chez-son-prestataire-de-facturation-electronique/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
   ],
   "summary": "Un incident chez le prestataire Basware a potentiellement exposé des données liées aux partenaires de Bemove.",
   "threat": "Intrusion",
   "threat_status": {
    "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-12-25",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-6B94062AB101",
-  "location": "France métropolitaine",
-  "org": "Ville de Lyon",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Ville de Lyon",
-   "evidence_url": "https://frenchbreaches.com/alertes/ville-lyon-cyberattaque-fuite-donnees-stationnement-my2a9qjkswalpefoafn",
-   "reason": "ORGANISATION_NAME_RULE",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/ville-lyon-cyberattaque-fuite-donnees-stationnement-my2a9qjkswalpefoafn"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "L’incident chez le prestataire du stationnement résidentiel a perturbé temporairement le service de la Ville de Lyon.",
-  "threat": "Inconnu",
-  "threat_status": {
-   "status": "unknown"
   }
  },
  {
@@ -279,64 +217,39 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
+  "credentials_or_secrets_exposed": true,
   "date": "2026-12-25",
   "high_sensitivity_data_exposed": false,
   "id": "INC-066E7641301B",
-  "location": "Inconnu",
-  "org": "Lyon",
+  "location": "France métropolitaine",
+  "org": "Ville de Lyon",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Administration / Collectivité",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Ville de Lyon",
+   "evidence_url": "https://www.cyberattaque.org/lyon-une-cyberattaque-expose-les-donnees-personnelles-des-automobilistes/",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/lyon-une-cyberattaque-expose-les-donnees-personnelles-des-automobilistes/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Des données personnelles d’automobilistes lyonnais ont été compromises lors d’une cyberattaque chez le prestataire du stationnement résidentiel.",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-12-25",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-025326981C1C",
-  "location": "France métropolitaine",
-  "org": "My Little Box",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/my-little-box-cyberattaque-fuite-donnees-mots-de-passe-my32kgzdzt36kvdc",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
+   },
    {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/my-little-box-cyberattaque-fuite-donnees-mots-de-passe-my32kgzdzt36kvdc"
+    "url": "https://frenchbreaches.com/alertes/ville-lyon-cyberattaque-fuite-donnees-stationnement-my2a9qjkswalpefoafn"
    }
   ],
   "sources": [
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "My Little Box détecte un accès non autorisé à ses systèmes informatiques.",
+  "summary": "Des données personnelles d’automobilistes lyonnais ont été compromises lors d’une cyberattaque chez le prestataire du stationnement résidentiel.",
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
@@ -610,40 +523,6 @@
   ],
   "summary": "Un hacker affirme avoir diffusé plus de 2,7 millions de contraventions liées au site amendes.gouv.fr.",
   "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-24",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-9DAE64BE6F05",
-  "location": "Inconnu",
-  "org": "Heymondo expose les numéros de passeport de ses clients",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Finance / Assurance",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Heymondo, courtier international spécialisé dans les assurances voyage, confirme avoir été victime d’une cyberattaque ayant entraîné le téléchargement non autorisé de rapports contenant des données personnelles de ses clients.",
-   "evidence_url": "https://www.cyberattaque.org/une-cyberattaque-chez-heymondo-expose-les-numeros-de-passeport-de-ses-clients/",
-   "reason": "SEMANTIC_ACTIVITY_MATCH",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/une-cyberattaque-chez-heymondo-expose-les-numeros-de-passeport-de-ses-clients/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Heymondo confirme le téléchargement non autorisé de rapports contenant des données personnelles de clients.",
-  "threat": "Intrusion",
   "threat_status": {
    "status": "reported"
   }
@@ -1039,71 +918,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-24",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-316968692A2D",
-  "location": "Inconnu",
-  "org": "Ankama",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/ankama-nouvelle-fuite-de-donnees-chez-le-createur-de-dofus-et-wakfu/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Un accès non autorisé a touché des données personnelles liées à Ankama Shop.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-24",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-2C633A5E4F21",
-  "location": "France métropolitaine",
-  "org": "SKEMA Alumni",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Association / Syndicat",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "La plateforme SKEMA Alumni permet notamment aux anciens élèves de consulter un annuaire professionnel, de mettre à jour leurs coordonnées, d'accéder à des offres d'emploi et de participer à des événements. [étiquette source écartée : Éducation]",
-   "evidence_url": "https://frenchbreaches.com/alertes/skema-alumni-cyberattaque-eudonet-netanswer-fuite-donnees-my0yw6y7f8h15t6z3sj",
-   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/skema-alumni-cyberattaque-eudonet-netanswer-fuite-donnees-my0yw6y7f8h15t6z3sj"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "SKEMA Alumni (via Eudonet)",
-  "threat": "Inconnu",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-24",
   "high_sensitivity_data_exposed": false,
@@ -1161,6 +975,11 @@
     "url": "https://bonjourlafuite.eu.org/img/ankama-2.png"
    },
    {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/ankama-nouvelle-fuite-de-donnees-chez-le-createur-de-dofus-et-wakfu/"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/ankama-shop-cyberattaque-fuite-donnees-dofus-wakfu-my1gppx7pf5tpfzm5dp"
@@ -1168,9 +987,10 @@
   ],
   "sources": [
    "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Un tiers non autorisé a accédé aux données personnelles des clients d’Ankama Shop et à leurs listes d’achats.",
+  "summary": "Un accès non autorisé a touché des données personnelles liées à Ankama Shop.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -1220,19 +1040,24 @@
   "org": "Heymondo",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Finance / Assurance",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
+   "confidence": 0.8,
+   "evidence": "Heymondo est une entreprise spécialisée dans les assurances voyage, proposant notamment ses services aux voyageurs français et internationaux. [étiquette source écartée : Commerce]",
    "evidence_url": "https://frenchbreaches.com/alertes/heymondo-cyberattaque-fuite-donnees-passeports-clients-my1rccwmdhvwumattme",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
    {
     "label": "BonjourLaFuite",
     "source": "BONJOURLAFUITE",
     "url": "https://bonjourlafuite.eu.org/img/heymondo.png"
+   },
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/une-cyberattaque-chez-heymondo-expose-les-numeros-de-passeport-de-ses-clients/"
    },
    {
     "label": "FrenchBreaches",
@@ -1242,9 +1067,10 @@
   ],
   "sources": [
    "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Heymondo confirme le téléchargement non autorisé de rapports contenant des données personnelles de clients.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -1379,40 +1205,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-23",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-D169658185A8",
-  "location": "France métropolitaine",
-  "org": "Commune de Versailles",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Commune de Versailles",
-   "evidence_url": "https://bonjourlafuite.eu.org/img/versailles.png",
-   "reason": "ORGANISATION_NAME_RULE",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "BonjourLaFuite",
-    "source": "BONJOURLAFUITE",
-    "url": "https://bonjourlafuite.eu.org/img/versailles.png"
-   }
-  ],
-  "sources": [
-   "BONJOURLAFUITE"
-  ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant Commune de Versailles.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-23",
   "high_sensitivity_data_exposed": true,
@@ -1450,40 +1242,6 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-23",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-B755EBF5CC47",
-  "location": "France métropolitaine",
-  "org": "IKEA France",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/ikea-france-piratage-fuite-donnees-clients-my0bw8eawjs0hiab6i",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/ikea-france-piratage-fuite-donnees-clients-my0bw8eawjs0hiab6i"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "IKEA France (via Yotpo)",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-23",
-  "high_sensitivity_data_exposed": false,
   "id": "INC-B11DB75350A4",
   "location": "Inconnu",
   "org": "Une filiale de Flowbird",
@@ -1508,40 +1266,6 @@
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-12-23",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-9D551E471B55",
-  "location": "Inconnu",
-  "org": "My Little Box ferme son site après une cyberattaque",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "My Little Box, célèbre marque française spécialisée dans les coffrets de beauté et lifestyle par abonnement, a été victime d’une cyberattaque découverte le 23 décembre 2026.",
-   "evidence_url": "https://www.cyberattaque.org/my-little-box-ferme-son-site-apres-une-cyberattaque-les-mots-de-passe-de-ses-clientes-compromis/",
-   "reason": "SEMANTIC_ACTIVITY_MATCH",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/my-little-box-ferme-son-site-apres-une-cyberattaque-les-mots-de-passe-de-ses-clientes-compromis/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "My Little Box suspend son site après une intrusion dans ses systèmes.",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "reported"
   }
  },
  {
@@ -1655,16 +1379,19 @@
   "date": "2026-12-23",
   "high_sensitivity_data_exposed": false,
   "id": "INC-7741383EA9CE",
-  "location": "Inconnu",
-  "org": "SKEMA Business School",
+  "location": "France métropolitaine",
+  "org": "SKEMA Alumni",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Éducation / Formation",
   "sector_status": {
    "confidence": 0.8,
+   "discarded_source_labels": [
+    "Association / Syndicat"
+   ],
    "evidence": "SKEMA Business School",
    "evidence_url": "https://www.cyberattaque.org/skema-business-school-les-donnees-des-diplomes-menacees-par-une-cyberattaque/",
-   "reason": "ORGANISATION_NAME_RULE",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
    "status": "inferred"
   },
   "source_links": [
@@ -1672,10 +1399,16 @@
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/skema-business-school-les-donnees-des-diplomes-menacees-par-une-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/skema-alumni-cyberattaque-eudonet-netanswer-fuite-donnees-my0yw6y7f8h15t6z3sj"
    }
   ],
   "sources": [
-   "CYBERATTAQUE_ORG"
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
   ],
   "summary": "Un prestataire de SKEMA Business School a été victime d’une cyberattaque, susceptible d’avoir compromis des données personnelles de diplômés.",
   "threat": "Intrusion",
@@ -1719,40 +1452,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-12-23",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-61888895A2B0",
-  "location": "France métropolitaine",
-  "org": "Emma Matelas",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/emma-matelas-cyberattaque-fuite-donnees-yotpo-my0exz0yfg9f71rxpec",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/emma-matelas-cyberattaque-fuite-donnees-yotpo-my0exz0yfg9f71rxpec"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Emma Matelas (via Yotpo)",
-  "threat": "Inconnu",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-23",
   "high_sensitivity_data_exposed": false,
@@ -1789,18 +1488,23 @@
   "high_sensitivity_data_exposed": true,
   "id": "INC-60A1CDA61EA7",
   "location": "France métropolitaine",
-  "org": "La ville de Versailles",
+  "org": "Commune de Versailles",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Administration / Collectivité",
   "sector_status": {
    "confidence": 0.8,
-   "evidence": "La ville de Versailles",
-   "evidence_url": "https://frenchbreaches.com/alertes/versailles-cyberattaque-fuite-donnees-stationnement-extenso-my0eznipj8v8h85ieyh",
+   "evidence": "Commune de Versailles",
+   "evidence_url": "https://bonjourlafuite.eu.org/img/versailles.png",
    "reason": "ORGANISATION_NAME_RULE",
    "status": "inferred"
   },
   "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/versailles.png"
+   },
    {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
@@ -1808,12 +1512,13 @@
    }
   ],
   "sources": [
+   "BONJOURLAFUITE",
    "FRENCHBREACHES"
   ],
   "summary": "La ville de Versailles (via Extenso)",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -1923,30 +1628,39 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
+  "credentials_or_secrets_exposed": true,
   "date": "2026-12-23",
-  "high_sensitivity_data_exposed": false,
+  "high_sensitivity_data_exposed": true,
   "id": "INC-4E1D83215E50",
   "location": "France métropolitaine",
-  "org": "Emma",
+  "org": "Emma Matelas",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/emma-matelas-cyberattaque-fuite-donnees-yotpo-my0exz0yfg9f71rxpec",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
     "label": "BonjourLaFuite",
     "source": "BONJOURLAFUITE",
     "url": "https://bonjourlafuite.eu.org/img/emma.png"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/emma-matelas-cyberattaque-fuite-donnees-yotpo-my0exz0yfg9f71rxpec"
    }
   ],
   "sources": [
-   "BONJOURLAFUITE"
+   "BONJOURLAFUITE",
+   "FRENCHBREACHES"
   ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant Emma.",
+  "summary": "Emma Matelas (via Yotpo)",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -2024,40 +1738,6 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-23",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-357665EDAA48",
-  "location": "France métropolitaine",
-  "org": "Ikea",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Fondé en Suède en 1943, IKEA est l’un des plus grands distributeurs de meubles et d’équipements pour la maison au monde.",
-   "evidence_url": "https://www.cyberattaque.org/ikea-une-cyberattaque-mondiale-menace-les-donnees-de-ses-clients/",
-   "reason": "SEMANTIC_ACTIVITY_MATCH",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "BonjourLaFuite",
-    "source": "BONJOURLAFUITE",
-    "url": "https://bonjourlafuite.eu.org/img/ikea.png"
-   }
-  ],
-  "sources": [
-   "BONJOURLAFUITE"
-  ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant Ikea.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
   }
  },
  {
@@ -2221,7 +1901,7 @@
   "high_sensitivity_data_exposed": false,
   "id": "INC-226A462ADF9E",
   "location": "Inconnu",
-  "org": "La maison suisse de joaillerie Gübelin",
+  "org": "Gübelin",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Inconnu",
@@ -2281,6 +1961,46 @@
   ],
   "summary": "Crosscall (via Yotpo)",
   "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-23",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-025326981C1C",
+  "location": "France métropolitaine",
+  "org": "My Little Box",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/my-little-box-cyberattaque-fuite-donnees-mots-de-passe-my32kgzdzt36kvdc",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/my-little-box-ferme-son-site-apres-une-cyberattaque-les-mots-de-passe-de-ses-clientes-compromis/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/my-little-box-cyberattaque-fuite-donnees-mots-de-passe-my32kgzdzt36kvdc"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "My Little Box suspend son site après une intrusion dans ses systèmes.",
+  "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
   }
@@ -2429,48 +2149,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-22",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-D76AB7C5EB27",
-  "location": "France métropolitaine",
-  "org": "Isoskèle",
-  "organisation_links": [
-   "https://isoskele.fr"
-  ],
-  "personal_data_exposed": false,
-  "sector": "Numérique / Technologie",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Technology",
-   "evidence_url": "http://vkvsgl7lhipjirmz6j5ubp3w3bwvxgcdbpi3fsbqngfynetqtw4w5hyd.onion/n/isoskele-fr",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/isoskele-la-poste-cyberattaque-piratage-fuite-donnees-clients-mxz5tjm3myrnmeojxf"
-   },
-   {
-    "label": "vkvsgl7lhipjirmz6j5ubp3w3bwvxgcdbpi3fsbqngfynetqtw4w5hyd.onion",
-    "source": "RANSOMWARE_LIVE",
-    "url": "http://vkvsgl7lhipjirmz6j5ubp3w3bwvxgcdbpi3fsbqngfynetqtw4w5hyd.onion/n/isoskele-fr"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES",
-   "RANSOMWARE_LIVE"
-  ],
-  "summary": "Isoskèle serait victime d’une importante cyberattaque.",
-  "threat": "Ransomware",
-  "threat_status": {
-   "status": "claimed"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-22",
   "high_sensitivity_data_exposed": true,
@@ -2505,54 +2183,25 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-22",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-C8A7B1772463",
-  "location": "France métropolitaine",
-  "org": "Renault Retail Group",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/renault-retail-group-cyberattaque-fuite-donnees-clients-mxyj9rrqmk6dnh3x",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/renault-retail-group-cyberattaque-fuite-donnees-clients-mxyj9rrqmk6dnh3x"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Des fichiers contenant des données personnelles de clients ont été accessibles à un tiers non autorisé chez un prestataire de Renault Retail Group.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-22",
   "high_sensitivity_data_exposed": false,
   "id": "INC-B9FA5D2D1918",
-  "location": "Inconnu",
-  "org": "Isoskèle, filiale de La Poste,",
-  "organisation_links": [],
+  "location": "France métropolitaine",
+  "org": "Isoskèle",
+  "organisation_links": [
+   "https://isoskele.fr"
+  ],
   "personal_data_exposed": true,
   "sector": "Services aux entreprises",
   "sector_status": {
    "confidence": 0.8,
+   "discarded_source_labels": [
+    "Numérique / Technologie"
+   ],
    "evidence": "Créée en 2019, Isoskèle est une filiale du groupe La Poste qui accompagne les entreprises dans l’exploitation de leurs données, la gestion de leur relation client, l’acquisition de nouveaux consommateurs et la personnalisation de leurs campagnes marketing.",
    "evidence_url": "https://www.cyberattaque.org/isoskele-filiale-de-la-poste-visee-par-une-cyberattaque-500-go-de-donnees-revendiques/",
-   "reason": "SEMANTIC_ACTIVITY_MATCH",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
    "status": "inferred"
   },
   "source_links": [
@@ -2560,15 +2209,27 @@
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/isoskele-filiale-de-la-poste-visee-par-une-cyberattaque-500-go-de-donnees-revendiques/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/isoskele-la-poste-cyberattaque-piratage-fuite-donnees-clients-mxz5tjm3myrnmeojxf"
+   },
+   {
+    "label": "vkvsgl7lhipjirmz6j5ubp3w3bwvxgcdbpi3fsbqngfynetqtw4w5hyd.onion",
+    "source": "RANSOMWARE_LIVE",
+    "url": "http://vkvsgl7lhipjirmz6j5ubp3w3bwvxgcdbpi3fsbqngfynetqtw4w5hyd.onion/n/isoskele-fr"
    }
   ],
   "sources": [
-   "CYBERATTAQUE_ORG"
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES",
+   "RANSOMWARE_LIVE"
   ],
   "summary": "Brain Cipher revendique le vol de 500 Go de données chez Isoskèle.",
-  "threat": "Intrusion",
+  "threat": "Ransomware",
   "threat_status": {
-   "status": "confirmed"
+   "status": "claimed"
   }
  },
  {
@@ -2600,37 +2261,6 @@
    "FRENCHBREACHES"
   ],
   "summary": "Les données personnelles de clients belges d’IKEA ont été dérobées lors d’une cyberattaque visant son prestataire Yotpo.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-12-22",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-A5667F709878",
-  "location": "France métropolitaine",
-  "org": "W3C",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "BonjourLaFuite",
-    "source": "BONJOURLAFUITE",
-    "url": "https://bonjourlafuite.eu.org/img/w3c.png"
-   }
-  ],
-  "sources": [
-   "BONJOURLAFUITE"
-  ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant W3C.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -2775,24 +2405,33 @@
   "date": "2026-12-22",
   "high_sensitivity_data_exposed": true,
   "id": "INC-7E5642BA09EE",
-  "location": "Inconnu",
-  "org": "Renault",
+  "location": "France métropolitaine",
+  "org": "Renault Retail Group",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/renault-retail-group-cyberattaque-fuite-donnees-clients-mxyj9rrqmk6dnh3x",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/renault-les-plaques-dimmatriculation-de-ses-clients-exposees-apres-une-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/renault-retail-group-cyberattaque-fuite-donnees-clients-mxyj9rrqmk6dnh3x"
    }
   ],
   "sources": [
-   "CYBERATTAQUE_ORG"
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
   ],
   "summary": "Des fichiers clients de Renault Retail Group ont été accessibles à un tiers non autorisé après une cyberattaque chez un prestataire.",
   "threat": "Intrusion",
@@ -2826,40 +2465,6 @@
    "CYBERATTAQUE_ORG"
   ],
   "summary": "Une cyberattaque a visé une base contenant les informations personnelles et coordonnées bancaires de clients de Fulli.",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-22",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-6E958EB4C8E0",
-  "location": "France métropolitaine",
-  "org": "Cegid",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Numérique / Technologie",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Cegid est un éditeur français de logiciels spécialisé dans la comptabilité, la gestion financière, la fiscalité, la paie et les ressources humaines.",
-   "evidence_url": "https://frenchbreaches.com/alertes/cegid-cyberattaque-qonto-suspension-paiements-bancaires-mxyu88z6ocw8brw9nv",
-   "reason": "ACTIVITY_RULE",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/cegid-cyberattaque-qonto-suspension-paiements-bancaires-mxyu88z6ocw8brw9nv"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Cegid confirme une intrusion ayant touché ses plateformes CRB et CSB.",
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
@@ -3073,31 +2678,40 @@
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-22",
-  "high_sensitivity_data_exposed": false,
+  "high_sensitivity_data_exposed": true,
   "id": "INC-2D2DBF824BF3",
-  "location": "Inconnu",
-  "org": "Cegid perturbe les services bancaires des entreprises",
+  "location": "France métropolitaine",
+  "org": "Cegid",
   "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Cegid est un éditeur français de logiciels spécialisé dans la comptabilité, la gestion financière, la fiscalité, la paie et les ressources humaines.",
+   "evidence_url": "https://frenchbreaches.com/alertes/cegid-cyberattaque-qonto-suspension-paiements-bancaires-mxyu88z6ocw8brw9nv",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/une-cyberattaque-chez-cegid-perturbe-les-services-bancaires-des-entreprises/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/cegid-cyberattaque-qonto-suspension-paiements-bancaires-mxyu88z6ocw8brw9nv"
    }
   ],
   "sources": [
-   "CYBERATTAQUE_ORG"
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
   ],
   "summary": "Un accès non autorisé chez Cegid perturbe des services bancaires transitant par ses solutions.",
   "threat": "Intrusion",
   "threat_status": {
-   "status": "reported"
+   "status": "confirmed"
   }
  },
  {
@@ -3623,40 +3237,6 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-21",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-8FE4F5BF018A",
-  "location": "France métropolitaine",
-  "org": "Fnac Darty",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Fnac Darty est l'un des principaux distributeurs européens de produits électroniques, électroménagers et culturels, notamment à travers ses enseignes Fnac et Darty.",
-   "evidence_url": "https://frenchbreaches.com/alertes/fnac-darty-cyberattaque-piratage-fuite-donnees-clients-mxx914bgvzj1lhskvcp",
-   "reason": "SEMANTIC_ACTIVITY_MATCH",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/fnac-darty-cyberattaque-piratage-fuite-donnees-clients-mxx914bgvzj1lhskvcp"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Des données personnelles de clients ont été extraites d’un serveur Fnac Darty compromis.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-21",
-  "high_sensitivity_data_exposed": false,
   "id": "INC-8E0B536BC5D8",
   "location": "France métropolitaine",
   "org": "Fincons Group",
@@ -3920,7 +3500,7 @@
   "high_sensitivity_data_exposed": false,
   "id": "INC-61259E056C01",
   "location": "Inconnu",
-  "org": "Shelly menace la confidentialité des maisons connectées",
+  "org": "Shelly",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Inconnu",
@@ -3942,37 +3522,6 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-21",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-6118720B463B",
-  "location": "Inconnu",
-  "org": "Carte de presse",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/ccijp-fuite-de-donnees-des-journalistes-francais-cyberattaque/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Une base contenant des données personnelles de journalistes est diffusée après une cyberattaque revendiquée contre la CCIJP.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
   }
  },
  {
@@ -4110,92 +3659,39 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-21",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-200AA6197C9C",
-  "location": "France métropolitaine",
-  "org": "HyperSupers - TDAH France",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "BonjourLaFuite",
-    "source": "BONJOURLAFUITE",
-    "url": "https://bonjourlafuite.eu.org/img/tdah-france.png"
-   }
-  ],
-  "sources": [
-   "BONJOURLAFUITE"
-  ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant HyperSupers - TDAH France.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-21",
-  "high_sensitivity_data_exposed": false,
   "id": "INC-15EEC809696C",
   "location": "France métropolitaine",
-  "org": "Darty",
+  "org": "Fnac Darty",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Fnac Darty est l'un des principaux distributeurs européens de produits électroniques, électroménagers et culturels, notamment à travers ses enseignes Fnac et Darty.",
+   "evidence_url": "https://frenchbreaches.com/alertes/fnac-darty-cyberattaque-piratage-fuite-donnees-clients-mxx914bgvzj1lhskvcp",
+   "reason": "SEMANTIC_ACTIVITY_MATCH",
+   "status": "inferred"
   },
   "source_links": [
    {
     "label": "BonjourLaFuite",
     "source": "BONJOURLAFUITE",
     "url": "https://bonjourlafuite.eu.org/img/darty-2.png"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/fnac-darty-cyberattaque-piratage-fuite-donnees-clients-mxx914bgvzj1lhskvcp"
    }
   ],
   "sources": [
-   "BONJOURLAFUITE"
+   "BONJOURLAFUITE",
+   "FRENCHBREACHES"
   ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant Darty.",
+  "summary": "Des données personnelles de clients ont été extraites d’un serveur Fnac Darty compromis.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-21",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-0C2AD41AE8A4",
-  "location": "Inconnu",
-  "org": "Contrôle technique",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/auto-controle-savoyard-670000-enregistrements-menaces-de-fuite/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Des cybercriminels revendiquent une cyberattaque contre Auto Contrôle Savoyard et affirment détenir 670 000 enregistrements.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
   }
  },
  {
@@ -4237,40 +3733,6 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-20",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-D0042B88A286",
-  "location": "France métropolitaine",
-  "org": "Miason Thiriet",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/maison-thiriet-cyberattaque-fuite-donnees-flatchr-mxvuqw17pxtkswx1mhs",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/maison-thiriet-cyberattaque-fuite-donnees-flatchr-mxvuqw17pxtkswx1mhs"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Miason Thiriet (via Flatchr)",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-20",
-  "high_sensitivity_data_exposed": false,
   "id": "INC-BC0B81DE66FA",
   "location": "France métropolitaine",
   "org": "Université de Bâle",
@@ -4305,37 +3767,6 @@
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-20",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-BA358B681949",
-  "location": "Inconnu",
-  "org": "Le W3C",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/le-w3c-pirate-une-faille-critique-dans-le-validateur-html-expose-les-coulisses-du-web/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Le W3C confirme une intrusion ayant exposé des ressources internes, dont des mots de passe, des courriels et des documents.",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-12-20",
-  "high_sensitivity_data_exposed": false,
   "id": "INC-ADF176A1FD73",
   "location": "France métropolitaine",
   "org": "Itch.io",
@@ -4357,6 +3788,43 @@
    "BONJOURLAFUITE"
   ],
   "summary": "BonjourLaFuite signale une fuite de données concernant Itch.io.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-20",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-A5667F709878",
+  "location": "France métropolitaine",
+  "org": "Le W3C",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/w3c.png"
+   },
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/le-w3c-pirate-une-faille-critique-dans-le-validateur-html-expose-les-coulisses-du-web/"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Le W3C confirme une intrusion ayant exposé des ressources internes, dont des mots de passe, des courriels et des documents.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -4399,24 +3867,33 @@
   "date": "2026-12-20",
   "high_sensitivity_data_exposed": false,
   "id": "INC-881D9FD00908",
-  "location": "Inconnu",
+  "location": "France métropolitaine",
   "org": "Maison Thiriet",
   "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Inconnu",
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/maison-thiriet-cyberattaque-fuite-donnees-flatchr-mxvuqw17pxtkswx1mhs",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/maison-thiriet-des-donnees-rh-exposees-apres-une-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/maison-thiriet-cyberattaque-fuite-donnees-flatchr-mxvuqw17pxtkswx1mhs"
    }
   ],
   "sources": [
-   "CYBERATTAQUE_ORG"
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
   ],
   "summary": "Des données de candidats de Maison Thiriet ont potentiellement été compromises après un accès non autorisé au logiciel de recrutement de Flatchr.",
   "threat": "Fuite de données",
@@ -4654,7 +4131,7 @@
   "organisation_links": [
    "https://autocontrolesavoyard-aixlesbains.fr"
   ],
-  "personal_data_exposed": false,
+  "personal_data_exposed": true,
   "sector": "Industrie / Manufacture",
   "sector_status": {
    "confidence": 0.7,
@@ -4665,16 +4142,22 @@
   },
   "source_links": [
    {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/auto-controle-savoyard-670000-enregistrements-menaces-de-fuite/"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/auto-contr-le-savoyard-rw_UVhWMGJ5QkRiMjUwY3NPMGJHVWdVMkYyYjNsaGNtUkFRV3hrZFdsdQ"
    }
   ],
   "sources": [
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES",
    "RANSOMWARE_LIVE"
   ],
-  "summary": "Un cybercriminel revendique un piratage visant Auto Contrôle Savoyard.",
+  "summary": "Des cybercriminels revendiquent une cyberattaque contre Auto Contrôle Savoyard et affirment détenir 670 000 enregistrements.",
   "threat": "Ransomware",
   "threat_status": {
    "status": "claimed"
@@ -4755,37 +4238,6 @@
   ],
   "summary": "Eurostar signale un accès non autorisé à une application informatique fournie par un prestataire.",
   "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-19",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-E63F6D072473",
-  "location": "France métropolitaine",
-  "org": "Le Cyclo",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "BonjourLaFuite",
-    "source": "BONJOURLAFUITE",
-    "url": "https://bonjourlafuite.eu.org/img/le-cyclo.png"
-   }
-  ],
-  "sources": [
-   "BONJOURLAFUITE"
-  ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant Le Cyclo.",
-  "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
   }
@@ -5010,40 +4462,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-12-19",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-B39A7863C93C",
-  "location": "Inconnu",
-  "org": "Valais",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Association / Syndicat",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "La FMEP représente les intérêts professionnels, économiques et sociaux des magistrats, des enseignants et du personnel de l’État du Valais, en Suisse.",
-   "evidence_url": "https://www.cyberattaque.org/valais-les-donnees-des-employes-de-letat-en-fuite-apres-une-cyberattaque/",
-   "reason": "SEMANTIC_ACTIVITY_MATCH",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/valais-les-donnees-des-employes-de-letat-en-fuite-apres-une-cyberattaque/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Des données de la FMEP et de la commune de Liddes sont concernées par des revendications de fuite liées à l’attaque de JM Contactless.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-19",
   "high_sensitivity_data_exposed": false,
@@ -5118,37 +4536,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-19",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-9DB78C14F451",
-  "location": "France métropolitaine",
-  "org": "Cycle Tyres",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "BonjourLaFuite",
-    "source": "BONJOURLAFUITE",
-    "url": "https://bonjourlafuite.eu.org/img/cycle-tyres.png"
-   }
-  ],
-  "sources": [
-   "BONJOURLAFUITE"
-  ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant Cycle Tyres.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-19",
   "high_sensitivity_data_exposed": true,
@@ -5213,77 +4600,6 @@
   "threat": "Inconnu",
   "threat_status": {
    "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-19",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-949575CA5FD3",
-  "location": "France métropolitaine",
-  "org": "Le Journal du Dimanche",
-  "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/le-journal-du-dimanche-jdd-mxuxw75e2esrmv9y3g5"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Le Journal du Dimanche (JDD)",
-  "threat": "Inconnu",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-19",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-8A5D62E380B4",
-  "location": "France métropolitaine",
-  "org": "E.Leclerc",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/e-leclerc-mxuc76npl6lxrx7i2jp",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/e-leclerc-les-cartes-de-fidelite-au-coeur-dune-nouvelle-fuite-de-donnees/"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/e-leclerc-mxuc76npl6lxrx7i2jp"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG",
-   "FRENCHBREACHES"
-  ],
-  "summary": "E.Leclerc confirme un accès non autorisé à une base contenant des données personnelles associées aux cartes de fidélité.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
   }
  },
  {
@@ -5507,15 +4823,23 @@
   "org": "Fédération des magistrats, des enseignants et du personnel de l'État du Valais",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
+  "sector": "Association / Syndicat",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "public",
-   "evidence_url": "https://frenchbreaches.com/alertes/f-d-ration-des-magistrats-des-enseignants-et-du-personnel-de-l-tat-du-valais-fmep-mxuyp6adbr3r46eou3u",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.8,
+   "discarded_source_labels": [
+    "Administration / Collectivité"
+   ],
+   "evidence": "La FMEP représente les intérêts professionnels, économiques et sociaux des magistrats, des enseignants et du personnel de l’État du Valais, en Suisse.",
+   "evidence_url": "https://www.cyberattaque.org/valais-les-donnees-des-employes-de-letat-en-fuite-apres-une-cyberattaque/",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/valais-les-donnees-des-employes-de-letat-en-fuite-apres-une-cyberattaque/"
+   },
    {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
@@ -5523,41 +4847,11 @@
    }
   ],
   "sources": [
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Fédération des magistrats, des enseignants et du personnel de l'État du Valais (FMEP)",
+  "summary": "Des données de la FMEP et de la commune de Liddes sont concernées par des revendications de fuite liées à l’attaque de JM Contactless.",
   "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-19",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-4DB092208DBD",
-  "location": "Inconnu",
-  "org": "Journal du Dimanche",
-  "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/le-journal-du-dimanche-confirme-avoir-ete-victime-dune-cyberattaque/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Une cyberattaque a fortement perturbé le site Internet du Journal du Dimanche.",
-  "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
   }
@@ -5567,9 +4861,46 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-19",
   "high_sensitivity_data_exposed": false,
+  "id": "INC-4DB092208DBD",
+  "location": "France métropolitaine",
+  "org": "Journal du Dimanche",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE | SOURCE_SECTOR_RAW_AMBIGUOUS",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/le-journal-du-dimanche-confirme-avoir-ete-victime-dune-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/le-journal-du-dimanche-jdd-mxuxw75e2esrmv9y3g5"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Une cyberattaque a fortement perturbé le site Internet du Journal du Dimanche.",
+  "threat": "Inconnu",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-19",
+  "high_sensitivity_data_exposed": false,
   "id": "INC-42E92C9BC6EC",
   "location": "France métropolitaine",
-  "org": "Lecyclo",
+  "org": "Le Cyclo",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
@@ -5582,18 +4913,24 @@
   },
   "source_links": [
    {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/le-cyclo.png"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/lecyclo-via-yotpo-mxtmf66ght9mnydtyec"
    }
   ],
   "sources": [
+   "BONJOURLAFUITE",
    "FRENCHBREACHES"
   ],
   "summary": "Lecyclo (via Yotpo)",
-  "threat": "Inconnu",
+  "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -5603,7 +4940,7 @@
   "high_sensitivity_data_exposed": false,
   "id": "INC-409B4C8283B9",
   "location": "France métropolitaine",
-  "org": "Cycletyres",
+  "org": "Cycle Tyres",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
@@ -5616,18 +4953,24 @@
   },
   "source_links": [
    {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/cycle-tyres.png"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/cycletyres-via-yotpo-mxtmlxk4sq1zl4lod8j"
    }
   ],
   "sources": [
+   "BONJOURLAFUITE",
    "FRENCHBREACHES"
   ],
   "summary": "Cycletyres (via Yotpo)",
-  "threat": "Inconnu",
+  "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -5737,61 +5080,42 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-19",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-27CF0DC22239",
-  "location": "Inconnu",
-  "org": "Opper",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Numérique / Technologie",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Opper, entreprise française spécialisée dans les logiciels de gestion des abonnements pour les médias, confirme avoir été victime d’une cyberattaque les 18 et 19 décembre 2026.",
-   "evidence_url": "https://www.cyberattaque.org/opper-au-coeur-dune-cyberattaque-touchant-plus-de-100-journaux/",
-   "reason": "SEMANTIC_ACTIVITY_MATCH",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/opper-au-coeur-dune-cyberattaque-touchant-plus-de-100-journaux/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Opper confirme une cyberattaque visant son environnement Mahalo les 18 et 19 décembre 2026.",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-19",
-  "high_sensitivity_data_exposed": false,
   "id": "INC-1892ECD67AA5",
   "location": "France métropolitaine",
-  "org": "Leclerc",
+  "org": "E.Leclerc",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/e-leclerc-mxuc76npl6lxrx7i2jp",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
     "label": "BonjourLaFuite",
     "source": "BONJOURLAFUITE",
     "url": "https://bonjourlafuite.eu.org/img/leclerc.png"
+   },
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/e-leclerc-les-cartes-de-fidelite-au-coeur-dune-nouvelle-fuite-de-donnees/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/e-leclerc-mxuc76npl6lxrx7i2jp"
    }
   ],
   "sources": [
-   "BONJOURLAFUITE"
+   "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
   ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant Leclerc.",
+  "summary": "E.Leclerc confirme un accès non autorisé à une base contenant des données personnelles associées aux cartes de fidélité.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -5938,40 +5262,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-12-18",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-F4113335BB2A",
-  "location": "France métropolitaine",
-  "org": "Lycée Jean Moulin de Béziers",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Éducation / Formation",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Lycée Jean Moulin de Béziers",
-   "evidence_url": "https://frenchbreaches.com/alertes/lyc-e-jean-moulin-de-b-ziers-mxsx3zvpy8psq4cb3fe",
-   "reason": "ORGANISATION_NAME_RULE",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/lyc-e-jean-moulin-de-b-ziers-mxsx3zvpy8psq4cb3fe"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Des pirates revendiquent une cyberattaque contre le lycée Jean Moulin de Béziers et la divulgation de documents et d’identifiants.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "admission_reason": "La FAQ officielle E.Leclerc confirme qu’un accès non autorisé à une base de données contenant des informations personnelles liées aux cartes de fidélité a été identifié le 18 décembre 2026. Zinfos974 indique explicitement que des détenteurs de carte E.Leclerc à La Réunion ont reçu le courriel d’information de l’enseigne. Cette notification locale documentée établit un périmètre réunionnais au-delà de la seule implantation commerciale de l’enseigne, même si le nombre de clients réunionnais concernés et les magasins de rattachement ne sont pas publiés.",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-18",
@@ -6073,12 +5363,17 @@
   "sector": "Industrie / Manufacture",
   "sector_status": {
    "confidence": 0.7,
-   "evidence": "Industrie / Manufacture",
-   "evidence_url": "https://www.linfo.re/la-reunion/faits-divers/saint-pierre-le-groupe-isautier-victime-d-une-cyberattaque",
+   "evidence": "Industrie",
+   "evidence_url": "https://frenchbreaches.com/alertes/isautier-cyberattaque-piratage-vol-donnees-reunion-my1vz4ykg7k5wakz",
    "reason": "SOURCE_SECTOR_RAW",
    "status": "reported"
   },
   "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/isautier-cyberattaque-piratage-vol-donnees-reunion-my1vz4ykg7k5wakz"
+   },
    {
     "label": "Linfo.re",
     "source": "VEILLE_LLM",
@@ -6106,9 +5401,9 @@
    }
   ],
   "sources": [
-   "VEILLE_LLM"
+   "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Isautier confirme la copie non autorisée de certaines données lors d’une cyberattaque.",
   "threat": "Ransomware",
   "threat_status": {
    "status": "reported"
@@ -6180,37 +5475,6 @@
   "threat": "Inconnu",
   "threat_status": {
    "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-18",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-C9DA18798809",
-  "location": "France métropolitaine",
-  "org": "Jules Verne",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "BonjourLaFuite",
-    "source": "BONJOURLAFUITE",
-    "url": "https://bonjourlafuite.eu.org/img/jules-verne.png"
-   }
-  ],
-  "sources": [
-   "BONJOURLAFUITE"
-  ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant Jules Verne.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
   }
  },
  {
@@ -6314,37 +5578,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-12-18",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-AB47EBFC3D96",
-  "location": "Inconnu",
-  "org": "Laboratoires Texinfine",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/laboratoires-texinfine-pres-de-28-000-comptes-clients-en-fuite-apres-une-cyberattaque/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Une base attribuée à Texinfine expose près de 28 000 comptes clients.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-18",
   "high_sensitivity_data_exposed": false,
@@ -6440,40 +5673,6 @@
   "threat": "Inconnu",
   "threat_status": {
    "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-12-18",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-86E939A26C73",
-  "location": "France métropolitaine",
-  "org": "OPPER",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Numérique / Technologie",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Technologie",
-   "evidence_url": "https://frenchbreaches.com/alertes/opper-piratage-cyberattaque-fuite-donnees-100-journaux-mxxk8ue6favc7v3sw0w",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/opper-piratage-cyberattaque-fuite-donnees-100-journaux-mxxk8ue6favc7v3sw0w"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "OPPER a subi une cyberattaque affectant la gestion des abonnements de plusieurs titres de presse.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
   }
  },
  {
@@ -6722,7 +5921,7 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
+  "credentials_or_secrets_exposed": true,
   "date": "2026-12-18",
   "high_sensitivity_data_exposed": false,
   "id": "INC-62F2B2DC8741",
@@ -6740,15 +5939,21 @@
   },
   "source_links": [
    {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/laboratoires-texinfine-pres-de-28-000-comptes-clients-en-fuite-apres-une-cyberattaque/"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/icp-texinfine-via-arobases-mxsvuk4cyziznnxgxu"
    }
   ],
   "sources": [
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Un pirate affirme avoir divulgué plus de 2,1 millions d’enregistrements liés à ICP-Texinfine.",
+  "summary": "Une base attribuée à Texinfine expose près de 28 000 comptes clients.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "reported"
@@ -6777,6 +5982,11 @@
   },
   "source_links": [
    {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/tdah-france.png"
+   },
+   {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/tdah-france-plus-de-100-000-enregistrements-et-des-milliers-de-recus-fiscaux-en-fuite/"
@@ -6788,45 +5998,12 @@
    }
   ],
   "sources": [
+   "BONJOURLAFUITE",
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
   "summary": "Des données personnelles et fiscales d’adhérents et donateurs de TDAH France ont été diffusées sur un forum cybercriminel.",
   "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-18",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-4C48A2B305E4",
-  "location": "La Réunion",
-  "org": "Isautier",
-  "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Industrie / Manufacture",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Industrie",
-   "evidence_url": "https://frenchbreaches.com/alertes/isautier-cyberattaque-piratage-vol-donnees-reunion-my1vz4ykg7k5wakz",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/isautier-cyberattaque-piratage-vol-donnees-reunion-my1vz4ykg7k5wakz"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Isautier confirme la copie non autorisée de certaines données lors d’une cyberattaque.",
-  "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
   }
@@ -6838,7 +6015,7 @@
   "high_sensitivity_data_exposed": false,
   "id": "INC-4A58F26ED29D",
   "location": "France métropolitaine",
-  "org": "Le Jules Verne",
+  "org": "Jules Verne",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
@@ -6851,18 +6028,24 @@
   },
   "source_links": [
    {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/jules-verne.png"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/le-jules-verne-mxsw06l1td7fwqvx7f"
    }
   ],
   "sources": [
+   "BONJOURLAFUITE",
    "FRENCHBREACHES"
   ],
   "summary": "Des données de réservation du Jules Verne ont été consultées sans autorisation et utilisées pour escroquer des clients.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -6905,32 +6088,44 @@
   "date": "2026-12-18",
   "high_sensitivity_data_exposed": false,
   "id": "INC-3ED22E5F6EA9",
-  "location": "Inconnu",
-  "org": "IKEA",
+  "location": "France métropolitaine",
+  "org": "IKEA France",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
   "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Fondé en Suède en 1943, IKEA est l’un des plus grands distributeurs de meubles et d’équipements pour la maison au monde.",
-   "evidence_url": "https://www.cyberattaque.org/ikea-une-cyberattaque-mondiale-menace-les-donnees-de-ses-clients/",
-   "reason": "SEMANTIC_ACTIVITY_MATCH",
-   "status": "inferred"
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/ikea-france-piratage-fuite-donnees-clients-my0bw8eawjs0hiab6i",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/ikea.png"
+   },
    {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/ikea-une-cyberattaque-mondiale-menace-les-donnees-de-ses-clients/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/ikea-france-piratage-fuite-donnees-clients-my0bw8eawjs0hiab6i"
    }
   ],
   "sources": [
-   "CYBERATTAQUE_ORG"
+   "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
   ],
   "summary": "IKEA enquête sur un incident de sécurité chez son prestataire de gestion des avis clients.",
-  "threat": "Intrusion",
+  "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "confirmed"
   }
  },
  {
@@ -7037,6 +6232,46 @@
  },
  {
   "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-18",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-27CF0DC22239",
+  "location": "France métropolitaine",
+  "org": "OPPER",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Technologie",
+   "evidence_url": "https://frenchbreaches.com/alertes/opper-piratage-cyberattaque-fuite-donnees-100-journaux-mxxk8ue6favc7v3sw0w",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/opper-au-coeur-dune-cyberattaque-touchant-plus-de-100-journaux/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/opper-piratage-cyberattaque-fuite-donnees-100-journaux-mxxk8ue6favc7v3sw0w"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Opper confirme une cyberattaque visant son environnement Mahalo les 18 et 19 décembre 2026.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-18",
   "high_sensitivity_data_exposed": true,
@@ -7071,25 +6306,30 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
+  "credentials_or_secrets_exposed": true,
   "date": "2026-12-18",
   "high_sensitivity_data_exposed": false,
   "id": "INC-15A23C6D4C5B",
   "location": "France métropolitaine",
-  "org": "Lpo Jean Moulin Beziers",
+  "org": "Lycée Jean Moulin de Béziers",
   "organisation_links": [
    "https://jean-moulin-beziers.mon-ent-occitanie.fr"
   ],
-  "personal_data_exposed": false,
+  "personal_data_exposed": true,
   "sector": "Éducation / Formation",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Education",
-   "evidence_url": "http://t33zoj4qwv455fog7qnb2azi5xcdxkixughmmduzbw2rtdgryqfbh6id.onion/company/baiapai/",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.8,
+   "evidence": "Lycée Jean Moulin de Béziers",
+   "evidence_url": "https://frenchbreaches.com/alertes/lyc-e-jean-moulin-de-b-ziers-mxsx3zvpy8psq4cb3fe",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/lyc-e-jean-moulin-de-b-ziers-mxsx3zvpy8psq4cb3fe"
+   },
    {
     "label": "t33zoj4qwv455fog7qnb2azi5xcdxkixughmmduzbw2rtdgryqfbh6id.onion",
     "source": "RANSOMWARE_LIVE",
@@ -7097,9 +6337,10 @@
    }
   ],
   "sources": [
+   "FRENCHBREACHES",
    "RANSOMWARE_LIVE"
   ],
-  "summary": "",
+  "summary": "Des pirates revendiquent une cyberattaque contre le lycée Jean Moulin de Béziers et la divulgation de documents et d’identifiants.",
   "threat": "Ransomware",
   "threat_status": {
    "status": "claimed"
@@ -7739,40 +6980,6 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-17",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-97339A84E984",
-  "location": "France métropolitaine",
-  "org": "Quadient",
-  "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Numérique / Technologie",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Technologie",
-   "evidence_url": "https://frenchbreaches.com/alertes/quadient-neopost-mxrq9o4hle4v5lccvu",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/quadient-neopost-mxrq9o4hle4v5lccvu"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Quadient (Neopost)",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-17",
-  "high_sensitivity_data_exposed": false,
   "id": "INC-92C3237B3640",
   "location": "France métropolitaine",
   "org": "Moreau Sport",
@@ -7800,37 +7007,6 @@
   "threat": "Inconnu",
   "threat_status": {
    "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-17",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-8783732D5986",
-  "location": "Inconnu",
-  "org": "La marque française Coucou Suzette aussi",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/la-marque-francaise-coucou-suzette-aussi-touchee-par-la-cyberattaque-yotpo/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Des données issues de la boutique en ligne de Coucou Suzette ont été dérobées lors de l’incident chez son prestataire Yotpo.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
   }
  },
  {
@@ -8008,24 +7184,31 @@
   "high_sensitivity_data_exposed": false,
   "id": "INC-59B80AB044F2",
   "location": "France métropolitaine",
-  "org": "Quadient Neopost",
+  "org": "Quadient",
   "organisation_links": [
    "https://quadient.com"
   ],
   "personal_data_exposed": false,
-  "sector": "Services aux entreprises",
+  "sector": "Numérique / Technologie",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Professional Services",
-   "evidence_url": "https://quadient.com",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.9,
+   "evidence": "Logiciels d’automatisation, de gestion documentaire et de facturation électronique",
+   "evidence_url": "https://frenchbreaches.com/alertes/quadient-neopost-mxrq9o4hle4v5lccvu",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
-  "source_links": [],
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/quadient-neopost-mxrq9o4hle4v5lccvu"
+   }
+  ],
   "sources": [
+   "FRENCHBREACHES",
    "RANSOMWARE_LIVE"
   ],
-  "summary": "",
+  "summary": "Quadient (Neopost)",
   "threat": "Ransomware",
   "threat_status": {
    "status": "claimed"
@@ -8124,6 +7307,11 @@
     "url": "https://bonjourlafuite.eu.org/img/coucou-suzette.png"
    },
    {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/la-marque-francaise-coucou-suzette-aussi-touchee-par-la-cyberattaque-yotpo/"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/coucou-suzette-via-yotpo-mxrcq9d0o7w6q0fpzz"
@@ -8131,9 +7319,10 @@
   ],
   "sources": [
    "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Des données de clients de Coucou Suzette ont été dérobées lors d’un incident chez son prestataire Yotpo.",
+  "summary": "Des données issues de la boutique en ligne de Coucou Suzette ont été dérobées lors de l’incident chez son prestataire Yotpo.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -8778,41 +7967,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-16",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-A0B178C2283D",
-  "location": "France métropolitaine",
-  "org": "Ardian",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Finance / Assurance",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Financial Services",
-   "evidence_url": "http://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/ardian-des-dossiers-dinvestissement-et-des-documents-financiers-confidentiels-en-fuite/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG",
-   "RANSOMWARE_LIVE"
-  ],
-  "summary": "WhiteArmor revendique une cyberattaque contre Ardian et diffuse des échantillons de données.",
-  "threat": "Ransomware",
-  "threat_status": {
-   "status": "claimed"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-16",
   "high_sensitivity_data_exposed": false,
@@ -9057,40 +8211,6 @@
   ],
   "summary": "Le Conservatoire des Pays de la Loire découvre une intrusion dans une messagerie, avec des données personnelles potentiellement compromises.",
   "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-12-16",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-3C074B112812",
-  "location": "France métropolitaine",
-  "org": "Linxo",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Finance / Assurance",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Finance",
-   "evidence_url": "https://frenchbreaches.com/alertes/linxo-mxqcxz96bhw5miv37of",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/linxo-mxqcxz96bhw5miv37of"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Linxo confirme le vol de données personnelles et bancaires de ses utilisateurs.",
-  "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
   }
@@ -9491,7 +8611,7 @@
   "high_sensitivity_data_exposed": false,
   "id": "INC-04B8F2684BFF",
   "location": "France métropolitaine",
-  "org": "Ardian France",
+  "org": "Ardian",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Finance / Assurance",
@@ -9504,18 +8624,25 @@
   },
   "source_links": [
    {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/ardian-des-dossiers-dinvestissement-et-des-documents-financiers-confidentiels-en-fuite/"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/ardian-france-mxql73wpjrqwcvic9d"
    }
   ],
   "sources": [
-   "FRENCHBREACHES"
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES",
+   "RANSOMWARE_LIVE"
   ],
-  "summary": "Ardian confirme un incident de cybersécurité affectant plusieurs systèmes internes.",
-  "threat": "Intrusion",
+  "summary": "WhiteArmor revendique une cyberattaque contre Ardian et diffuse des échantillons de données.",
+  "threat": "Ransomware",
   "threat_status": {
-   "status": "reported"
+   "status": "claimed"
   }
  },
  {
@@ -9667,7 +8794,7 @@
   "high_sensitivity_data_exposed": false,
   "id": "INC-B120E1628087",
   "location": "Inconnu",
-  "org": "Gucci et Prada visés par une cyberattaque",
+  "org": "Gucci et Prada",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Inconnu",
@@ -10220,40 +9347,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-12-14",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-C25016DE267E",
-  "location": "Inconnu",
-  "org": "Alpine Hearing Protection",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Industrie / Manufacture",
-  "sector_status": {
-   "confidence": 0.9,
-   "evidence": "Fabricant de protections auditives et de bouchons d’oreilles",
-   "evidence_url": "https://www.cyberattaque.org/alpine-les-donnees-des-clients-de-sa-boutique-en-ligne-derobees-lors-dune-cyberattaque/",
-   "reason": "REFERENCE_EXACT",
-   "status": "referenced"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/alpine-les-donnees-des-clients-de-sa-boutique-en-ligne-derobees-lors-dune-cyberattaque/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Le fabricant de protections auditives Alpine victime d’une cyberattaque sur sa boutique en ligne",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-14",
   "high_sensitivity_data_exposed": true,
@@ -10737,30 +9830,39 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
+  "credentials_or_secrets_exposed": true,
   "date": "2026-12-14",
-  "high_sensitivity_data_exposed": false,
+  "high_sensitivity_data_exposed": true,
   "id": "INC-1155577395DE",
   "location": "France métropolitaine",
-  "org": "Alpine",
+  "org": "Alpine Hearing Protection",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Industrie / Manufacture",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Fabricant de protections auditives et de bouchons d’oreilles",
+   "evidence_url": "https://www.cyberattaque.org/alpine-les-donnees-des-clients-de-sa-boutique-en-ligne-derobees-lors-dune-cyberattaque/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
     "label": "BonjourLaFuite",
     "source": "BONJOURLAFUITE",
     "url": "https://bonjourlafuite.eu.org/img/alpine.png"
+   },
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/alpine-les-donnees-des-clients-de-sa-boutique-en-ligne-derobees-lors-dune-cyberattaque/"
    }
   ],
   "sources": [
-   "BONJOURLAFUITE"
+   "BONJOURLAFUITE",
+   "CYBERATTAQUE_ORG"
   ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant Alpine.",
+  "summary": "Le fabricant de protections auditives Alpine victime d’une cyberattaque sur sa boutique en ligne",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -10768,33 +9870,42 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
+  "credentials_or_secrets_exposed": true,
   "date": "2026-12-14",
   "high_sensitivity_data_exposed": true,
   "id": "INC-0F4AE694DFD2",
-  "location": "Inconnu",
+  "location": "France métropolitaine",
   "org": "Linxo",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Finance / Assurance",
   "sector_status": {
-   "reason": "ACTIVITY_SECTOR_CONFLICT",
-   "status": "unknown"
+   "confidence": 0.9,
+   "evidence": "Agrégation de comptes bancaires, filiale du groupe Crédit Agricole",
+   "evidence_url": "https://www.cyberattaque.org/cyberattaque-chez-linxo-les-soldes-et-transactions-bancaires-des-utilisateurs-en-fuite/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/cyberattaque-chez-linxo-les-soldes-et-transactions-bancaires-des-utilisateurs-en-fuite/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/linxo-mxqcxz96bhw5miv37of"
    }
   ],
   "sources": [
-   "CYBERATTAQUE_ORG"
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
   ],
   "summary": "Une intrusion chez Linxo a exposé des données financières de 400 000 utilisateurs potentiellement concernés.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "confirmed"
   }
  },
  {
@@ -14332,15 +13443,17 @@
   "id": "INC-D96D762DE940",
   "location": "France métropolitaine",
   "org": "Toyota",
-  "organisation_links": [],
+  "organisation_links": [
+   "https://toyota.fr"
+  ],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Industrie / Manufacture",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
+   "confidence": 0.9,
+   "evidence": "Constructeur automobile",
    "evidence_url": "https://frenchbreaches.com/alertes/toyota-mx90dajzp5v6323ahmi",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
@@ -14350,12 +13463,13 @@
    }
   ],
   "sources": [
-   "FRENCHBREACHES"
+   "FRENCHBREACHES",
+   "RANSOMWARE_LIVE"
   ],
   "summary": "Un hacker revendique la possession d'une base de données de 15 000 enregistrements liée à Toyota France.",
-  "threat": "Fuite de données",
+  "threat": "Ransomware",
   "threat_status": {
-   "status": "unknown"
+   "status": "claimed"
   }
  },
  {
@@ -14442,66 +13556,6 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-04",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-D2F07DE34CB7",
-  "location": "France métropolitaine",
-  "org": "Toyota FR",
-  "organisation_links": [
-   "https://toyota.fr"
-  ],
-  "personal_data_exposed": false,
-  "sector": "Industrie / Manufacture",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Manufacturing",
-   "evidence_url": "https://toyota.fr",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [],
-  "sources": [
-   "RANSOMWARE_LIVE"
-  ],
-  "summary": "",
-  "threat": "Ransomware",
-  "threat_status": {
-   "status": "claimed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-04",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-CFC72E3A41E0",
-  "location": "France métropolitaine",
-  "org": "Ligue Nationale de Basket",
-  "organisation_links": [
-   "https://lnb.fr"
-  ],
-  "personal_data_exposed": false,
-  "sector": "Sport",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Ligue Nationale de Basket",
-   "evidence_url": "https://lnb.fr",
-   "reason": "SPORTS_LEAGUE",
-   "status": "inferred"
-  },
-  "source_links": [],
-  "sources": [
-   "RANSOMWARE_LIVE"
-  ],
-  "summary": "",
-  "threat": "Ransomware",
-  "threat_status": {
-   "status": "claimed"
   }
  },
  {
@@ -15379,36 +14433,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-04",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-24176B881BFB",
-  "location": "France métropolitaine",
-  "org": "Laboratoire pour la Santé Animale LAPSA",
-  "organisation_links": [
-   "https://lapsa-lab.fr"
-  ],
-  "personal_data_exposed": false,
-  "sector": "Agriculture / Agroalimentaire",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Agriculture and Food Production",
-   "evidence_url": "https://lapsa-lab.fr",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [],
-  "sources": [
-   "RANSOMWARE_LIVE"
-  ],
-  "summary": "",
-  "threat": "Ransomware",
-  "threat_status": {
-   "status": "claimed"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-04",
   "high_sensitivity_data_exposed": false,
@@ -15857,40 +14881,6 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-02",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-F3D1D8FD2D92",
-  "location": "France métropolitaine",
-  "org": "Gold Nord",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/gold-nord-mudzc7glcyzdf9wvd7v",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/gold-nord-mudzc7glcyzdf9wvd7v"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Gold Nord visée par une revendication de piratage prétendant exposer IBAN et historiques de transactions de plus de 40 000 clients.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
   }
  },
  {
@@ -16576,68 +15566,40 @@
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-01",
-  "high_sensitivity_data_exposed": false,
+  "high_sensitivity_data_exposed": true,
   "id": "INC-D93B2D6195C1",
-  "location": "Inconnu",
-  "org": "GoldNord",
+  "location": "France métropolitaine",
+  "org": "Gold Nord",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
   "sector_status": {
-   "confidence": 0.8,
-   "evidence": "GoldNord, enseigne française spécialisée dans le rachat d’or et de métaux précieux, est visée par une revendication de faille de sécurité accompagnée de captures montrant des informations personnelles et financières de clients.",
-   "evidence_url": "https://www.cyberattaque.org/goldnord-des-hackers-devoilent-les-transactions-du-specialiste-du-rachat-dor/",
-   "reason": "PRECIOUS_METALS_RETAIL",
-   "status": "inferred"
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/gold-nord-mudzc7glcyzdf9wvd7v",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/goldnord-des-hackers-devoilent-les-transactions-du-specialiste-du-rachat-dor/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/gold-nord-mudzc7glcyzdf9wvd7v"
    }
   ],
   "sources": [
-   "CYBERATTAQUE_ORG"
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
   ],
   "summary": "GoldNord : des hackers dévoilent les transactions du spécialiste du rachat d’or",
-  "threat": "Phishing / fraude",
+  "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-01",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-D8975C201636",
-  "location": "Inconnu",
-  "org": "Antibes",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "La Ville d’Antibes Juan-les-Pins confirme avoir été touchée par une cyberattaque visant l’un de ses prestataires informatiques.",
-   "evidence_url": "https://www.cyberattaque.org/antibes-les-iban-danciens-agents-municipaux-exposes-apres-une-cyberattaque/",
-   "reason": "MUNICIPAL_VICTIM",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/antibes-les-iban-danciens-agents-municipaux-exposes-apres-une-cyberattaque/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Antibes : les IBAN d’anciens agents municipaux exposés après une cyberattaque",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
   }
  },
  {
@@ -16654,11 +15616,16 @@
   "sector_status": {
    "confidence": 0.8,
    "evidence": "Ville d'Antibes Juan-les-Pins",
-   "evidence_url": "https://frenchbreaches.com/alertes/ville-d-antibes-juan-les-pins-mx4xyk64yv354egwfbm",
+   "evidence_url": "https://www.cyberattaque.org/antibes-les-iban-danciens-agents-municipaux-exposes-apres-une-cyberattaque/",
    "reason": "ORGANISATION_NAME_RULE",
    "status": "inferred"
   },
   "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/antibes-les-iban-danciens-agents-municipaux-exposes-apres-une-cyberattaque/"
+   },
    {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
@@ -16666,12 +15633,13 @@
    }
   ],
   "sources": [
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "",
-  "threat": "Fuite de données",
+  "summary": "Antibes : les IBAN d’anciens agents municipaux exposés après une cyberattaque",
+  "threat": "Intrusion",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -16951,40 +15919,6 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-01",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-68BDC75AE57A",
-  "location": "France métropolitaine",
-  "org": "Max Outil",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.9,
-   "evidence": "Outillage électroportatif et quincaillerie en ligne",
-   "evidence_url": "https://www.maxoutil.com/",
-   "reason": "REFERENCE_EXACT",
-   "status": "referenced"
-  },
-  "source_links": [
-   {
-    "label": "BonjourLaFuite",
-    "source": "BONJOURLAFUITE",
-    "url": "https://bonjourlafuite.eu.org/img/max-outil.png"
-   }
-  ],
-  "sources": [
-   "BONJOURLAFUITE"
-  ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant Max Outil.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-01",
-  "high_sensitivity_data_exposed": false,
   "id": "INC-59B50C62FF43",
   "location": "France métropolitaine",
   "org": "Vendée Habitat",
@@ -17138,18 +16072,23 @@
   "high_sensitivity_data_exposed": false,
   "id": "INC-2F23F1FFA0FD",
   "location": "France métropolitaine",
-  "org": "MaxOutil",
+  "org": "Max Outil",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
   "sector_status": {
-   "confidence": 0.8,
-   "evidence": "MaxOutil est un site marchand spécialisé dans la vente d'outillage, de matériel électroportatif, d'équipements de bricolage et d'accessoires destinés aux particuliers comme aux professionnels.",
-   "evidence_url": "https://frenchbreaches.com/alertes/maxoutil-mx4o7k0jlq7vtg18nb",
-   "reason": "SEMANTIC_ACTIVITY_MATCH",
-   "status": "inferred"
+   "confidence": 0.9,
+   "evidence": "Outillage électroportatif et quincaillerie en ligne",
+   "evidence_url": "https://www.maxoutil.com/",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/max-outil.png"
+   },
    {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
@@ -17162,11 +16101,12 @@
    }
   ],
   "sources": [
+   "BONJOURLAFUITE",
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
   "summary": "Maxoutil : des failles de sécurité découvertes sur le site alors que des clients sont ciblés par des escrocs",
-  "threat": "Phishing / fraude",
+  "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
   }
@@ -17837,51 +16777,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-11-30",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-098E5ED71812",
-  "location": "France métropolitaine",
-  "org": "CHU de Bordeaux",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Santé",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "CHU de Bordeaux",
-   "evidence_url": "https://bonjourlafuite.eu.org/img/chu-bordeaux.png",
-   "reason": "ORGANISATION_NAME_RULE",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "BonjourLaFuite",
-    "source": "BONJOURLAFUITE",
-    "url": "https://bonjourlafuite.eu.org/img/chu-bordeaux.png"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/chu-de-bordeaux-rw_WTJoMUxXSnZjbVJsWVhWNExtWnlRRk5qWVhKc1pYUjBaM0p2ZFhB"
-   },
-   {
-    "label": "next.ink",
-    "source": "BONJOURLAFUITE",
-    "url": "https://next.ink/brief-article/fuites-de-donnees-au-tour-du-chu-de-bordeaux/"
-   }
-  ],
-  "sources": [
-   "BONJOURLAFUITE",
-   "FRENCHBREACHES"
-  ],
-  "summary": "",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-11-29",
   "high_sensitivity_data_exposed": false,
@@ -18055,40 +16950,6 @@
   "credentials_or_secrets_exposed": true,
   "date": "2026-11-28",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-8C5225B8CB58",
-  "location": "France métropolitaine",
-  "org": "Fritchi",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/fritchi-mx0eboysm3pxw3ypry",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/fritchi-mx0eboysm3pxw3ypry"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Frichti confirme un accès non autorisé à des données personnelles et à l'historique des commandes de ses clients.",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-11-28",
-  "high_sensitivity_data_exposed": false,
   "id": "INC-6EBE8403FC81",
   "location": "Inconnu",
   "org": "Telegram",
@@ -18250,7 +17111,7 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
+  "credentials_or_secrets_exposed": true,
   "date": "2026-11-28",
   "high_sensitivity_data_exposed": false,
   "id": "INC-0BC3880AF7F2",
@@ -18258,22 +17119,31 @@
   "org": "Frichti",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/fritchi-mx0eboysm3pxw3ypry",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
     "label": "BonjourLaFuite",
     "source": "BONJOURLAFUITE",
     "url": "https://bonjourlafuite.eu.org/img/frichti.png"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/fritchi-mx0eboysm3pxw3ypry"
    }
   ],
   "sources": [
-   "BONJOURLAFUITE"
+   "BONJOURLAFUITE",
+   "FRENCHBREACHES"
   ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant Frichti.",
+  "summary": "Frichti confirme un accès non autorisé à des données personnelles et à l'historique des commandes de ses clients.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -18491,37 +17361,6 @@
   ],
   "summary": "Groupe d’imagerie médicale du bassin lorientais (IMBL via Softway Medical)",
   "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-11-27",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-7EC77127E174",
-  "location": "France métropolitaine",
-  "org": "CH de Cadillac",
-  "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/ch-de-cadillac-mwzhbpgeo1lkqo0x1g"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Le centre hospitalier de Cadillac, spécialisé en psychiatrie, a été victime d’une cyberattaque.",
-  "threat": "Intrusion",
   "threat_status": {
    "status": "reported"
   }
@@ -18803,37 +17642,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-11-26",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-A7AB17637E7E",
-  "location": "France métropolitaine",
-  "org": "Commission de la carte d'identité des journalistes professionnels",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/ccijp-piratage-carte-presse-fuite-donnees-journalistes-mxx3vbw8s4n1ardpstg"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Une fuite de données de la CCIJP expose des informations personnelles de journalistes.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-11-26",
   "high_sensitivity_data_exposed": false,
@@ -18864,6 +17672,43 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-26",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-6118720B463B",
+  "location": "France métropolitaine",
+  "org": "Commission de la carte d'identité des journalistes professionnels",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE | SOURCE_SECTOR_RAW_AMBIGUOUS",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/ccijp-fuite-de-donnees-des-journalistes-francais-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/ccijp-piratage-carte-presse-fuite-donnees-journalistes-mxx3vbw8s4n1ardpstg"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Une base contenant des données personnelles de journalistes est diffusée après une cyberattaque revendiquée contre la CCIJP.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
   }
  },
  {
@@ -18953,31 +17798,37 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
+  "credentials_or_secrets_exposed": true,
   "date": "2026-11-26",
   "high_sensitivity_data_exposed": false,
   "id": "INC-237F67F04F41",
-  "location": "Inconnu",
-  "org": "L’AFP",
+  "location": "France métropolitaine",
+  "org": "Agence France-Presse",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Culture / Médias / Loisirs",
   "sector_status": {
-   "confidence": 0.8,
-   "evidence": "L’AFP propose également d’autres solutions professionnelles, notamment AFP News et différents flux de distribution.",
-   "evidence_url": "https://www.cyberattaque.org/cyberattaque-afp-agence-france-presse/",
-   "reason": "ACTIVITY_RULE",
-   "status": "inferred"
+   "confidence": 0.9,
+   "evidence": "Agence de presse",
+   "evidence_url": "https://frenchbreaches.com/alertes/agence-france-presse-afp-mwya0bfxo0fqjvarsgg",
+   "reason": "REFERENCE_EXACT",
+   "status": "referenced"
   },
   "source_links": [
    {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
     "url": "https://www.cyberattaque.org/cyberattaque-afp-agence-france-presse/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/agence-france-presse-afp-mwya0bfxo0fqjvarsgg"
    }
   ],
   "sources": [
-   "CYBERATTAQUE_ORG"
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
   ],
   "summary": "L’AFP a isolé AFP Forum après une intrusion détectée le 25-26 novembre 2026, rendant la plateforme indisponible pour ses clients.",
   "threat": "Intrusion",
@@ -19065,37 +17916,6 @@
   ],
   "summary": "Buffalo Grill : la cyberattaque chez Brevo pousse l’enseigne à alerter tous ses clients",
   "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-11-26",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-048AF83CEB71",
-  "location": "France métropolitaine",
-  "org": "Agence France-Presse",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "SOURCE_SECTOR_RAW_AMBIGUOUS",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/agence-france-presse-afp-mwya0bfxo0fqjvarsgg"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "L'Agence France-Presse (AFP) a été victime d'une intrusion informatique dans la nuit du 25 au 26 novembre 2026.",
-  "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
   }

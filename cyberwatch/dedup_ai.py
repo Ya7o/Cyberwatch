@@ -24,6 +24,7 @@ from .duplicate_audit import (
     RISK_FALSE_MERGE,
     RISK_MISSED_DUPLICATE,
     fact_comparison,
+    recency,
     signal_rank,
 )
 from .dedup_ai_telemetry import (
@@ -631,10 +632,12 @@ def _uncached_batch_entries(
     results: dict[str, DedupAiDecision],
 ) -> list[tuple[DedupAuditCandidate, dict, str]]:
     entries: list[tuple[DedupAuditCandidate, dict, str]] = []
-    pending = {row["pair_key"]: row for row in state.pending_rows}
+    # À niveau de preuve égal, la publication la plus récente d'abord. Classer
+    # par ancienneté faisait passer toute la file avant les paires du jour : les
+    # doublons visibles sur le site attendaient derrière des mois de retard.
     for candidate in sorted(worthy, key=lambda c: (
         signal_rank(c.signals)[0] if c.signals is not None else 1,
-        pending.get(_pair_key(c), {}).get("first_seen", state.run_id), _batch_priority(c)
+        -recency(c), _batch_priority(c),
     )):
         left_id = candidate.company_id or company_ids.get(candidate.left.Organisation_Key, "")
         right_id = candidate.company_id or company_ids.get(candidate.right.Organisation_Key, "")
@@ -689,7 +692,9 @@ def _select_batch_entries(
         results[_pair_key(candidate)] = DedupAiDecision(status=status)
         if status == STATUS_NOT_REVIEWED_PAIR_TOO_LARGE:
             state.candidates_not_reviewed_too_large += 1
-        else:
+        elif candidate.signals is None or candidate.signals.identity_lead:
+            # Un manque de capacité ne dégrade la revue que s'il laisse de côté
+            # une vraie piste : sinon l'alerte serait permanente, donc ignorée.
             state.candidates_not_reviewed_capacity += 1
     state.candidates_selected += len(selected)
     return selected

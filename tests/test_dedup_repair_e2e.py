@@ -5,7 +5,10 @@ from types import SimpleNamespace
 
 import pytest
 
-from cyberwatch import dedup, dedup_ai, dedup_review, incident_dedup, llm_runtime, org_identity, runner_dedup
+from cyberwatch import (
+    dedup, dedup_ai, dedup_review, incident_dedup, llm_runtime, org_identity, runner_dedup,
+    structural_identity,
+)
 from cyberwatch.model import Item
 from cyberwatch import duplicate_audit
 
@@ -17,6 +20,9 @@ def state(tmp_path, monkeypatch):
     # The repository may already contain decisions produced by a previous
     # backfill; these tests exercise the path from an empty dynamic registry.
     monkeypatch.setattr(org_identity, 'ORGANISATION_IDENTITY_REGISTRY', {})
+    # « Pass Pass » / « PassPass » se résout désormais sans LLM (voir
+    # test_structural_identity) : ces tests portent sur le seul chemin LLM.
+    monkeypatch.setattr(structural_identity, 'extend_registry', lambda items, rows: (rows, []))
     monkeypatch.setenv('OPENAI_API_KEY', 'test-only-no-network')
     monkeypatch.setenv('DEDUP_AI_DAILY_ENABLED', '1')
     result = dedup_ai.start_run(tmp_path / 'cache.csv')

@@ -11,6 +11,10 @@ Deux modes, un seul chemin de finalisation :
 La simulation est le défaut dans les deux cas : ``--write`` est explicite. La
 reprise ciblée n'utilise pas ``repair_qualifications.py``, qui interdit tout
 changement d'identifiant d'incident : une fusion en demande précisément un.
+
+``--identities`` rejoue en plus les passes d'identité déterministes du run
+quotidien : libellés réparés, équivalences structurelles et file de revue. Les
+doublons déjà publiés se résolvent ainsi sans attendre une collecte.
 """
 from __future__ import annotations
 
@@ -25,8 +29,10 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from cyberwatch import (  # noqa: E402
-    dedup, editorial_corrections, enrichment, identity, incident_dedup, production, site, source_facts, store,
+    dedup, dedup_review, editorial_corrections, enrichment, identity, incident_dedup, org_identity,
+    production, site, source_facts, store, structural_identity,
 )
+from cyberwatch.collectors.cyberattaque_org import repair_existing_identities  # noqa: E402
 
 #: Journal de la réparation, distinct des journaux du run historique : ceux-ci
 #: décrivent une collecte, celui-ci décrit une intervention sur son résultat.
@@ -156,6 +162,78 @@ def _guard(summary: dict, scope: set[str], out_of_scope: dict) -> list[str]:
     return problems
 
 
+def _replay_identities(items, rows: list[dict]) -> tuple[list, list[dict], list[str]]:
+    """Répare les libellés puis complète le registre, dans l'ordre du run quotidien."""
+    repaired, _ = repair_existing_identities(items, editorial_tails_only=True)
+    editorial_corrections.apply_items(repaired, fields={"Organisation_Raw", "Organisation_Key"})
+    rows, problems = structural_identity.extend_registry(repaired, rows)
+    return repaired, rows, problems
+
+
+def _purge_dedup_queue(items, decisions: dict[str, str], facts: list[dict]) -> int:
+    """Remet la file aux critères courants ; renvoie le nombre de paires retirées."""
+    rows = dedup_review.load(DEDUP_REVIEW_QUEUE_PATH)
+    kept = dedup_review.reconcile(
+        rows, items, decisions,
+        facts_by_item={row["Item_ID"]: row for row in facts},
+        victim_websites={row["Item_ID"]: row["Victim_Website"] for row in facts
+                         if row.get("Victim_Website")},
+    )
+    temporary = DEDUP_REVIEW_QUEUE_PATH.with_suffix(".tmp")
+    temporary.write_text(json.dumps(kept, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    temporary.replace(DEDUP_REVIEW_QUEUE_PATH)
+    return len(rows) - len(kept)
+
+
+def _write_snapshot(
+    report, facts: list[dict], identity_rows: list[dict], snapshot: dict, summary: dict,
+    *, registry_before: list[dict], scope: set[str], excluded: set[str], identities: bool,
+) -> None:
+    """Écrit le snapshot, réconcilie la file de revue et reconstruit le site."""
+    store.save_source_facts(facts)
+    store.save_items(report.items)
+    store.save_incidents(report.incidents)
+    store.save_incident_id_registry(report.incident_id_registry)
+    # Une reprise du même run conserve le secteur antérieur à la collecte.
+    previous = {row["Item_ID"]: row for row in store.load_sector_resolution()}
+    for row in report.sector_resolution_rows:
+        old = previous.get(row["Item_ID"])
+        if old and old["Run_ID"] == row["Run_ID"]:
+            row["Previous_Sector"] = old["Previous_Sector"]
+    store.save_sector_resolution(report.sector_resolution_rows)
+    if identities:
+        store.save_organisation_identity_registry_rows(identity_rows)
+    snapshot.update(
+        Items_Count=len(report.items),
+        Incidents_Count=len(report.incidents),
+        Items_Hash=identity.items_hash(report.items),
+        Incidents_Hash=identity.incidents_hash(report.incidents),
+    )
+    decisions = incident_dedup.decision_map(store.load_incident_dedup_registry())
+    touched = scope or set(summary["changes"]["items"]) | {
+        row["Anchor_Item_ID"] for row in registry_before if row["Incident_ID"] in summary["new_redirects"]
+    }
+    groups = [
+        {item.Item_ID for item in group}
+        for group in dedup.group_components(report.items, decisions)
+        if any(item.Item_ID in touched for item in group)
+    ]
+    summary["dedup_pairs_reconciled"] = _reconcile_dedup_queue(groups, excluded)
+    if identities:
+        summary["dedup_pairs_purged"] = _purge_dedup_queue(report.items, decisions, facts)
+    # La télémétrie de la collecte reste historique. Mémoriser les compteurs
+    # recalculés évite de relancer l’audit des paires à chaque build du site.
+    queue = (json.loads(DEDUP_REVIEW_QUEUE_PATH.read_text(encoding="utf-8"))
+             if DEDUP_REVIEW_QUEUE_PATH.exists() else [])
+    snapshot["Editorial_Dedup"] = production.dedup_quality_counts(
+        report.items, dedup_review_rows=queue,
+        incident_decision_rows=store.load_incident_dedup_registry(),
+    )
+    store.save_snapshot(snapshot)
+    site.build()
+    summary["written"] = True
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--write", action="store_true",
@@ -164,8 +242,12 @@ def main(argv: list[str] | None = None) -> int:
                         help="Périmètre explicite d'Item_ID (répétable ou séparé par des virgules)")
     parser.add_argument("--report", default="",
                         help="Chemin du rapport détaillé ; par défaut data/editorial_repair_report.json")
+    parser.add_argument("--identities", action="store_true",
+                        help="Rejoue aussi les passes d'identité déterministes du run quotidien")
     args = parser.parse_args(argv)
     scope = _parse_scope(args.items)
+    if scope and args.identities:
+        parser.error("--identities porte sur tout le corpus : incompatible avec --items")
 
     # --- état de départ -----------------------------------------------------
     items_before = store.load_items()
@@ -186,13 +268,19 @@ def main(argv: list[str] | None = None) -> int:
     retained = [item for item in items_before if item.Item_ID not in excluded]
     retained_facts = [row for row in facts_before if row.get("Item_ID") not in excluded]
     facts, corrected_facts = source_facts.sanitize_source_facts(copy.deepcopy(retained_facts))
-    report = enrichment.finalize_snapshot(
-        copy.deepcopy(retained),
-        facts,
-        run_id=str(snapshot.get("Run_ID") or "EDITORIAL-CORRECTION"),
-        as_of=str(snapshot.get("As_Of") or snapshot.get("as_of")
-                  or dt.datetime.now(dt.UTC).isoformat()),
-    )
+    items = copy.deepcopy(retained)
+    identity_rows = store.load_organisation_identity_registry_rows()
+    identity_problems: list[str] = []
+    if args.identities:
+        items, identity_rows, identity_problems = _replay_identities(items, identity_rows)
+    with org_identity.applied_registry(identity_rows):
+        report = enrichment.finalize_snapshot(
+            items,
+            facts,
+            run_id=str(snapshot.get("Run_ID") or "EDITORIAL-CORRECTION"),
+            as_of=str(snapshot.get("As_Of") or snapshot.get("as_of")
+                      or dt.datetime.now(dt.UTC).isoformat()),
+        )
 
     after = {
         "items": _item_rows(report.items),
@@ -220,6 +308,7 @@ def main(argv: list[str] | None = None) -> int:
         "changed_incidents": sorted(changes["incidents"]),
         "changed_source_facts": sorted(changes["facts"]),
         "new_redirects": new_redirects,
+        "identity_problems": identity_problems,
         "changes": changes,
     }
 
@@ -250,44 +339,12 @@ def main(argv: list[str] | None = None) -> int:
         return 1
 
     if args.write:
-        store.save_source_facts(facts)
-        store.save_items(report.items)
-        store.save_incidents(report.incidents)
-        store.save_incident_id_registry(report.incident_id_registry)
-        # Une reprise du même run conserve le secteur antérieur à la collecte.
-        previous = {row["Item_ID"]: row for row in store.load_sector_resolution()}
-        for row in report.sector_resolution_rows:
-            old = previous.get(row["Item_ID"])
-            if old and old["Run_ID"] == row["Run_ID"]:
-                row["Previous_Sector"] = old["Previous_Sector"]
-        store.save_sector_resolution(report.sector_resolution_rows)
-        snapshot.update(
-            Items_Count=len(report.items),
-            Incidents_Count=len(report.incidents),
-            Items_Hash=identity.items_hash(report.items),
-            Incidents_Hash=identity.incidents_hash(report.incidents),
-        )
-        decisions = incident_dedup.decision_map(store.load_incident_dedup_registry())
-        touched = scope or set(changes["items"]) | {
-            row["Anchor_Item_ID"] for row in registry_before if row["Incident_ID"] in new_redirects
-        }
-        groups = [
-            {item.Item_ID for item in group}
-            for group in dedup.group_components(report.items, decisions)
-            if any(item.Item_ID in touched for item in group)
-        ]
-        summary["dedup_pairs_reconciled"] = _reconcile_dedup_queue(groups, excluded)
-        # La télémétrie de la collecte reste historique. Mémoriser les compteurs
-        # recalculés évite de relancer l’audit des paires à chaque build du site.
-        queue = (json.loads(DEDUP_REVIEW_QUEUE_PATH.read_text(encoding="utf-8"))
-                 if DEDUP_REVIEW_QUEUE_PATH.exists() else [])
-        snapshot["Editorial_Dedup"] = production.dedup_quality_counts(
-            report.items, dedup_review_rows=queue,
-            incident_decision_rows=store.load_incident_dedup_registry(),
-        )
-        store.save_snapshot(snapshot)
-        site.build()
-        summary["written"] = True
+        with org_identity.applied_registry(identity_rows):
+            _write_snapshot(
+                report, facts, identity_rows, snapshot, summary,
+                registry_before=registry_before, scope=scope, excluded=excluded,
+                identities=args.identities,
+            )
 
     path = Path(args.report) if args.report else REPAIR_REPORT_PATH
     store.write_json(path, {

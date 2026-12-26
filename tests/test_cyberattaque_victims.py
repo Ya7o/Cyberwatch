@@ -3,12 +3,16 @@
 import json
 from pathlib import Path
 
+import pytest
+
 from cyberwatch import config, sources
 from cyberwatch.collectors.base import RawEntry, SourceSpec
 from cyberwatch.collectors.cyberattaque_org import (
+    _strip_narrative,
     is_negated_incident,
     is_obvious_multi,
     organisation_from_cyberattaque_entry,
+    organisation_from_title,
 )
 from cyberwatch.runner import entry_to_item
 
@@ -205,3 +209,30 @@ def test_victim_corroborated_by_the_lead():
     assert identify(entry("Cyberattaque chez hey! (Orange) : vol de données",
                           "hey!, la marque de télécommunications, est victime d’une cyberattaque."), {}).lower() == "hey"
     assert not identify(entry("Cartes cadeaux : une vague mondiale de cyberattaques"), {})
+
+
+@pytest.mark.parametrize(("title", "expected"), [
+    ("Une cyberattaque chez Heymondo expose les numéros de passeport de ses clients", "Heymondo"),
+    ("Une cyberattaque chez Cegid perturbe les services bancaires des entreprises", "Cegid"),
+    ("Une cyberattaque chez Shelly menace la confidentialité des maisons connectées", "Shelly"),
+    ("My Little Box ferme son site après une cyberattaque : les mots de passe de ses clientes compromis",
+     "My Little Box"),
+    ("Bemove, filiale du groupe Figaro, touchée par une cyberattaque chez son prestataire", "Bemove"),
+    ("Isoskèle, filiale de La Poste, visée par une cyberattaque : 500 Go de données revendiqués", "Isoskèle"),
+    ("La marque française Coucou Suzette aussi touchée par la cyberattaque Yotpo", "Coucou Suzette"),
+    ("Le site de l’INRAE piraté : 1,2 Go de données revendiqués par les hackers", "INRAE"),
+    ("Le laboratoire Novabio victime de deux cyberattaques : des données de santé en fuite", "Novabio"),
+    ("La maison suisse de joaillerie Gübelin touchée par une cyberattaque", "Gübelin"),
+    ("Gucci et Prada visés par une cyberattaque : les pirates réclament près d’un million de dollars",
+     "Gucci et Prada"),
+])
+def test_un_reste_de_phrase_n_est_pas_un_nom(title, expected):
+    assert organisation_from_title(title) == expected
+
+
+@pytest.mark.parametrize("name", [
+    "La Ferme des Animaux", "La Maison du Café", "La Marque Jaune", "Le Site du Zéro",
+    "Clinique de la Loire", "École des Mines", "Encore", "Paris, Lyon et Marseille",
+])
+def test_un_nom_legitime_n_est_jamais_raccourci(name):
+    assert _strip_narrative(name) == name
