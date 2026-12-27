@@ -2,6 +2,141 @@
  {
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
+  "date": "2026-12-27",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-9F685F654876",
+  "location": "France métropolitaine",
+  "org": "Sephora",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/sephora-cyberattaque-fuite-donnees-clients-francais-my5uczv7yj8g6026i9a",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/sephora-cyberattaque-fuite-donnees-clients-francais-my5uczv7yj8g6026i9a"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des données personnelles de clients français de Sephora ont été compromises lors d’un incident chez un prestataire externe.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-27",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-3AFE7B527AE6",
+  "location": "France métropolitaine",
+  "org": "Darrois Villey Maillot Brochier",
+  "organisation_links": [
+   "https://darrois.com"
+  ],
+  "personal_data_exposed": false,
+  "sector": "Services aux entreprises",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Professional Services",
+   "evidence_url": "http://om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion/r/5ZqVBUTk0DJLJJMFJdc72SKkHHJRUqesnHMnOSZRP7CSL49HlZiXWjagTVmypO4iyxinwaWKWirxCPZGejLyjBiRG9TRFo0",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion",
+    "source": "RANSOMWARE_LIVE",
+    "url": "http://om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion/r/5ZqVBUTk0DJLJJMFJdc72SKkHHJRUqesnHMnOSZRP7CSL49HlZiXWjagTVmypO4iyxinwaWKWirxCPZGejLyjBiRG9TRFo0"
+   }
+  ],
+  "sources": [
+   "RANSOMWARE_LIVE"
+  ],
+  "summary": "",
+  "threat": "Ransomware",
+  "threat_status": {
+   "status": "claimed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2026-12-27",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-22AC3DB45458",
+  "location": "Inconnu",
+  "org": "Yachts de luxe",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/yachts-de-luxe-cyberattaque-monaco-cote-azure/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "H4x0r LAaB revendique des compromissions de plusieurs entreprises du secteur du yachting de luxe.",
+  "threat": "Ransomware",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-26",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-FDBC9EC5B5E9",
+  "location": "France métropolitaine",
+  "org": "Manière De Voir",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "La marque de mode Manière De Voir",
+   "evidence_url": "https://frenchbreaches.com/alertes/maniere-de-voir-piratage-fuite-donnees-clients-yotpo-my4uzz9rd8jeemsogvo",
+   "reason": "SEMANTIC_ACTIVITY_MATCH",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/maniere-de-voir-piratage-fuite-donnees-clients-yotpo-my4uzz9rd8jeemsogvo"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des données clients de Manière De Voir ont été dérobées lors d’un incident chez son prestataire Yotpo.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
   "date": "2026-12-26",
   "high_sensitivity_data_exposed": true,
   "id": "INC-ED8C595C4FEE",
@@ -31,6 +166,46 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-26",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-E379D36C3252",
+  "location": "France métropolitaine",
+  "org": "La Poste Mobile",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/la-poste-mobile-cyberattaque-fuite-donnees-clients-infflux-my4njlxbqteyw7tk76m",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/la-poste-mobile-les-donnees-de-ses-clients-compromises-apres-une-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/la-poste-mobile-cyberattaque-fuite-donnees-clients-infflux-my4njlxbqteyw7tk76m"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des données personnelles de clients de La Poste Mobile ont été compromises lors d’un incident chez son prestataire logistique.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
   }
  },
  {
@@ -111,22 +286,31 @@
   "org": "Hôtel Le Quartier Bercy Square",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/hotel-quartier-bercy-square-paris-piratage-fuite-donnees-my4v2s78fo3cxwhyq1e",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
     "label": "BonjourLaFuite",
     "source": "BONJOURLAFUITE",
     "url": "https://bonjourlafuite.eu.org/img/hotel-bercy-square.png"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/hotel-quartier-bercy-square-paris-piratage-fuite-donnees-my4v2s78fo3cxwhyq1e"
    }
   ],
   "sources": [
-   "BONJOURLAFUITE"
+   "BONJOURLAFUITE",
+   "FRENCHBREACHES"
   ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant Hôtel Le Quartier Bercy Square.",
+  "summary": "Une fuite de données personnelles de clients a été confirmée par l’Hôtel Le Quartier Bercy Square.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -275,6 +459,139 @@
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-26",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-8007B01287B8",
+  "location": "Inconnu",
+  "org": "Sowell",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/sowell-des-clients-cibles-par-des-escrocs-apres-une-cyberattaque/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Un client de Sowell a reçu sur WhatsApp une tentative d’escroquerie utilisant des informations précises sur son séjour.",
+  "threat": "Phishing / fraude",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-26",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-7A9192A4F3E4",
+  "location": "France métropolitaine",
+  "org": "Mr.Bricolage",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/mr-bricolage-cyberattaque-fuite-donnees-clients-historique-achats-my4qoidn3nkzzuu2oi6",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/mr-bricolage-cyberattaque-fuite-donnees-clients-historique-achats-my4qoidn3nkzzuu2oi6"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Un tiers a accédé sans autorisation à une base de données liée aux comptes clients de Mr.Bricolage, chez un prestataire informatique.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-26",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-6FA1B2019BFC",
+  "location": "France métropolitaine",
+  "org": "Novencia",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Novencia, société française spécialisée dans le conseil informatique, la data et la transformation numérique, confirme être concernée par la cyberattaque visant Maileva, filiale de Docaposte et du groupe La Poste. [étiquette source écartée : Commerce]",
+   "evidence_url": "https://frenchbreaches.com/alertes/novencia-cyberattaque-fuite-donnees-personnelles-maileva-my4t3gosgz20w2mktrb",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/novencia-cyberattaque-fuite-donnees-personnelles-maileva-my4t3gosgz20w2mktrb"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des données personnelles de destinataires de courriers de Novencia ont été exposées lors d’une cyberattaque visant Maileva.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-26",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-5D95CE40202E",
+  "location": "France métropolitaine",
+  "org": "SEMEA",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Énergie / Utilities",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "La SEMEA, entreprise publique chargée de la distribution d'eau potable dans le Grand Angoulême, confirme que des données personnelles de certains de ses abonnés ont été dérobées lors de la cyberattaque visant Maileva, son prestataire d'expédition de courriers. [étiquette source écartée : Commerce]",
+   "evidence_url": "https://frenchbreaches.com/alertes/semea-cyberattaque-fuite-donnees-abonnes-eau-maileva-my4swid0y4nljjwa3rd",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/semea-cyberattaque-fuite-donnees-abonnes-eau-maileva-my4swid0y4nljjwa3rd"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des données personnelles d’une vingtaine d’abonnés de la SEMEA ont été dérobées lors d’une cyberattaque visant son prestataire Maileva.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-26",
   "high_sensitivity_data_exposed": false,
   "id": "INC-5AD089D92F4E",
   "location": "France métropolitaine",
@@ -346,6 +663,40 @@
   "threat": "Intrusion",
   "threat_status": {
    "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-26",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-46758B79B25D",
+  "location": "France métropolitaine",
+  "org": "Technology & Strategy",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Technology & Strategy accompagne des entreprises dans leurs projets d'ingénierie, de développement informatique et de transformation numérique. [étiquette source écartée : Commerce]",
+   "evidence_url": "https://frenchbreaches.com/alertes/technology-strategy-cyberattaque-fuite-donnees-maileva-my4syvxtg07qsdgdxoe",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/technology-strategy-cyberattaque-fuite-donnees-maileva-my4syvxtg07qsdgdxoe"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des données de Technology & Strategy ont été exposées après une cyberattaque chez son prestataire Maileva.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
   }
  },
  {
@@ -5129,10 +5480,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Solidaris Brabant confirme le vol de données personnelles lors d’une cyberattaque.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -5147,11 +5498,11 @@
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
+   "confidence": 0.8,
+   "evidence": "Equipiece.com est une boutique en ligne spécialisée dans la commercialisation de pièces détachées, d'équipements et d'accessoires pour remorques.",
    "evidence_url": "https://frenchbreaches.com/alertes/equipi-ce-mxtwt2d5ngsrtfgl7v",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -5163,7 +5514,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Un pirate revendique la divulgation de données liées à Equipièce ; la fuite n’est pas confirmée.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -5271,7 +5622,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Bijouterie Salam (via Arobases)",
+  "summary": "Un cybercriminel revend la mise en vente d’une base de données attribuée à Bijouterie Salam.",
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
@@ -5379,7 +5730,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Un cybercriminel revendique la diffusion de données attribuées à C-Négoce, sans confirmation officielle.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -5413,10 +5764,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Grand Albigeois (via GESBAC)",
-  "threat": "Inconnu",
+  "summary": "Le Grand Albigeois confirme être concerné par un accès non autorisé aux serveurs de son prestataire GESBAC.",
+  "threat": "Intrusion",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -5561,10 +5912,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
-  "threat": "Inconnu",
+  "summary": "Une intrusion confirmée dans les systèmes de bpost a perturbé plusieurs services numériques.",
+  "threat": "Intrusion",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -5577,13 +5928,13 @@
   "org": "Le Creuset",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
+  "sector": "Industrie / Manufacture",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
+   "confidence": 0.8,
+   "evidence": "La célèbre marque française d'ustensiles de cuisine Le Creuset [étiquette source écartée : Commerce]",
    "evidence_url": "https://frenchbreaches.com/alertes/le-creuset-via-yotpo-mxtss6rlybdo846l0g",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -5595,7 +5946,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Le Creuset (via Yotpo)",
+  "summary": "Des données de clients sud-africains de Le Creuset ont été compromises lors d’un incident chez Yotpo.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -5716,7 +6067,8 @@
   "threat": "Inconnu",
   "threat_status": {
    "status": "unknown"
-  }
+  },
+  "threat_tentative": "Autre cyber"
  },
  {
   "admission": "ACCEPTED",
@@ -5894,7 +6246,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Un cybercriminel revendique la diffusion de données attribuées à Rasoir Expert, sans confirmation officielle.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -5912,11 +6264,11 @@
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/e-leclerc-mxuc76npl6lxrx7i2jp",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "confidence": 0.8,
+   "evidence": "le leader français de la grande distribution E.Leclerc",
+   "evidence_url": "https://www.cyberattaque.org/e-leclerc-les-cartes-de-fidelite-au-coeur-dune-nouvelle-fuite-de-donnees/",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
@@ -5974,7 +6326,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Des documents municipaux sont revendiqués comme récupérés, sans confirmation officielle.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -6017,7 +6369,7 @@
   "summary": "Une archive revendiquée comme provenant de Challenge Diffusion expose des données de comptes clients et des historiques commerciaux.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "confirmed"
   }
  },
  {
@@ -6048,7 +6400,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Wylson et Fuchsia Paris (via Arobases)",
+  "summary": "Un cybercriminel revendique la diffusion de données attribuées à Wylson Paris et Fuchsia Paris.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -6171,10 +6523,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
-  "threat": "Fuite de données",
+  "summary": "Transa a détecté un accès non autorisé à ses systèmes informatiques.",
+  "threat": "Intrusion",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -6186,15 +6538,15 @@
   "id": "INC-E13434C014AF",
   "location": "La Réunion",
   "org": "Groupe Isautier",
-  "organisation_links": [],
+  "organisation_links": [
+   "https://groupe-isautier.com"
+  ],
   "personal_data_exposed": false,
-  "sector": "Industrie / Manufacture",
+  "sector": "Inconnu",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Industrie",
-   "evidence_url": "https://frenchbreaches.com/alertes/isautier-cyberattaque-piratage-vol-donnees-reunion-my1vz4ykg7k5wakz",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "evidence": "Agriculture / Agroalimentaire | Industrie / Manufacture",
+   "reason": "SOURCE_SECTOR_CONFLICT",
+   "status": "unknown"
   },
   "source_links": [
    {
@@ -6249,7 +6601,8 @@
    }
   ],
   "sources": [
-   "FRENCHBREACHES"
+   "FRENCHBREACHES",
+   "RANSOMWARE_LIVE"
   ],
   "summary": "Isautier confirme la copie non autorisée de certaines données lors d’une cyberattaque.",
   "threat": "Ransomware",
@@ -7426,10 +7779,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Les SIG Genève ont confirmé le vol de données personnelles de clients.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -7898,10 +8251,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Bonsoirs (via Yotpo)",
+  "summary": "Des données de clients de Bonsoirs ont été extraites lors d’un incident chez son prestataire Yotpo.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -8571,7 +8924,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Un accès frauduleux à des comptes Club Employés a permis des commandes frauduleuses.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -9476,7 +9829,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Des documents du CONSUEL contenant des informations personnelles ont été copiés lors d’un accès frauduleux.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -18172,392 +18525,6 @@
   ],
   "summary": "Le média Pourquoi Docteur est visé par une cyberattaque revendiquée, 270 000 personnes seraient potentiellement concernées.",
   "threat": "Ransomware",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-11-27",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-D9776A6C8C65",
-  "location": "France métropolitaine",
-  "org": "Officiel des spectacles",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Culture / Médias / Loisirs",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "L'Officiel des spectacles, célèbre guide des sorties culturelles",
-   "evidence_url": "https://frenchbreaches.com/alertes/officiel-des-spectacles-offi-mwybczxc3nhiv9vt3od",
-   "reason": "ARTICLE_ROLE",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/officiel-des-spectacles-offi-mwybczxc3nhiv9vt3od"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Officiel des spectacles (Offi)",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-11-27",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-C589937E0F38",
-  "location": "France métropolitaine",
-  "org": "MEETT",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/meett-mwz859tb4pp7h5a6wc",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/meett-mwz859tb4pp7h5a6wc"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Le MEETT de Toulouse signale une fuite de mots de passe suite à une cyberattaque ayant touché son prestataire de billetterie.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-11-27",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-BD276C1370EB",
-  "location": "France métropolitaine",
-  "org": "pCloud",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Numérique / Technologie",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Technologie",
-   "evidence_url": "https://frenchbreaches.com/alertes/pcloud-mwz53ie4gcug4o2h6y",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/pcloud-mwz53ie4gcug4o2h6y"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-11-27",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-8FC4F9CEBF2A",
-  "location": "France métropolitaine",
-  "org": "Infflux",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Numérique / Technologie",
-  "sector_status": {
-   "confidence": 0.9,
-   "evidence": "Édition et intégration de logiciels de gestion logistique",
-   "evidence_url": "https://www.cyberattaque.org/cyberattaque-infflux-bext-ws-ransomware/",
-   "reason": "REFERENCE_EXACT",
-   "status": "referenced"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/cyberattaque-infflux-bext-ws-ransomware/"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/infflux-mwz33kx9e08t6py620m"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG",
-   "FRENCHBREACHES"
-  ],
-  "summary": "Le groupe de ransomware The Gentlemen revendique une cyberattaque visant Infflux, éditeur français de logiciels de gestion logistique.",
-  "threat": "Ransomware",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-11-27",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-86CBCA54E40B",
-  "location": "France métropolitaine",
-  "org": "Groupe d’imagerie médicale du bassin lorientais",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Santé",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Le Groupe d'imagerie médicale du bassin lorientais est spécialisé dans les examens radiologiques et l'imagerie médicale.",
-   "evidence_url": "https://frenchbreaches.com/alertes/groupe-d-imagerie-m-dicale-du-bassin-lorientais-imbl-via-softway-medical-mwydhuxrscwuasiamkk",
-   "reason": "SEMANTIC_ACTIVITY_MATCH",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/groupe-d-imagerie-m-dicale-du-bassin-lorientais-imbl-via-softway-medical-mwydhuxrscwuasiamkk"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Groupe d’imagerie médicale du bassin lorientais (IMBL via Softway Medical)",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-11-27",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-719608A809F1",
-  "location": "France métropolitaine",
-  "org": "Groupe de Saint-Louis",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Santé",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Santé",
-   "evidence_url": "https://frenchbreaches.com/alertes/groupe-de-saint-louis-via-softway-medical-mwyetqg8fr2yvwbf4i",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/groupe-de-saint-louis-via-softway-medical-mwyetqg8fr2yvwbf4i"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Le Groupe d'imagerie médicale de Saint-Louis est concerné par une fuite de données touchant des patients.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-11-27",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-59EA8B13053B",
-  "location": "Inconnu",
-  "org": "SAP",
-  "organisation_links": [],
-  "personal_data_exposed": false,
-  "sector": "Numérique / Technologie",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "SAP, l’un des plus importants éditeurs de logiciels",
-   "evidence_url": "https://www.cyberattaque.org/cyberattaque-chez-sap-le-code-source-du-geant-allemand-des-logiciels-vole-et-modifie/",
-   "reason": "ARTICLE_ROLE",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/cyberattaque-chez-sap-le-code-source-du-geant-allemand-des-logiciels-vole-et-modifie/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "SAP a détecté des activités suspectes et des cybercriminels auraient copié et modifié du code source en utilisant des clés d'authentification volées.",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-11-27",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-385986477272",
-  "location": "France métropolitaine",
-  "org": "Transports publics genevois",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Transport / Logistique",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Transports publics genevois",
-   "evidence_url": "https://frenchbreaches.com/alertes/transports-publics-genevois-tpg-mwzgkl02ntydadgyx2o",
-   "reason": "ORGANISATION_NAME_RULE",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/transports-publics-genevois-tpg-mwzgkl02ntydadgyx2o"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Les Transports publics genevois ont confirmé une fuite de données personnelles suite à un incident de sécurité informatique.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-11-27",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-0988E6E5E16E",
-  "location": "France métropolitaine",
-  "org": "ParuVendu",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "ParuVendu est une enseigne française historique spécialisée dans les petites annonces entre particuliers et professionnels.",
-   "evidence_url": "https://frenchbreaches.com/alertes/paruvendu-mwz0kuc607gk9tp9vlx",
-   "reason": "ACTIVITY_RULE",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/paruvendu-une-cyberattaque-expose-les-coordonnees-et-lhistorique-dactivite-de-ses-utilisateurs/"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/paruvendu-mwz0kuc607gk9tp9vlx"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG",
-   "FRENCHBREACHES"
-  ],
-  "summary": "ParuVendu confirme une cyberattaque du 24 novembre ayant exposé noms, contacts et historiques d’activité de ses utilisateurs.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-11-27",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-0810BF915719",
-  "location": "France métropolitaine",
-  "org": "Groupe de Chelles",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Santé",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Santé",
-   "evidence_url": "https://frenchbreaches.com/alertes/groupe-de-chelles-via-softway-medical-mwyeiu6sm9qr1pnrcqs",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/groupe-de-chelles-via-softway-medical-mwyeiu6sm9qr1pnrcqs"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Une fuite de données touche les patients des centres de radiologie du Groupe de Chelles.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-11-27",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-01E2E391162C",
-  "location": "France métropolitaine",
-  "org": "Groupe IMRO",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Santé",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Santé",
-   "evidence_url": "https://frenchbreaches.com/alertes/groupe-imro-via-softway-medical-mwye24a5ibhxsjkogdi",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/groupe-imro-via-softway-medical-mwye24a5ibhxsjkogdi"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Groupe IMRO (via Softway Medical)",
-  "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
   }

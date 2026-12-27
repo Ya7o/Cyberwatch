@@ -87,13 +87,17 @@
     {
      "organisation": "Commune de Saint-Leu — dossier de passeport introuvable (4 février 2026)",
      "reason": "Dossier administratif d’une administrée introuvable en mairie, rapporté par Free Dom : aucun élément cyber. Fiche retirée le 26 décembre 2026 à la demande de l’utilisateur ; ne pas la recréer. Sans rapport avec l’incident informatique du 22 avril, qui reste suivi. https://freedom.fr/podcast-passeport-carte-didentite-six-mois-dattente-pour-un-dossier-perdu-a-la-mairie-de-saint-leu/"
+    },
+    {
+     "organisation": "Société Immobilière de Mayotte — indisponibilité de l’espace client",
+     "reason": "Avis officiel consulté le 27 décembre 2026 : incident informatique non daté, sans indice documenté d’une action malveillante. L’indisponibilité seule ne permet pas l’admission. https://www.sim-mayotte.com/"
     }
    ],
-   "limitations": "Veille partielle : les quatre pages ransomware.live (map/RE, map/YT, cyberattacks/RE, cyberattacks/YT) sont inaccessibles via la recherche web et l’accès direct au site a été refusé par le contrôle de sécurité du navigateur. Aucun contournement : aucune comparaison exhaustive des revendications. Facebook bloqué par robots.txt pour les recherches par domaine ; le post Saint-Leu du 22 avril reste illisible en ouverture directe et intégrée, malgré sa lecture lors d’une veille précédente. LinkedIn : résultats publics partiels, aucune consultation exhaustive des fils institutionnels. La 1ère bloquée par robots.txt ; Clicanoo et Le Quotidien sans résultats exploitables, notamment l’article original Clicanoo sur AlphaTango. Plusieurs articles directs restent inaccessibles (Free Dom, dossier perdu Saint-Leu ; BankInfoSecurity et ancrage Cyberattaque.org de STOR Solutions, ce dernier redirigeant vers l’accueil ; Imaz Press Saint-Paul ; avis municipal de maintenance Saint-Paul du 14 octobre). Les filtres de dates du moteur renvoient aussi des articles hors période; dates contrôlées sur le texte effectivement lu. Les pages des autorités recherchées sans résultats probants ne constituent pas une lecture exhaustive de leurs publications. Pas de confirmation du périmètre local des incidents nationaux conservés en CANDIDATE. La seconde enseigne frigorifique et les collectivités dont la messagerie a été compromise selon l’OCOI ne sont pas identifiées; les attaques antérieures évoquées par le Département-Région de Mayotte ne sont pas datées. Incertitudes préexistantes sur l’attribution d’Isautier, les données copiées et le lien GESBAC-CIREST maintenues. L’article de Clicanoo sur AlphaTango a été lu ensuite, dans le texte fourni par l’utilisateur.",
-   "method": "Rattrapage du 26 décembre 2026, semaine ISO 52 (modulo 6 = 4) : tranche juillet-août 2026 et publications des 30 derniers jours (27 novembre-26 décembre), recherche étendue à toute l’année pour les dossiers en suspens depuis le 1er janvier. Les 13 CANDIDATE, dont les quatre menaces Inconnu, ont fait l’objet de recherches ciblées; aucun signal social non résolu n’était listé au départ. Requêtes de presse et autorités par domaine avec vérification des dates des articles ouverts : Réunion et Mayotte La 1ère, Zinfos974, LINFO.re, Imaz Press, Clicanoo, Le Quotidien, Free Dom, Journal de Mayotte, L’Info Kwezi, Mayotte Hebdo, préfectures, rectorats, ARS, Cyber Réunion. Requêtes nominatives pour les 24 communes réunionnaises et les 17 mahoraises, ainsi qu’une sélection d’intercommunalités, collectivités, établissements de santé/enseignement, chambres consulaires et entreprises, sur Facebook/LinkedIn et sites institutionnels indexés. Pages effectivement lues : communiqué de la Ville de Saint-Paul, articles Zinfos974, LINFO.re, Imaz Press, Journal de Mayotte, L’Info Kwezi, Info976, Prosanté, GDN Journal, Le Parisien/AFP, La Poste, Univers Freebox, Cyberattaque.org, FrenchBreaches, annuaire Cyber Réunion, publication LinkedIn OCOI CyberDay Mayotte, communiqué historique Saint-Philippe, ainsi que l’article sur la matinale du Département-Région du 27 juillet et le bilan OCOI du 17 août. Recherche de la deuxième enseigne frigorifique non nommée. Les quatre pages pays de ransomware.live ont été demandées mais n’ont pas pu être lues.",
+   "limitations": "La recherche publique indexée ne couvre pas exhaustivement les fils sociaux, les notifications privées et les publications non indexées. L’avis de la Société Immobilière de Mayotte indique une indisponibilité de l’espace client à la suite d’un incident informatique, sans date de survenue ni indice d’une action malveillante. Les retards de La Poste Réunion décrits le 15 décembre par Imaz Press ne sont pas reliés à une attaque par la source. Aucun élément nouveau n’établit le périmètre réunionnais d’AlphaTango, l’attribution d’Isautier ou un lien entre GESBAC et l’incident de la CIREST. Les exclusions et signaux antérieurement documentés sont conservés.",
+   "method": "Veille du 27 décembre 2026 sur les publications publiques indexées à La Réunion et à Mayotte, avec priorité aux deux dernières semaines. Nouveaux signaux et suivis recherchés séparément. Requêtes de sites d’autorités, de pages institutionnelles et de réseaux sociaux officiels indexés, avec variantes incident informatique, incident technique, services perturbés et messagerie indisponible. Sources examinées : avis de la Société Immobilière de Mayotte, résultats du Journal de Mayotte, L’Info Kwezi et Mayotte Hebdo, Imaz Press, LINFO.re, Zinfos974 et Free Dom, ainsi que les résultats spécialisés ATLAS, Aerobuzz et la dépêche AFP reprise sur AlphaTango. Suivis ciblés : Isautier, AlphaTango, E.Leclerc, Maileva, CIREST/GESBAC et collectivités déjà suivies.",
    "unresolved_social_signals": []
   },
-  "generated_at": "2026-12-26T18:25:43+04:00",
+  "generated_at": "2026-12-27T08:53:10+04:00",
   "normalisation": {
    "admission_explicite": true,
    "secteur_obligatoire": true,
@@ -108,10 +112,10 @@
   ],
   "score_definition": "Indicateur analytique de confiance qu'il s'agit d'une cyberattaque, de 0 à 100. 100 est réservé à l'existence d'une cyberattaque confirmée ; attribution, vecteur et ampleur peuvent rester non confirmés.",
   "watch_result": {
-   "corrected_incidents": 1,
-   "enriched_incidents": 4,
-   "new_incidents": 1,
-   "note": "Rattrapage du 26 décembre 2026 : ajout de l'incident informatique signalé par la Ville de Saint-Paul le 15 octobre (CANDIDATE, origine inconnue). Enrichissements documentaires de Bureau Vallée (notification relative au prestataire, sans confirmation locale), DTPN 974 (avancement initial de l'enquête), CSSM (mesures de sécurisation), AlphaTango (enquête judiciaire). Retrait de la fiche Saint-Leu du 4 février (dossier de passeport introuvable, sans élément cyber). Aucun changement d'admission. Les autres signaux examinés restent à confirmer."
+   "corrected_incidents": 0,
+   "enriched_incidents": 0,
+   "new_incidents": 0,
+   "note": "Veille du 27 décembre 2026 : aucun nouvel incident, enrichissement ou correction répondant aux critères. Les 28 dossiers et les enrichissements du rattrapage présents sur main sont conservés."
   },
   "year": 2026
  },
