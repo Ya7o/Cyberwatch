@@ -1787,75 +1787,6 @@
     ]
   },
   {
-    "pair_key": "ITM-5cf80aa9a81d3132|ITM-f211c4723317c6ca",
-    "left": "ITM-f211c4723317c6ca",
-    "right": "ITM-5cf80aa9a81d3132",
-    "status": "VALIDATION_REJECTED",
-    "first_seen": "RUN-20261228T212006",
-    "last_run": "RUN-20261228T212006",
-    "attempts": 0,
-    "same_organisation": "SAME",
-    "same_incident": "SAME",
-    "confidence": 0.87,
-    "reason": "La victime, l’acteur et le contexte d’attaque sont concordants. La différence entre les catégories « Intrusion » et « Ransomware » n’exclut pas le même incident; les éléments convergents étayent une correspondance, quoique le lien à la revendication ne soit pas formellement confirmé.",
-    "blocked_reason": "",
-    "input_hash": "aa66cb018a2c478a492b31d982697aa0d4e3f3a48837d48da4d150722595997b",
-    "model": "gpt-6-luna",
-    "disabled_reason": "",
-    "Pair_Key": "ITM-5cf80aa9a81d3132|ITM-f211c4723317c6ca",
-    "Candidate_Generated": 1,
-    "Candidate_Selected": 1,
-    "Deterministic_Decision": "KEEP_SEPARATE",
-    "Deterministic_Reason": "INCIDENT_KEEP_TIME_GAP",
-    "LLM_Called": 0,
-    "LLM_Model": "gpt-6-luna",
-    "LLM_Cache_Hit": 1,
-    "LLM_Same_Organisation": "SAME",
-    "LLM_Same_Incident": "SAME",
-    "LLM_Confidence": 0.87,
-    "Review_Required": 0,
-    "Merge_Applied": 1,
-    "Final_Separation_Reason": "",
-    "Signals": {
-      "matched_facts": [],
-      "conflicting_facts": [
-        "threat",
-        "threat_actor"
-      ],
-      "missing_facts": [
-        "event_date",
-        "affected_count",
-        "data_types",
-        "source_native_id"
-      ],
-      "incomparable_facts": []
-    },
-    "Organisation_Exact": 1,
-    "Organisation_Similarity": 1.0,
-    "Publication_Days_Apart": 8,
-    "Event_Date_Match": "MISSING",
-    "Threat_Match": "CONFLICT",
-    "Threat_Actor_Match": "CONFLICT",
-    "Affected_Count_Match": "MISSING",
-    "Data_Type_Overlap": 0.0,
-    "Source_Pair": "RANSOMWARE_LIVE|VEILLE_LLM",
-    "Source_Native_ID_Match": "MISSING",
-    "Matched_Facts": [
-      "Même victime explicitement nommée « Groupe Isautier » dans les deux entrées.",
-      "L’entrée de veille rapporte une cyberattaque le 18 décembre, une copie non autorisée de données et une revendication The Gentlemen; l’entrée ransomware nomme le même acteur.",
-      "La publication de veille du 18 décembre précède de 8 jours la publication ransomware du 26 décembre."
-    ],
-    "Conflicting_Facts": [
-      "La menace est classée « Intrusion » dans l’entrée de veille et « Ransomware » dans l’entrée RANSOMWARE_LIVE."
-    ],
-    "Missing_Facts": [
-      "Confirmation explicite que la revendication The Gentlemen correspond à l’incident subi par Isautier; volumes et catégories détaillées de données."
-    ],
-    "Incomparable_Facts": [
-      "Le téléchargement de plusieurs gigaoctets rapporté par une source n’est pas confirmé par le groupe; ce volume ne peut pas être comparé à un nombre fourni par l’autre entrée."
-    ]
-  },
-  {
     "pair_key": "ITM-5ec1e6c4f5881b16|ITM-bdb9e6f1b017633c",
     "left": "ITM-bdb9e6f1b017633c",
     "right": "ITM-5ec1e6c4f5881b16",
@@ -2127,6 +2058,143 @@
     ],
     "Incomparable_Facts": [
       "Les champs de données listés sont partiellement distincts et les informations ne précisent pas leur chevauchement."
+    ]
+  },
+  {
+    "pair_key": "ITM-264b055fd4852f2d|ITM-4c10d79eae4b16c3",
+    "left": "ITM-264b055fd4852f2d",
+    "right": "ITM-4c10d79eae4b16c3",
+    "status": "VALIDATION_REJECTED",
+    "first_seen": "RUN-20261229T192940",
+    "last_run": "RUN-20261229T192940",
+    "attempts": 0,
+    "same_organisation": "DIFFERENT",
+    "same_incident": "DIFFERENT",
+    "confidence": 0.94,
+    "reason": "La ressemblance partielle autour de « Lodge » et la proximité des publications ne surmontent pas la distinction explicite entre les noms des hôtels.",
+    "blocked_reason": "",
+    "input_hash": "86ad4760377a1fc803e4acf9a6b50efeb0d3637c390b9ae6186cd8ef3a8c7ca3",
+    "model": "gpt-6-luna",
+    "disabled_reason": "",
+    "Pair_Key": "ITM-264b055fd4852f2d|ITM-4c10d79eae4b16c3",
+    "Candidate_Generated": 1,
+    "Candidate_Selected": 1,
+    "Deterministic_Decision": "NO_DECISION",
+    "Deterministic_Reason": "INCIDENT_NO_DECISION",
+    "LLM_Called": 1,
+    "LLM_Model": "gpt-6-luna",
+    "LLM_Cache_Hit": 0,
+    "LLM_Same_Organisation": "DIFFERENT",
+    "LLM_Same_Incident": "DIFFERENT",
+    "LLM_Confidence": 0.94,
+    "Review_Required": 0,
+    "Merge_Applied": 0,
+    "Final_Separation_Reason": "VALIDATION_REJECTED",
+    "Signals": {
+      "matched_facts": [
+        "threat"
+      ],
+      "conflicting_facts": [],
+      "missing_facts": [
+        "event_date",
+        "threat_actor",
+        "affected_count",
+        "source_native_id"
+      ],
+      "incomparable_facts": [
+        "data_types"
+      ]
+    },
+    "Organisation_Exact": 0,
+    "Organisation_Similarity": 0.8333,
+    "Publication_Days_Apart": 1,
+    "Event_Date_Match": "MISSING",
+    "Threat_Match": "MATCH",
+    "Threat_Actor_Match": "MISSING",
+    "Affected_Count_Match": "MISSING",
+    "Data_Type_Overlap": 0.0,
+    "Source_Pair": "BONJOURLAFUITE|FRENCHBREACHES",
+    "Source_Native_ID_Match": "MISSING",
+    "Matched_Facts": [
+      "Les deux sources rapportent une fuite de données personnelles incluant des coordonnées et des informations de réservation."
+    ],
+    "Conflicting_Facts": [
+      "Les libellés identifient des hôtels distincts : « Hôtel 37 Lodge » et « Hôtel LodgeIn » ; le second est explicitement rattaché à Paris 13, contrairement au premier."
+    ],
+    "Missing_Facts": [
+      "Aucun lien commun entre les deux hôtels, prestataire ou événement n’est fourni."
+    ],
+    "Incomparable_Facts": [
+      "Les publications sont proches, mais leur proximité ne permet pas d’identifier deux établissements différents comme une même victime."
+    ]
+  },
+  {
+    "pair_key": "ITM-5cf80aa9a81d3132|ITM-f211c4723317c6ca",
+    "left": "ITM-f211c4723317c6ca",
+    "right": "ITM-5cf80aa9a81d3132",
+    "status": "VALIDATION_REJECTED",
+    "first_seen": "RUN-20261229T192940",
+    "last_run": "RUN-20261229T192940",
+    "attempts": 0,
+    "same_organisation": "SAME",
+    "same_incident": "SAME",
+    "confidence": 0.87,
+    "reason": "La victime, l’acteur et le contexte d’attaque sont concordants. La différence entre les catégories « Intrusion » et « Ransomware » n’exclut pas le même incident; les éléments convergents étayent une correspondance, quoique le lien à la revendication ne soit pas formellement confirmé.",
+    "blocked_reason": "",
+    "input_hash": "aa66cb018a2c478a492b31d982697aa0d4e3f3a48837d48da4d150722595997b",
+    "model": "gpt-6-luna",
+    "disabled_reason": "",
+    "Pair_Key": "ITM-5cf80aa9a81d3132|ITM-f211c4723317c6ca",
+    "Candidate_Generated": 1,
+    "Candidate_Selected": 1,
+    "Deterministic_Decision": "KEEP_SEPARATE",
+    "Deterministic_Reason": "INCIDENT_KEEP_TIME_GAP",
+    "LLM_Called": 0,
+    "LLM_Model": "gpt-6-luna",
+    "LLM_Cache_Hit": 1,
+    "LLM_Same_Organisation": "SAME",
+    "LLM_Same_Incident": "SAME",
+    "LLM_Confidence": 0.87,
+    "Review_Required": 0,
+    "Merge_Applied": 1,
+    "Final_Separation_Reason": "",
+    "Signals": {
+      "matched_facts": [],
+      "conflicting_facts": [
+        "threat",
+        "threat_actor"
+      ],
+      "missing_facts": [
+        "event_date",
+        "affected_count",
+        "data_types",
+        "source_native_id"
+      ],
+      "incomparable_facts": []
+    },
+    "Organisation_Exact": 1,
+    "Organisation_Similarity": 1.0,
+    "Publication_Days_Apart": 8,
+    "Event_Date_Match": "MISSING",
+    "Threat_Match": "CONFLICT",
+    "Threat_Actor_Match": "CONFLICT",
+    "Affected_Count_Match": "MISSING",
+    "Data_Type_Overlap": 0.0,
+    "Source_Pair": "RANSOMWARE_LIVE|VEILLE_LLM",
+    "Source_Native_ID_Match": "MISSING",
+    "Matched_Facts": [
+      "Même victime explicitement nommée « Groupe Isautier » dans les deux entrées.",
+      "L’entrée de veille rapporte une cyberattaque le 18 décembre, une copie non autorisée de données et une revendication The Gentlemen; l’entrée ransomware nomme le même acteur.",
+      "La publication de veille du 18 décembre précède de 8 jours la publication ransomware du 26 décembre."
+    ],
+    "Conflicting_Facts": [
+      "La menace est classée « Intrusion » dans l’entrée de veille et « Ransomware » dans l’entrée RANSOMWARE_LIVE."
+    ],
+    "Missing_Facts": [
+      "Confirmation explicite que la revendication The Gentlemen correspond à l’incident subi par Isautier; volumes et catégories détaillées de données."
+    ],
+    "Incomparable_Facts": [
+      "Le téléchargement de plusieurs gigaoctets rapporté par une source n’est pas confirmé par le groupe; ce volume ne peut pas être comparé à un nombre fourni par l’autre entrée."
     ]
   }
 ]
