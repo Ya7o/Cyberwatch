@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "accepted_count": 15,
+  "accepted_count": 17,
   "candidate_count": 13,
   "coverage": {
    "excluded_candidates": [
@@ -93,18 +93,18 @@
      "reason": "Avis officiel consulté le 27 décembre 2026 : incident informatique non daté, sans indice documenté d’une action malveillante. L’indisponibilité seule ne permet pas l’admission. https://www.sim-mayotte.com/"
     }
    ],
-   "limitations": "La recherche publique indexée ne couvre pas exhaustivement les publications sociales et notifications privées. Le suivi du télépaiement des amendes du 29 décembre ne documente pas de données ou de systèmes réunionnais ou mahorais compromis. L’avis SIM ne donne ni date de survenue ni indice d’action malveillante. Les reprises de la revendication contre Isautier n’établissent ni attribution ni chiffrement. Aucun élément nouveau ne confirme le périmètre réunionnais d’AlphaTango ni le lien entre GESBAC et l’incident de la CIREST.",
-   "method": "Veille du 29 décembre 2026, priorité aux publications des deux dernières semaines à La Réunion et à Mayotte. Recherches distinctes des nouveaux signalements et des suivis, avec variantes incident informatique, incident technique ou messagerie indisponible. Requêtes ciblant les autorités et les pages sociales publiques indexées, puis la presse régionale. Résultats examinés dans LINFO.re, Zinfos974, Imaz Press, Le Journal de Mayotte, L’Info Kwezi et Info976. Pages ouvertes : Imaz Press sur le télépaiement des amendes, avis officiel de la Société Immobilière de Mayotte, et fiches Effinitive et Breachsense sur la revendication contre Isautier. Suivis ciblés : Isautier, AlphaTango, CIREST/GESBAC, Maileva, E.Leclerc et la SIM.",
+   "limitations": "La veille publique indexée ne couvre pas toutes les notifications privées ni les publications sociales. Aucune source consultée ne précise la date de survenue de SODIPARC ou TAMA Hôtel ; le 29 décembre correspond au signalement public pour les deux. Aucun vol de données n’est établi chez SODIPARC. Pour TAMA, aucun volume établi et la notification rapportée ne confirme pas le lien avec Experience CRM. Aucun nouveau dossier admissible repéré à Mayotte.",
+   "method": "Veille du 30 décembre 2026, sources publiques indexées à La Réunion et Mayotte, priorité aux deux dernières semaines. Nouveaux signaux et suivis recherchés séparément. Requêtes ciblant autorités et pages sociales publiques, puis presse locale et sources cyber, avec variantes incident informatique, incident technique ou indisponibilité. Pour les deux dossiers retenus, lecture d’Imaz Press, LINFO.re, Zinfos974, FrenchBreaches et DPO Partagé ; vérification par recherche des communiqués publics SODIPARC et TAMA. Pour Mayotte, requêtes ciblant Journal de Mayotte, L’Info Kwezi et Info976. Suivis ciblés : Isautier, AlphaTango, CIREST/GESBAC, Maileva, E.Leclerc et SIM.",
    "unresolved_social_signals": []
   },
-  "generated_at": "2026-12-29T08:40:32+04:00",
+  "generated_at": "2026-12-30T09:14:22+04:00",
   "normalisation": {
    "admission_explicite": true,
    "secteur_obligatoire": true,
    "territoire_obligatoire": true,
    "type_menace_obligatoire": true
   },
-  "record_count": 28,
+  "record_count": 30,
   "schema": "cyberwatch-veille-v2",
   "scope": [
    "La Réunion",
@@ -114,8 +114,8 @@
   "watch_result": {
    "corrected_incidents": 0,
    "enriched_incidents": 0,
-   "new_incidents": 0,
-   "note": "Veille du 29 décembre 2026 : aucun nouveau dossier admissible, enrichissement ni correction. Les dossiers publiés sont conservés sans changement."
+   "new_incidents": 2,
+   "note": "Veille du 30 décembre 2026 : deux nouveaux dossiers ACCEPTED à La Réunion, SODIPARC et TAMA Hôtel. Les dates de signalement public sont indiquées faute de dates de survenue connues. Aucun enrichissement ni correction des dossiers existants."
   },
   "year": 2026
  },
@@ -711,6 +711,47 @@
    "synthese": "Le groupe Isautier confirme, dans une déclaration relayée le 24 décembre 2026, que la cyberattaque du 18 décembre a touché une partie de son système d’information et que des données ont été copiées sans autorisation. La production a été maintenue et les services internes ont repris le 21 décembre. Les autorités ont été informées et le groupe a engagé l’information des personnes potentiellement concernées. La nature et l’étendue des données restent à préciser. LINFO.re avait rapporté la saisine de l’OFAC après le dépôt d’une plainte auprès de la gendarmerie, ainsi qu’un message associé à un rançongiciel, sans preuve de chiffrement. Le directeur général déclare à Réunion La 1ère, le 23 décembre, que le groupe n’avait plus accès à des données, que des dossiers étaient absents et qu’une demande de rançon a été reçue. Le 25 décembre, les observatoires ATLAS (Brandefense) et Securlabs relèvent une revendication de The Gentlemen visant le groupe. Cela ne confirme ni l’attribution de l’intrusion du 18 décembre, ni le chiffrement, ni la publication des données copiées.",
    "territoire": "La Réunion",
    "type_menace": "Intrusion"
+  },
+  {
+   "acteur": "Inconnu",
+   "admission": "ACCEPTED",
+   "admission_reason": "La direction de la SODIPARC confirme dans un communiqué relayé le 29 décembre par Imaz Press et LINFO.re un incident de type rançongiciel sur une partie de son infrastructure. L’opérateur est identifié à Saint-Denis de La Réunion. Le 29 décembre est la date du signalement public ; le début exact de l’attaque n’est pas publié.",
+   "date": "2026-12-29",
+   "evolution": "nouveau",
+   "impact_connu": "Une partie de l’infrastructure informatique est affectée. La société prévient de possibles perturbations temporaires de certains services et échanges. Elle ne précise pas les services directement touchés ; une interruption du réseau de bus, un vol de données et une demande de rançon ne sont pas établis.",
+   "localisation": "Saint-Denis",
+   "organisation": "SODIPARC",
+   "score_cyberattaque": 100,
+   "secteur": "Transport / Logistique",
+   "sources": [
+    "https://imazpress.com/toute-l-actu/la-sodiparc-victime-d-une-cyberattaque-des-perturbations-affectent-certains-services",
+    "https://www.linfo.re/la-reunion/faits-divers/cybersecurite-la-sodiparc-victime-d-une-cyberattaque-de-type-rancongiciel",
+    "https://www.zinfos974.com/la-sodiparc-touchee-par-une-cyberattaque-cest-quoi-cet-incident-de-type-rancongiciel-qui-touche-ses-services-informatiques/"
+   ],
+   "statut": "Incident de type rançongiciel confirmé par la direction ; systèmes concernés isolés, investigations en cours",
+   "synthese": "Le 29 décembre 2026, la SODIPARC, opérateur notamment du réseau Citalis à Saint-Denis, signale un rançongiciel touchant une partie de ses systèmes. Des mesures d’isolement ont été prises ; le périmètre et les effets précis restent à déterminer. La date de début n’est pas connue.",
+   "territoire": "La Réunion",
+   "type_menace": "Ransomware"
+  },
+  {
+   "acteur": "Inconnu",
+   "admission": "ACCEPTED",
+   "admission_reason": "FrenchBreaches rapporte le 29 décembre avoir consulté une notification signée par la direction du TAMA Hôtel à Saint-Gilles-les-Bains. La notification confirme une fuite de données de clients de cet établissement réunionnais consécutive à un incident chez un prestataire. La date est celle du signalement public, faute de date de survenue précise.",
+   "date": "2026-12-29",
+   "evolution": "nouveau",
+   "impact_connu": "Les données concernées peuvent inclure noms, prénoms, adresses électroniques, téléphones et informations de réservation et de séjour. Le nombre de clients, le volume, la date exacte et l’éventuel impact sur des données bancaires ne sont pas établis.",
+   "localisation": "Saint-Gilles-les-Bains",
+   "organisation": "TAMA Hôtel",
+   "score_cyberattaque": 95,
+   "secteur": "Inconnu",
+   "sources": [
+    "https://frenchbreaches.com/alertes/tama-hotel-reunion-fuite-donnees-clients-experience-crm-my8p2bjeef3r9slv2z8",
+    "https://www.dpo-partage.fr/fuite-donnees-tama-hotel-reunion-prestataire-decembre-2026/"
+   ],
+   "statut": "Exposition de données confirmée par l’hôtel selon la notification rapportée ; prestataire en cause non confirmé par l’hôtel",
+   "synthese": "Le 29 décembre 2026, FrenchBreaches publie les éléments d’une notification du TAMA Hôtel informant ses clients d’une fuite de données chez un prestataire technique. Le média évoque un lien possible avec Experience CRM, non confirmé dans la notification. Les catégories annoncées concernent l’identité, les coordonnées et le séjour. La nomenclature ne comporte pas de catégorie hôtellerie ; le secteur est codé Inconnu.",
+   "territoire": "La Réunion",
+   "type_menace": "Incident tiers"
   }
  ]
 }

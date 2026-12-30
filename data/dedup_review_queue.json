@@ -2066,14 +2066,14 @@
     "right": "ITM-4c10d79eae4b16c3",
     "status": "VALIDATION_REJECTED",
     "first_seen": "RUN-20261229T192940",
-    "last_run": "RUN-20261229T192940",
+    "last_run": "RUN-20261230T184609",
     "attempts": 0,
     "same_organisation": "DIFFERENT",
     "same_incident": "DIFFERENT",
-    "confidence": 0.94,
-    "reason": "La ressemblance partielle autour de « Lodge » et la proximité des publications ne surmontent pas la distinction explicite entre les noms des hôtels.",
+    "confidence": 0.88,
+    "reason": "La ressemblance partielle des noms et des types de données ne suffit pas à établir une identité de victime ou un même événement.",
     "blocked_reason": "",
-    "input_hash": "86ad4760377a1fc803e4acf9a6b50efeb0d3637c390b9ae6186cd8ef3a8c7ca3",
+    "input_hash": "e0f7d329bfc21de3961f1242c8cbde32a1b5cb20d0dc02938844375e710c6e59",
     "model": "gpt-6-luna",
     "disabled_reason": "",
     "Pair_Key": "ITM-264b055fd4852f2d|ITM-4c10d79eae4b16c3",
@@ -2086,7 +2086,7 @@
     "LLM_Cache_Hit": 0,
     "LLM_Same_Organisation": "DIFFERENT",
     "LLM_Same_Incident": "DIFFERENT",
-    "LLM_Confidence": 0.94,
+    "LLM_Confidence": 0.88,
     "Review_Required": 0,
     "Merge_Applied": 0,
     "Final_Separation_Reason": "VALIDATION_REJECTED",
@@ -2116,16 +2116,83 @@
     "Source_Pair": "BONJOURLAFUITE|FRENCHBREACHES",
     "Source_Native_ID_Match": "MISSING",
     "Matched_Facts": [
-      "Les deux sources rapportent une fuite de données personnelles incluant des coordonnées et des informations de réservation."
+      "Les deux fiches décrivent une fuite de données de réservation et de coordonnées, avec noms, e-mails et téléphones."
     ],
     "Conflicting_Facts": [
-      "Les libellés identifient des hôtels distincts : « Hôtel 37 Lodge » et « Hôtel LodgeIn » ; le second est explicitement rattaché à Paris 13, contrairement au premier."
+      "Les organisations sont nommées différemment : « Hôtel 37 Lodge » contre « Hôtel LodgeIn » ; aucun élément fourni ne dit qu’il s’agit de variantes d’un même établissement."
     ],
     "Missing_Facts": [
-      "Aucun lien commun entre les deux hôtels, prestataire ou événement n’est fourni."
+      "Aucune adresse, ville, domaine web commun, prestataire commun explicite pour la fiche de gauche, ni date d’événement."
     ],
     "Incomparable_Facts": [
-      "Les publications sont proches, mais leur proximité ne permet pas d’identifier deux établissements différents comme une même victime."
+      "Les données de réservation sont nommées plus précisément dans la première fiche ; la seconde utilise le terme général « données personnelles »."
+    ]
+  },
+  {
+    "pair_key": "ITM-1a55ef19d0e4ef7d|ITM-670636a4bd52a29a",
+    "left": "ITM-1a55ef19d0e4ef7d",
+    "right": "ITM-670636a4bd52a29a",
+    "status": "SAME_NOT_GROUPED",
+    "first_seen": "RUN-20261230T184609",
+    "last_run": "RUN-20261230T184609",
+    "attempts": 0,
+    "same_organisation": "SAME",
+    "same_incident": "SAME",
+    "confidence": 0.9,
+    "reason": "Les deux articles traitent explicitement du même incident Yotpo affectant IKEA France ; le second apporte des précisions sur le périmètre potentiel.",
+    "blocked_reason": "INCIDENT_KEEP_CONFLICTING_SOURCE_ITEM_ID",
+    "input_hash": "0f102a1313c1d3ee28d0e9a20733bc10036de83d54ff90b5bf6997c3997f2621",
+    "model": "gpt-6-luna",
+    "disabled_reason": "",
+    "Pair_Key": "ITM-1a55ef19d0e4ef7d|ITM-670636a4bd52a29a",
+    "Candidate_Generated": 1,
+    "Candidate_Selected": 1,
+    "Deterministic_Decision": "KEEP_SEPARATE",
+    "Deterministic_Reason": "INCIDENT_KEEP_TIME_GAP",
+    "LLM_Called": 1,
+    "LLM_Model": "gpt-6-luna",
+    "LLM_Cache_Hit": 0,
+    "LLM_Same_Organisation": "SAME",
+    "LLM_Same_Incident": "SAME",
+    "LLM_Confidence": 0.9,
+    "Review_Required": 0,
+    "Merge_Applied": 0,
+    "Final_Separation_Reason": "INCIDENT_KEEP_CONFLICTING_SOURCE_ITEM_ID",
+    "Signals": {
+      "matched_facts": [
+        "threat"
+      ],
+      "conflicting_facts": [],
+      "missing_facts": [
+        "event_date",
+        "threat_actor",
+        "affected_count",
+        "data_types",
+        "source_native_id"
+      ],
+      "incomparable_facts": []
+    },
+    "Organisation_Exact": 1,
+    "Organisation_Similarity": 1.0,
+    "Publication_Days_Apart": 5,
+    "Event_Date_Match": "MISSING",
+    "Threat_Match": "MATCH",
+    "Threat_Actor_Match": "MISSING",
+    "Affected_Count_Match": "MISSING",
+    "Data_Type_Overlap": 0.0,
+    "Source_Pair": "CYBERATTAQUE_ORG|FRENCHBREACHES",
+    "Source_Native_ID_Match": "MISSING",
+    "Matched_Facts": [
+      "Les deux libellés sont « IKEA France ».",
+      "Les deux sources concernent un incident de sécurité chez le prestataire de gestion des avis/notes clients Yotpo.",
+      "La source du 18 décembre mentionne l’enquête d’IKEA après notification du prestataire ; celle du 23 décembre indique que des données de clients français ont pu être compromises via Yotpo."
+    ],
+    "Conflicting_Facts": [],
+    "Missing_Facts": [
+      "Aucune date précise d’intrusion ni aucun acteur malveillant n’est fourni."
+    ],
+    "Incomparable_Facts": [
+      "Le premier récit confirme l’incident chez le prestataire mais indique que l’extraction de données n’est pas encore établie ; le second rapporte un risque de compromission et 1,65 million de clients. C"
     ]
   },
   {
@@ -2133,8 +2200,8 @@
     "left": "ITM-f211c4723317c6ca",
     "right": "ITM-5cf80aa9a81d3132",
     "status": "VALIDATION_REJECTED",
-    "first_seen": "RUN-20261229T192940",
-    "last_run": "RUN-20261229T192940",
+    "first_seen": "RUN-20261230T184609",
+    "last_run": "RUN-20261230T184609",
     "attempts": 0,
     "same_organisation": "SAME",
     "same_incident": "SAME",
@@ -2195,6 +2262,75 @@
     ],
     "Incomparable_Facts": [
       "Le téléchargement de plusieurs gigaoctets rapporté par une source n’est pas confirmé par le groupe; ce volume ne peut pas être comparé à un nombre fourni par l’autre entrée."
+    ]
+  },
+  {
+    "pair_key": "ITM-74c5b59564c2d1d2|ITM-d88774e39fc9ad38",
+    "left": "ITM-74c5b59564c2d1d2",
+    "right": "ITM-d88774e39fc9ad38",
+    "status": "VALIDATION_REJECTED",
+    "first_seen": "RUN-20261230T184609",
+    "last_run": "RUN-20261230T184609",
+    "attempts": 0,
+    "same_organisation": "SAME",
+    "same_incident": "SAME",
+    "confidence": 0.92,
+    "reason": "Les différences de catégorie décrivent des aspects compatibles d’une même opération, tandis que la victime et l’acteur sont concordants.",
+    "blocked_reason": "",
+    "input_hash": "abd133b0338a9420957cde94208709e89e035d965ae79d35302b2e5d477548de",
+    "model": "gpt-6-luna",
+    "disabled_reason": "",
+    "Pair_Key": "ITM-74c5b59564c2d1d2|ITM-d88774e39fc9ad38",
+    "Candidate_Generated": 1,
+    "Candidate_Selected": 1,
+    "Deterministic_Decision": "NO_DECISION",
+    "Deterministic_Reason": "INCIDENT_NO_DECISION",
+    "LLM_Called": 1,
+    "LLM_Model": "gpt-6-luna",
+    "LLM_Cache_Hit": 0,
+    "LLM_Same_Organisation": "SAME",
+    "LLM_Same_Incident": "SAME",
+    "LLM_Confidence": 0.92,
+    "Review_Required": 0,
+    "Merge_Applied": 0,
+    "Final_Separation_Reason": "VALIDATION_REJECTED",
+    "Signals": {
+      "matched_facts": [],
+      "conflicting_facts": [
+        "threat"
+      ],
+      "missing_facts": [
+        "event_date",
+        "threat_actor",
+        "affected_count",
+        "data_types",
+        "source_native_id"
+      ],
+      "incomparable_facts": []
+    },
+    "Organisation_Exact": 0,
+    "Organisation_Similarity": 0.9818,
+    "Publication_Days_Apart": 3,
+    "Event_Date_Match": "MISSING",
+    "Threat_Match": "CONFLICT",
+    "Threat_Actor_Match": "MISSING",
+    "Affected_Count_Match": "MISSING",
+    "Data_Type_Overlap": 0.0,
+    "Source_Pair": "FRENCHBREACHES|RANSOMWARE_LIVE",
+    "Source_Native_ID_Match": "MISSING",
+    "Matched_Facts": [
+      "Les libellés identifient le cabinet Darrois Villey Maillot Brochie et « Darrois Villey Maillot Brochier », variante orthographique du même nom.",
+      "Les deux sources désignent Anubis comme acteur ou auteur de la revendication.",
+      "La source de gauche rapporte une revendication de vol de données ; la source de droite classe l’événement comme ransomware avec une revendication sur la victime."
+    ],
+    "Conflicting_Facts": [
+      "La classification « Fuite de données » contre « Ransomware » n’est pas nécessairement incompatible : le vol revendiqué et l’attaque ransomware peuvent relever du même événement."
+    ],
+    "Missing_Facts": [
+      "Aucune date d’attaque confirmée, aucun volume affecté dans la fiche de droite, et aucun élément décrivant un second événement."
+    ],
+    "Incomparable_Facts": [
+      "Le chiffre de 991 Go est un volume de données revendiqué ; il n’est pas comparable à une mesure de ransomware ou à un nombre de personnes affectées."
     ]
   }
 ]
