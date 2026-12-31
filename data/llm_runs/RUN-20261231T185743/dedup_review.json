@@ -1,0 +1,518 @@
+{
+  "summary": {
+    "dedup_status": "REVIEW_REQUIRED",
+    "dedup_disabled_reason": "",
+    "dedup_requested_model": "gpt-6-luna",
+    "dedup_effective_model": "gpt-6-luna",
+    "dedup_pairs_reviewed": 7,
+    "dedup_incident_pairs_resolved": 1,
+    "dedup_candidates_generated": 7,
+    "dedup_candidates_selected": 2,
+    "dedup_candidates_not_reviewed_capacity": 0,
+    "dedup_candidates_not_reviewed_too_large": 0,
+    "dedup_llm_calls": 1,
+    "dedup_llm_calls_succeeded": 1,
+    "dedup_llm_calls_failed": 0,
+    "dedup_llm_calls_provider_blocked": 0,
+    "dedup_llm_cache_hits": 5,
+    "dedup_llm_same_org": 3,
+    "dedup_llm_same_incident": 2,
+    "dedup_llm_different": 5,
+    "dedup_llm_unknown": 0,
+    "dedup_org_aliases_applied": 0,
+    "dedup_incident_decisions_applied": 2,
+    "dedup_incident_merges_enabled": true,
+    "dedup_review_required": 12,
+    "dedup_retry_exhausted": 0,
+    "dedup_same_not_grouped": 5,
+    "dedup_llm_input_tokens": 3359,
+    "dedup_llm_output_tokens": 854,
+    "dedup_llm_cost_usd": 0.000847,
+    "dedup_llm_duration_seconds": 6.171
+  },
+  "pairs": [
+    {
+      "pair_key": "ITM-14b088d85e0f5f3e|ITM-14e53bd56d16e9dc",
+      "left": "ITM-14b088d85e0f5f3e",
+      "right": "ITM-14e53bd56d16e9dc",
+      "status": "DIFFERENT",
+      "first_seen": "RUN-20261231T185743",
+      "last_run": "RUN-20261231T185743",
+      "attempts": 0,
+      "same_organisation": "SAME",
+      "same_incident": "DIFFERENT",
+      "confidence": 0.99,
+      "reason": "Même victime, mais les données fournies ne démontrent pas que les deux signalements décrivent le même accès. L’intervalle de publication et la concordance générale sur une fuite ne suffisent pas à établir l’identité de l’événement ; la source gauche mentionne au contraire plusieurs incidents.",
+      "blocked_reason": "",
+      "input_hash": "04f62c89be2d337ea036316fb2010afeaf98242786b887e600da012a88764ba2",
+      "model": "gpt-6-luna",
+      "disabled_reason": "",
+      "Pair_Key": "ITM-14b088d85e0f5f3e|ITM-14e53bd56d16e9dc",
+      "Candidate_Generated": 1,
+      "Candidate_Selected": 1,
+      "Deterministic_Decision": "KEEP_SEPARATE",
+      "Deterministic_Reason": "INCIDENT_KEEP_TIME_GAP",
+      "LLM_Called": 1,
+      "LLM_Model": "gpt-6-luna",
+      "LLM_Cache_Hit": 0,
+      "LLM_Same_Organisation": "SAME",
+      "LLM_Same_Incident": "DIFFERENT",
+      "LLM_Confidence": 0.99,
+      "Review_Required": 0,
+      "Merge_Applied": 0,
+      "Final_Separation_Reason": "DIFFERENT",
+      "Signals": {
+        "matched_facts": [
+          "threat"
+        ],
+        "conflicting_facts": [],
+        "missing_facts": [
+          "event_date",
+          "threat_actor",
+          "affected_count",
+          "data_types",
+          "source_native_id"
+        ],
+        "incomparable_facts": []
+      },
+      "Organisation_Exact": 1,
+      "Organisation_Similarity": 1.0,
+      "Publication_Days_Apart": 13,
+      "Event_Date_Match": "MISSING",
+      "Threat_Match": "MATCH",
+      "Threat_Actor_Match": "MISSING",
+      "Affected_Count_Match": "MISSING",
+      "Data_Type_Overlap": 0.0,
+      "Source_Pair": "CYBERATTAQUE_ORG|FRENCHBREACHES",
+      "Source_Native_ID_Match": "MISSING",
+      "Matched_Facts": [
+        "Les deux libellés désignent explicitement Ultra Premium Direct.",
+        "Les deux sources rapportent une fuite de données confirmée.",
+        "Le premier article décrit un accès non autorisé détecté le 7 décembre 2026 à un outil interne, et évoque explicitement une fuite antérieure liée à Klark.ai en août."
+      ],
+      "Conflicting_Facts": [
+        "Le premier article qualifie l’événement de nouvel incident, distinct de la fuite antérieure liée à Klark.ai ; cette récurrence explicite s’oppose à une fusion avec cette fuite précédente."
+      ],
+      "Missing_Facts": [
+        "Pour le droit : date ou description de l’événement et détails éditoriaux permettant de le rattacher à l’incident du 7 décembre.",
+        "Pour la gauche : types de données affectées et détails permettant de vérifier si les données correspondent à celles du droit."
+      ],
+      "Incomparable_Facts": [
+        "Le chiffre de plus de 285 000 clients dans la source gauche décrit la clientèle de l’entreprise, pas le nombre de personnes affectées par la fuite."
+      ]
+    },
+    {
+      "pair_key": "ITM-4bebf97b98b93af7|ITM-a845e867a5df8af5",
+      "left": "ITM-4bebf97b98b93af7",
+      "right": "ITM-a845e867a5df8af5",
+      "status": "DIFFERENT",
+      "first_seen": "RUN-20261231T185743",
+      "last_run": "RUN-20261231T185743",
+      "attempts": 0,
+      "same_organisation": "DIFFERENT",
+      "same_incident": "DIFFERENT",
+      "confidence": 0.99,
+      "reason": "Les éléments ne soutiennent ni une victime commune ni un incident commun.",
+      "blocked_reason": "",
+      "input_hash": "edea0a8a61fdadecd467573515f64ab058058166cca3d95c4537c85d0ba19c74",
+      "model": "gpt-6-luna",
+      "disabled_reason": "",
+      "Pair_Key": "ITM-4bebf97b98b93af7|ITM-a845e867a5df8af5",
+      "Candidate_Generated": 1,
+      "Candidate_Selected": 1,
+      "Deterministic_Decision": "NO_DECISION",
+      "Deterministic_Reason": "INCIDENT_NO_DECISION",
+      "LLM_Called": 0,
+      "LLM_Model": "gpt-6-luna",
+      "LLM_Cache_Hit": 1,
+      "LLM_Same_Organisation": "DIFFERENT",
+      "LLM_Same_Incident": "DIFFERENT",
+      "LLM_Confidence": 0.99,
+      "Review_Required": 0,
+      "Merge_Applied": 0,
+      "Final_Separation_Reason": "DIFFERENT",
+      "Signals": {
+        "matched_facts": [
+          "threat"
+        ],
+        "conflicting_facts": [],
+        "missing_facts": [
+          "event_date",
+          "threat_actor",
+          "affected_count",
+          "data_types",
+          "source_native_id"
+        ],
+        "incomparable_facts": []
+      },
+      "Organisation_Exact": 0,
+      "Organisation_Similarity": 0.3704,
+      "Publication_Days_Apart": 14,
+      "Event_Date_Match": "MISSING",
+      "Threat_Match": "MATCH",
+      "Threat_Actor_Match": "MISSING",
+      "Affected_Count_Match": "MISSING",
+      "Data_Type_Overlap": 0.0,
+      "Source_Pair": "FRENCHBREACHES|VEILLE_LLM",
+      "Source_Native_ID_Match": "MISSING",
+      "Matched_Facts": [
+        "Les deux fiches indiquent une fuite de données."
+      ],
+      "Conflicting_Facts": [
+        "La victime de gauche est SOS Oxygène ; celle de droite est SNCF Optim’services.",
+        "La fiche de gauche décrit une atteinte à des données de patients ; celle de droite une atteinte à des données de salariés liée au prestataire Medius."
+      ],
+      "Missing_Facts": [
+        "Lien entre les deux organisations ou événements.",
+        "Acteur, volume et identifiant natif communs."
+      ],
+      "Incomparable_Facts": [
+        "La date de l’événement SOS Oxygène et la date de publication de la fiche SNCF sont des champs différents."
+      ]
+    },
+    {
+      "pair_key": "ITM-4bebf97b98b93af7|ITM-bdb9e6f1b017633c",
+      "left": "ITM-4bebf97b98b93af7",
+      "right": "ITM-bdb9e6f1b017633c",
+      "status": "DIFFERENT",
+      "first_seen": "RUN-20261231T185743",
+      "last_run": "RUN-20261231T185743",
+      "attempts": 0,
+      "same_organisation": "DIFFERENT",
+      "same_incident": "DIFFERENT",
+      "confidence": 0.99,
+      "reason": "La menace générique commune ne suffit pas à relier ces incidents.",
+      "blocked_reason": "",
+      "input_hash": "03a8b651fae896f351f81cda50133f0fdb135a15c7d5826e1693630336404fdd",
+      "model": "gpt-6-luna",
+      "disabled_reason": "",
+      "Pair_Key": "ITM-4bebf97b98b93af7|ITM-bdb9e6f1b017633c",
+      "Candidate_Generated": 1,
+      "Candidate_Selected": 1,
+      "Deterministic_Decision": "NO_DECISION",
+      "Deterministic_Reason": "INCIDENT_NO_DECISION",
+      "LLM_Called": 0,
+      "LLM_Model": "gpt-6-luna",
+      "LLM_Cache_Hit": 1,
+      "LLM_Same_Organisation": "DIFFERENT",
+      "LLM_Same_Incident": "DIFFERENT",
+      "LLM_Confidence": 0.99,
+      "Review_Required": 0,
+      "Merge_Applied": 0,
+      "Final_Separation_Reason": "DIFFERENT",
+      "Signals": {
+        "matched_facts": [
+          "threat"
+        ],
+        "conflicting_facts": [],
+        "missing_facts": [
+          "event_date",
+          "threat_actor",
+          "affected_count",
+          "data_types",
+          "source_native_id"
+        ],
+        "incomparable_facts": []
+      },
+      "Organisation_Exact": 0,
+      "Organisation_Similarity": 0.3704,
+      "Publication_Days_Apart": 14,
+      "Event_Date_Match": "MISSING",
+      "Threat_Match": "MATCH",
+      "Threat_Actor_Match": "MISSING",
+      "Affected_Count_Match": "MISSING",
+      "Data_Type_Overlap": 0.0,
+      "Source_Pair": "CYBERATTAQUE_ORG|VEILLE_LLM",
+      "Source_Native_ID_Match": "MISSING",
+      "Matched_Facts": [
+        "Les deux fiches rapportent une fuite ou exposition potentielle de données."
+      ],
+      "Conflicting_Facts": [
+        "La victime de gauche est SOS Oxygène ; celle de droite est SNCF Optim’services.",
+        "L’incident SOS Oxygène concerne des données administratives de patients ; l’incident SNCF concerne les données de salariés exposées via Medius."
+      ],
+      "Missing_Facts": [
+        "Lien entre les organisations ou événements.",
+        "Acteur, volume et identifiant natif communs."
+      ],
+      "Incomparable_Facts": [
+        "La date de détection SOS Oxygène et la date de publication de la fiche SNCF ne sont pas directement comparables."
+      ]
+    },
+    {
+      "pair_key": "ITM-0cf76474a60a62f9|ITM-6b62511eeebb45d8",
+      "left": "ITM-6b62511eeebb45d8",
+      "right": "ITM-0cf76474a60a62f9",
+      "status": "APPLIED",
+      "first_seen": "RUN-20261231T185743",
+      "last_run": "RUN-20261231T185743",
+      "attempts": 0,
+      "same_organisation": "SAME",
+      "same_incident": "SAME",
+      "confidence": 0.91,
+      "reason": "La victime est identique, les publications sont rapprochées et les types de données se recoupent. Aucun fait fourni n’indique une compromission distincte ; les différences de détail dans les champs exposés sont complémentaires ou non directement comparables.",
+      "blocked_reason": "",
+      "input_hash": "8ed7fd011a2e7c3e090f573e941f2c6ce305f80fd22b9bd1cfb85f73586e129b",
+      "model": "gpt-6-luna",
+      "disabled_reason": "",
+      "Pair_Key": "ITM-0cf76474a60a62f9|ITM-6b62511eeebb45d8",
+      "Candidate_Generated": 1,
+      "Candidate_Selected": 1,
+      "Deterministic_Decision": "KEEP_SEPARATE",
+      "Deterministic_Reason": "INCIDENT_KEEP_TIME_GAP",
+      "LLM_Called": 1,
+      "LLM_Model": "gpt-6-luna",
+      "LLM_Cache_Hit": 0,
+      "LLM_Same_Organisation": "SAME",
+      "LLM_Same_Incident": "SAME",
+      "LLM_Confidence": 0.91,
+      "Review_Required": 0,
+      "Merge_Applied": 1,
+      "Final_Separation_Reason": "",
+      "Signals": {
+        "matched_facts": [
+          "threat"
+        ],
+        "conflicting_facts": [],
+        "missing_facts": [
+          "event_date",
+          "threat_actor",
+          "affected_count",
+          "source_native_id"
+        ],
+        "incomparable_facts": [
+          "data_types"
+        ]
+      },
+      "Organisation_Exact": 1,
+      "Organisation_Similarity": 1.0,
+      "Publication_Days_Apart": 5,
+      "Event_Date_Match": "MISSING",
+      "Threat_Match": "MATCH",
+      "Threat_Actor_Match": "MISSING",
+      "Affected_Count_Match": "MISSING",
+      "Data_Type_Overlap": 0.0,
+      "Source_Pair": "BONJOURLAFUITE|FRENCHBREACHES",
+      "Source_Native_ID_Match": "MISSING",
+      "Matched_Facts": [
+        "Les deux libellés désignent explicitement Audiophonics.",
+        "Les deux sources rapportent une fuite de données confirmée concernant Audiophonics.",
+        "La source FrenchBreach, publiée le 24 décembre, donne une attaque le 21 décembre 2026 ; la source BonjourLaFuite est publiée le 29 décembre, cinq jours après la date d’attaque rapportée.",
+        "Les catégories de données personnelles se recoupent : noms, coordonnées, informations de compte et mots de passe."
+      ],
+      "Conflicting_Facts": [],
+      "Missing_Facts": [
+        "Aucune date d’événement propre à la source BonjourLaFuite.",
+        "Aucun identifiant natif commun aux deux signalements.",
+        "Aucun nombre de personnes affectées dans les éléments fournis."
+      ],
+      "Incomparable_Facts": [
+        "La source FrenchBreach mentionne des historiques de commandes et des catégories générales, tandis que BonjourLaFuite énumère des champs de compte, d’inscription, de support et des détails partiels de "
+      ]
+    },
+    {
+      "pair_key": "ITM-97180a4408b2e831|ITM-a27158dd885c8008",
+      "left": "ITM-97180a4408b2e831",
+      "right": "ITM-a27158dd885c8008",
+      "status": "DIFFERENT",
+      "first_seen": "RUN-20261231T185743",
+      "last_run": "RUN-20261231T185743",
+      "attempts": 0,
+      "same_organisation": "DIFFERENT",
+      "same_incident": "DIFFERENT",
+      "confidence": 0.99,
+      "reason": "Les victimes et les événements décrits sont distincts ; le jour de publication proche ne suffit pas à les relier.",
+      "blocked_reason": "",
+      "input_hash": "a6166389372e16811be9eebd8e309c7ec4c0a855097496288460b29f94d5234b",
+      "model": "gpt-6-luna",
+      "disabled_reason": "",
+      "Pair_Key": "ITM-97180a4408b2e831|ITM-a27158dd885c8008",
+      "Candidate_Generated": 1,
+      "Candidate_Selected": 1,
+      "Deterministic_Decision": "NO_DECISION",
+      "Deterministic_Reason": "INCIDENT_NO_DECISION",
+      "LLM_Called": 0,
+      "LLM_Model": "gpt-6-luna",
+      "LLM_Cache_Hit": 1,
+      "LLM_Same_Organisation": "DIFFERENT",
+      "LLM_Same_Incident": "DIFFERENT",
+      "LLM_Confidence": 0.99,
+      "Review_Required": 0,
+      "Merge_Applied": 0,
+      "Final_Separation_Reason": "DIFFERENT",
+      "Signals": {
+        "matched_facts": [],
+        "conflicting_facts": [
+          "threat"
+        ],
+        "missing_facts": [
+          "event_date",
+          "threat_actor",
+          "affected_count",
+          "data_types",
+          "source_native_id"
+        ],
+        "incomparable_facts": []
+      },
+      "Organisation_Exact": 0,
+      "Organisation_Similarity": 0.5532,
+      "Publication_Days_Apart": 1,
+      "Event_Date_Match": "MISSING",
+      "Threat_Match": "CONFLICT",
+      "Threat_Actor_Match": "MISSING",
+      "Affected_Count_Match": "MISSING",
+      "Data_Type_Overlap": 0.0,
+      "Source_Pair": "CYBERATTAQUE_ORG|VEILLE_LLM",
+      "Source_Native_ID_Match": "MISSING",
+      "Matched_Facts": [],
+      "Conflicting_Facts": [
+        "Organisation_RAW : « Caisse de sécurité sociale de Mayotte » contre « Caisse des Dépôts » ; victimes distinctes.",
+        "Incident : perturbation des services de la CSSM liée à un incident national contre accès illégitime à des comptes de la plateforme PEP’s."
+      ],
+      "Missing_Facts": [
+        "Date d’événement confirmée pour la compromission PEP’s.",
+        "Acteur commun ou lien opérationnel entre les événements."
+      ],
+      "Incomparable_Facts": [
+        "Menaces libellées « Incident tiers » et « Fuite de données » : descriptions différentes, sans preuve d’une relation entre les deux événements."
+      ]
+    },
+    {
+      "pair_key": "ITM-1c1fc36d058298b8|ITM-bdeef09da072281f",
+      "left": "ITM-bdeef09da072281f",
+      "right": "ITM-1c1fc36d058298b8",
+      "status": "DIFFERENT",
+      "first_seen": "RUN-20261231T185743",
+      "last_run": "RUN-20261231T185743",
+      "attempts": 0,
+      "same_organisation": "DIFFERENT",
+      "same_incident": "DIFFERENT",
+      "confidence": 0.99,
+      "reason": "Les victimes et les incidents décrits sont distincts ; le secteur sportif commun ne constitue pas un indice de doublon.",
+      "blocked_reason": "",
+      "input_hash": "77145f2d250bf9936c5e662df2df7af499e66629b9ef2b4b6348a5a7f1c83ec8",
+      "model": "gpt-6-luna",
+      "disabled_reason": "",
+      "Pair_Key": "ITM-1c1fc36d058298b8|ITM-bdeef09da072281f",
+      "Candidate_Generated": 1,
+      "Candidate_Selected": 1,
+      "Deterministic_Decision": "NO_DECISION",
+      "Deterministic_Reason": "INCIDENT_NO_DECISION",
+      "LLM_Called": 0,
+      "LLM_Model": "gpt-6-luna",
+      "LLM_Cache_Hit": 1,
+      "LLM_Same_Organisation": "DIFFERENT",
+      "LLM_Same_Incident": "DIFFERENT",
+      "LLM_Confidence": 0.99,
+      "Review_Required": 0,
+      "Merge_Applied": 0,
+      "Final_Separation_Reason": "DIFFERENT",
+      "Signals": {
+        "matched_facts": [],
+        "conflicting_facts": [
+          "threat"
+        ],
+        "missing_facts": [
+          "event_date",
+          "threat_actor",
+          "affected_count",
+          "data_types",
+          "source_native_id"
+        ],
+        "incomparable_facts": []
+      },
+      "Organisation_Exact": 0,
+      "Organisation_Similarity": 0.3721,
+      "Publication_Days_Apart": 7,
+      "Event_Date_Match": "MISSING",
+      "Threat_Match": "CONFLICT",
+      "Threat_Actor_Match": "MISSING",
+      "Affected_Count_Match": "MISSING",
+      "Data_Type_Overlap": 0.0,
+      "Source_Pair": "FRENCHBREACHES|VEILLE_LLM",
+      "Source_Native_ID_Match": "MISSING",
+      "Matched_Facts": [
+        "Les deux signalements portent sur un incident de cybersécurité."
+      ],
+      "Conflicting_Facts": [
+        "Les victimes nommées sont « L’Île en Glace » et « Fédération suisse de hockey sur glace (SIHF) », des entités différentes.",
+        "Le premier décrit une intrusion ayant modifié les consignes de température d’un logiciel de gestion de chambres froides ; le second décrit une revendication de fuite de données."
+      ],
+      "Missing_Facts": [
+        "Aucun acteur commun ni identifiant de source partagé n’est fourni."
+      ],
+      "Incomparable_Facts": [
+        "Le nombre de 87 226 personnes revendiqué pour la SIHF n’a pas d’équivalent dans l’incident de l’Île en Glace, qui ne rapporte pas de fuite de données personnelles."
+      ]
+    },
+    {
+      "pair_key": "ITM-5cf80aa9a81d3132|ITM-f211c4723317c6ca",
+      "left": "ITM-f211c4723317c6ca",
+      "right": "ITM-5cf80aa9a81d3132",
+      "status": "VALIDATION_REJECTED",
+      "first_seen": "RUN-20261231T185743",
+      "last_run": "RUN-20261231T185743",
+      "attempts": 0,
+      "same_organisation": "SAME",
+      "same_incident": "SAME",
+      "confidence": 0.87,
+      "reason": "La victime, l’acteur et le contexte d’attaque sont concordants. La différence entre les catégories « Intrusion » et « Ransomware » n’exclut pas le même incident; les éléments convergents étayent une correspondance, quoique le lien à la revendication ne soit pas formellement confirmé.",
+      "blocked_reason": "",
+      "input_hash": "aa66cb018a2c478a492b31d982697aa0d4e3f3a48837d48da4d150722595997b",
+      "model": "gpt-6-luna",
+      "disabled_reason": "",
+      "Pair_Key": "ITM-5cf80aa9a81d3132|ITM-f211c4723317c6ca",
+      "Candidate_Generated": 1,
+      "Candidate_Selected": 1,
+      "Deterministic_Decision": "KEEP_SEPARATE",
+      "Deterministic_Reason": "INCIDENT_KEEP_TIME_GAP",
+      "LLM_Called": 0,
+      "LLM_Model": "gpt-6-luna",
+      "LLM_Cache_Hit": 1,
+      "LLM_Same_Organisation": "SAME",
+      "LLM_Same_Incident": "SAME",
+      "LLM_Confidence": 0.87,
+      "Review_Required": 0,
+      "Merge_Applied": 1,
+      "Final_Separation_Reason": "",
+      "Signals": {
+        "matched_facts": [],
+        "conflicting_facts": [
+          "threat",
+          "threat_actor"
+        ],
+        "missing_facts": [
+          "event_date",
+          "affected_count",
+          "data_types",
+          "source_native_id"
+        ],
+        "incomparable_facts": []
+      },
+      "Organisation_Exact": 1,
+      "Organisation_Similarity": 1.0,
+      "Publication_Days_Apart": 8,
+      "Event_Date_Match": "MISSING",
+      "Threat_Match": "CONFLICT",
+      "Threat_Actor_Match": "CONFLICT",
+      "Affected_Count_Match": "MISSING",
+      "Data_Type_Overlap": 0.0,
+      "Source_Pair": "RANSOMWARE_LIVE|VEILLE_LLM",
+      "Source_Native_ID_Match": "MISSING",
+      "Matched_Facts": [
+        "Même victime explicitement nommée « Groupe Isautier » dans les deux entrées.",
+        "L’entrée de veille rapporte une cyberattaque le 18 décembre, une copie non autorisée de données et une revendication The Gentlemen; l’entrée ransomware nomme le même acteur.",
+        "La publication de veille du 18 décembre précède de 8 jours la publication ransomware du 26 décembre."
+      ],
+      "Conflicting_Facts": [
+        "La menace est classée « Intrusion » dans l’entrée de veille et « Ransomware » dans l’entrée RANSOMWARE_LIVE."
+      ],
+      "Missing_Facts": [
+        "Confirmation explicite que la revendication The Gentlemen correspond à l’incident subi par Isautier; volumes et catégories détaillées de données."
+      ],
+      "Incomparable_Facts": [
+        "Le téléchargement de plusieurs gigaoctets rapporté par une source n’est pas confirmé par le groupe; ce volume ne peut pas être comparé à un nombre fourni par l’autre entrée."
+      ]
+    }
+  ]
+}
