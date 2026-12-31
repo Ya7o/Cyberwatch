@@ -74,6 +74,13 @@ def test_foreign_federation_cannot_inherit_french_feed_location(make_item):
     assert foreign.Location == config.LOC_INCONNU
 
 
+def test_frenchbreaches_historical_comparison_does_not_replace_the_victim():
+    text = ("Organisation : Rolex\n" + "Rolex informe ses clients. " * 30
+            + "Quelques jours après l'annonce d'une fuite de données touchant Omega, "
+              "une autre manufacture horlogère suisse.")
+    assert explicit_frenchbreaches_victim(text) == ""
+
+
 def test_frenchbreaches_targeted_application_is_not_the_victim(make_item):
     text = ("Bordeaux Sciences Agro a confirmé avoir été victime d’une cyberattaque visant "
             "son application de gestion des conventions de stage. L’établissement a détecté, "

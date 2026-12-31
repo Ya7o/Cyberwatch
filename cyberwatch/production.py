@@ -156,7 +156,12 @@ def dedup_quality_counts(
     for candidate in audit_candidates:
         pair = incident_dedup.pair_key(candidate.left.Item_ID, candidate.right.Item_ID)
         same_group = grouped.get(candidate.left.Item_ID) == grouped.get(candidate.right.Item_ID)
-        if candidate.risk_type == duplicate_audit.RISK_MISSED_DUPLICATE and not same_group:
+        if (
+            candidate.risk_type == duplicate_audit.RISK_MISSED_DUPLICATE
+            and not same_group
+            and decisions.get(pair) != incident_dedup.DIFFERENT
+            and duplicate_audit.mergeable(candidate.left, candidate.right)
+        ):
             missed.add(pair)
         elif (
             candidate.risk_type == duplicate_audit.RISK_FALSE_MERGE
@@ -433,19 +438,29 @@ def _dedup_alert_reasons(snapshot: dict, latest: dict) -> list[str]:
     dedup_rows = store.load_dedup_ai_daily_usage()
     current: dict[str, object] = next((row for row in reversed(dedup_rows)
                                        if row.get("Run_ID") == snapshot.get("Run_ID")), {})
-    if current.get("Status") in {"LLM_DISABLED", "LLM_ERROR", "BUDGET_BLOCKED",
-                                 "CAPACITY_LIMIT", "REVIEW_REQUIRED"}:
+    # Après une reprise, la télémétrie reste celle de la collecte. Les
+    # alertes sur les paires doivent suivre les mêmes compteurs que le site.
+    counts = snapshot.get("Editorial_Dedup") or {}
+    missed_pairs = _optional_int(counts.get(
+        "missed_duplicate_candidate_pairs", latest.get("Missed_Duplicate_Candidate_Pairs")
+    ))
+    same_not_grouped = _optional_int(counts.get(
+        "validated_same_not_grouped_pairs", latest.get("Validated_Same_Not_Grouped_Pairs")
+    ))
+    pending_pairs = _optional_int(counts.get(
+        "pending_review_pairs",
+        _optional_int(current.get("Review_Required")) or latest.get("Pending_Review_Pairs"),
+    ))
+    status = current.get("Status")
+    if status in {"LLM_DISABLED", "LLM_ERROR", "BUDGET_BLOCKED", "CAPACITY_LIMIT"} or (
+        status == "REVIEW_REQUIRED" and counts.get("pending_review_pairs") != 0
+    ):
         reasons.append(f"revue dédup dégradée : {current['Status']}")
-    if _float(current.get("Review_Required")) > 0:
-        reasons.append(f"paires dédup en attente : {current['Review_Required']}")
-    missed_pairs = _optional_int(latest.get("Missed_Duplicate_Candidate_Pairs"))
-    same_not_grouped = _optional_int(latest.get("Validated_Same_Not_Grouped_Pairs"))
-    pending_pairs = _optional_int(latest.get("Pending_Review_Pairs"))
     if missed_pairs:
         reasons.append(f"doublons potentiellement manqués : {missed_pairs}")
     if same_not_grouped:
         reasons.append(f"décisions SAME non regroupées : {same_not_grouped}")
-    if pending_pairs and _float(current.get("Review_Required")) <= 0:
+    if pending_pairs:
         reasons.append(f"paires dédup en attente : {pending_pairs}")
     return reasons
 

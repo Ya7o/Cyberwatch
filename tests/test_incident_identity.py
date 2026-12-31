@@ -173,3 +173,23 @@ def test_registry_validation_requires_one_active_anchor_per_incident(make_item):
     broken = [dict(registry[0], Redirect_To="INC-NOT-THERE")]
     problems = validate_registry(broken, [item], incident)
     assert any("cible de redirection absente" in problem for problem in problems)
+
+
+def test_split_restores_historical_ids_and_reroutes_by_anchor(make_item):
+    a, b, c = [make_item(source=s, org="Globex", url=f"https://{s}") for s in "ABC"]
+    a_id, b_id, c_id = [identity.incident_id(i.Organisation_Key, i.Item_ID) for i in (a, b, c)]
+    registry = [
+        {"Incident_ID": incident, "Anchor_Item_ID": item.Item_ID, "Redirect_To": target}
+        for incident, item, target in ((a_id, a, ""), (b_id, b, a_id), (c_id, c, ""))
+    ]
+
+    assigned, updated = assign_incident_ids([[a], [b, c]], registry)
+    assert assigned == [a_id, c_id]
+    assert {row["Incident_ID"]: row["Redirect_To"] for row in updated} == {
+        a_id: "", b_id: c_id, c_id: "",
+    }
+
+    assigned, restored = assign_incident_ids([[a], [b], [c]], updated)
+    assert assigned == [a_id, b_id, c_id]
+    assert not any(row["Redirect_To"] for row in restored)
+    assert assign_incident_ids([[c], [b], [a]], restored) == ([c_id, b_id, a_id], restored)

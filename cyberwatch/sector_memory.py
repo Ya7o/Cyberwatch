@@ -26,7 +26,7 @@ from urllib.parse import urlsplit
 from . import config
 from .model import Item
 from .normalize import searchable
-from .org_identity import effective_organisation_key
+from .org_identity import BRANCH_COUNTRIES, brand, effective_organisation_key
 from .victim_identity import unidentifiable
 
 SAME_ORGANISATION = "SAME_ORGANISATION"
@@ -38,14 +38,6 @@ _LABEL = "SOURCE_SECTOR_RAW"
 _WITHOUT_PROOF = REASONS | {"LEGACY_KNOWN_SECTOR"}
 #: Désaccord entre deux fiches de la même organisation, et non au sein d'une seule.
 _CROSS_CONFLICT = "BLF_ACTIVITY_CONFLICT"
-_COUNTRIES = (
-    "france|belgique|suisse|luxembourg|allemagne|espagne|italie|portugal|pays bas|royaume uni|irlande|autriche|"
-    "pologne|roumanie|maroc|tunisie|algerie|canada|etats unis|usa|uk|japon|chine|inde|bresil|europe|international"
-)
-_BRANCH = re.compile(rf"(?P<brand>.+) (?:{_COUNTRIES})")
-#: « Banque de France » n'est pas la filiale française d'une marque « Banque de ».
-_OPEN_ENDED = re.compile(r"(?:^| )(?:de|du|des|d|la|le|les|l|en|au|aux|et|pour|sur|of|the)$")
-_MIN_BRAND_CHARS = 3
 
 
 @dataclass(frozen=True)
@@ -57,15 +49,8 @@ class Recalled:
     evidence_url: str
 
 
-def brand(key: str) -> str:
-    """Marque sans son pays, ou chaîne vide si le nom n'est pas construit ainsi."""
-    found = _BRANCH.fullmatch(key)
-    name = found.group("brand") if found else ""
-    return name if len(name) >= _MIN_BRAND_CHARS and not _OPEN_ENDED.search(name) else ""
-
-
 def _names_brand_alone(name: str, evidence: str) -> bool:
-    return bool(re.search(rf"\b{re.escape(name)}\b(?! (?:{_COUNTRIES})\b)", searchable(evidence)))
+    return bool(re.search(rf"\b{re.escape(name)}\b(?! (?:{BRANCH_COUNTRIES})\b)", searchable(evidence)))
 
 
 def _host(url: str) -> str:

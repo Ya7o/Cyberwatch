@@ -23,7 +23,7 @@ from .dedup_ai_contract import (
     STATUS_CACHE_HIT,
     STATUS_OK,
 )
-from .duplicate_audit import DedupAuditCandidate
+from .duplicate_audit import DedupAuditCandidate, distinct_scopes
 from .normalize import organisation_key, searchable
 from .structural_identity import same_structure
 
@@ -78,12 +78,16 @@ def _identity_decision_is_grounded(
     candidate: DedupAuditCandidate, decision: DedupAiDecision,
 ) -> bool:
     """Garde qualité commune aux écritures organisation et incident."""
+    if distinct_scopes(candidate.left, candidate.right):
+        return False
     signals = candidate.signals
     if signals is None:
         # Les anciens candidats d'audit manuel n'alimentent pas le filet
         # quotidien. Leur contrat historique reste inchangé.
         return True
-    if not signals.any_signal or not _identity_evidence_covers_both(candidate, decision):
+    # La simple ressemblance de lettres reste utile à l'audit, mais ne
+    # prouve pas l'identité, même si le modèle cite les deux noms.
+    if not signals.identity_lead or not _identity_evidence_covers_both(candidate, decision):
         return False
     left_threat = candidate.left.Threat
     right_threat = candidate.right.Threat

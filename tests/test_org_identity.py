@@ -183,6 +183,14 @@ def test_registry_convergent_aliases_are_valid():
     assert {row["Alias_Key"]: row["Canonical_Key"] for row in merged} == {"a": "c", "b": "c"}
 
 
+def test_same_brand_does_not_link_two_national_branches_through_an_alias():
+    rows = [_row("globex", "globex france"), _row("globex", "globex suisse")]
+    proposals = oi.converge_organisation_identity_rows([], rows)
+    merged, problems = oi.merge_organisation_identity_rows([], proposals)
+    assert len(problems) == 1 and "pays distincts" in problems[0]
+    assert merged == rows[:1]
+
+
 def test_registry_conflict_rejected():
     """A -> C déjà persisté ; une nouvelle décision A -> D est une collision
     silencieuse potentielle : rejetée explicitement, jamais choisie

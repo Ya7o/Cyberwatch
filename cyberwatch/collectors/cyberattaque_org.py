@@ -12,6 +12,7 @@ from .. import status
 from ..identity import item_id
 from ..model import Item
 from ..normalize import clean_organisation, organisation_key, searchable
+from ..org_identity import BRANCH_COUNTRIES
 from .base import RawEntry
 from .wordpress import WordPressCollector
 
@@ -121,6 +122,11 @@ _LEAD_DESCRIPTION = re.compile(
 )
 _AFTER_COLON_CONFIRMS = re.compile(
     r":\s*(?:l['’]\s*)?(.+?)\s+confirme\s+(?:une?\s+)?cyberattaque\b", re.I,
+)
+_COUNTRIES = frozenset(BRANCH_COUNTRIES.split("|"))
+_COUNTRY_SUBJECT = re.compile(
+    r"^(?:l['’]enseigne\s+)?" + _NAME
+    + r"\s+(?:visée?\s+par\b|confirme\s+une\s+(?:fuite|cyberattaque)\b)", re.I,
 )
 
 # Quelques titres éditoriaux utilisent une accroche qui n'est pas le nom de la
@@ -272,6 +278,13 @@ def organisation_from_cyberattaque_entry(
     if is_obvious_multi(*texts):
         return ""
     title_head_key = searchable((entry.title or "").split(":", 1)[0])
+    # « Suisse » introduit aussi bien la ville de Lausanne que LANDI.
+    # Le pays en tête de titre n'est pas le nom de la victime.
+    if title_head_key in _COUNTRIES:
+        subject = _COUNTRY_SUBJECT.match(texts[0].partition(":")[2].strip())
+        if subject:
+            return _clean_candidate(subject.group("organisation"))
+        return _strong_relation(texts[0]) or _strong_relation(texts[1])
     override = _TITLE_BODY_VICTIM_OVERRIDES.get(title_head_key)
     if override and searchable(override) in searchable(" ".join(texts[1:])):
         return override
@@ -343,6 +356,7 @@ def repair_existing_identities(
             or not (
                 _LEGACY_EDITORIAL_TAIL.match(item.Title.split(":", 1)[0])
                 or _strip_narrative(item.Organisation_Raw) != item.Organisation_Raw
+                or item.Organisation_Key in _COUNTRIES
             )
         ):
             repaired.append(item)

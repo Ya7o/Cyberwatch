@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from . import dedup, dedup_ai, duplicate_audit
+from . import dedup, dedup_ai, duplicate_audit, incident_dedup
 
 AUTO_RETRY = {"DISABLED", "BUDGET_BLOCKED", "ERROR", "NOT_REVIEWED_CAPACITY", "TOP_K_DEFERRED"}
 TERMINAL_STATUSES = {"APPLIED", "DIFFERENT", "UNKNOWN_SEPARATE"}
@@ -102,6 +102,10 @@ def requires_review(candidate, decision) -> bool:
     return strong_identity and corroborated_event and not conflicts and not veto
 
 
+def _same_group(grouped: dict, left: str, right: str) -> bool:
+    return left in grouped and grouped[left] == grouped.get(right)
+
+
 def reconcile(
     rows: list[dict],
     items: list,
@@ -121,9 +125,10 @@ def reconcile(
         left, right = row.get("left", ""), row.get("right", "")
         if left not in by_id or right not in by_id or left == right:
             continue
-        if row.get("status") in TERMINAL_STATUSES:
+        if (row.get("status") in TERMINAL_STATUSES
+                or incident_decisions.get(incident_dedup.pair_key(left, right)) == incident_dedup.DIFFERENT):
             continue
-        if grouped.get(left) == grouped.get(right):
+        if _same_group(grouped, left, right):
             continue
         signals = duplicate_audit.compute_candidate_signals(
             by_id[left], by_id[right], word_frequency=word_frequency,
@@ -162,6 +167,7 @@ def outcomes(
         key = dedup_ai.candidate_id(candidate)
         decision = decisions.get(key, dedup_ai.DedupAiDecision(status="NOT_REVIEWED_CAPACITY"))
         previous = pending.get(key, {})
+        same_group = _same_group(grouped, candidate.left.Item_ID, candidate.right.Item_ID)
         reviewed = decision.status in {dedup_ai.STATUS_OK, dedup_ai.STATUS_CACHE_HIT}
         state.reviewed_count += int(reviewed)
         status = decision.status
@@ -176,14 +182,12 @@ def outcomes(
             elif decision.same_incident == dedup_ai.DIFFERENT:
                 status = "DIFFERENT"
             else:
-                same_group = (candidate.left.Item_ID in grouped and
-                              grouped.get(candidate.left.Item_ID) == grouped.get(candidate.right.Item_ID))
                 status = "APPLIED" if same_group else "SAME_NOT_GROUPED"
                 state.incident_pairs_resolved += int(same_group)
-        review_required = requires_review(candidate, decision)
+        review_required = not same_group and requires_review(candidate, decision)
         if review_required:
             status = "REVIEW_REQUIRED"
-        elif reviewed and (
+        elif reviewed and not same_group and (
             decision.same_organisation == dedup_ai.UNKNOWN
             or decision.same_incident == dedup_ai.UNKNOWN
         ):
@@ -205,8 +209,6 @@ def outcomes(
                 incident_decisions,
             )
         deterministic = dedup.decide_merge(candidate.left, candidate.right)
-        same_group = (candidate.left.Item_ID in grouped and
-                      grouped.get(candidate.left.Item_ID) == grouped.get(candidate.right.Item_ID))
         row = {"pair_key": key, "left": candidate.left.Item_ID, "right": candidate.right.Item_ID,
                "status": status, "first_seen": previous.get("first_seen", state.run_id),
                "last_run": state.run_id,
@@ -265,7 +267,12 @@ def outcomes(
             pending.pop(key, None)
         else:
             pending[key] = row
-    state.pending_rows = sorted(pending.values(), key=lambda row: (row["first_seen"], row["pair_key"]))
+    # Une autre décision du lot peut avoir résolu par transitivité même une
+    # paire qui n'a pas été réexaminée. L'historique conserve chaque verdict.
+    state.pending_rows = sorted(
+        (row for row in pending.values() if not _same_group(grouped, row["left"], row["right"])),
+        key=lambda row: (row["first_seen"], row["pair_key"]),
+    )
 
 
 def save(state) -> None:

@@ -45,6 +45,30 @@ _REGION_PATTERNS = (
     re.compile(r"^cr(\d{1,2})$"),
 )
 
+BRANCH_COUNTRIES = (
+    "france|belgique|suisse|luxembourg|allemagne|espagne|italie|portugal|pays bas|royaume uni|irlande|autriche|"
+    "pologne|roumanie|maroc|tunisie|algerie|canada|etats unis|usa|uk|japon|chine|inde|bresil|europe|international"
+)
+_BRANCH = re.compile(rf"(?P<brand>.+) (?:{BRANCH_COUNTRIES})")
+#: « Banque de France » n'est pas la filiale française d'une marque « Banque de ».
+_OPEN_ENDED = re.compile(r"(?:^| )(?:de|du|des|d|la|le|les|l|en|au|aux|et|pour|sur|of|the)$")
+_MIN_BRAND_CHARS = 3
+
+
+def brand(key: str) -> str:
+    """Marque sans son pays, ou chaîne vide si le nom n'est pas construit ainsi."""
+    found = _BRANCH.fullmatch(key)
+    name = found.group("brand") if found else ""
+    return name if len(name) >= _MIN_BRAND_CHARS and not _OPEN_ENDED.search(name) else ""
+
+
+def different_branches(left_key: str, right_key: str) -> bool:
+    """Une même enseigne peut notifier séparément les clients de chaque pays."""
+    if left_key == right_key:
+        return False
+    name = brand(left_key)
+    return bool(name) and name == brand(right_key)
+
 
 def _strip_leading_article(value: str) -> str:
     value = value.strip()
@@ -343,6 +367,14 @@ def merge_organisation_identity_rows(
         if target in seen:
             problems.append(
                 f"Décision d'identité organisation ignorée (cycle) : {alias} -> {canonical}"
+            )
+            continue
+
+        # La convergence de deux propositions depuis une enseigne sans
+        # pays peut aussi créer une équivalence entre deux filiales.
+        if different_branches(alias, target):
+            problems.append(
+                f"Décision d'identité organisation ignorée (pays distincts) : {alias} -> {target}"
             )
             continue
 

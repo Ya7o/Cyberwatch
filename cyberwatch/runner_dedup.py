@@ -76,13 +76,16 @@ def _validated_proposals(
         proposal = dedup_ai.validate_ai_dedup_decision(
             candidate, decision, model=cached_row.get("Model") or state.model, input_hash=input_hash
         )
-        # Une identité d'organisation nouvelle ne doit pas contourner une
-        # abstention sur l'incident et provoquer une fusion indirecte.
-        if proposal is not None and decision.same_incident != dedup_ai.UNKNOWN:
-            organisation_proposals.append(proposal)
         incident_proposal = dedup_ai.validate_ai_incident_decision(
             candidate, decision, model=cached_row.get("Model") or state.model, input_hash=input_hash
         )
+        # Un alias peut réunir les incidents par leur nom seul. En cas de
+        # DIFFERENT, il faut donc que le veto soit lui aussi validé. Une
+        # abstention sur l'incident n'autorise toujours aucun nouvel alias.
+        if proposal is not None and (
+            decision.same_incident == dedup_ai.SAME or incident_proposal is not None
+        ):
+            organisation_proposals.append(proposal)
         if incident_proposal is not None:
             incident_proposals.append(incident_proposal)
     return organisation_proposals, incident_proposals
@@ -103,6 +106,13 @@ def _daily_candidates(
     victim_websites: dict[str, str],
 ) -> list[duplicate_audit.DedupAuditCandidate]:
     """Paires du jour et reprises de la file, celle-ci étant remise à jour."""
+    # Un verdict éditorial DIFFERENT est définitif. Un nouvel avis du
+    # modèle ne pourrait que rouvrir la file ou introduire un alias indu.
+    manual_vetoes = incident_dedup.decision_map(
+        row for row in state.incident_dedup_rows
+        if row.get("Model") == incident_dedup.MANUAL_AUDIT_MODEL
+        and row.get("Decision") == incident_dedup.DIFFERENT
+    )
     state.pending_rows = dedup_review.reconcile(
         state.pending_rows,
         items,
@@ -120,6 +130,7 @@ def _daily_candidates(
         deferred=deferred,
         word_frequency=duplicate_audit.organisation_word_frequency(items),
         mergeable_only=True,
+        excluded_pairs=set(manual_vetoes),
     )
     candidate_map = {dedup_ai.candidate_id(c): c for c in candidates}
     for candidate in dedup_review.retry_candidates(

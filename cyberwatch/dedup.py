@@ -6,6 +6,7 @@ from collections import Counter, defaultdict
 from collections.abc import Mapping
 from dataclasses import dataclass
 import datetime as dt
+import re
 
 from . import config
 from .identity import incident_id, sort_incidents, sort_items
@@ -17,7 +18,7 @@ from .incident_dedup import pair_key as incident_pair_key
 from .model import Incident, Item
 from .sector_resolution import component_sector
 from .normalize import _base_organisation_key, date_or_empty, organisation_key, searchable
-from .org_identity import effective_organisation_key
+from .org_identity import different_branches, effective_organisation_key
 from . import threat_resolution
 
 
@@ -27,6 +28,7 @@ NO_DECISION = "NO_DECISION"
 PREFERRED_ENRICHMENT_SOURCE = "VEILLE_LLM"
 
 STRONG_KEEP_REASON_CODES = frozenset({
+    "INCIDENT_KEEP_DISTINCT_BRANCHES",
     "INCIDENT_KEEP_CONFLICTING_SOURCE_ITEM_ID",
     "INCIDENT_KEEP_CONFLICTING_EVENT_DATE",
     "INCIDENT_KEEP_RECURRENCE_MARKER",
@@ -116,6 +118,19 @@ def _same_unique_url(left: Item, right: Item) -> bool:
     )
 
 
+def _frenchbreaches_alert_id(item: Item) -> str:
+    """Identifiant opaque conservé quand FrenchBreaches renomme une alerte."""
+    if item.Source_ID != "FRENCHBREACHES":
+        return ""
+    slug = item.Source_Item_ID.rstrip("/").rsplit("/", 1)[-1]
+    prefix, _, suffix = slug.rpartition("-")
+    # Un simple mot long en fin de titre n'est pas un identifiant. Les alertes
+    # utilisent un jeton en « m », une empreinte hexadécimale ou un ID « rw_ ».
+    if prefix and re.fullmatch(r"m[a-z0-9]{15,20}|[a-f0-9]{12}|rw_[A-Za-z0-9_]{16,}", suffix):
+        return suffix
+    return ""
+
+
 def _ransomware_corroboration(left: Item, right: Item, days: int) -> bool:
     if days > RANSOMWARE_CORROBORATION_DAYS:
         return False
@@ -135,49 +150,54 @@ def _ransomware_corroboration(left: Item, right: Item, days: int) -> bool:
     return abs((right_date - left_date).days) <= RANSOMWARE_CORROBORATION_DAYS
 
 
-def decide_merge(
-    left: Item,
-    right: Item,
-    incident_decisions: Mapping[str, str] | None = None,
-) -> DedupDecision:
-    """Décide une fusion paire à paire, sans similarité probabiliste."""
-    if left.Source_ID == right.Source_ID and left.Source_Item_ID and right.Source_Item_ID:
-        if left.Source_Item_ID == right.Source_Item_ID:
-            return DedupDecision(MERGE, "INCIDENT_MERGE_SOURCE_ITEM_ID")
-        # FrenchBreaches peut republier la même alerte sous un slug légèrement
-        # différent tout en conservant son identifiant opaque final. Ce suffixe
-        # est plus stable que l'URL complète et évite le doublon Vontes/INICEA.
-        if left.Source_ID == "FRENCHBREACHES":
-            left_suffix = left.Source_Item_ID.rstrip("/").rsplit("-", 1)[-1]
-            right_suffix = right.Source_Item_ID.rstrip("/").rsplit("-", 1)[-1]
-            if len(left_suffix) >= 12 and left_suffix == right_suffix:
-                return DedupDecision(MERGE, "INCIDENT_MERGE_SOURCE_ALERT_ID")
-        return DedupDecision(KEEP_SEPARATE, "INCIDENT_KEEP_CONFLICTING_SOURCE_ITEM_ID")
-
-    if _recurrence_boundary(left, right):
-        return DedupDecision(KEEP_SEPARATE, "INCIDENT_KEEP_RECURRENCE_MARKER")
-
-    left_key, right_key = _effective_key(left), _effective_key(right)
-    if not left_key or left_key != right_key:
-        return DedupDecision(NO_DECISION, "INCIDENT_NO_DECISION")
-
+def _incident_veto(
+    left: Item, right: Item, llm_decision: str,
+) -> DedupDecision | None:
+    if different_branches(left.Organisation_Key, right.Organisation_Key):
+        return DedupDecision(KEEP_SEPARATE, "INCIDENT_KEEP_DISTINCT_BRANCHES")
     if left.Event_Date and right.Event_Date and left.Event_Date != right.Event_Date:
         return DedupDecision(
             KEEP_SEPARATE,
             "INCIDENT_KEEP_CONFLICTING_EVENT_DATE",
             (f"left={left.Event_Date}", f"right={right.Event_Date}"),
         )
-
-    llm_decision = (incident_decisions or {}).get(
-        incident_pair_key(left.Item_ID, right.Item_ID), ""
-    )
     if llm_decision == INCIDENT_DIFFERENT:
         return DedupDecision(
             KEEP_SEPARATE,
             "INCIDENT_KEEP_LLM_DIFFERENT",
             ("llm_same_incident=DIFFERENT",),
         )
-    if llm_decision == INCIDENT_SAME:
+    return None
+
+
+def decide_merge(
+    left: Item,
+    right: Item,
+    incident_decisions: Mapping[str, str] | None = None,
+) -> DedupDecision:
+    """Décide une fusion paire à paire, sans similarité probabiliste."""
+    same_alert = False
+    if left.Source_ID == right.Source_ID and left.Source_Item_ID and right.Source_Item_ID:
+        if left.Source_Item_ID == right.Source_Item_ID:
+            return DedupDecision(MERGE, "INCIDENT_MERGE_SOURCE_ITEM_ID")
+        alert = _frenchbreaches_alert_id(left)
+        same_alert = bool(alert) and alert == _frenchbreaches_alert_id(right)
+        if not same_alert:
+            return DedupDecision(KEEP_SEPARATE, "INCIDENT_KEEP_CONFLICTING_SOURCE_ITEM_ID")
+
+    if _recurrence_boundary(left, right):
+        return DedupDecision(KEEP_SEPARATE, "INCIDENT_KEEP_RECURRENCE_MARKER")
+
+    left_key, right_key = _effective_key(left), _effective_key(right)
+    if not same_alert and (not left_key or left_key != right_key):
+        return DedupDecision(NO_DECISION, "INCIDENT_NO_DECISION")
+
+    llm_decision = (incident_decisions or {}).get(
+        incident_pair_key(left.Item_ID, right.Item_ID), ""
+    )
+    if veto := _incident_veto(left, right, llm_decision):
+        return veto
+    if llm_decision == INCIDENT_SAME and not same_alert:
         temporal = _temporal_pair(left, right)
         if temporal is not None:
             left_date, right_date, basis = temporal
@@ -200,6 +220,8 @@ def decide_merge(
     left_date, right_date, _ = temporal
 
     days = abs((left_date - right_date).days)
+    if same_alert and days <= config.INCIDENT_GAP_DAYS:
+        return DedupDecision(MERGE, "INCIDENT_MERGE_SOURCE_ALERT_ID")
     if (
         left.Event_Date and right.Event_Date
         and left.Event_Date == right.Event_Date
@@ -261,6 +283,12 @@ def _component_block_reason(
     for first in left:
         for second in right:
             decision = _cached_decision(first, second, incident_decisions, cache)
+            # Après un renommage, deux corroborations peuvent encore porter
+            # des clés différentes. Leur désaccord reste un veto pour le groupe.
+            if decision.action == NO_DECISION:
+                pair = incident_pair_key(first.Item_ID, second.Item_ID)
+                llm_decision = (incident_decisions or {}).get(pair, "")
+                decision = _incident_veto(first, second, llm_decision) or decision
             if (
                 decision.action == KEEP_SEPARATE
                 and decision.reason_code in STRONG_KEEP_REASON_CODES
@@ -281,7 +309,8 @@ def group_components(
     """Réunit des composantes compatibles, dans un ordre déterministe.
 
     Les liens d'identité native sont appliqués d'abord, puis les règles
-    déterministes ordinaires, et enfin les verdicts SAME persistés. Toute réunion autre
+    déterministes ordinaires et les verdicts SAME persistés. Les alertes
+    renommées entre deux clés sont rapprochées en dernier. Toute réunion autre
     qu'une identité native exacte est contrôlée contre chaque paire des deux
     composantes : aucun veto fort ni dépassement de la fenêtre de 14 jours ne
     peut ainsi être contourné par transitivité.
@@ -293,12 +322,14 @@ def group_components(
             _effective_key(item), item.best_date, item.Source_ID, item.URL, item.Item_ID
         ),
     )
-    by_org: dict[str, list[Item]] = defaultdict(list)
+    by_identity: dict[tuple[str, str], list[Item]] = defaultdict(list)
     by_native: dict[tuple[str, str], list[Item]] = defaultdict(list)
     for item in eligible:
-        key = _effective_key(item)
-        if key:
-            by_org[key].append(item)
+        by_identity["organisation", _effective_key(item)].append(item)
+        # Le libellé de la victime peut aussi changer lors du renommage.
+        # Un suffixe commun reste soumis aux vetos de toute la composante.
+        if alert := _frenchbreaches_alert_id(item):
+            by_identity["alerte", alert].append(item)
         if item.Source_ID and item.Source_Item_ID:
             by_native[(item.Source_ID, item.Source_Item_ID)].append(item)
 
@@ -313,9 +344,9 @@ def group_components(
             pair = _pair_cache_key(native_ordered[0], right)
             edges_by_pair[pair] = (0, 0, pair[0], pair[1])
 
-    for org_key in sorted(by_org):
+    for kind, key in sorted(by_identity):
         group = sorted(
-            by_org[org_key],
+            by_identity[kind, key],
             key=lambda item: (item.best_date, item.Source_ID, item.URL, item.Item_ID),
         )
         for index, left in enumerate(group):
@@ -323,11 +354,16 @@ def group_components(
                 decision = _cached_decision(left, right, incident_decisions, decision_cache)
                 if decision.action != MERGE:
                     continue
-                priority = (
-                    0 if decision.reason_code == "INCIDENT_MERGE_SOURCE_ITEM_ID"
-                    else 2 if decision.reason_code == "INCIDENT_MERGE_LLM_CONFIRMED"
-                    else 1
-                )
+                if kind == "alerte":
+                    # Les paires également trouvées par organisation gardent
+                    # leur priorité plus forte dans edges_by_pair.
+                    priority = 3
+                elif decision.reason_code == "INCIDENT_MERGE_SOURCE_ITEM_ID":
+                    priority = 0
+                elif decision.reason_code == "INCIDENT_MERGE_LLM_CONFIRMED":
+                    priority = 2
+                else:
+                    priority = 1
                 pair = _pair_cache_key(left, right)
                 temporal = _temporal_pair(left, right)
                 distance = (

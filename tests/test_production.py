@@ -306,6 +306,35 @@ def test_editorial_replay_uses_current_totals_and_preserves_history(monkeypatch)
     assert production.snapshot_payload([run], "OLD")["quality"]["pending_review_pairs"] is None
 
 
+def test_les_alertes_suivent_la_file_apres_reprise_editoriale(monkeypatch):
+    monkeypatch.setattr(store, "load_dedup_ai_daily_usage", lambda: [
+        {"Run_ID": "RUN-X", "Status": "REVIEW_REQUIRED", "Review_Required": "34"},
+    ])
+    latest = {"Pending_Review_Pairs": "34", "Missed_Duplicate_Candidate_Pairs": "3",
+              "Validated_Same_Not_Grouped_Pairs": "11"}
+    snapshot = {"Run_ID": "RUN-X", "Editorial_Dedup": {
+        "pending_review_pairs": 26, "missed_duplicate_candidate_pairs": 0,
+        "validated_same_not_grouped_pairs": 5,
+    }}
+    assert production._dedup_alert_reasons(snapshot, latest) == [
+        "revue dédup dégradée : REVIEW_REQUIRED",
+        "décisions SAME non regroupées : 5", "paires dédup en attente : 26",
+    ]
+    snapshot["Editorial_Dedup"].update(pending_review_pairs=0, validated_same_not_grouped_pairs=0)
+    assert not production._dedup_alert_reasons(snapshot, latest)
+
+
+def test_un_volet_local_ou_un_veto_ne_declenchent_pas_d_alerte_doublon(make_item):
+    a = make_item(source="A", org="Globex", location="France métropolitaine")
+    b = make_item(source="B", org="Globex Conseil")
+    local = make_item(source="VEILLE_LLM", org="Globex / clients à La Réunion")
+    decision = {"Pair_Key": "|".join(sorted((a.Item_ID, b.Item_ID))),
+                "Left_Item_ID": a.Item_ID, "Right_Item_ID": b.Item_ID, "Decision": "DIFFERENT"}
+    counts = production.dedup_quality_counts([a, b, local], incident_decision_rows=[decision])
+    assert counts["potential_duplicate_pairs"] == 2
+    assert counts["missed_duplicate_candidate_pairs"] == 0
+
+
 def test_les_fiches_sans_victime_sont_comptees_a_part_sans_quitter_le_total(monkeypatch):
     incidents = [Incident(Incident_ID=str(index), Organisation=name, Secteur="Inconnu")
                  for index, name in enumerate(("Company #155", "Rolex"))]

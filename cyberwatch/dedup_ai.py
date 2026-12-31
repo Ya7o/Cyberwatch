@@ -743,12 +743,13 @@ def _call_batch(
     return call_result
 
 
-def _raw_batch_decisions(call_result) -> dict[str, dict]:
-    decisions: dict[str, dict] = {}
+def _raw_batch_decisions(call_result) -> dict[str, dict | None]:
+    """Un identifiant répété reste ambigu quel que soit l'ordre des verdicts."""
+    decisions: dict[str, dict | None] = {}
     raw_values = call_result.data.get("decisions")
     for raw in raw_values if isinstance(raw_values, list) else []:
         if isinstance(raw, dict) and (candidate_id := str(raw.get("candidate_id") or "")):
-            decisions[candidate_id] = raw
+            decisions[candidate_id] = None if candidate_id in decisions else raw
     return decisions
 
 
@@ -775,7 +776,10 @@ def _store_batch_decisions(
     for candidate, _, input_hash in selected:
         cid = _pair_key(candidate)
         try:
-            decision = _decision_from_batch_value(by_candidate_id[cid])
+            raw = by_candidate_id[cid]
+            if raw is None:
+                raise ValueError("candidate_id dupliqué")
+            decision = _decision_from_batch_value(raw)
         except KeyError:
             results[cid] = DedupAiDecision(
                 status=STATUS_ERROR,

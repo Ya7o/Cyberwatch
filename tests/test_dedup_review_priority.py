@@ -2,7 +2,7 @@
 
 import pytest
 
-from cyberwatch import dedup_ai, dedup_ai_validation, dedup_review, duplicate_audit, org_identity
+from cyberwatch import dedup, dedup_ai, dedup_ai_validation, dedup_review, duplicate_audit, org_identity
 from cyberwatch.duplicate_audit import DedupAuditCandidate
 
 
@@ -83,6 +83,23 @@ def test_un_verdict_same_reste_visible_tant_qu_il_est_exploitable(items):
     assert len(dedup_review.reconcile([row], corpus, {})) == 1
 
 
+def test_un_veto_valide_libere_la_file_et_la_place_du_candidat(items):
+    a, b, c = corpus = items(
+        ("A", "Zorglub", "2026-12-20"), ("B", "Zorglub Conseil", "2026-12-21"),
+        ("C", "Zorglub Conseil Plus", "2026-12-22"),
+    )
+    row = _row(a, b, status="VALIDATION_REJECTED", same_organisation="SAME")
+    key = row["pair_key"]
+    assert dedup_review.reconcile([row], corpus, {key: dedup_ai.DIFFERENT}) == []
+    deferred = []
+    (candidate,) = duplicate_audit.find_daily_llm_candidates(
+        [a], corpus, max_candidates_per_item=1, deferred=deferred,
+        mergeable_only=True, excluded_pairs={key},
+    )
+    assert candidate.right == c
+    assert not deferred
+
+
 def test_une_paire_trop_ancienne_ne_prend_ni_place_ni_appel(items):
     corpus = items(("CYBERATTAQUE_ORG", "Lyon", "2026-12-25"), ("FRENCHBREACHES", "Ville de Lyon", "2026-10-01"))
     frequency = duplicate_audit.organisation_word_frequency(corpus)
@@ -134,3 +151,63 @@ def test_la_meme_victime_reunionnaise_reste_rapprochable(make_item):
                        url="https://locale.test")
     assert duplicate_audit.mergeable(veille, presse)
     assert duplicate_audit.mergeable(academie, locale)
+
+
+@pytest.mark.parametrize("status", [dedup_ai.STATUS_OK, dedup_ai.STATUS_CACHE_HIT])
+def test_une_ressemblance_faible_ne_cree_pas_d_alias_durable(items, status):
+    corpus = items(
+        ("BONJOURLAFUITE", "Grand hôtel Abbatiale Bénobet", "2026-12-28"),
+        ("FRENCHBREACHES", "Hôtel Pashmina – Le Refuge", "2026-12-28"),
+        ("FRENCHBREACHES", "Hôtel LodgeIn", "2026-12-29"),
+        ("FRENCHBREACHES", "Hôtel Diva Opéra", "2026-12-29"),
+    )
+    a, b = corpus[:2]
+    candidate = _candidate(corpus, a, b)
+    assert candidate.signals.any_signal and not candidate.signals.identity_lead
+    assert not duplicate_audit.find_daily_llm_candidates(
+        [a], [b], mergeable_only=True,
+        word_frequency=duplicate_audit.organisation_word_frequency(corpus),
+    )
+    verdict = dedup_ai.DedupAiDecision(
+        status=status, same_organisation="SAME", same_incident="SAME", confidence=0.92,
+        evidence=f"{a.Organisation_Raw} et {b.Organisation_Raw} ont publié le même jour.",
+    )
+    assert dedup_ai.validate_ai_dedup_decision(candidate, verdict) is None
+    assert dedup_ai.validate_ai_incident_decision(candidate, verdict) is None
+
+
+@pytest.mark.parametrize("name,short,title", [
+    ("Fédération Française de la randonnée", "FFRandonnée", "Fédération française de la randonnée"),
+    ("Fédération Française de Motocyclisme", "FFMOTO", "Fédération Française de Motocyclisme"),
+    ("Vos Démarches Éco Energy", "VD2E", "Vos Démarches Éco Energy (VD2E)"),
+])
+def test_les_sigles_etayes_restent_rapprochables(items, name, short, title):
+    a, b = items(("A", name, "2026-10-10"), ("B", short, "2026-10-11"))
+    a.Title = title
+    (candidate,) = duplicate_audit.find_daily_llm_candidates([b], [a], mergeable_only=True)
+    assert candidate.signals.acronym_match
+    verdict = dedup_ai.DedupAiDecision(
+        status=dedup_ai.STATUS_OK, same_organisation="SAME", same_incident="SAME",
+        confidence=0.95, evidence=f"{name} et {short} publient la même notification.",
+    )
+    assert dedup_ai.validate_ai_dedup_decision(candidate, verdict)
+    assert dedup_ai.validate_ai_incident_decision(candidate, verdict)
+
+
+def test_les_filiales_d_une_enseigne_restent_distinctes_meme_avec_un_ancien_alias(items, monkeypatch):
+    fr, be, ch = corpus = items(
+        ("A", "IKEA France", "2026-12-18"), ("B", "IKEA Belgique", "2026-12-22"),
+        ("C", "IKEA Suisse", "2026-12-22"),
+    )
+    assert not duplicate_audit.find_daily_llm_candidates(corpus, corpus, mergeable_only=True)
+    verdict = dedup_ai.DedupAiDecision(
+        status=dedup_ai.STATUS_CACHE_HIT, same_organisation="SAME", same_incident="SAME",
+        confidence=0.97, evidence="IKEA France et IKEA Belgique citent le même prestataire.",
+    )
+    candidate = _candidate(corpus, fr, be)
+    assert dedup_ai.validate_ai_dedup_decision(candidate, verdict) is None
+    assert dedup_ai.validate_ai_incident_decision(candidate, verdict) is None
+    monkeypatch.setattr(org_identity, "ORGANISATION_IDENTITY_REGISTRY", {
+        fr.Organisation_Key: be.Organisation_Key, ch.Organisation_Key: be.Organisation_Key,
+    })
+    assert len(dedup.group_components(corpus, {_row(fr, be)["pair_key"]: "SAME"})) == 3

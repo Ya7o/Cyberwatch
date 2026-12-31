@@ -13,6 +13,7 @@ from cyberwatch.collectors.cyberattaque_org import (
     is_obvious_multi,
     organisation_from_cyberattaque_entry,
     organisation_from_title,
+    repair_existing_identities,
 )
 from cyberwatch.runner import entry_to_item
 
@@ -236,3 +237,22 @@ def test_un_reste_de_phrase_n_est_pas_un_nom(title, expected):
 ])
 def test_un_nom_legitime_n_est_jamais_raccourci(name):
     assert _strip_narrative(name) == name
+
+
+@pytest.mark.parametrize("title,expected", [
+    ("Suisse : la ville de Lausanne visée par une revendication de cyberattaque", "Ville de Lausanne"),
+    ("Suisse : l’enseigne LANDI confirme une fuite de données après une cyberattaque", "LANDI"),
+])
+def test_le_pays_en_tete_du_titre_ne_masque_pas_la_victime(make_item, title, expected):
+    assert organisation_from_title(title) == expected
+    item = make_item(source="CYBERATTAQUE_ORG", source_item_id="7061", org="Suisse", title=title)
+    original_id = item.Item_ID
+    repaired, count = repair_existing_identities([item], editorial_tails_only=True)
+    assert count == 1
+    assert repaired[0].Organisation_Raw == expected
+    assert repaired[0].Item_ID == original_id
+    assert repair_existing_identities(repaired, editorial_tails_only=True)[1] == 0
+
+
+def test_un_pays_sans_victime_n_est_pas_une_organisation():
+    assert organisation_from_title("Suisse : plusieurs incidents signalés") == ""

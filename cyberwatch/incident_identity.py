@@ -7,8 +7,9 @@ parce qu'elle se trie avant l'ancienne ancre.
 
 Lorsqu'une fusion réunit plusieurs incidents déjà connus, l'identifiant dont
 l'ancre a été collectée le plus tôt survit et les autres deviennent des
-redirections. Lorsqu'un incident est scindé, seule la composante qui contient
-son ancre historique conserve l'ancien identifiant.
+redirections. Lorsqu'un incident est scindé, chaque identifiant suit la
+composante de son ancre. Une composante sans identifiant actif récupère
+son plus ancien identifiant redirigé, s'il existe.
 
 Le registre suit le corpus publié courant : une ancre qui n'existe plus dans
 ITEMS est retirée avant attribution. Si une ancienne redirection pointait vers
@@ -128,27 +129,23 @@ def assign_incident_ids(
         if incident and incident not in records:
             records[incident] = dict(row)
 
-    active_by_anchor: dict[str, dict[str, str]] = {}
+    by_anchor: dict[str, list[dict[str, str]]] = defaultdict(list)
     for row in records.values():
-        if row["Anchor_Item_ID"] and not row["Redirect_To"]:
-            active_by_anchor[row["Anchor_Item_ID"]] = row
+        by_anchor[row["Anchor_Item_ID"]].append(row)
 
     occupied = set(records)
     assigned: list[str] = []
     for component in components:
         member_ids = {item.Item_ID for item in component if item.Item_ID}
-        inherited = [
-            active_by_anchor[item_id]
-            for item_id in sorted(member_ids)
-            if item_id in active_by_anchor
-        ]
+        inherited = [row for item_id in member_ids for row in by_anchor.get(item_id, ())]
         if inherited:
-            survivor = min(inherited, key=lambda row: _survivor_key(row, items_by_id))
+            # Après une scission, les anciennes redirections suivent leur
+            # propre ancre. En l'absence d'ID actif, réactiver l'ID historique.
+            active = [row for row in inherited if not row["Redirect_To"]]
+            survivor = min(active or inherited, key=lambda row: _survivor_key(row, items_by_id))
             chosen = survivor["Incident_ID"]
             for row in inherited:
-                if row["Incident_ID"] != chosen:
-                    row["Redirect_To"] = chosen
-                    active_by_anchor.pop(row["Anchor_Item_ID"], None)
+                row["Redirect_To"] = "" if row is survivor else chosen
         else:
             ordered = sort_items(component)
             anchor = ordered[0]
@@ -161,18 +158,8 @@ def assign_incident_ids(
                 "Redirect_To": "",
             }
             records[chosen] = record
-            active_by_anchor[anchor.Item_ID] = record
             occupied.add(chosen)
         assigned.append(chosen)
-
-    for row in records.values():
-        target = row["Redirect_To"]
-        seen = {row["Incident_ID"]}
-        while target in records and target not in seen and records[target]["Redirect_To"]:
-            seen.add(target)
-            target = records[target]["Redirect_To"]
-        if target not in seen:
-            row["Redirect_To"] = target
 
     return assigned, sorted(records.values(), key=lambda row: row["Incident_ID"])
 

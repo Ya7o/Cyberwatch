@@ -51,16 +51,19 @@ _EXPLICIT_VICTIM_RE = re.compile(
 
 def explicit_frenchbreaches_victim(text: str) -> str:
     """Return the victim explicitly bound to the incident in the article lead."""
+    # Les rappels en fin d'article peuvent nommer une autre victime (Omega
+    # dans l'article Rolex). Seuls l'en-tête et le chapeau font autorité ici.
+    lead = (text or "")[:700]
     # La fiche distingue la victime du prestataire attaqué dans le récit.
     fields = re.search(
         r"^Organisation[ \t]*:[ \t]*([^\n]{2,100})\nPrestataire[ \t]*:[ \t]*([^\n]+)",
-        (text or "")[:700], re.I | re.M,
+        lead, re.I | re.M,
     )
     if fields:
         victim, provider = (value.strip() for value in fields.groups())
         if victim and provider and victim != provider and not non_victim_object(victim):
             return victim
-    match = _EXPLICIT_VICTIM_RE.search(text or "")
+    match = _EXPLICIT_VICTIM_RE.search(lead)
     if not match:
         return ""
     victim = strip_html(match.group("victim")).strip(" .:;–—-")

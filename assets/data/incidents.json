@@ -880,40 +880,6 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-29",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-381959D70DC7",
-  "location": "France métropolitaine",
-  "org": "Hôtel LodgeIn",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/hotel-lodge-in-paris-13-fuite-donnees-experience-crm-my8q29tedfy1rwc2vil",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/hotel-lodge-in-paris-13-fuite-donnees-experience-crm-my8q29tedfy1rwc2vil"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Hôtel LodgeIn (via Experience CRM)",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-29",
   "high_sensitivity_data_exposed": false,
@@ -985,8 +951,8 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-29",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-F255D51D677E",
-  "location": "France métropolitaine",
+  "id": "INC-252B582CAA3F",
+  "location": "Inconnu",
   "org": "LANDI",
   "organisation_links": [],
   "personal_data_exposed": true,
@@ -1000,18 +966,24 @@
   },
   "source_links": [
    {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/suisse-lenseigne-landi-confirme-une-fuite-de-donnees-apres-une-cyberattaque/"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/landi-suisse-cyberattaque-piratage-fuite-donnees-clients-my8gytm37q4acibb9oh"
    }
   ],
   "sources": [
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "LANDI confirme un accès non autorisé à des informations personnelles de sa boutique en ligne.",
-  "threat": "Intrusion",
+  "summary": "LANDI confirme l’accès non autorisé aux adresses email de clients de sa boutique en ligne.",
+  "threat": "Fuite de données",
   "threat_status": {
-   "status": "confirmed"
+   "status": "reported"
   }
  },
  {
@@ -1277,37 +1249,6 @@
   ],
   "summary": "Sodiparc (Citalis)",
   "threat": "Ransomware",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-29",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-252B582CAA3F",
-  "location": "Inconnu",
-  "org": "Suisse",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/suisse-lenseigne-landi-confirme-une-fuite-de-donnees-apres-une-cyberattaque/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "LANDI confirme l’accès non autorisé aux adresses email de clients de sa boutique en ligne.",
-  "threat": "Fuite de données",
   "threat_status": {
    "status": "reported"
   }
@@ -1618,11 +1559,6 @@
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/grand-hotel-abbatiale-benodet-cyberattaque-fuite-donnees-my79y4coevs9se9hz1k"
-   },
-   {
-    "label": "BonjourLaFuite",
-    "source": "BONJOURLAFUITE",
-    "url": "https://bonjourlafuite.eu.org/img/hotel-pashmina.png"
    }
   ],
   "sources": [
@@ -1754,9 +1690,49 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-28",
   "high_sensitivity_data_exposed": false,
+  "id": "INC-7D8CA271B0AF",
+  "location": "France métropolitaine",
+  "org": "Hôtel LodgeIn",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/hotel-lodge-in-paris-13-fuite-donnees-experience-crm-my8q29tedfy1rwc2vil",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/lodgein.png"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/hotel-lodge-in-paris-13-fuite-donnees-experience-crm-my8q29tedfy1rwc2vil"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Hôtel LodgeIn (via Experience CRM)",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-28",
+  "high_sensitivity_data_exposed": false,
   "id": "INC-2E6C9ACA4856",
   "location": "France métropolitaine",
-  "org": "Hôtel Pashmina – Le Refuge",
+  "org": "Hôtel Pashmina",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
@@ -1769,12 +1745,18 @@
   },
   "source_links": [
    {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/hotel-pashmina.png"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/hotel-pashmina-val-thorens-cyberattaque-fuite-donnees-my79z5itsft7smuh4eo"
    }
   ],
   "sources": [
+   "BONJOURLAFUITE",
    "FRENCHBREACHES"
   ],
   "summary": "L’Hôtel Pashmina – Le Refuge confirme une fuite de données personnelles après un incident informatique chez un prestataire.",
@@ -1863,19 +1845,24 @@
   "date": "2026-12-28",
   "high_sensitivity_data_exposed": false,
   "id": "INC-2F9D0E538C6A",
-  "location": "France métropolitaine",
+  "location": "Inconnu",
   "org": "La ville de Lausanne",
   "organisation_links": [],
-  "personal_data_exposed": false,
+  "personal_data_exposed": true,
   "sector": "Administration / Collectivité",
   "sector_status": {
    "confidence": 0.8,
-   "evidence": "La ville de Lausanne",
-   "evidence_url": "https://frenchbreaches.com/alertes/lausanne-cyberattaque-piratage-services-municipaux-my7iec0x2pi3bsknn7r",
+   "evidence": "Ville de Lausanne",
+   "evidence_url": "https://www.cyberattaque.org/suisse-la-ville-de-lausanne-visee-par-une-revendication-de-cyberattaque/",
    "reason": "ORGANISATION_NAME_RULE",
    "status": "inferred"
   },
   "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/suisse-la-ville-de-lausanne-visee-par-une-revendication-de-cyberattaque/"
+   },
    {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
@@ -1883,9 +1870,10 @@
    }
   ],
   "sources": [
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "La ville de Lausanne confirme une cyberattaque ayant rendu plusieurs services municipaux indisponibles.",
+  "summary": "Le site de l’administration communale de Lausanne et les consignes à vélos Velobox sont hors service.",
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
@@ -1954,37 +1942,6 @@
    "BONJOURLAFUITE"
   ],
   "summary": "BonjourLaFuite signale une fuite de données concernant Les Jours.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-28",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-7D8CA271B0AF",
-  "location": "France métropolitaine",
-  "org": "LodgeIn",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "BonjourLaFuite",
-    "source": "BONJOURLAFUITE",
-    "url": "https://bonjourlafuite.eu.org/img/lodgein.png"
-   }
-  ],
-  "sources": [
-   "BONJOURLAFUITE"
-  ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant LodgeIn.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -2068,37 +2025,6 @@
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-28",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-5A107DDB3611",
-  "location": "Inconnu",
-  "org": "Suisse",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Inconnu",
-  "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
-  },
-  "source_links": [
-   {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/suisse-la-ville-de-lausanne-visee-par-une-revendication-de-cyberattaque/"
-   }
-  ],
-  "sources": [
-   "CYBERATTAQUE_ORG"
-  ],
-  "summary": "Le site de l’administration communale de Lausanne et les consignes à vélos Velobox sont hors service.",
-  "threat": "Intrusion",
-  "threat_status": {
-   "status": "reported"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-28",
   "high_sensitivity_data_exposed": true,
   "id": "INC-483EE4D8E582",
   "location": "France métropolitaine",
@@ -2167,42 +2093,6 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-27",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-3AFE7B527AE6",
-  "location": "France métropolitaine",
-  "org": "Darrois Villey Maillot Brochier",
-  "organisation_links": [
-   "https://darrois.com"
-  ],
-  "personal_data_exposed": false,
-  "sector": "Services aux entreprises",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Professional Services",
-   "evidence_url": "http://om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion/r/5ZqVBUTk0DJLJJMFJdc72SKkHHJRUqesnHMnOSZRP7CSL49HlZiXWjagTVmypO4iyxinwaWKWirxCPZGejLyjBiRG9TRFo0",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion",
-    "source": "RANSOMWARE_LIVE",
-    "url": "http://om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion/r/5ZqVBUTk0DJLJJMFJdc72SKkHHJRUqesnHMnOSZRP7CSL49HlZiXWjagTVmypO4iyxinwaWKWirxCPZGejLyjBiRG9TRFo0"
-   }
-  ],
-  "sources": [
-   "RANSOMWARE_LIVE"
-  ],
-  "summary": "",
-  "threat": "Ransomware",
-  "threat_status": {
-   "status": "claimed"
   }
  },
  {
@@ -4105,31 +3995,37 @@
   "high_sensitivity_data_exposed": false,
   "id": "INC-4D7E34721255",
   "location": "France métropolitaine",
-  "org": "Darrois Villey Maillot Brochie",
-  "organisation_links": [],
+  "org": "Darrois Villey Maillot Brochier",
+  "organisation_links": [
+   "https://darrois.com"
+  ],
   "personal_data_exposed": false,
-  "sector": "Commerce / Distribution",
+  "sector": "Inconnu",
   "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/darrois-cabinet-avocats-cyberattaque-piratage-documents-confidentiels-my1u511sdvd8qem64up",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
+   "evidence": "Commerce / Distribution | Services aux entreprises",
+   "reason": "SOURCE_SECTOR_CONFLICT",
+   "status": "unknown"
   },
   "source_links": [
    {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/darrois-cabinet-avocats-cyberattaque-piratage-documents-confidentiels-my1u511sdvd8qem64up"
+   },
+   {
+    "label": "om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion",
+    "source": "RANSOMWARE_LIVE",
+    "url": "http://om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion/r/5ZqVBUTk0DJLJJMFJdc72SKkHHJRUqesnHMnOSZRP7CSL49HlZiXWjagTVmypO4iyxinwaWKWirxCPZGejLyjBiRG9TRFo0"
    }
   ],
   "sources": [
-   "FRENCHBREACHES"
+   "FRENCHBREACHES",
+   "RANSOMWARE_LIVE"
   ],
   "summary": "Le groupe Anubis revendique le vol de 991 Go de données du cabinet Darrois Villey Maillot Brochier.",
-  "threat": "Fuite de données",
+  "threat": "Ransomware",
   "threat_status": {
-   "status": "unknown"
+   "status": "claimed"
   }
  },
  {
@@ -5046,46 +4942,6 @@
   ],
   "summary": "Gübelin confirme une cyberattaque ayant potentiellement compromis des données personnelles de clients.",
   "threat": "Intrusion",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-23",
-  "high_sensitivity_data_exposed": false,
-  "id": "INC-4E02DCEE8F88",
-  "location": "France métropolitaine",
-  "org": "IKEA France",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/ikea-france-piratage-fuite-donnees-clients-my0bw8eawjs0hiab6i",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "BonjourLaFuite",
-    "source": "BONJOURLAFUITE",
-    "url": "https://bonjourlafuite.eu.org/img/ikea.png"
-   },
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/ikea-france-piratage-fuite-donnees-clients-my0bw8eawjs0hiab6i"
-   }
-  ],
-  "sources": [
-   "BONJOURLAFUITE",
-   "FRENCHBREACHES"
-  ],
-  "summary": "Des données de clients français d’IKEA ont été potentiellement compromises lors d’un incident chez son prestataire Yotpo.",
-  "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
   }
@@ -6080,8 +5936,42 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-22",
   "high_sensitivity_data_exposed": false,
+  "id": "INC-A9F54AF56220",
+  "location": "Inconnu",
+  "org": "IKEA Belgique",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/ikea-belgique-cyberattaque-fuite-donnees-935000-clients-yotpo-mxyqhkhdqf31fivt2x",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/ikea-belgique-cyberattaque-fuite-donnees-935000-clients-yotpo-mxyqhkhdqf31fivt2x"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Les données personnelles de clients belges d’IKEA ont été dérobées lors d’une cyberattaque visant son prestataire Yotpo.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-22",
+  "high_sensitivity_data_exposed": false,
   "id": "INC-DB314F6AFBE5",
-  "location": "France métropolitaine",
+  "location": "Inconnu",
   "org": "IKEA Suisse",
   "organisation_links": [],
   "personal_data_exposed": false,
@@ -6090,7 +5980,7 @@
    "confidence": 0.7,
    "evidence": "IKEA France : Fondé en Suède en 1943, IKEA est l’un des plus grands distributeurs de meubles et d’équipements pour la maison au monde.",
    "evidence_url": "https://www.cyberattaque.org/ikea-une-cyberattaque-mondiale-menace-les-donnees-de-ses-clients/",
-   "reason": "SAME_ORGANISATION",
+   "reason": "SAME_BRAND_OTHER_COUNTRY",
    "status": "inferred"
   },
   "source_links": [
@@ -8727,40 +8617,6 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-19",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-CCD0EF5A4454",
-  "location": "France métropolitaine",
-  "org": "Omega",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Commerce / Distribution",
-  "sector_status": {
-   "confidence": 0.7,
-   "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/rolex-mxuee6owgxjj0jyro1v",
-   "reason": "SOURCE_SECTOR_RAW",
-   "status": "reported"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/rolex-mxuee6owgxjj0jyro1v"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "Rolex confirme l’extraction de données personnelles de clients après une intrusion dans ses systèmes informatiques.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "confirmed"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-19",
-  "high_sensitivity_data_exposed": false,
   "id": "INC-861CE9B00510",
   "location": "France métropolitaine",
   "org": "Patagonia",
@@ -8884,15 +8740,21 @@
   },
   "source_links": [
    {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/rolex-mxuee6owgxjj0jyro1v"
+   },
+   {
     "label": "welovewatches.fr",
     "source": "BONJOURLAFUITE",
     "url": "https://www.welovewatches.fr/rolex-france-alerte-ses-contacts-apres-un-vol-de-donnees-personnelles.html"
    }
   ],
   "sources": [
-   "BONJOURLAFUITE"
+   "BONJOURLAFUITE",
+   "FRENCHBREACHES"
   ],
-  "summary": "BonjourLaFuite signale une fuite de données concernant Rolex.",
+  "summary": "Rolex confirme l’extraction de données personnelles de clients après une intrusion dans ses systèmes informatiques.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -9609,18 +9471,23 @@
   "high_sensitivity_data_exposed": false,
   "id": "INC-3ED22E5F6EA9",
   "location": "France métropolitaine",
-  "org": "IKEA Belgique",
+  "org": "IKEA France",
   "organisation_links": [],
   "personal_data_exposed": true,
   "sector": "Commerce / Distribution",
   "sector_status": {
    "confidence": 0.7,
    "evidence": "Commerce",
-   "evidence_url": "https://frenchbreaches.com/alertes/ikea-belgique-cyberattaque-fuite-donnees-935000-clients-yotpo-mxyqhkhdqf31fivt2x",
+   "evidence_url": "https://frenchbreaches.com/alertes/ikea-france-piratage-fuite-donnees-clients-my0bw8eawjs0hiab6i",
    "reason": "SOURCE_SECTOR_RAW",
    "status": "reported"
   },
   "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/ikea.png"
+   },
    {
     "label": "Cyberattaque.org",
     "source": "CYBERATTAQUE_ORG",
@@ -9629,10 +9496,11 @@
    {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/ikea-belgique-cyberattaque-fuite-donnees-935000-clients-yotpo-mxyqhkhdqf31fivt2x"
+    "url": "https://frenchbreaches.com/alertes/ikea-france-piratage-fuite-donnees-clients-my0bw8eawjs0hiab6i"
    }
   ],
   "sources": [
+   "BONJOURLAFUITE",
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
@@ -20490,10 +20358,10 @@
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
+  "credentials_or_secrets_exposed": true,
   "date": "2026-11-30",
   "high_sensitivity_data_exposed": true,
-  "id": "INC-D43381176D9D",
+  "id": "INC-C9555CC45431",
   "location": "France métropolitaine",
   "org": "Entoria",
   "organisation_links": [],
@@ -20501,9 +20369,12 @@
   "sector": "Finance / Assurance",
   "sector_status": {
    "confidence": 0.7,
+   "discarded_source_labels": [
+    "Santé"
+   ],
    "evidence": "Finance",
    "evidence_url": "https://frenchbreaches.com/alertes/entoria-monsiteassur-mx2jcr5p46n2djyvzks",
-   "reason": "SOURCE_SECTOR_RAW",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
    "status": "reported"
   },
   "source_links": [
@@ -20655,40 +20526,6 @@
    "FRENCHBREACHES"
   ],
   "summary": "MaCompta.fr, éditeur de logiciels de comptabilité, confirme une cyberattaque détectée le 30 novembre 2026 et une revendication de vol de 25 Go de données.",
-  "threat": "Fuite de données",
-  "threat_status": {
-   "status": "unknown"
-  }
- },
- {
-  "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
-  "date": "2026-11-30",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-C9555CC45431",
-  "location": "France métropolitaine",
-  "org": "MonSiteAssuré",
-  "organisation_links": [],
-  "personal_data_exposed": true,
-  "sector": "Santé",
-  "sector_status": {
-   "confidence": 0.8,
-   "evidence": "MonSiteAssuré est présentée comme une plateforme d'assurance en ligne gérée par Entoria, permettant aux assurés d'accéder à des services liés à leurs garanties de santé et de prévoyance. [étiquette source écartée : Finance]",
-   "evidence_url": "https://frenchbreaches.com/alertes/monsiteassur-entoria-mx2jcr5p46n2djyvzks",
-   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
-   "status": "inferred"
-  },
-  "source_links": [
-   {
-    "label": "FrenchBreaches",
-    "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/monsiteassur-entoria-mx2jcr5p46n2djyvzks"
-   }
-  ],
-  "sources": [
-   "FRENCHBREACHES"
-  ],
-  "summary": "MonSiteAssuré (Entoria)",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -44057,7 +43894,7 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-09-16",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-F34197834D47",
+  "id": "INC-ACE6519ACD2B",
   "location": "France métropolitaine",
   "org": "AFPA",
   "organisation_links": [],
@@ -44066,7 +43903,7 @@
   "sector_status": {
    "confidence": 0.8,
    "evidence": "AFPA",
-   "evidence_url": "https://frenchbreaches.com/alertes/afpa-mu3sfxoqeownzuda0zt",
+   "evidence_url": "https://frenchbreaches.com/alertes/afpa-mu4jbja3w3es4t7j0a8",
    "reason": "ORGANISATION_NAME_RULE",
    "status": "inferred"
   },
@@ -44074,13 +43911,13 @@
    {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/afpa-mu3sfxoqeownzuda0zt"
+    "url": "https://frenchbreaches.com/alertes/afpa-mu4jbja3w3es4t7j0a8"
    }
   ],
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Un pirate revendique mettre en vente une base associée au domaine afpa.fr contenant 971 420 enregistrements.",
+  "summary": "Un pirate affirme vendre une base de données attribuée à l'AFPA contenant 1 732 811 personnes et des informations couvrant 2006-2026.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "reported"
@@ -44321,7 +44158,7 @@
    {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/afpa-mu4jbja3w3es4t7j0a8"
+    "url": "https://frenchbreaches.com/alertes/afpa-mu3sfxoqeownzuda0zt"
    }
   ],
   "sources": [

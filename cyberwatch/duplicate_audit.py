@@ -16,11 +16,11 @@ from difflib import SequenceMatcher
 import json
 import re
 
-from . import config
+from . import config, incident_dedup
 from .dedup import MERGE, NO_DECISION, PREFERRED_ENRICHMENT_SOURCE, decide_merge
 from .model import Item
 from .normalize import date_or_empty, organisation_acronym, organisation_key, searchable
-from .org_identity import effective_organisation_key
+from .org_identity import different_branches, effective_organisation_key
 
 
 DUPLICATE_CANDIDATE_NAME_CONTAINMENT = "DUPLICATE_CANDIDATE_NAME_CONTAINMENT"
@@ -380,7 +380,8 @@ def _add_pair_audit_candidates(
                 continue
 
             decision = decide_merge(left, right)
-            if decision.action == NO_DECISION and _effective_key(left) != _effective_key(right):
+            if (company_ids and decision.action == NO_DECISION
+                    and _effective_key(left) != _effective_key(right)):
                 left_company = _company_id(left, company_ids)
                 right_company = _company_id(right, company_ids)
                 if left_company and left_company == right_company:
@@ -536,6 +537,23 @@ def _shares_distinctive_word(
     )
 
 
+def _abbreviated_name(short: str, long_key: str, title: str, initials: str) -> bool:
+    """Sigle explicite ou initiales suivies du début du dernier mot."""
+    # « Vos Démarches Éco Energy (VD2E) » précise le sigle dans le titre.
+    if 3 <= len(short) <= 10 and "(" in title:
+        name, _, rest = title.partition("(")
+        acronym, closing, _ = rest.partition(")")
+        if (closing and acronym.isupper() and acronym.strip().casefold() == short
+                and organisation_key(name) == long_key):
+            return True
+    # « Fédération Française de la randonnée » donne « FFRandonnée »,
+    # « Fédération Française de Motocyclisme » donne « FFMOTO ».
+    last = long_key.rsplit(" ", 1)[-1]
+    prefix = initials[:-1]
+    return (len(prefix) >= 2 and len(short) >= len(prefix) + 4
+            and (prefix + last).startswith(short))
+
+
 def compute_candidate_signals(
     left: Item,
     right: Item,
@@ -575,6 +593,8 @@ def compute_candidate_signals(
         or right_compact == left_acronym
         or (3 <= len(right_acronym) <= 10 and right_acronym in left_tokens)
         or (3 <= len(left_acronym) <= 10 and left_acronym in right_tokens)
+        or _abbreviated_name(left_compact, right_key, right.Title, right_acronym)
+        or _abbreviated_name(right_compact, left_key, left.Title, left_acronym)
     )
 
     left_company = company_ids.get(left.Organisation_Key, "") or company_ids.get(left_key, "")
@@ -677,9 +697,16 @@ def local_share_of_national(left: Item, right: Item) -> bool:
     )
 
 
+def distinct_scopes(left: Item, right: Item) -> bool:
+    """Les volets territoriaux d'un même événement restent des fiches distinctes."""
+    return local_share_of_national(left, right) or different_branches(
+        left.Organisation_Key, right.Organisation_Key,
+    )
+
+
 def mergeable(left: Item, right: Item) -> bool:
     """Vrai si un verdict SAME peut et doit réunir ces deux observations."""
-    return mergeable_in_time(left, right) and not local_share_of_national(left, right)
+    return mergeable_in_time(left, right) and not distinct_scopes(left, right)
 
 
 def worth_waiting(left: Item, right: Item, signals: CandidateSignals | None) -> bool:
@@ -704,6 +731,7 @@ def find_daily_llm_candidates(
     deferred: list[DedupAuditCandidate] | None = None,
     word_frequency: Mapping[str, int] | None = None,
     mergeable_only: bool = False,
+    excluded_pairs: set[str] | None = None,
 ) -> list[DedupAuditCandidate]:
     """Périmètre quotidien restreint (§Lot 2) : nouveaux/rafraîchis × historique.
 
@@ -713,8 +741,8 @@ def find_daily_llm_candidates(
     le petit ensemble d'items nouveaux ou rafraîchis dans la fenêtre MAJ contre
     le corpus existant (et entre eux). Le classement est déterministe et borné
     à ``max_candidates_per_item`` candidats par nouvel item. Avec
-    ``mergeable_only``, une paire trop éloignée dans le temps, ou formée d'un
-    incident national et de sa part locale, est écartée avant ce classement : elle n'occupe ni une place du top-K, ni la capacité du LLM.
+    ``mergeable_only``, on écarte avant le classement les paires hors fenêtre,
+    les périmètres territoriaux distincts et les noms sans piste d'identité.
     """
     company_ids = company_ids or {}
     victim_websites = victim_websites or {}
@@ -722,6 +750,8 @@ def find_daily_llm_candidates(
     scope_ids = {item.Item_ID for item in new_or_updated_items if item.Item_ID}
     corpus = {item.Item_ID: item for item in historical_items if item.Item_ID}
     corpus.update({item.Item_ID: item for item in new_or_updated_items if item.Item_ID})
+    if word_frequency is None:
+        word_frequency = organisation_word_frequency(corpus.values())
 
     scope_ordered = sorted(
         (item for item in new_or_updated_items if item.Item_ID),
@@ -742,6 +772,8 @@ def find_daily_llm_candidates(
             pair_key = tuple(sorted((scope_item.Item_ID, other_id)))
             if pair_key in seen_pairs:
                 continue
+            if excluded_pairs and incident_dedup.pair_key(*pair_key) in excluded_pairs:
+                continue
             left, right = _ordered_pair(scope_item, other)
             if mergeable_only and not mergeable(left, right):
                 continue
@@ -754,7 +786,7 @@ def find_daily_llm_candidates(
                 left, right, company_ids=company_ids, victim_websites=victim_websites,
                 facts_by_item=facts_by_item, word_frequency=word_frequency,
             )
-            if not signals.any_signal:
+            if not signals.any_signal or (mergeable_only and not signals.identity_lead):
                 continue
             days = _days_apart(left, right)
             if (deterministic.reason_code == "INCIDENT_KEEP_TIME_GAP"
