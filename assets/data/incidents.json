@@ -1,19 +1,19 @@
 [
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": false,
-  "date": "2026-12-31",
-  "high_sensitivity_data_exposed": true,
-  "id": "INC-040D12326ACB",
+  "credentials_or_secrets_exposed": true,
+  "date": "2027-01-01",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-9330815D5820",
   "location": "France métropolitaine",
-  "org": "Alptis Assurances",
+  "org": "Atrium Gestion",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Santé",
+  "sector": "Construction / BTP",
   "sector_status": {
    "confidence": 0.8,
-   "evidence": "Alptis Assurances est un courtier grossiste français spécialisé notamment dans la complémentaire santé, la prévoyance et l’assurance emprunteur [étiquette source écartée : Finance]",
-   "evidence_url": "https://frenchbreaches.com/alertes/alptis-cyberattaque-donnees-sante-bancaires-mybntx1w3qcywr5l",
+   "evidence": "Atrium Gestion, spécialiste de la gestion immobilière et des copropriétés, informe à son tour ses clients d'un vol de données.… [étiquette source écartée : Commerce]",
+   "evidence_url": "https://frenchbreaches.com/alertes/atrium-gestion-neoteem-lojii-vol-adresses-email-myd0w46z73uzr8rbarf",
    "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
    "status": "inferred"
   },
@@ -21,14 +21,558 @@
    {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
-    "url": "https://frenchbreaches.com/alertes/alptis-cyberattaque-donnees-sante-bancaires-mybntx1w3qcywr5l"
+    "url": "https://frenchbreaches.com/alertes/atrium-gestion-neoteem-lojii-vol-adresses-email-myd0w46z73uzr8rbarf"
    }
   ],
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Alptis Assurances confirme une fuite de données après une intrusion informatique.",
+  "summary": "Neoteem a extrait des adresses e-mail associées aux comptes de l’extranet d’Atrium Gestion.",
   "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2027-01-01",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-29983E132550",
+  "location": "France métropolitaine",
+  "org": "CEVA Logistics",
+  "organisation_links": [
+   "https://cevalogistics.com"
+  ],
+  "personal_data_exposed": true,
+  "sector": "Transport / Logistique",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Transportation",
+   "evidence_url": "http://5i66o7lcfuwxus66qz2vsxuovf33qym3gds65iu75cjyzstz7uqj5rqd.onion",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/ceva-logistics-75-millions-denregistrements-revendiques-chez-une-filiale-de-cma-cgm/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/ceva-logistics-piratage-colis-prive-livraison-donnees-mycvgh4asnmf1io4s6b"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES",
+   "RANSOMWARE_LIVE"
+  ],
+  "summary": "BlackLedger revendique le vol de données chez CEVA Logistics.",
+  "threat": "Ransomware",
+  "threat_status": {
+   "status": "claimed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2027-01-01",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-D37611C8A1B9",
+  "location": "Inconnu",
+  "org": "Clementine.fr",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Services aux entreprises",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Fondé en 2012 près de Nancy, Clementine.fr est un cabinet d’expertise comptable en ligne qui revendique plus de 20 000 entreprises accompagnées.",
+   "evidence_url": "https://www.cyberattaque.org/clementine-fr-une-possible-cyberattaque-inquiete-les-clients-du-cabinet-comptable/",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/clementine-fr-une-possible-cyberattaque-inquiete-les-clients-du-cabinet-comptable/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Aucune cyberattaque contre Clementine.fr n’est officiellement confirmée.",
+  "threat": "Phishing / fraude",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2027-01-01",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-1EADB64C03C9",
+  "location": "France métropolitaine",
+  "org": "Goudwisselkantoor",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Finance / Assurance",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Goudwisselkantoor, une enseigne spécialisée dans l'achat et la vente de métaux précieux, confirme une importante fuite de données personnelles concernant plusieurs dizaines de milliers de clients. [étiquette source écartée : Commerce]",
+   "evidence_url": "https://frenchbreaches.com/alertes/goudwisselkantoor-piratage-acheteurs-or-adresses-cambriolage-myc8d8ds6x3oo0mc2dl",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/goudwisselkantoor-piratage-acheteurs-or-adresses-cambriolage-myc8d8ds6x3oo0mc2dl"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Les données de plusieurs dizaines de milliers de clients de Goudwisselkantoor ont été consultées sans autorisation.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2027-01-01",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-D6666A2A12F4",
+  "location": "France métropolitaine",
+  "org": "IMT Nord Europe",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Éducation / Formation",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "de l'école d'ingénieurs IMT Nord Europe",
+   "evidence_url": "https://frenchbreaches.com/alertes/imt-nord-europe-alumni-donnees-personnelles-prestataire-cnil-myd0x65w79793ol2tqd",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/imt-nord-europe-alumni-donnees-personnelles-prestataire-cnil-myd0x65w79793ol2tqd"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Un accès non autorisé à l’outil du prestataire d’IMT Nord Europe Alumni est confirmé ; le vol des données reste à établir.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2027-01-01",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-6138A82D5005",
+  "location": "France métropolitaine",
+  "org": "JCDecaux",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "evidence": "Culture / Médias / Loisirs | Services aux entreprises",
+   "reason": "SOURCE_SECTOR_CONFLICT",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/jcdecaux-touche-par-une-cyberattaque-cinq-societes-du-groupe-concernees/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/jcdecaux-cyberattaque-fuite-donnees-basware-mycvd89n0aoacojm3xx"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des informations commerciales de JCDecaux ont été exfiltrées lors d’un incident chez son prestataire Basware.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2027-01-01",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-D1D9D3F919D1",
+  "location": "Inconnu",
+  "org": "Kumulus Vape",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "{\"description\":\"une société française de distribution de matériel et consommables pour cigarette électronique\",\"name\":\"Kumulus Vape\",\"site\":\"fr.wikipedia.org\",\"source\":\"encyclopedie\"}",
+   "evidence_url": "https://fr.wikipedia.org/wiki/Kumulus_Vape",
+   "reason": "SEMANTIC_ACTIVITY_MATCH",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/kumulus-vape-victime-dune-cyberattaque-apres-lexploitation-de-deux-failles-prestashop/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Des données personnelles de clients et des historiques de commandes ont été téléchargés lors d’une cyberattaque contre Kumulus Vape.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2027-01-01",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-086C16E0023B",
+  "location": "France métropolitaine",
+  "org": "Skello",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Skello, le logiciel français de gestion des plannings et des ressources humaines, confirme un accès non autorisé à des données personnelles.",
+   "evidence_url": "https://frenchbreaches.com/alertes/skello-piratage-iban-securite-sociale-donnees-rh-myd0uw02c8bshtzr7h",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/skello-piratage-iban-securite-sociale-donnees-rh-myd0uw02c8bshtzr7h"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Skello confirme un accès non autorisé à des données personnelles.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2027-01-01",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-AB7C73D8BA7F",
+  "location": "France métropolitaine",
+  "org": "Up Kalidea",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/up-kalidea-piratage-billetterie-cse-tickandshop-mybw48fwmam9kswey0l",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/up-kalidea-piratage-billetterie-cse-tickandshop-mybw48fwmam9kswey0l"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des données personnelles d’utilisateurs de la billetterie Kalidea ont fait l’objet d’un accès non autorisé chez Tick&Shop.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2027-01-01",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-2082044C1117",
+  "location": "France métropolitaine",
+  "org": "École de Navigation Française",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Éducation / Formation",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "École de Navigation Française",
+   "evidence_url": "https://frenchbreaches.com/alertes/permis-bateau-enf-paris-naviforma-fuite-donnees-myd0bxvku9rq6eihmyh",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/permis-bateau-enf-paris-naviforma-fuite-donnees-myd0bxvku9rq6eihmyh"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-31",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-040D12326ACB",
+  "location": "France métropolitaine",
+  "org": "Alptis",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Santé",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Fondé en 1976 et basé à Lyon, Alptis est un courtier grossiste spécialisé dans la complémentaire santé, la prévoyance et l’assurance emprunteur.",
+   "evidence_url": "https://www.cyberattaque.org/alptis-des-donnees-de-sante-et-bancaires-derobees-apres-une-cyberattaque/",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/alptis-des-donnees-de-sante-et-bancaires-derobees-apres-une-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/alptis-cyberattaque-donnees-sante-bancaires-mybntx1w3qcywr5l"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Une intrusion chez Alptis a entraîné le vol de données sensibles concernant des assurés et des membres de leur famille.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-31",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-69751AD4AB4B",
+  "location": "France métropolitaine",
+  "org": "ANTS",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "next.ink",
+    "source": "BONJOURLAFUITE",
+    "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-31",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-3801832885A6",
+  "location": "France métropolitaine",
+  "org": "Argen-Co",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Services aux entreprises",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Argen-Co est une coopérative financière belge qui permet à des particuliers d'investir notamment dans le groupe bancaire et d'assurances Argenta. [étiquette source écartée : Finance]",
+   "evidence_url": "https://frenchbreaches.com/alertes/argen-co-des-cartes-d-identite-et-des-iban-exposes-en-ligne-myc5avzw1epp8dbt2o",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/argen-co-des-cartes-d-identite-et-des-iban-exposes-en-ligne-myc5avzw1epp8dbt2o"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Une erreur de configuration a rendu accessibles des dossiers de coopérateurs d’Argen-Co.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-31",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-4756D5A9AF45",
+  "location": "France métropolitaine",
+  "org": "Banque Populaire",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Finance / Assurance",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Finance",
+   "evidence_url": "https://frenchbreaches.com/alertes/banque-populaire-iban-ipaidthat-facturation-electronique-myd06jd7c7e9bjgz8m",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/banque-populaire-iban-ipaidthat-facturation-electronique-myd06jd7c7e9bjgz8m"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "La Banque Populaire signale une exposition potentielle de données de clients professionnels après un incident chez iPaidThat.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-31",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-A13097937A46",
+  "location": "France métropolitaine",
+  "org": "Eaux de l'Est",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Industrie / Manufacture",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Industrie",
+   "evidence_url": "https://frenchbreaches.com/alertes/societe-eaux-est-moselle-cyberattaque-cnil-myd0g8kkamkihrlieu",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/societe-eaux-est.png"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/societe-eaux-est-moselle-cyberattaque-cnil-myd0g8kkamkihrlieu"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Les services numériques de la Société des Eaux de l’Est ont été ciblés et suspendus après un incident de cybersécurité.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-31",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-F401D68D891A",
+  "location": "France métropolitaine",
+  "org": "Fitness Park",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Sport",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Fitness Park, l'une des principales chaînes françaises de salles de sport, informe des adhérents que leurs données personnelles ont été concernées par une intrusion chez son prestataire Xplor Resamania. [étiquette source écartée : Commerce]",
+   "evidence_url": "https://frenchbreaches.com/alertes/fitness-park-cyberattaque-resamania-decembre-2026-mybpc4pi7n211nro7s9",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/fitness-park-victime-dune-nouvelle-cyberattaque-les-habitudes-des-adherents-exposees/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/fitness-park-cyberattaque-resamania-decembre-2026-mybpc4pi7n211nro7s9"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des données personnelles de clients de Fitness Park ont été consultées lors d’une intrusion chez son prestataire Resamania.",
+  "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
   }
@@ -61,17 +605,17 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Une intrusion chez France Titres est confirmée, mais l’exfiltration revendiquée reste à établir.",
+  "summary": "France Titres confirme une intrusion, tandis que le vol de données revendiqué reste à établir.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "claimed"
+   "status": "unknown"
   }
  },
  {
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-31",
-  "high_sensitivity_data_exposed": false,
+  "high_sensitivity_data_exposed": true,
   "id": "INC-8373EFF9E446",
   "location": "France métropolitaine",
   "org": "Galeries Lafayette",
@@ -87,18 +631,24 @@
   },
   "source_links": [
    {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/galeries-lafayette-les-historiques-dachats-des-clients-en-fuite/"
+   },
+   {
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/galeries-lafayette-incident-securite-donnees-clients-mybhlcbo478erbfd"
    }
   ],
   "sources": [
+   "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Des données personnelles liées aux commandes et achats des clients des Galeries Lafayette sont concernées par un incident de sécurité.",
+  "summary": "Un incident de sécurité a compromis des données personnelles liées aux commandes et achats en ligne des clients des Galeries Lafayette.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "reported"
   }
  },
  {
@@ -106,28 +656,31 @@
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-31",
   "high_sensitivity_data_exposed": false,
-  "id": "INC-4756D5A9AF45",
-  "location": "Inconnu",
-  "org": "La Banque Populaire",
+  "id": "INC-B5A156FA071E",
+  "location": "France métropolitaine",
+  "org": "Jeunes sapeurs-pompiers de Suippes",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Inconnu",
+  "sector": "Administration / Collectivité",
   "sector_status": {
-   "reason": "NO_ACTIVITY_EVIDENCE",
-   "status": "unknown"
+   "confidence": 0.8,
+   "evidence": "Jeunes sapeurs-pompiers de Suippes",
+   "evidence_url": "https://frenchbreaches.com/alertes/jsp-suippes-piratage-revendication-donnees-mineurs-mybquqct9b3thn8cav",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
   },
   "source_links": [
    {
-    "label": "Cyberattaque.org",
-    "source": "CYBERATTAQUE_ORG",
-    "url": "https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/"
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/jsp-suippes-piratage-revendication-donnees-mineurs-mybquqct9b3thn8cav"
    }
   ],
   "sources": [
-   "CYBERATTAQUE_ORG"
+   "FRENCHBREACHES"
   ],
-  "summary": "La Banque Populaire signale une exposition potentielle de données de clients professionnels après un incident chez iPaidThat.",
-  "threat": "Intrusion",
+  "summary": "Une fuite de données visant le site des JSP de Suippes est revendiquée, mais reste non confirmée.",
+  "threat": "Fuite de données",
   "threat_status": {
    "status": "reported"
   }
@@ -210,10 +763,10 @@
   "org": "L’École nationale de l’aviation civile",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Administration / Collectivité",
+  "sector": "Éducation / Formation",
   "sector_status": {
    "confidence": 0.7,
-   "evidence": "public",
+   "evidence": "Éducation",
    "evidence_url": "https://frenchbreaches.com/alertes/enac-aviation-civile-cyberattaque-flatchr-fuite-donnees-mybiiqn8gdxvy3a2",
    "reason": "SOURCE_SECTOR_RAW",
    "status": "reported"
@@ -228,10 +781,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Un tiers non autorisé a accédé à des fiches de candidats de l’ENAC via son prestataire de recrutement.",
+  "summary": "Un accès non autorisé à des fiches de candidats de l’ENAC via son prestataire de recrutement est confirmé.",
   "threat": "Intrusion",
   "threat_status": {
-   "status": "reported"
+   "status": "confirmed"
   }
  },
  {
@@ -276,6 +829,37 @@
  },
  {
   "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-31",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-2EE479BA38C7",
+  "location": "Inconnu",
+  "org": "Marne",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/marne-les-donnees-personnelles-de-jeunes-sapeurs-pompiers-en-fuite/"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG"
+  ],
+  "summary": "Des données personnelles de jeunes sapeurs-pompiers de la Marne et de leurs familles ont été diffusées.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2026-12-31",
   "high_sensitivity_data_exposed": false,
@@ -297,15 +881,21 @@
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/parcoursup-piratage-fuite-donnees-cyberattaque-myb9tekbx2m8hp0q"
+   },
+   {
+    "label": "next.ink",
+    "source": "BONJOURLAFUITE",
+    "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
    }
   ],
   "sources": [
+   "BONJOURLAFUITE",
    "FRENCHBREACHES"
   ],
-  "summary": "Une revendication de vol d’une base SQL de Parcoursup reste non confirmée.",
-  "threat": "Fuite de données",
+  "summary": "Le ministère confirme une cyberattaque visant le site public d'information de Parcoursup.",
+  "threat": "Intrusion",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -340,6 +930,108 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-31",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-87182FEEEF7E",
+  "location": "France métropolitaine",
+  "org": "Suez",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Énergie / Utilities",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "SUEZ, le géant français de la gestion de l'eau, après avoir identifié la suspension de plusieurs plateformes numériques",
+   "evidence_url": "https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h",
+   "reason": "ACTIVITY_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/suez-2.png"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE"
+  ],
+  "summary": "",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-31",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-E9250123AF92",
+  "location": "France métropolitaine",
+  "org": "Thrustmaster",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Technologie",
+   "evidence_url": "https://frenchbreaches.com/alertes/thrustmaster-piratage-67462-comptes-clients-rancon-myc58mkwxjvxdbff35a",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/thrustmaster-piratage-67462-comptes-clients-rancon-myc58mkwxjvxdbff35a"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des pirates revendiquent le vol de données de Thrustmaster et exigent une rançon de 2 millions de dollars.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-31",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-C440853801CD",
+  "location": "France métropolitaine",
+  "org": "Ville de Bourges",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Administration / Collectivité",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Ville de Bourges",
+   "evidence_url": "https://frenchbreaches.com/alertes/bourges-cyberattaque-site-mairie-laurent-nunez-myc4h9nmkr9ijcdclch",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/bourges-cyberattaque-site-mairie-laurent-nunez-myc4h9nmkr9ijcdclch"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Le site municipal de Bourges a été défiguré lors d’une attaque présumée.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
   }
  },
  {
@@ -512,7 +1204,7 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Une vulnérabilité sur la plateforme de facturation électronique de la Caisse d’Épargne a potentiellement exposé des IBAN de clients professionnels.",
+  "summary": "Caisse d’Épargne : les IBAN de clients professionnels menacés après une cyberattaque",
   "threat": "Inconnu",
   "threat_status": {
    "status": "unknown"
@@ -577,7 +1269,7 @@
   "sources": [
    "CYBERATTAQUE_ORG"
   ],
-  "summary": "Des milliers d’iPhone ont été infectés par le malware P7 dans plus de 90 pays et territoires.",
+  "summary": "Des milliers d’iPhone piratés : le malware P7 se cache dans les logos de grandes marques",
   "threat": "Malware",
   "threat_status": {
    "status": "reported"
@@ -1204,7 +1896,7 @@
   "sources": [
    "CYBERATTAQUE_ORG"
   ],
-  "summary": "Deux comptes internes compromis ont permis l’accès à des informations de clients de Zoho.",
+  "summary": "Zoho : des hackers accèdent aux données de facturation des clients après une cyberattaque",
   "threat": "Intrusion",
   "threat_status": {
    "status": "reported"
@@ -1368,7 +2060,7 @@
    {
     "label": "BonjourLaFuite",
     "source": "BONJOURLAFUITE",
-    "url": "https://bonjourlafuite.eu.org/img/canal+.png"
+    "url": "https://bonjourlafuite.eu.org/img/canal+-2.png"
    },
    {
     "label": "Cyberattaque.org",
@@ -1379,6 +2071,11 @@
     "label": "FrenchBreaches",
     "source": "FRENCHBREACHES",
     "url": "https://frenchbreaches.com/alertes/canal-plus-fuite-donnees-abonnes-isoskele-la-poste-my8v7xtqu06oalks"
+   },
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/canal+.png"
    }
   ],
   "sources": [
@@ -1655,7 +2352,7 @@
    "BONJOURLAFUITE",
    "FRENCHBREACHES"
   ],
-  "summary": "Hôtel Diva Opéra (via Experience CRM)",
+  "summary": "L’Hôtel Diva Opéra confirme une fuite de données personnelles chez un prestataire informatique.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -1689,10 +2386,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Hôtel Les Charmettes (via Experience CRM)",
+  "summary": "Une fuite de données personnelles liée à un incident chez un prestataire affecte les clients des Charmettes.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "unknown"
+   "status": "confirmed"
   }
  },
  {
@@ -1723,10 +2420,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Icade Promotion (Via Kaliti)",
-  "threat": "Intrusion",
+  "summary": "Une intrusion chez Kaliti a permis l’extraction d’une partie de sa base de données utilisée par Icade Promotion.",
+  "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "confirmed"
   }
  },
  {
@@ -2138,10 +2835,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "TAMA Hôtel (via Experience CRM)",
+  "summary": "Le TAMA Hôtel confirme une fuite de données personnelles liée à un incident chez l’un de ses prestataires techniques.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "confirmed"
   }
  },
  {
@@ -2570,7 +3267,7 @@
    "BONJOURLAFUITE",
    "FRENCHBREACHES"
   ],
-  "summary": "Hôtel LodgeIn (via Experience CRM)",
+  "summary": "L’Hôtel Lodge In Paris 13 confirme une fuite de données personnelles liée à un incident chez un prestataire.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
@@ -5529,7 +6226,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "",
+  "summary": "Un accès non autorisé chez un fournisseur externe aurait conduit ZenFacture à suspendre ses services.",
   "threat": "Inconnu",
   "threat_status": {
    "status": "unknown"
@@ -20056,7 +20753,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Les Orres (via e-Liberty)",
+  "summary": "Les données de clients des Orres ont potentiellement été consultées lors d’un incident chez son prestataire e-Liberty.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -22580,6 +23277,40 @@
   "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-11-26",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-778F7E875C13",
+  "location": "France métropolitaine",
+  "org": "ShopWeDo",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Transport / Logistique",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Transport",
+   "evidence_url": "https://frenchbreaches.com/alertes/shopwedo-fuite-3-millions-fiches-clients-france-mycx0d5wjpkm8mkwn9n",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/shopwedo-fuite-3-millions-fiches-clients-france-mycx0d5wjpkm8mkwn9n"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "FrenchBreaches a analysé cinq fichiers attribués à ShopWeDo, dont le rattachement à une intrusion reste à établir.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
   }
  },
  {

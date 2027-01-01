@@ -417,31 +417,33 @@
   "version": 3
  },
  "INC-040D12326ACB": {
-  "display_summary": "Alptis Assurances confirme une fuite de données après une intrusion informatique.",
+  "display_summary": "Une intrusion chez Alptis a entraîné le vol de données sensibles concernant des assurés et des membres de leur famille.",
   "sensitive_data": {
    "types": [
     {
      "sources": [
-      "FRENCHBREACHES"
-     ],
-     "specifics": [],
-     "status": "unknown",
-     "value": "données bancaires"
-    },
-    {
-     "sources": [
+      "CYBERATTAQUE_ORG",
       "FRENCHBREACHES"
      ],
      "specifics": [],
      "status": "unknown",
      "value": "données de santé"
+    },
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG",
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
     }
    ],
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Alptis a détecté un accès frauduleux à des espaces adhérents et confirme une fuite de données dérobées.",
-   "Les données dérobées peuvent inclure des informations d’identité, de santé et financières concernant les assurés et leurs ayants droit."
+   "Une intrusion informatique chez Alptis a entraîné le vol de données sensibles concernant des assurés et des membres de leur famille.",
+   "L’intrusion aurait été détectée le 27 décembre 2026 et les espaces clients ont été temporairement désactivés le lendemain."
   ],
   "version": 3
  },
@@ -693,6 +695,35 @@
   "summary_paragraphs": [
    "Un attaquant a contourné les protections du service et récupéré des documents PDF contenant les numéros de cartes et leurs cryptogrammes.",
    "Certaines cartes compromises ont été utilisées frauduleusement avant leur blocage et réédition."
+  ],
+  "version": 3
+ },
+ "INC-086C16E0023B": {
+  "display_summary": "Skello confirme un accès non autorisé à des données personnelles.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "confirmed",
+     "value": "données bancaires"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "reported",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Skello confirme un accès non autorisé à des données personnelles, survenu le 28 décembre 2026.",
+   "Le nombre de salariés et d’entreprises concernés reste inconnu, et l’extraction des données n’est pas précisée."
   ],
   "version": 3
  },
@@ -1669,7 +1700,7 @@
   "version": 3
  },
  "INC-15955D6D5C33": {
-  "display_summary": "Une vulnérabilité sur la plateforme de facturation électronique de la Caisse d’Épargne a potentiellement exposé des IBAN de clients professionnels.",
+  "display_summary": "Caisse d’Épargne : les IBAN de clients professionnels menacés après une cyberattaque",
   "sensitive_data": {
    "types": [
     {
@@ -1684,8 +1715,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Une vulnérabilité a conduit à suspendre certains accès à la plateforme de facturation électronique de la Caisse d’Épargne.",
-   "La raison sociale et les IBAN des clients étaient potentiellement concernés ; l’existence d’une exfiltration n’est pas précisée."
+   "La Caisse d’Épargne indique qu’un incident de sécurité a touché sa plateforme de facturation électronique, opérée par iPaidThat.",
+   "La raison sociale et l’IBAN sont les deux catégories potentiellement exposées ; aucune extraction n’est explicitement confirmée."
   ],
   "version": 3
  },
@@ -2282,7 +2313,7 @@
   "version": 3
  },
  "INC-1CEB0988F10E": {
-  "display_summary": "Deux comptes internes compromis ont permis l’accès à des informations de clients de Zoho.",
+  "display_summary": "Zoho : des hackers accèdent aux données de facturation des clients après une cyberattaque",
   "sensitive_data": {
    "types": [
     {
@@ -2296,10 +2327,7 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [
-   "Deux comptes internes de Zoho ont été compromis par ingénierie sociale, donnant accès à des informations de clients.",
-   "Les accès ont permis de consulter les coordonnées des clients, leurs informations d’abonnement et leurs données de facturation."
-  ],
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-1D19916F35B9": {
@@ -2426,6 +2454,27 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-1EADB64C03C9": {
+  "display_summary": "Les données de plusieurs dizaines de milliers de clients de Goudwisselkantoor ont été consultées sans autorisation.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Les données personnelles de plusieurs dizaines de milliers de clients de Goudwisselkantoor ont été consultées sans autorisation.",
+   "Les données concernées comprennent les noms et adresses ; les informations sur les commandes, produits et montants ne concernent qu'une partie des victimes."
+  ],
+  "version": 3
+ },
  "INC-1EB75B65D528": {
   "display_summary": "Monoprix confirme un accès non autorisé à ses systèmes informatiques.",
   "summary_paragraphs": [
@@ -2483,6 +2532,35 @@
   "summary_paragraphs": [
    "La CTS indique une exfiltration de noms, prénoms, dates de naissance, adresses et identifiants de comptes clients.",
    "La CTS affirme avoir interrompu l'exfiltration, déclaré l'incident à la CNIL et exclut les données bancaires et mots de passe."
+  ],
+  "version": 3
+ },
+ "INC-2082044C1117": {
+  "display_summary": "",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Une personne non autorisée a téléchargé un fichier contenant les informations des candidats inscrits sur NAVIFORMA.",
+   "Le fichier contenait notamment les noms, prénoms, adresses e-mail, anciens codes d’accès et dates de naissance dans de nombreux cas."
   ],
   "version": 3
  },
@@ -2684,10 +2762,10 @@
   "version": 3
  },
  "INC-23374D56C4B4": {
-  "display_summary": "Un tiers non autorisé a accédé à des fiches de candidats de l’ENAC via son prestataire de recrutement.",
+  "display_summary": "Un accès non autorisé à des fiches de candidats de l’ENAC via son prestataire de recrutement est confirmé.",
   "summary_paragraphs": [
-   "Un tiers non autorisé a accédé à des fiches de candidats de l’ENAC via son prestataire de recrutement.",
-   "L’accès non autorisé est confirmé, mais les fiches précises consultées restent indéterminées."
+   "Un tiers non autorisé a accédé à des fiches de candidats via le prestataire de recrutement de l’ENAC.",
+   "Les données concernées comprennent les noms, coordonnées et informations sur les candidatures ; une extraction n’est pas confirmée."
   ],
   "version": 3
  },
@@ -3132,6 +3210,14 @@
   ],
   "version": 3
  },
+ "INC-29983E132550": {
+  "display_summary": "BlackLedger revendique le vol de données chez CEVA Logistics.",
+  "summary_paragraphs": [
+   "BlackLedger affirme avoir dérobé 10,3 Go de données appartenant à CEVA Logistics.",
+   "Les cybercriminels revendiquent plus de 7,5 millions d’enregistrements, dont des coordonnées personnelles et des informations sur les expéditions."
+  ],
+  "version": 3
+ },
  "INC-299EF1EDE52F": {
   "display_summary": "Une faille chez le prestataire de Tourisme Bretagne a permis l’accès à plusieurs fichiers de contacts.",
   "summary_paragraphs": [
@@ -3483,6 +3569,14 @@
   "summary_paragraphs": [
    "Libertic indique avoir subi un accès non autorisé à son infrastructure, qui a potentiellement exposé des données de membres.",
    "L’incident pourrait concerner au maximum 0,1 % des membres pour les conversations privées."
+  ],
+  "version": 3
+ },
+ "INC-2EE479BA38C7": {
+  "display_summary": "Des données personnelles de jeunes sapeurs-pompiers de la Marne et de leurs familles ont été diffusées.",
+  "summary_paragraphs": [
+   "Des données personnelles associées au site des jeunes sapeurs-pompiers de Suippes ont été diffusées sur un forum.",
+   "La compromission n’est pas confirmée officiellement et le volume revendiqué n’a pas pu être vérifié indépendamment."
   ],
   "version": 3
  },
@@ -4247,6 +4341,35 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-3801832885A6": {
+  "display_summary": "Une erreur de configuration a rendu accessibles des dossiers de coopérateurs d’Argen-Co.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    },
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "pièces d'identité"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Une erreur de configuration a permis de rechercher et télécharger des dossiers de coopérateurs d’Argen-Co.",
+   "Les documents pouvaient contenir des cartes d’identité, des signatures, des IBAN et des informations familiales."
+  ],
+  "version": 3
+ },
  "INC-385986477272": {
   "display_summary": "Les Transports publics genevois ont confirmé une fuite de données personnelles suite à un incident de sécurité informatique.",
   "summary_paragraphs": [
@@ -4352,7 +4475,7 @@
   "version": 3
  },
  "INC-3A1390A03633": {
-  "display_summary": "TAMA Hôtel (via Experience CRM)",
+  "display_summary": "Le TAMA Hôtel confirme une fuite de données personnelles liée à un incident chez l’un de ses prestataires techniques.",
   "regional_watch": [
    {
     "acteur": "Inconnu",
@@ -4364,7 +4487,10 @@
     "statut": "Exposition de données confirmée par l’hôtel selon la notification rapportée ; prestataire en cause non confirmé par l’hôtel"
    }
   ],
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Le TAMA Hôtel confirme une fuite de données personnelles causée par un incident informatique chez l’un de ses prestataires.",
+   "Les données concernées peuvent inclure les noms, coordonnées, réservations et informations relatives aux séjours."
+  ],
   "version": 3
  },
  "INC-3A2AF93E2BB4": {
@@ -5431,6 +5557,19 @@
  },
  "INC-4756D5A9AF45": {
   "display_summary": "La Banque Populaire signale une exposition potentielle de données de clients professionnels après un incident chez iPaidThat.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
   "summary_paragraphs": [
    "La Banque Populaire informe ses clients professionnels d’une exposition potentielle de leurs coordonnées bancaires après l’incident chez iPaidThat.",
    "La raison sociale des entreprises clientes et leurs IBAN ont potentiellement été exposés."
@@ -7107,10 +7246,7 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [
-   "Signpost a subi un incident de sécurité ayant entraîné la mise hors ligne de plusieurs systèmes informatiques.",
-   "Des noms, prénoms, adresses e-mail et IBAN pourraient avoir été compromis."
-  ],
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-5D3881C8C36E": {
@@ -7526,6 +7662,28 @@
   ],
   "version": 3
  },
+ "INC-6138A82D5005": {
+  "display_summary": "Des informations commerciales de JCDecaux ont été exfiltrées lors d’un incident chez son prestataire Basware.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG",
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "JCDecaux indique avoir été touché par une intrusion chez son prestataire Basware, qui a exfiltré certaines informations commerciales.",
+   "Les documents concernés sont des factures transmises à Basware du 15 au 22 décembre 2026 ; cinq sociétés du groupe sont mentionnées."
+  ],
+  "version": 3
+ },
  "INC-61455AF17036": {
   "display_summary": "Le laboratoire Novabio signale un incident sur son Système Qualité avec une possible fuite de données personnelles et médicales.",
   "sensitive_data": {
@@ -7631,7 +7789,7 @@
   "version": 3
  },
  "INC-631322B503A1": {
-  "display_summary": "Les Orres (via e-Liberty)",
+  "display_summary": "Les données de clients des Orres ont potentiellement été consultées lors d’un incident chez son prestataire e-Liberty.",
   "sensitive_data": {
    "types": [
     {
@@ -7645,7 +7803,10 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Un incident chez e-Liberty, prestataire des Orres, a potentiellement exposé les données personnelles de clients de la station.",
+   "Les données potentiellement consultées comprennent les noms, coordonnées et historiques de commandes ; les coordonnées bancaires ne sont pas concernées."
+  ],
   "version": 3
  },
  "INC-6373377A6F64": {
@@ -8101,6 +8262,11 @@
    "ChimeraZ revendique la mise en vente de 309 100 enregistrements incluant les données de 95 228 clients et plus de 100 000 commandes.",
    "Des échantillons analysés (997 enregistrements) contiennent noms, emails, adresses postales, références de commandes, montants et moyens de paiement."
   ],
+  "version": 3
+ },
+ "INC-69751AD4AB4B": {
+  "display_summary": "",
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-697D5F99FFA4": {
@@ -9066,6 +9232,14 @@
   ],
   "version": 3
  },
+ "INC-778F7E875C13": {
+  "display_summary": "FrenchBreaches a analysé cinq fichiers attribués à ShopWeDo, dont le rattachement à une intrusion reste à établir.",
+  "summary_paragraphs": [
+   "FrenchBreaches a analysé cinq fichiers attribués à ShopWeDo, sans confirmation publique de l'entreprise.",
+   "Les fichiers recensent 126 921 fiches portant le code pays de la France."
+  ],
+  "version": 3
+ },
  "INC-77FA7FC04A8A": {
   "display_summary": "Une faille d'un composant lié à Welyb/Portail AGIRIS CONNECT a exposé des données de clients de cabinets d'expertise comptable.",
   "sensitive_data": {
@@ -9509,8 +9683,11 @@
   "version": 3
  },
  "INC-7D8CA271B0AF": {
-  "display_summary": "Hôtel LodgeIn (via Experience CRM)",
-  "summary_paragraphs": [],
+  "display_summary": "L’Hôtel Lodge In Paris 13 confirme une fuite de données personnelles liée à un incident chez un prestataire.",
+  "summary_paragraphs": [
+   "L’Hôtel Lodge In Paris 13 confirme qu’un incident informatique chez un prestataire a entraîné une fuite de données personnelles.",
+   "Les données concernées comprennent les noms, prénoms, adresses électroniques, numéros de téléphone et informations de réservation et de séjour."
+  ],
   "version": 3
  },
  "INC-7DDDE08B8C45": {
@@ -9738,7 +9915,7 @@
   "version": 3
  },
  "INC-7F1BF2E64999": {
-  "display_summary": "Une intrusion chez France Titres est confirmée, mais l’exfiltration revendiquée reste à établir.",
+  "display_summary": "France Titres confirme une intrusion, tandis que le vol de données revendiqué reste à établir.",
   "sensitive_data": {
    "types": [
     {
@@ -9761,8 +9938,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Une intrusion dans le système de France Titres a été confirmée ; un pirate revendique le vol de données, sans exfiltration établie.",
-   "Le service a été suspendu dès le 30 décembre au soir pour permettre des vérifications."
+   "France Titres confirme une compromission de données après une intrusion informatique.",
+   "Un pirate revendique le vol de 120,4 millions de lignes, mais l'ampleur et l'exfiltration restent à confirmer."
   ],
   "version": 3
  },
@@ -10032,10 +10209,23 @@
   "version": 3
  },
  "INC-8373EFF9E446": {
-  "display_summary": "Des données personnelles liées aux commandes et achats des clients des Galeries Lafayette sont concernées par un incident de sécurité.",
+  "display_summary": "Un incident de sécurité a compromis des données personnelles liées aux commandes et achats en ligne des clients des Galeries Lafayette.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
   "summary_paragraphs": [
-   "Les Galeries Lafayette signalent un incident de sécurité touchant certaines données personnelles liées aux commandes et achats en ligne.",
-   "La notification ne précise pas si les données ont été copiées ou dérobées."
+   "Un incident de sécurité a compromis des données personnelles associées aux commandes et achats en ligne des clients des Galeries Lafayette.",
+   "Les données concernées comprennent les identités, coordonnées, adresses de livraison et de facturation, numéros de fidélité et listes d’achats."
   ],
   "version": 3
  },
@@ -10326,6 +10516,11 @@
   ],
   "version": 3
  },
+ "INC-87182FEEEF7E": {
+  "display_summary": "",
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-877537555260": {
   "display_summary": "Cyberattaque contre Quorum Groupe : des données liées à E.Leclerc, Renault, JCB et PPG en fuite",
   "sensitive_data": {
@@ -10602,7 +10797,7 @@
   "version": 3
  },
  "INC-8B9CD7C57D6D": {
-  "display_summary": "Icade Promotion (Via Kaliti)",
+  "display_summary": "Une intrusion chez Kaliti a permis l’extraction d’une partie de sa base de données utilisée par Icade Promotion.",
   "sensitive_data": {
    "types": [
     {
@@ -10616,7 +10811,10 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Une personne non autorisée a accédé à une base de données de Kaliti et en a extrait une partie, dans le cadre du service utilisé par Icade Promotion.",
+   "Des adresses électroniques, des identifiants Kaliti et des mots de passe chiffrés sont concernés ; les jetons de session le sont potentiellement."
+  ],
   "version": 3
  },
  "INC-8BFD3186C40C": {
@@ -11119,8 +11317,11 @@
   "version": 3
  },
  "INC-912BCD3304FE": {
-  "display_summary": "Hôtel Diva Opéra (via Experience CRM)",
-  "summary_paragraphs": [],
+  "display_summary": "L’Hôtel Diva Opéra confirme une fuite de données personnelles chez un prestataire informatique.",
+  "summary_paragraphs": [
+   "L’Hôtel Diva Opéra confirme une fuite de données personnelles survenue chez l’un de ses prestataires techniques.",
+   "Les données potentiellement compromises incluent noms, prénoms, adresses électroniques, numéros de téléphone et informations de réservation et de séjour."
+  ],
   "version": 3
  },
  "INC-9132D5C112DC": {
@@ -11311,6 +11512,27 @@
   "display_summary": "Les données personnelles d'environ 825 000 utilisateurs de Location-Étudiant seraient proposées à la vente sur un forum cybercriminel.",
   "summary_paragraphs": [
    "Les données personnelles d'environ 825 000 personnes ayant utilisé Location-Étudiant seraient proposées à la vente sur un forum cybercriminel."
+  ],
+  "version": 3
+ },
+ "INC-9330815D5820": {
+  "display_summary": "Neoteem a extrait des adresses e-mail associées aux comptes de l’extranet d’Atrium Gestion.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "confirmed",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Atrium Gestion confirme avoir été informée d’un acte malveillant chez Neoteem, son prestataire.",
+   "Neoteem confirme l’extraction non autorisée des adresses e-mail associées aux comptes de l’extranet."
   ],
   "version": 3
  },
@@ -12027,6 +12249,27 @@
   ],
   "version": 3
  },
+ "INC-A13097937A46": {
+  "display_summary": "Les services numériques de la Société des Eaux de l’Est ont été ciblés et suspendus après un incident de cybersécurité.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "La Société des Eaux de l’Est confirme un incident de cybersécurité ayant visé son site Internet et son application mobile.",
+   "Aucun vol de données personnelles n’est confirmé ; les catégories potentiellement concernées restent inconnues."
+  ],
+  "version": 3
+ },
  "INC-A1421571278F": {
   "display_summary": "L’ADMR voit environ 9 700 fiches de comptes internes revendiquées publiquement par un hacker.",
   "summary_paragraphs": [
@@ -12077,7 +12320,7 @@
   "version": 3
  },
  "INC-A2E059E02929": {
-  "display_summary": "Des milliers d’iPhone ont été infectés par le malware P7 dans plus de 90 pays et territoires.",
+  "display_summary": "Des milliers d’iPhone piratés : le malware P7 se cache dans les logos de grandes marques",
   "sensitive_data": {
    "types": [
     {
@@ -12091,10 +12334,7 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [
-   "Des milliers d’iPhone ont été infectés par P7 dans plus de 90 pays et territoires, dont la France.",
-   "P7 cible notamment les mots de passe, les données de portefeuilles de cryptomonnaies, les notes et les messageries."
-  ],
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-A33386D1C382": {
@@ -12810,7 +13050,7 @@
   "version": 3
  },
  "INC-AAA7F1B2A6E2": {
-  "display_summary": "Une revendication de vol d’une base SQL de Parcoursup reste non confirmée.",
+  "display_summary": "Le ministère confirme une cyberattaque visant le site public d'information de Parcoursup.",
   "sensitive_data": {
    "types": [
     {
@@ -12825,8 +13065,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Un pirate présumé revendique le vol et la divulgation de la base de données du site officiel Parcoursup ; la revendication n’est pas confirmée.",
-   "L’analyse du fichier SQL relève 32 049 soumissions de formulaires, sans établir quelles informations personnelles y figurent."
+   "Le ministère confirme une cyberattaque visant le site public d'information de Parcoursup.",
+   "Des données personnelles de personnels et de prestataires sont concernées, mais aucune donnée personnelle de candidat."
   ],
   "version": 3
  },
@@ -12892,6 +13132,14 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-AB7C73D8BA7F": {
+  "display_summary": "Des données personnelles d’utilisateurs de la billetterie Kalidea ont fait l’objet d’un accès non autorisé chez Tick&Shop.",
+  "summary_paragraphs": [
+   "Tick&Shop confirme un accès non autorisé à des données personnelles d’utilisateurs de la billetterie Kalidea.",
+   "Les données concernées incluent des coordonnées personnelles, des informations sur les commandes et les billets électroniques."
+  ],
   "version": 3
  },
  "INC-AB9A40C143AB": {
@@ -13651,6 +13899,14 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-B5A156FA071E": {
+  "display_summary": "Une fuite de données visant le site des JSP de Suippes est revendiquée, mais reste non confirmée.",
+  "summary_paragraphs": [
+   "Une revendication vise le site des jeunes sapeurs-pompiers de Suippes et affirme détenir 476 enregistrements.",
+   "La compromission et l'étendue des données alléguées restent à confirmer."
+  ],
   "version": 3
  },
  "INC-B5BE0532A690": {
@@ -14692,6 +14948,27 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-C440853801CD": {
+  "display_summary": "Le site municipal de Bourges a été défiguré lors d’une attaque présumée.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "claimed",
+     "value": "pièces d'identité"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Le site municipal de Bourges aurait été victime d’une cyberattaque et sa page a été défigurée.",
+   "Le volume et la nature des informations potentiellement dérobées restent inconnus."
+  ],
   "version": 3
  },
  "INC-C4A651F59644": {
@@ -15756,6 +16033,27 @@
   ],
   "version": 3
  },
+ "INC-D1D9D3F919D1": {
+  "display_summary": "Des données personnelles de clients et des historiques de commandes ont été téléchargés lors d’une cyberattaque contre Kumulus Vape.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Kumulus Vape a été victime d’une cyberattaque exploitant deux vulnérabilités de modules PrestaShop.",
+   "L’attaque a entraîné le téléchargement de données clients et de commandes de 2026 ; le nombre de clients concernés n’est pas communiqué."
+  ],
+  "version": 3
+ },
  "INC-D2679F969C22": {
   "display_summary": "Cyberattaque contre Autosur : près de 800 000 fiches clients mises en vente",
   "summary_paragraphs": [
@@ -15792,7 +16090,7 @@
   "version": 3
  },
  "INC-D30943EDDD11": {
-  "display_summary": "Hôtel Les Charmettes (via Experience CRM)",
+  "display_summary": "Une fuite de données personnelles liée à un incident chez un prestataire affecte les clients des Charmettes.",
   "sensitive_data": {
    "types": [
     {
@@ -15806,7 +16104,10 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [],
+  "summary_paragraphs": [
+   "Les Charmettes confirment une fuite de données personnelles causée par un incident de sécurité chez un prestataire technique.",
+   "Les données potentiellement compromises comprennent les noms, coordonnées, informations de réservation et de séjour."
+  ],
   "version": 3
  },
  "INC-D356DEF6817F": {
@@ -15841,6 +16142,14 @@
  "INC-D369EBB0A4C2": {
   "display_summary": "Wonder e-card confirme une cyberattaque ayant entraîné la suspension temporaire de certains outils informatiques.",
   "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-D37611C8A1B9": {
+  "display_summary": "Aucune cyberattaque contre Clementine.fr n’est officiellement confirmée.",
+  "summary_paragraphs": [
+   "Un email suspect reçu par un entrepreneur invite à transmettre ses coordonnées bancaires pour obtenir un prétendu remboursement de 64 euros.",
+   "L’usage du domaine historique de Clementine.fr fait envisager une compromission, sans exclure une usurpation et sans lien établi avec la suspension du service."
+  ],
   "version": 3
  },
  "INC-D3D1543EEC42": {
@@ -15966,6 +16275,14 @@
   "summary_paragraphs": [
    "Un individu a diffusé une base présentée comme contenant 23 777 enregistrements personnels d’ACF Assurances.",
    "Les fichiers comprennent noms, adresses, numéros de téléphone, emails et certaines dates de naissance mais pas de mots de passe ni de données bancaires."
+  ],
+  "version": 3
+ },
+ "INC-D6666A2A12F4": {
+  "display_summary": "Un accès non autorisé à l’outil du prestataire d’IMT Nord Europe Alumni est confirmé ; le vol des données reste à établir.",
+  "summary_paragraphs": [
+   "IMT Nord Europe Alumni a été informée d'un accès non autorisé à un outil de support technique de son prestataire informatique.",
+   "Des données personnelles de membres ont pu être dérobées, mais le vol effectif reste à établir."
   ],
   "version": 3
  },
@@ -17110,6 +17427,14 @@
   ],
   "version": 3
  },
+ "INC-E9250123AF92": {
+  "display_summary": "Des pirates revendiquent le vol de données de Thrustmaster et exigent une rançon de 2 millions de dollars.",
+  "summary_paragraphs": [
+   "Des pirates revendiquent avoir compromis les environnements informatiques de développement et de production de Thrustmaster.",
+   "Ils affirment avoir dérobé 34 Go de données et réclament 2 millions de dollars, mais l'attaque n'est pas confirmée."
+  ],
+  "version": 3
+ },
  "INC-E9675AF741BE": {
   "display_summary": "T2MC : les données personnelles de milliers de salariés de Nickel, Arc en Ciel et PEI exposées dans une fuite",
   "sensitive_data": {
@@ -17761,7 +18086,7 @@
   "version": 3
  },
  "INC-F1AB2EC8F17D": {
-  "display_summary": "",
+  "display_summary": "Un accès non autorisé chez un fournisseur externe aurait conduit ZenFacture à suspendre ses services.",
   "sensitive_data": {
    "types": [
     {
@@ -17775,10 +18100,7 @@
    ],
    "vulnerable_people": false
   },
-  "summary_paragraphs": [
-   "Un tiers non autorisé a accédé au système d’un fournisseur externe de ZenFacture ; les systèmes de ZenFacture ont été mis hors ligne par précaution.",
-   "Des données pourraient être concernées, mais aucune exfiltration n’est formellement établie."
-  ],
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-F1C1D08E6D54": {
@@ -17943,6 +18265,27 @@
   "summary_paragraphs": [
    "Une fuite de données vise l’Hôpital Paris Saint-Joseph avec des fichiers publiés contenant les données de plus de 15 000 patients disponibles au téléchargement.",
    "Le principal fichier contient 15 060 identifiants patients distincts associés à des noms, adresses e-mail et informations de paiements."
+  ],
+  "version": 3
+ },
+ "INC-F401D68D891A": {
+  "display_summary": "Des données personnelles de clients de Fitness Park ont été consultées lors d’une intrusion chez son prestataire Resamania.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Une intrusion chez le prestataire Resamania a permis la consultation de données personnelles de clients de Fitness Park.",
+   "L’incident concerne une faible proportion de la clientèle ; le nombre exact d’adhérents touchés reste inconnu."
   ],
   "version": 3
  },
