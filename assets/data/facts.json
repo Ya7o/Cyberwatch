@@ -272,6 +272,27 @@
   ],
   "version": 3
  },
+ "INC-02A56C32E3D0": {
+  "display_summary": "Un pirate présumé revendique le vol de données liées à des systèmes du ministère de la Ville et du Logement.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "mots de passe"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Un pirate affirme avoir compromis des systèmes de la DGALN et dérobé des données, mais le vol n'est pas confirmé.",
+   "FrenchBreaches a analysé un échantillon de 1 319 fichiers, sans établir l'authenticité de l'ensemble des données annoncées."
+  ],
+  "version": 3
+ },
  "INC-02AB88FDE67A": {
   "display_summary": "Heymondo confirme le téléchargement non autorisé de rapports contenant des données personnelles de clients.",
   "sensitive_data": {
@@ -1699,6 +1720,11 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-157CD1F99BAB": {
+  "display_summary": "Michelin confirme une cyberattaque touchant une partie de ses systèmes informatiques.",
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-15955D6D5C33": {
   "display_summary": "Caisse d’Épargne : les IBAN de clients professionnels menacés après une cyberattaque",
   "sensitive_data": {
@@ -2455,23 +2481,9 @@
   "version": 3
  },
  "INC-1EADB64C03C9": {
-  "display_summary": "Les données de plusieurs dizaines de milliers de clients de Goudwisselkantoor ont été consultées sans autorisation.",
-  "sensitive_data": {
-   "types": [
-    {
-     "sources": [
-      "FRENCHBREACHES"
-     ],
-     "specifics": [],
-     "status": "unknown",
-     "value": "données bancaires"
-    }
-   ],
-   "vulnerable_people": false
-  },
+  "display_summary": "Goudwisselkantoor est victime du vol d’adresses de milliers de clients.",
   "summary_paragraphs": [
-   "Les données personnelles de plusieurs dizaines de milliers de clients de Goudwisselkantoor ont été consultées sans autorisation.",
-   "Les données concernées comprennent les noms et adresses ; les informations sur les commandes, produits et montants ne concernent qu'une partie des victimes."
+   "Des pirates ont dérobé les adresses de milliers de clients de Goudwisselkantoor."
   ],
   "version": 3
  },
@@ -2537,31 +2549,7 @@
  },
  "INC-2082044C1117": {
   "display_summary": "",
-  "sensitive_data": {
-   "types": [
-    {
-     "sources": [
-      "FRENCHBREACHES"
-     ],
-     "specifics": [],
-     "status": "unknown",
-     "value": "mots de passe"
-    },
-    {
-     "sources": [
-      "FRENCHBREACHES"
-     ],
-     "specifics": [],
-     "status": "unknown",
-     "value": "données bancaires"
-    }
-   ],
-   "vulnerable_people": false
-  },
-  "summary_paragraphs": [
-   "Une personne non autorisée a téléchargé un fichier contenant les informations des candidats inscrits sur NAVIFORMA.",
-   "Le fichier contenait notamment les noms, prénoms, adresses e-mail, anciens codes d’accès et dates de naissance dans de nombreux cas."
-  ],
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-20A6D48EA0B8": {
@@ -2791,6 +2779,27 @@
   },
   "summary_paragraphs": [
    "L'AFP a été victime d'une cyberattaque dans la nuit du 25 au 26 novembre 2026."
+  ],
+  "version": 3
+ },
+ "INC-23ABFD96CA7C": {
+  "display_summary": "Un accès non autorisé a touché un nombre restreint de réservations hôtelières d’Accor.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Un individu non autorisé a accédé à des données associées à des réservations hôtelières d’Accor les 28 et 29 décembre 2026.",
+   "Accor a désactivé le service exploité par l’attaquant, renforcé les restrictions d’accès et déployé un correctif."
   ],
   "version": 3
  },
@@ -3573,11 +3582,8 @@
   "version": 3
  },
  "INC-2EE479BA38C7": {
-  "display_summary": "Des données personnelles de jeunes sapeurs-pompiers de la Marne et de leurs familles ont été diffusées.",
-  "summary_paragraphs": [
-   "Des données personnelles associées au site des jeunes sapeurs-pompiers de Suippes ont été diffusées sur un forum.",
-   "La compromission n’est pas confirmée officiellement et le volume revendiqué n’a pas pu être vérifié indépendamment."
-  ],
+  "display_summary": "Marne : les données personnelles de jeunes sapeurs-pompiers en fuite",
+  "summary_paragraphs": [],
   "version": 3
  },
  "INC-2F086959A78B": {
@@ -4509,6 +4515,27 @@
   ],
   "version": 3
  },
+ "INC-3A514DD569B0": {
+  "display_summary": "Gaz et Eaux confirme un incident de cybersécurité touchant son site internet et son application mobile.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Gaz et Eaux indique que son site internet et son application mobile ont été ciblés par un incident de cybersécurité.",
+   "Aucun vol de données personnelles n’a été confirmé et le nombre de clients potentiellement concernés reste inconnu."
+  ],
+  "version": 3
+ },
  "INC-3AA786C74D51": {
   "display_summary": "Rapid-Sign (via Arobases)",
   "sensitive_data": {
@@ -4547,6 +4574,13 @@
   "summary_paragraphs": [
    "La faille SAML SSO a permis à un attaquant d'accéder à 138 comptes, six ayant servi à envoyer des e-mails de phishing.",
    "Des contacts ont été exportés depuis 43 comptes et Brevo dit avoir fermé l'accès deux heures après détection."
+  ],
+  "version": 3
+ },
+ "INC-3AD53D1C2584": {
+  "display_summary": "Un tiers non autorisé a obtenu une copie de données clients de GUESS auprès d’un prestataire externe.",
+  "summary_paragraphs": [
+   "Un tiers non autorisé a obtenu une copie de données clients de GUESS auprès d’un prestataire externe."
   ],
   "version": 3
  },
@@ -5278,6 +5312,27 @@
   "summary_paragraphs": [
    "Un individu utilisant le pseudonyme Chimera affirme avoir diffusé sur un forum cybercriminel une base de données appartenant à Equip-Land.",
    "La revendication porte sur plus de 2,5 millions de lignes ; le nombre de personnes distinctes concernées n'est pas établi."
+  ],
+  "version": 3
+ },
+ "INC-447A122CDD8A": {
+  "display_summary": "Sellsy a détecté un accès non autorisé à un environnement de test.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "reported",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Un tiers non autorisé a accédé à un environnement de test de Sellsy ; l'accès a été interrompu le jour même.",
+   "L'étendue de l'accès et une éventuelle exfiltration de données restent à déterminer."
   ],
   "version": 3
  },
@@ -7358,6 +7413,24 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-5EBC563238C5": {
+  "display_summary": "Les investigations sur l’incident visant deux plateformes se poursuivent ; aucun vol de données n’est confirmé.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [],
+  "version": 3
+ },
  "INC-5EDD2772312B": {
   "display_summary": "Colec victime d’une cyberattaque, 3,36 Go de données en fuite",
   "sensitive_data": {
@@ -7668,8 +7741,7 @@
    "types": [
     {
      "sources": [
-      "CYBERATTAQUE_ORG",
-      "FRENCHBREACHES"
+      "CYBERATTAQUE_ORG"
      ],
      "specifics": [],
      "status": "unknown",
@@ -8691,6 +8763,14 @@
   ],
   "version": 3
  },
+ "INC-6FAB27F03451": {
+  "display_summary": "Des clés principales de projets Meilisearch Cloud ont été dérobées lors d’une cyberattaque.",
+  "summary_paragraphs": [
+   "Meilisearch confirme avoir été victime d’une cyberattaque le 31 décembre 2026, avec exfiltration de données de ses systèmes internes.",
+   "Les données dérobées comprennent les clés principales des projets Cloud ; les données indexées des clients ne sont pas confirmées comme exfiltrées."
+  ],
+  "version": 3
+ },
  "INC-6FB6E50001AA": {
   "display_summary": "Salt Mobile confirme une utilisation abusive d’un accès à un système périphérique potentiellement exposant des données personnelles clients.",
   "sensitive_data": {
@@ -9233,10 +9313,10 @@
   "version": 3
  },
  "INC-778F7E875C13": {
-  "display_summary": "FrenchBreaches a analysé cinq fichiers attribués à ShopWeDo, dont le rattachement à une intrusion reste à établir.",
+  "display_summary": "Une analyse fait état de 126 921 fiches clients liées à la France parmi les fichiers attribués à ShopWeDo.",
   "summary_paragraphs": [
-   "FrenchBreaches a analysé cinq fichiers attribués à ShopWeDo, sans confirmation publique de l'entreprise.",
-   "Les fichiers recensent 126 921 fiches portant le code pays de la France."
+   "FrenchBreaches a analysé cinq fichiers attribués à ShopWeDo.",
+   "Les fichiers comprennent 126 921 fiches clients portant le code pays français."
   ],
   "version": 3
  },
@@ -10209,7 +10289,7 @@
   "version": 3
  },
  "INC-8373EFF9E446": {
-  "display_summary": "Un incident de sécurité a compromis des données personnelles liées aux commandes et achats en ligne des clients des Galeries Lafayette.",
+  "display_summary": "Galeries Lafayette : les historiques d’achats des clients en fuite",
   "sensitive_data": {
    "types": [
     {
@@ -10224,8 +10304,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Un incident de sécurité a compromis des données personnelles associées aux commandes et achats en ligne des clients des Galeries Lafayette.",
-   "Les données concernées comprennent les identités, coordonnées, adresses de livraison et de facturation, numéros de fidélité et listes d’achats."
+   "Les Galeries Lafayette signalent un incident de sécurité touchant certaines données personnelles liées aux commandes et achats en ligne.",
+   "La notification ne précise pas si les données ont été copiées ou dérobées."
   ],
   "version": 3
  },
@@ -11978,6 +12058,13 @@
   ],
   "version": 3
  },
+ "INC-9C09A1446DA1": {
+  "display_summary": "La cyberattaque visant SUEZ s’étend à La Seynoise des Eaux, distributeur d’eau potable à La Seyne-sur-Mer.",
+  "summary_paragraphs": [
+   "La Seynoise des Eaux est concernée par les conséquences de la cyberattaque visant SUEZ."
+  ],
+  "version": 3
+ },
  "INC-9C168C6CAA9A": {
   "display_summary": "BonjourLaFuite signale une fuite de données concernant Direction générale de la cohésion sociale.",
   "summary_paragraphs": [
@@ -12250,23 +12337,9 @@
   "version": 3
  },
  "INC-A13097937A46": {
-  "display_summary": "Les services numériques de la Société des Eaux de l’Est ont été ciblés et suspendus après un incident de cybersécurité.",
-  "sensitive_data": {
-   "types": [
-    {
-     "sources": [
-      "FRENCHBREACHES"
-     ],
-     "specifics": [],
-     "status": "unknown",
-     "value": "données bancaires"
-    }
-   ],
-   "vulnerable_people": false
-  },
+  "display_summary": "La Société des Eaux de l’Est suspend ses services en ligne après un incident de cybersécurité.",
   "summary_paragraphs": [
-   "La Société des Eaux de l’Est confirme un incident de cybersécurité ayant visé son site Internet et son application mobile.",
-   "Aucun vol de données personnelles n’est confirmé ; les catégories potentiellement concernées restent inconnues."
+   "La Société des Eaux de l’Est confirme avoir été touchée par un incident de cybersécurité et suspend l’accès à ses plateformes numériques."
   ],
   "version": 3
  },
@@ -13135,10 +13208,9 @@
   "version": 3
  },
  "INC-AB7C73D8BA7F": {
-  "display_summary": "Des données personnelles d’utilisateurs de la billetterie Kalidea ont fait l’objet d’un accès non autorisé chez Tick&Shop.",
+  "display_summary": "Des données d’utilisateurs de la billetterie des CSE sont signalées comme compromises chez Up Kalidea.",
   "summary_paragraphs": [
-   "Tick&Shop confirme un accès non autorisé à des données personnelles d’utilisateurs de la billetterie Kalidea.",
-   "Les données concernées incluent des coordonnées personnelles, des informations sur les commandes et les billets électroniques."
+   "Les données des utilisateurs de la billetterie des CSE sont signalées comme compromises chez Up Kalidea."
   ],
   "version": 3
  },
@@ -14579,6 +14651,27 @@
   "summary_paragraphs": [
    "ChimeraZ revendique une nouvelle base liée à l'Agence de services et de paiement contenant 31 028 lignes et 29 611 personnes.",
    "FrenchBreaches précise que ces chiffres proviennent de la revendication et n'ont pas été vérifiés dans leur intégralité."
+  ],
+  "version": 3
+ },
+ "INC-BBF9F0696670": {
+  "display_summary": "La SEOP a suspendu son site et son application après leur ciblage lors d’une cyberattaque.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "La SEOP indique que son site et son application mobile ont été ciblés lors de l’incident de cybersécurité.",
+   "À titre préventif, l’accès aux plateformes a été suspendu ; les investigations sur une éventuelle compromission des données se poursuivent."
   ],
   "version": 3
  },
@@ -16145,10 +16238,23 @@
   "version": 3
  },
  "INC-D37611C8A1B9": {
-  "display_summary": "Aucune cyberattaque contre Clementine.fr n’est officiellement confirmée.",
+  "display_summary": "Une page présentant les caractéristiques d’un site de phishing est accessible sur le domaine officiel de Clementine.fr.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
   "summary_paragraphs": [
-   "Un email suspect reçu par un entrepreneur invite à transmettre ses coordonnées bancaires pour obtenir un prétendu remboursement de 64 euros.",
-   "L’usage du domaine historique de Clementine.fr fait envisager une compromission, sans exclure une usurpation et sans lien établi avec la suspension du service."
+   "Une page suspecte invitant à effectuer un paiement est apparue sur le domaine officiel de Clementine.fr.",
+   "La nature de la page et les circonstances de son apparition restent à établir."
   ],
   "version": 3
  },
@@ -17225,6 +17331,28 @@
   "summary_paragraphs": [],
   "version": 3
  },
+ "INC-E4BA5DED1605": {
+  "display_summary": "Des données de VINCI Autoroutes ont été exfiltrées du système de son prestataire Basware.",
+  "sensitive_data": {
+   "types": [
+    {
+     "sources": [
+      "CYBERATTAQUE_ORG",
+      "FRENCHBREACHES"
+     ],
+     "specifics": [],
+     "status": "unknown",
+     "value": "données bancaires"
+    }
+   ],
+   "vulnerable_people": false
+  },
+  "summary_paragraphs": [
+   "Des données de VINCI Autoroutes ont été exfiltrées du système de Basware, prestataire chargé d’une partie de sa facturation.",
+   "Les données potentiellement concernées comprennent des coordonnées bancaires, des informations de paiement et des données de fournisseurs et collaborateurs."
+  ],
+  "version": 3
+ },
  "INC-E5498DAA0754": {
   "display_summary": "Réseau ZOU ! (Région Sud)",
   "summary_paragraphs": [],
@@ -17641,6 +17769,11 @@
    ],
    "vulnerable_people": false
   },
+  "summary_paragraphs": [],
+  "version": 3
+ },
+ "INC-EC256AE7BF62": {
+  "display_summary": "",
   "summary_paragraphs": [],
   "version": 3
  },
@@ -18269,7 +18402,7 @@
   "version": 3
  },
  "INC-F401D68D891A": {
-  "display_summary": "Des données personnelles de clients de Fitness Park ont été consultées lors d’une intrusion chez son prestataire Resamania.",
+  "display_summary": "Fitness Park victime d’une nouvelle cyberattaque : les habitudes des adhérents exposées",
   "sensitive_data": {
    "types": [
     {
@@ -18284,8 +18417,8 @@
    "vulnerable_people": false
   },
   "summary_paragraphs": [
-   "Une intrusion chez le prestataire Resamania a permis la consultation de données personnelles de clients de Fitness Park.",
-   "L’incident concerne une faible proportion de la clientèle ; le nombre exact d’adhérents touchés reste inconnu."
+   "Un tiers non autorisé a pu consulter des données personnelles d’adhérents de Fitness Park via son prestataire Resamania.",
+   "Une faible partie de la base client est concernée ; le nombre de personnes touchées n’est pas communiqué."
   ],
   "version": 3
  },

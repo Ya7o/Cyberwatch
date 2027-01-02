@@ -1,6 +1,261 @@
 [
  {
   "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2027-01-02",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-3A514DD569B0",
+  "location": "France métropolitaine",
+  "org": "Gaz et Eaux",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Administration / Collectivité",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "public",
+   "evidence_url": "https://frenchbreaches.com/alertes/gaz-et-eaux-suez-cyberattaque-distributeur-eau-france-myee8mfvu3qkc80k",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/gaz-et-eaux-suez-cyberattaque-distributeur-eau-france-myee8mfvu3qkc80k"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Gaz et Eaux confirme un incident de cybersécurité touchant son site internet et son application mobile.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2027-01-02",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-3AD53D1C2584",
+  "location": "France métropolitaine",
+  "org": "GUESS France",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Commerce",
+   "evidence_url": "https://frenchbreaches.com/alertes/guess-france-yotpo-piratage-fuite-donnees-clients-mye7ur4nxkftfd2t",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/guess-france-yotpo-piratage-fuite-donnees-clients-mye7ur4nxkftfd2t"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Un tiers non autorisé a obtenu une copie de données clients de GUESS auprès d’un prestataire externe.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2027-01-02",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-9C09A1446DA1",
+  "location": "France métropolitaine",
+  "org": "La Seynoise des Eaux",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Inconnu",
+  "sector_status": {
+   "reason": "NO_ACTIVITY_EVIDENCE",
+   "status": "unknown"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/seynoise.png"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/seynoise-des-eaux-suez-cyberattaque-var-clients-myedajm3rr6copqx"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "FRENCHBREACHES"
+  ],
+  "summary": "La cyberattaque visant SUEZ s’étend à La Seynoise des Eaux, distributeur d’eau potable à La Seyne-sur-Mer.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2027-01-02",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-5EBC563238C5",
+  "location": "France métropolitaine",
+  "org": "L’eau du Valenciennois",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Énergie / Utilities",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "L’Eau du Valenciennois assure que l’incident n’a aucun impact sur la distribution d’eau potable ni sur le fonctionnement des installations d’assainissement. [étiquette source écartée : public]",
+   "evidence_url": "https://frenchbreaches.com/alertes/suez-eau-valenciennois-cyberattaque-donnees-abonnes-mye4miuzrwx2anu4",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/suez-eau-valenciennois-cyberattaque-donnees-abonnes-mye4miuzrwx2anu4"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Les investigations sur l’incident visant deux plateformes se poursuivent ; aucun vol de données n’est confirmé.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2027-01-02",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-BBF9F0696670",
+  "location": "France métropolitaine",
+  "org": "SEOP",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Commerce / Distribution",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "La SEOP assure toutefois que la distribution d’eau et le fonctionnement des installations d’assainissement ne sont pas affectés. [étiquette source écartée : public]",
+   "evidence_url": "https://frenchbreaches.com/alertes/seop-suez-cyberattaque-distributeur-eau-ouest-parisien-myed7usqn2zsg53z",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "BonjourLaFuite",
+    "source": "BONJOURLAFUITE",
+    "url": "https://bonjourlafuite.eu.org/img/seop.png"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/seop-suez-cyberattaque-distributeur-eau-ouest-parisien-myed7usqn2zsg53z"
+   }
+  ],
+  "sources": [
+   "BONJOURLAFUITE",
+   "FRENCHBREACHES"
+  ],
+  "summary": "La SEOP a suspendu son site et son application après leur ciblage lors d’une cyberattaque.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2027-01-01",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-EC256AE7BF62",
+  "location": "France métropolitaine",
+  "org": "*****.gouv.fr",
+  "organisation_links": [
+   "https://gouv.fr"
+  ],
+  "personal_data_exposed": false,
+  "sector": "Administration / Collectivité",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Government & Defense",
+   "evidence_url": "http://kodotzknxqvpdoysapkaubmaotcrzy5p5ll5dqoo6cbkg7hmuua4jqid.onion/blog/4821b80070a6e4cec911a0f632e4702e30d7342375f19a0ad50809abd1ebc631",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "kodotzknxqvpdoysapkaubmaotcrzy5p5ll5dqoo6cbkg7hmuua4jqid.onion",
+    "source": "RANSOMWARE_LIVE",
+    "url": "http://kodotzknxqvpdoysapkaubmaotcrzy5p5ll5dqoo6cbkg7hmuua4jqid.onion/blog/4821b80070a6e4cec911a0f632e4702e30d7342375f19a0ad50809abd1ebc631"
+   }
+  ],
+  "sources": [
+   "RANSOMWARE_LIVE"
+  ],
+  "summary": "",
+  "threat": "Ransomware",
+  "threat_status": {
+   "status": "claimed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2027-01-01",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-23ABFD96CA7C",
+  "location": "France métropolitaine",
+  "org": "Accor",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Hébergement / Tourisme / Restauration",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Le géant français de l'hôtellerie Accor [étiquette source écartée : Commerce]",
+   "evidence_url": "https://frenchbreaches.com/alertes/accor-piratage-reservations-hotels-donnees-clients-myd9jlrtvhazondlky",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/cyberattaque-chez-accor-les-reservations-des-clients-du-geant-hotelier-exposees/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/accor-piratage-reservations-hotels-donnees-clients-myd9jlrtvhazondlky"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Un accès non autorisé a touché un nombre restreint de réservations hôtelières d’Accor.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2027-01-01",
   "high_sensitivity_data_exposed": false,
@@ -80,7 +335,7 @@
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2027-01-01",
-  "high_sensitivity_data_exposed": false,
+  "high_sensitivity_data_exposed": true,
   "id": "INC-D37611C8A1B9",
   "location": "Inconnu",
   "org": "Clementine.fr",
@@ -104,29 +359,29 @@
   "sources": [
    "CYBERATTAQUE_ORG"
   ],
-  "summary": "Aucune cyberattaque contre Clementine.fr n’est officiellement confirmée.",
+  "summary": "Une page présentant les caractéristiques d’un site de phishing est accessible sur le domaine officiel de Clementine.fr.",
   "threat": "Phishing / fraude",
   "threat_status": {
-   "status": "reported"
+   "status": "confirmed"
   }
  },
  {
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2027-01-01",
-  "high_sensitivity_data_exposed": true,
+  "high_sensitivity_data_exposed": false,
   "id": "INC-1EADB64C03C9",
   "location": "France métropolitaine",
   "org": "Goudwisselkantoor",
   "organisation_links": [],
   "personal_data_exposed": true,
-  "sector": "Finance / Assurance",
+  "sector": "Commerce / Distribution",
   "sector_status": {
-   "confidence": 0.8,
-   "evidence": "Goudwisselkantoor, une enseigne spécialisée dans l'achat et la vente de métaux précieux, confirme une importante fuite de données personnelles concernant plusieurs dizaines de milliers de clients. [étiquette source écartée : Commerce]",
+   "confidence": 0.7,
+   "evidence": "Commerce",
    "evidence_url": "https://frenchbreaches.com/alertes/goudwisselkantoor-piratage-acheteurs-or-adresses-cambriolage-myc8d8ds6x3oo0mc2dl",
-   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
-   "status": "inferred"
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
   },
   "source_links": [
    {
@@ -138,10 +393,10 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Les données de plusieurs dizaines de milliers de clients de Goudwisselkantoor ont été consultées sans autorisation.",
+  "summary": "Goudwisselkantoor est victime du vol d’adresses de milliers de clients.",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "unknown"
   }
  },
  {
@@ -252,6 +507,108 @@
  },
  {
   "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2027-01-01",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-157CD1F99BAB",
+  "location": "France métropolitaine",
+  "org": "Michelin",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Industrie / Manufacture",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Michelin est l'un des plus grands fabricants de pneumatiques [étiquette source écartée : Commerce]",
+   "evidence_url": "https://frenchbreaches.com/alertes/michelin-cyberattaque-piratage-geant-pneumatique-myd8unw46pmds2c7ma",
+   "reason": "ACTIVITY_OVERRIDES_SOURCE_LABEL",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/michelin-cyberattaque-piratage-geant-pneumatique-myd8unw46pmds2c7ma"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Michelin confirme une cyberattaque touchant une partie de ses systèmes informatiques.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": true,
+  "date": "2027-01-01",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-02A56C32E3D0",
+  "location": "France métropolitaine",
+  "org": "Ministère de la Ville et du Logement",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Administration / Collectivité",
+  "sector_status": {
+   "confidence": 0.8,
+   "evidence": "Ministère de la Ville et du Logement",
+   "evidence_url": "https://frenchbreaches.com/alertes/ministere-du-logement-dgaln-cyberattaque-cadastre-fuite-de-donnees-myde7ovhyqyzzoxdi1",
+   "reason": "ORGANISATION_NAME_RULE",
+   "status": "inferred"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/ministere-du-logement-dgaln-cyberattaque-cadastre-fuite-de-donnees-myde7ovhyqyzzoxdi1"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Un pirate présumé revendique le vol de données liées à des systèmes du ministère de la Ville et du Logement.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "claimed"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2027-01-01",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-447A122CDD8A",
+  "location": "France métropolitaine",
+  "org": "Sellsy",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Technologie",
+   "evidence_url": "https://frenchbreaches.com/alertes/sellsy-cyberattaque-fuite-donnees-bancaires-facturation-clients-mydgq8prn9n7dauk2k8",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/sellsy-cyberattaque-fuite-donnees-bancaires-facturation-clients-mydgq8prn9n7dauk2k8"
+   }
+  ],
+  "sources": [
+   "FRENCHBREACHES"
+  ],
+  "summary": "Sellsy a détecté un accès non autorisé à un environnement de test.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": true,
   "date": "2027-01-01",
   "high_sensitivity_data_exposed": true,
@@ -312,17 +669,57 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "Des données personnelles d’utilisateurs de la billetterie Kalidea ont fait l’objet d’un accès non autorisé chez Tick&Shop.",
-  "threat": "Intrusion",
+  "summary": "Des données d’utilisateurs de la billetterie des CSE sont signalées comme compromises chez Up Kalidea.",
+  "threat": "Fuite de données",
+  "threat_status": {
+   "status": "unknown"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2027-01-01",
+  "high_sensitivity_data_exposed": true,
+  "id": "INC-E4BA5DED1605",
+  "location": "France métropolitaine",
+  "org": "VINCI Autoroutes",
+  "organisation_links": [],
+  "personal_data_exposed": true,
+  "sector": "Transport / Logistique",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Transport",
+   "evidence_url": "https://frenchbreaches.com/alertes/vinci-autoroutes-piratage-basware-iban-fournisseurs-myd96so74n82i6gieao",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/vinci-autoroutes-des-donnees-de-fournisseurs-derobees-apres-une-cyberattaque/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/vinci-autoroutes-piratage-basware-iban-fournisseurs-myd96so74n82i6gieao"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des données de VINCI Autoroutes ont été exfiltrées du système de son prestataire Basware.",
+  "threat": "Fuite de données",
   "threat_status": {
    "status": "confirmed"
   }
  },
  {
   "admission": "ACCEPTED",
-  "credentials_or_secrets_exposed": true,
+  "credentials_or_secrets_exposed": false,
   "date": "2027-01-01",
-  "high_sensitivity_data_exposed": true,
+  "high_sensitivity_data_exposed": false,
   "id": "INC-2082044C1117",
   "location": "France métropolitaine",
   "org": "École de Navigation Française",
@@ -349,7 +746,7 @@
   "summary": "",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "unknown"
   }
  },
  {
@@ -501,12 +898,12 @@
   "admission": "ACCEPTED",
   "credentials_or_secrets_exposed": false,
   "date": "2026-12-31",
-  "high_sensitivity_data_exposed": true,
+  "high_sensitivity_data_exposed": false,
   "id": "INC-A13097937A46",
   "location": "France métropolitaine",
   "org": "Eaux de l'Est",
   "organisation_links": [],
-  "personal_data_exposed": true,
+  "personal_data_exposed": false,
   "sector": "Industrie / Manufacture",
   "sector_status": {
    "confidence": 0.7,
@@ -531,7 +928,7 @@
    "BONJOURLAFUITE",
    "FRENCHBREACHES"
   ],
-  "summary": "Les services numériques de la Société des Eaux de l’Est ont été ciblés et suspendus après un incident de cybersécurité.",
+  "summary": "La Société des Eaux de l’Est suspend ses services en ligne après un incident de cybersécurité.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
@@ -571,7 +968,7 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Des données personnelles de clients de Fitness Park ont été consultées lors d’une intrusion chez son prestataire Resamania.",
+  "summary": "Fitness Park victime d’une nouvelle cyberattaque : les habitudes des adhérents exposées",
   "threat": "Intrusion",
   "threat_status": {
    "status": "confirmed"
@@ -645,10 +1042,10 @@
    "CYBERATTAQUE_ORG",
    "FRENCHBREACHES"
   ],
-  "summary": "Un incident de sécurité a compromis des données personnelles liées aux commandes et achats en ligne des clients des Galeries Lafayette.",
+  "summary": "Galeries Lafayette : les historiques d’achats des clients en fuite",
   "threat": "Fuite de données",
   "threat_status": {
-   "status": "reported"
+   "status": "confirmed"
   }
  },
  {
@@ -852,10 +1249,50 @@
   "sources": [
    "CYBERATTAQUE_ORG"
   ],
-  "summary": "Des données personnelles de jeunes sapeurs-pompiers de la Marne et de leurs familles ont été diffusées.",
+  "summary": "Marne : les données personnelles de jeunes sapeurs-pompiers en fuite",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "reported"
+  }
+ },
+ {
+  "admission": "ACCEPTED",
+  "credentials_or_secrets_exposed": false,
+  "date": "2026-12-31",
+  "high_sensitivity_data_exposed": false,
+  "id": "INC-6FAB27F03451",
+  "location": "France métropolitaine",
+  "org": "Meilisearch",
+  "organisation_links": [],
+  "personal_data_exposed": false,
+  "sector": "Numérique / Technologie",
+  "sector_status": {
+   "confidence": 0.7,
+   "evidence": "Technologie",
+   "evidence_url": "https://frenchbreaches.com/alertes/meilisearch-piratage-cyberattaque-cles-acces-cloud-mye7zbeaml8loeb1",
+   "reason": "SOURCE_SECTOR_RAW",
+   "status": "reported"
+  },
+  "source_links": [
+   {
+    "label": "Cyberattaque.org",
+    "source": "CYBERATTAQUE_ORG",
+    "url": "https://www.cyberattaque.org/meilisearch-des-cles-donnant-un-acces-total-aux-projets-clients-derobees/"
+   },
+   {
+    "label": "FrenchBreaches",
+    "source": "FRENCHBREACHES",
+    "url": "https://frenchbreaches.com/alertes/meilisearch-piratage-cyberattaque-cles-acces-cloud-mye7zbeaml8loeb1"
+   }
+  ],
+  "sources": [
+   "CYBERATTAQUE_ORG",
+   "FRENCHBREACHES"
+  ],
+  "summary": "Des clés principales de projets Meilisearch Cloud ont été dérobées lors d’une cyberattaque.",
+  "threat": "Intrusion",
+  "threat_status": {
+   "status": "confirmed"
   }
  },
  {
@@ -23288,7 +23725,7 @@
   "location": "France métropolitaine",
   "org": "ShopWeDo",
   "organisation_links": [],
-  "personal_data_exposed": true,
+  "personal_data_exposed": false,
   "sector": "Transport / Logistique",
   "sector_status": {
    "confidence": 0.7,
@@ -23307,7 +23744,7 @@
   "sources": [
    "FRENCHBREACHES"
   ],
-  "summary": "FrenchBreaches a analysé cinq fichiers attribués à ShopWeDo, dont le rattachement à une intrusion reste à établir.",
+  "summary": "Une analyse fait état de 126 921 fiches clients liées à la France parmi les fichiers attribués à ShopWeDo.",
   "threat": "Fuite de données",
   "threat_status": {
    "status": "unknown"
